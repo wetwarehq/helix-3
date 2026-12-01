@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:882",
+  "root": "0ae7c71db505311661167fd9210f4e1688b3f75985dc3d5f6ab7919603abd703",
+  "step": "5382827b805c44a4203fa302f1112a87af9031b4e319b20531537d1f998accbf",
+  "receipt": {
+    "success": true,
+    "transaction": "0ae7c71db505311661167fd9210f4e1688b3f75985dc3d5f6ab7919603abd703",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "48fd84a2cd337b4fdfef1d0c0b19908ff27866e67622de440b90e9f18bc11312",
+            "id": "hgnc:882",
+            "root": "0ae7c71db505311661167fd9210f4e1688b3f75985dc3d5f6ab7919603abd703",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:33:21.024Z"
+          },
+          "sig": "Be2wyNW-s1wv1iC1qUp7FxEsM6pxxZkFd2HIFI9CkyKUjqEFKu4Ek3XPrD9UxlFYNwz7hypERtvyG2NHGGguCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:882",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:882",
+        "predicate": "label",
+        "object": {
+          "lit": "ATR checkpoint kinase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/882",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f48b0789592cda4168902e726359b24e1fb5d3a6e6d6ddb558d5d1d9dd958c3c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:882",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/882",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:a184019ca9641722bc87fafa1193724b5dfe4c58d2742c2305805b5afc84ed43"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:882",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000175054"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/882",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8f0d8c51b8628f444ca5fd7a5931c8c9dc32166ebd0db0da87959be70f9e9f60"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ef25a8852377448591ad2270ed0e4c8d",
+    "nonce": "7810b8e3d5316a9a709a30aa74bb6b5e6550cf80b86e8e162a716bbbb556640a",
+    "expires": "2026-12-01T14:38:20.593Z"
+  }
+}
