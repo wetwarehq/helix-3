@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1984",
+  "root": "5765619f5964b362a72cf35a234665475218d95160f191a7ded40964706a3e79",
+  "step": "9b89d8f7e1b7c659c30ecd17821ac82045e3a542eb2652f306bb35f04155213c",
+  "receipt": {
+    "success": true,
+    "transaction": "5765619f5964b362a72cf35a234665475218d95160f191a7ded40964706a3e79",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f009f3ea5374c8ad8b2a965ff28930d8c4b562072304b9d44f0800f4985619fa",
+            "id": "hgnc:1984",
+            "root": "5765619f5964b362a72cf35a234665475218d95160f191a7ded40964706a3e79",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:48.549Z"
+          },
+          "sig": "9Q2xAXStAy5xWETddI6dq37im3O0Ls10bbMvwcIuJ1Z85nHKKlKNXTdzJ3g3XW5CH-lFRWXBmobJ5i9rtpqNCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1984",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1984",
+        "predicate": "label",
+        "object": {
+          "lit": "cytokine inducible SH2 containing protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1984",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:24833eff8694a981a6ef3508c3625272de1b3569769fe48faab763d271a76ce4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1984",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3p21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1984",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:097c6de977ab3e66dc5b74f431bee039fa7e82ff9e086aca968fcaf9524f6727"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1984",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000114737"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1984",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c58a9764aae8e52c83ea329dce8c0d1c05a455d4756244af49403dba6da3c1ff"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "35a9eda5644341939bccc7a8169d6dc8",
+    "nonce": "fd3425d8720ddf135aaadf05cbc2546d5c0da5c65110a3dce5c93a655281d6e3",
+    "expires": "2026-12-01T15:38:48.094Z"
+  }
+}
