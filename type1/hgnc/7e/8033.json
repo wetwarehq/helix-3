@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8033",
+  "root": "3612acd0e1972958de32472360b856288052df86b03ca00bd4712b11562a5662",
+  "step": "b45b3a4f21c843102d838747575b9f32bfedea558c0c5365e835bd3aab506491",
+  "receipt": {
+    "success": true,
+    "transaction": "3612acd0e1972958de32472360b856288052df86b03ca00bd4712b11562a5662",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5fd6c0c1be7701649009c3570e08edf322761f40df86dc0f1488feea692ab3ad",
+            "id": "hgnc:8033",
+            "root": "3612acd0e1972958de32472360b856288052df86b03ca00bd4712b11562a5662",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:21:43.207Z"
+          },
+          "sig": "0cy79sExoXjFzvqYx0U2bOOdC2cFdIjYFRaGuQzE1lRDgMc5GKm-9LiHJIk3BfBRauoOUHzxcKCm4jpVqi04Dg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8033",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8033",
+        "predicate": "label",
+        "object": {
+          "lit": "neurotrophic receptor tyrosine kinase 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8033",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6a895dcdf840f5a72a58bbed38adda2f33f9a60b9f8ad76b614735684d25ae9e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8033",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q25.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8033",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1db4c00937897f44ddcccde798de420985a0b5f988ded3956d86c29d4d323ba4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8033",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000140538"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8033",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1b932f194c8262c2d2a454593db3f93b1edad499f99c0ced73f039bdf314c119"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5299fcbfdfe748a6a0dedb81cdaf8ee0",
+    "nonce": "3f73e7e929085413b64f5366fbd6fd6adb33419d1ba39f6f85ef9834b07ba65b",
+    "expires": "2026-12-01T14:26:42.743Z"
+  }
+}
