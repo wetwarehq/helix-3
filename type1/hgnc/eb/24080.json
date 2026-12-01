@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:24080",
+  "root": "058e0628bf3f77059dda904131fac347d595a847450d9029722f66b8711c4bb9",
+  "step": "d493dc1ac55a70ce81cb243316825d87da0ead5661799c4b79cb71040a84a12d",
+  "receipt": {
+    "success": true,
+    "transaction": "058e0628bf3f77059dda904131fac347d595a847450d9029722f66b8711c4bb9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "65a5690fcdb122c5d14a0b28b1e08083460f3f45b070b3103a3a68db3628a1c4",
+            "id": "hgnc:24080",
+            "root": "058e0628bf3f77059dda904131fac347d595a847450d9029722f66b8711c4bb9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:59:59.705Z"
+          },
+          "sig": "_Y5g7bDnEo6j0mi3ehQrI-fIY0aMz36NdNGPWldCkzcQmpT8GXVkws7YrFZ3Uk7kSSXswZIROudG03Y0-PEkCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:24080",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:24080",
+        "predicate": "label",
+        "object": {
+          "lit": "aph-1B gamma-secretase subunit"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/24080",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:81bea966234606e784efb500e1b5089cb2de5c9e2038a54691ec35e32dd721a3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:24080",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/24080",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2d9db853cc93620e5dfe23e3cab3d4d8109fb9d850a37208bb741614e6c42416"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:24080",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000138613"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/24080",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f87404ec53244d0fc1c614558319c2b4a7a30f5dd2323d3a612c3d8b8ed907dd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fdd27c491ee64c0c92cb3452e2dba90b",
+    "nonce": "688059eb7f11302c63f1b4fb6627f6fcd6625c51155fd1f2b53b2c830fa1f2a9",
+    "expires": "2026-12-01T14:04:59.093Z"
+  }
+}
