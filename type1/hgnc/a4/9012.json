@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9012",
+  "root": "235d1ccfe83c3c2eb15fe6fc3558c11363bb4a5ad0b8af55029314490e39b147",
+  "step": "e1c55a1ec813cda224bb628b8fe22a1f65ca3cc12a655de5e379bf056364412d",
+  "receipt": {
+    "success": true,
+    "transaction": "235d1ccfe83c3c2eb15fe6fc3558c11363bb4a5ad0b8af55029314490e39b147",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9fb697d9f763e47e65eeacab185dcef6837f52c01b086c387ef3729028565e44",
+            "id": "hgnc:9012",
+            "root": "235d1ccfe83c3c2eb15fe6fc3558c11363bb4a5ad0b8af55029314490e39b147",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:29:39.752Z"
+          },
+          "sig": "wPbJpNaWVUeW6kx6WisiXAn-U9w3SZKVd1wCCoRM_sAw0_63_i_51moqJHWNGPJGtU4yz4VcIHGIkGes-_5yAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9012",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9012",
+        "predicate": "label",
+        "object": {
+          "lit": "polycystin 2 like 2, transient receptor potential cation channel"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9012",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2615aeb498f990fa8a85656e18d6f223f2be7d8eebc5e4b154158b691048ab4a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9012",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q31.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9012",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3625bf05158bbe9fe695cfb04c1f3d1228b97dbee94a5a1abd3858076824985d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9012",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000078795"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9012",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:25e94d31b05a8b09183399fd1e4534a9c82dd6eba494b7f99880973953e3cf51"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9a7b388d9fe14a72a5b3d2195d7b7aa2",
+    "nonce": "771909e71b6223998263c2b8d71c627660406d4fcbb6f14e6b1a156237aa4136",
+    "expires": "2026-12-01T14:34:39.350Z"
+  }
+}
