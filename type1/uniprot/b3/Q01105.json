@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q01105",
+  "root": "3aca82866dca3f20961c2c629e553a50ccb0b5bb18ba5a2e04305b7f40e72f42",
+  "step": "39e021a0bdc7b0c29ad654d3769ea8c9c6f9231f84adef09694dc87c0f41726a",
+  "receipt": {
+    "success": true,
+    "transaction": "3aca82866dca3f20961c2c629e553a50ccb0b5bb18ba5a2e04305b7f40e72f42",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9d6c4eb7ab39f7fa7e565e4261593449aea5560d524de8d573ab7eca0f928630",
+            "id": "uniprot:Q01105",
+            "root": "3aca82866dca3f20961c2c629e553a50ccb0b5bb18ba5a2e04305b7f40e72f42",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T17:31:36.697Z"
+          },
+          "sig": "KMaMeo_sC0Op_8ngXq4a9ExG8Qi33btjI3CiwtisNEVr1YkenFlAA4Itw_jgWZoLN5e6AN_gxWjwM3xUTelIDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q01105",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q01105",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein SET"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01105.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:3cbd9037575db9b0548f20c978630e7dce903a90a70604627b2908eff2fccdda"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q01105",
+        "predicate": "length",
+        "object": {
+          "lit": "290"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q01105.json",
+          "field": "/sequence/length",
+          "digest": "sha256:09895de0407bcb0386733daa14bdb5dfa544505530c634334a05a60f161b71fc"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "45e085013d1d4a6082beb4d4693af19b",
+    "nonce": "d1b842a2968fa7109efb28613aef94d4accc47de7baa1b88c01e0b59c7c038c5",
+    "expires": "2026-12-01T17:36:36.179Z"
+  }
+}
