@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q4AC94",
+  "root": "2fe87bb8f317446049755dda8f3ad4db9ae50a2c656b081af5cd351fa9813cba",
+  "step": "78fd4e249a25047f2b75c7816ea239187f2bc3e5d096dc20e3bb3f36bb86d6ae",
+  "receipt": {
+    "success": true,
+    "transaction": "2fe87bb8f317446049755dda8f3ad4db9ae50a2c656b081af5cd351fa9813cba",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1eb11b33866d643cdc9a290f13ca28cae8437accb60ff21a6cd0537f4405632a",
+            "id": "uniprot:Q4AC94",
+            "root": "2fe87bb8f317446049755dda8f3ad4db9ae50a2c656b081af5cd351fa9813cba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T18:30:31.420Z"
+          },
+          "sig": "X0aaWUsqStSAJKrPec0ADI3tyo24vaFF9yuqcWLbOPN0Qt2RNroWlTQXrqVPqQ-qIXNyFb9KmVKjKV37jFl6BA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q4AC94",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q4AC94",
+        "predicate": "label",
+        "object": {
+          "lit": "C2 domain-containing protein 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q4AC94.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:1f3a69cd2b67e15b64edc8e845316b62e5a982fc3ca13ac548f100568417920f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q4AC94",
+        "predicate": "length",
+        "object": {
+          "lit": "2353"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q4AC94.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a3d501a5be543bd449aab97756dce5562d7f5a1c03f65eb7a1512cfa42f2ab72"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c480693dbb874398acb50e5135575ed2",
+    "nonce": "443349fa73c33bed9c3af801f67b9f1bcb6d2c57caea7824971de30d89fd2bc6",
+    "expires": "2026-12-01T18:35:30.744Z"
+  }
+}
