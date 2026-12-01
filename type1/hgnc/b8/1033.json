@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1033",
+  "root": "7ba32ee6cd28048ced150f8fe537f57a1f89248104ff694044e40739cf635d1a",
+  "step": "62cd4380887ac5475ea70498ecbd71037222a04d28a5d7cf15cd8fe23cae9092",
+  "receipt": {
+    "success": true,
+    "transaction": "7ba32ee6cd28048ced150f8fe537f57a1f89248104ff694044e40739cf635d1a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "42b0aa4881e835716d5636282bc4866b249cb755090550e8e9a1ba9dffc41ce7",
+            "id": "hgnc:1033",
+            "root": "7ba32ee6cd28048ced150f8fe537f57a1f89248104ff694044e40739cf635d1a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:34:25.802Z"
+          },
+          "sig": "UF55dz4pdtHX-ilEa41ptMqxIm12pJ7rk8ZzrPB6ppC-vXRlVz4BsKbMtlpCtKyel4i9FpiurKt8bXUpowayDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1033",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1033",
+        "predicate": "label",
+        "object": {
+          "lit": "brain derived neurotrophic factor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1033",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:09cf738e36a07241837bce19bf4cc0f7d77154ed7fca64488416956322757d78"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1033",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p14.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1033",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:7409d6a9a33e51492090be4010ce133ecb6ae52a7dada31538569548ab681253"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1033",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000176697"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1033",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e517e6fd9c416f19adf3996b13f50fbe07662832c775bf024b186dd49ec1e821"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "74e69eb2f7a5420f9fc0378b676fe6b0",
+    "nonce": "d040683df8a955e0aca5b8ccbceb8d66bb5d0b587ce806a810752e51a9b3cc44",
+    "expires": "2026-12-01T14:39:25.340Z"
+  }
+}
