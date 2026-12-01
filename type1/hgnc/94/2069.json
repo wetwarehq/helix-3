@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2069",
+  "root": "3e2fa02df27e56b969096ce8f672b093b71b7c5a43d588f0ca768e7605271b35",
+  "step": "02402ab1b8cfc770f7d177215330dccd9d277565eb4e4b2f7c64c154e598e064",
+  "receipt": {
+    "success": true,
+    "transaction": "3e2fa02df27e56b969096ce8f672b093b71b7c5a43d588f0ca768e7605271b35",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eecc50f74f0ede2b227f92cd27399408aed23508f4dba201ab759cd6bbccecce",
+            "id": "hgnc:2069",
+            "root": "3e2fa02df27e56b969096ce8f672b093b71b7c5a43d588f0ca768e7605271b35",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:34:10.308Z"
+          },
+          "sig": "Z4KwJFTcyRidJEaBaX-ibf-j68AAjBfKjUKh_VYh7HSSSDJyxxW3Y7mzpMMD-j5E2mLinht9FuGDDDnkDAQjAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2069",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2069",
+        "predicate": "label",
+        "object": {
+          "lit": "CDC like kinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2069",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c4f8789e8170d2f7268ae0cb66ce55be04ea5dfaca8f554bd5ee974c93c85d64"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2069",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2069",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9899193979ef20185b83b30e21fd48124e83f184ac7e1c02a8570c29d7023840"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2069",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000176444"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2069",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a88d90a65c853e3d6b3d0db255cdfdbd7eb392eb342c8fa47ed0bf5ec59e1471"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "69931af8e66d415591d84c3194c8ac00",
+    "nonce": "62b71742a039d0dcd34c152c5696249680aa066ffd2b27226f43a8307a4ff28f",
+    "expires": "2026-12-01T15:39:09.840Z"
+  }
+}
