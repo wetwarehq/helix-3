@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:27001",
+  "root": "1ccdaa2dee40e825348e16e4eef63d521df3b94d973633c211fab4661e3a5308",
+  "step": "ad22163ec312b7cbb958715c80ab0e5c883ecfe1df06545a95f3a3e0737b2aa4",
+  "receipt": {
+    "success": true,
+    "transaction": "1ccdaa2dee40e825348e16e4eef63d521df3b94d973633c211fab4661e3a5308",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9ca4bb82e7bd16fe0718f6a001bc782e05f2657a5f7518148fdfe0551307dd0c",
+            "id": "hgnc:27001",
+            "root": "1ccdaa2dee40e825348e16e4eef63d521df3b94d973633c211fab4661e3a5308",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:30:05.453Z"
+          },
+          "sig": "VWNhKHWLAIXNULpEB3EX2mAg5_aPGQayHHbE9CJC_zEtfXNGu8V5xKsMzlLoAoi5Qj4WgwW13iKZKAsstofnCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:27001",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:27001",
+        "predicate": "label",
+        "object": {
+          "lit": "polo like kinase 5 (inactive)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/27001",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:31ccda6de09521d98f81a06e2951a0ef4c1f84e0cb6abe91303fe08334715143"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:27001",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/27001",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3813d54d19b1b9ad88d9a2b5ec391052d3d354672c6ada01fc67581ea10dd8c4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:27001",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000185988"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/27001",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d5f0155dc9a34e863dfbab4c4602d7d0c689a3f63683e2dc7868674a00286c36"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "103204b433e24874967f43beb56ffb11",
+    "nonce": "158444fb8f9fe3b2c28ff05a3da8c5f115de6f0f0146275602e85c890d26557d",
+    "expires": "2026-12-01T14:35:04.999Z"
+  }
+}
