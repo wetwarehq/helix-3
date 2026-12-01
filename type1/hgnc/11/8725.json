@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:8725",
+  "root": "facbc152ecbf92d6c949647044194082a11a1b2b085509ad3290804380b46460",
+  "step": "8c02dda402886d635de48826f689e5ab00762b26897d92fa3b86c8a060333484",
+  "receipt": {
+    "success": true,
+    "transaction": "facbc152ecbf92d6c949647044194082a11a1b2b085509ad3290804380b46460",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4c9acc07ac725e655b78197e2146b8fb36a8cab3e451f0347b641f124142d9c7",
+            "id": "hgnc:8725",
+            "root": "facbc152ecbf92d6c949647044194082a11a1b2b085509ad3290804380b46460",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:26:50.381Z"
+          },
+          "sig": "D5dKjU9P5sijTTUWbKuFRC759m817otV8lDIc-PHI8LWUHAReYPsKkjFTX2oiAxfyflwn3atwYUJNEOeEelVDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8725",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8725",
+        "predicate": "label",
+        "object": {
+          "lit": "phosphoenolpyruvate carboxykinase 2, mitochondrial"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8725",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:bc273c7ee4b602c148395cd6a8b130b290cc873afb609270e36ecbebfe208231"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8725",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000100889"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8725",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7b227f95c572a262265d3720ac43a202f9490d2c75b6b24ce7792c2e542dc6a1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d93c6bd335f4431bb553ae38b1be1499",
+    "nonce": "0008e051619a6526f1049c9d642285afb23fbb0834dbd56cbdeec934583af9e8",
+    "expires": "2026-12-01T14:31:49.979Z"
+  }
+}
