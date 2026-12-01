@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4000",
+  "root": "b0ac0767c4dac9f23f057bb8edc8b3306765ae45625c616d3a6cb6ad1c7963e2",
+  "receipt": {
+    "success": true,
+    "transaction": "b0ac0767c4dac9f23f057bb8edc8b3306765ae45625c616d3a6cb6ad1c7963e2",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "05dd073f9c9d12993a8b771322af87939e505f3ce6ffb51aba306a2a39fc5a2d",
+            "id": "hgnc:4000",
+            "root": "b0ac0767c4dac9f23f057bb8edc8b3306765ae45625c616d3a6cb6ad1c7963e2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:26.866Z"
+          },
+          "sig": "P0vz6xl80ZmvCdq1_J8gWe1qaFWxI6EUKelVa8K-qjFik93Li8l1eQHZ3QrGd9FbT3hBFW1PbFenoF04Fdu_Aw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4000",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4000",
+        "predicate": "label",
+        "object": {
+          "lit": "ferritin light chain pseudogene 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4000",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5f28dfacb367b003c462548c98effa702bda19aab5f69c9be61b09fdbbea78a6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4000",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20p13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4000",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c31d40903e259108f0e65169b7c5834768383da1d3f50b4f71780d56100018ec"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4000",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000226608"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4000",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0acb078895bafcf9ba1f9f5f8d6f55bf9bc1a9454e2fd11b578e2a9052d2ddc4"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2ee1e44028fd464fb5432aa1dfa7e8ac",
+    "nonce": "e2f414501ef83be060b3e90542fba532b3ab07066dc883dc427dd1c00075c885",
+    "expires": "2026-12-01T12:37:26.328Z"
+  }
+}
