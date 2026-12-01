@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:3012",
+  "root": "f1f800dc9c1ab8536fb995def6a69eb7c16295c575002127502274a13bb063eb",
+  "step": "3376d09b07f79a147c4bc591a278c4ef371a069d36ce2560248d6822c8605973",
+  "receipt": {
+    "success": true,
+    "transaction": "f1f800dc9c1ab8536fb995def6a69eb7c16295c575002127502274a13bb063eb",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b1c02b3ac5b8481cc0e84e0a99e2e48d36a1ad5d1d4c8e4ab21f98be0286ff0c",
+            "id": "hgnc:3012",
+            "root": "f1f800dc9c1ab8536fb995def6a69eb7c16295c575002127502274a13bb063eb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:41:05.435Z"
+          },
+          "sig": "B-Hl_F5Zw81DoFQQ4taVMUrQdPIXjNLJWVbnidWTMx6bZyPWTtGOeCY6GFOVF-N21bPa9gCSYu0h05Fvbz1eBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3012",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3012",
+        "predicate": "label",
+        "object": {
+          "lit": "dihydropyrimidine dehydrogenase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3012",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6100545a918fec87f35d447394b3835cef901594232353635d2f1c3e30aa27d9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3012",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3012",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:02e98505d688dab76b7c2259aa9dc78670b5fecbb0b66d533379441ed9b9b2d1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3012",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000188641"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3012",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f7c814b70110285b44383196f47c9639a2adaa39929b84c17707917c03c78bbb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2cfcb55856cf454cbce5ac7f13765e9d",
+    "nonce": "66fbe860200c940bbfb44dae736d5e5774fcb820b5a39557aeebaf9378b242ee",
+    "expires": "2026-12-01T15:46:04.974Z"
+  }
+}
