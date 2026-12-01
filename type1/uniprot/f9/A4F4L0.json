@@ -1,0 +1,68 @@
+{
+  "page": "uniprot:A4F4L0",
+  "root": "822de569f59d451a1d307e2f3af1aaaecf546ff25acca91620546cd113297902",
+  "receipt": {
+    "success": true,
+    "transaction": "822de569f59d451a1d307e2f3af1aaaecf546ff25acca91620546cd113297902",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a492d3afaa220cb03acc3fdf85636d7f2294606bc3fc2497725c8b2bd8578a08",
+            "id": "uniprot:A4F4L0",
+            "root": "822de569f59d451a1d307e2f3af1aaaecf546ff25acca91620546cd113297902",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:27:32.605Z"
+          },
+          "sig": "CIOJ3wSxMp8106JDllICgWkPgpk9DJ_XMBM5_9sg9gyczwWkJChMWrg4SnOhuwg4eZcogab62TEBF6j77Sk1Aw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:A4F4L0",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:A4F4L0",
+        "predicate": "label",
+        "object": {
+          "lit": "TYRO protein tyrosine kinase-binding protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A4F4L0.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:d27fe4d9a24da35d98196e3ce2dbd7f5e08e49092080b086d03e5683169f27cd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:A4F4L0",
+        "predicate": "length",
+        "object": {
+          "lit": "113"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A4F4L0.json",
+          "field": "/sequence/length",
+          "digest": "sha256:6c658ee83fb7e812482494f3e416a876f63f418a0b8a1f5e76d47ee4177035cb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "61987eb6a70b42949cc864dc939709cf",
+    "nonce": "0795a5722a2ce262fc780c87325730d0f4f826eaa2e75c80afaf9aa29090783d",
+    "expires": "2026-12-01T12:32:30.471Z"
+  }
+}
