@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1712",
+  "root": "f8e50754c298fb3e542a88a19c2b2788cb86329dd6ebf7234dc4bd7ab57db687",
+  "step": "7e8228d5cc84950ffeb591385bb80ed9768319b820aa786431591f338dfddb33",
+  "receipt": {
+    "success": true,
+    "transaction": "f8e50754c298fb3e542a88a19c2b2788cb86329dd6ebf7234dc4bd7ab57db687",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "12bc77d10fe9e1b43237c1431db4401273258d2c3ba9b3a259d4d482b76d5b6a",
+            "id": "hgnc:1712",
+            "root": "f8e50754c298fb3e542a88a19c2b2788cb86329dd6ebf7234dc4bd7ab57db687",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:31:06.504Z"
+          },
+          "sig": "NlDMTKqemDolR01T5TyRZTg2FrqyA8O6YsMG_POQudGxgqqzo0LocAcstnLDc4k8zNzSHt-rPK_ku1c9e4GKCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1712",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1712",
+        "predicate": "label",
+        "object": {
+          "lit": "cytidine deaminase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1712",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5a3b66554eb356837a79cd16334f32a2cdd5835c73aae4e5bfcc070bcb436549"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1712",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p36.12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1712",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ffe920c2e4ee1473afe7807eee69d123087d3c77a03c958f71188f8d06a60ac1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1712",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000158825"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1712",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0c4d757edadfa179a0aca2ec1bb0af1320658f62015866787255d97e73a1902d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "07bd4857303b463d86b2efa135501ca2",
+    "nonce": "417bea1a2c4fecfa6f55dd504b77f27314d436f9291bb6b6018b57314e8b1604",
+    "expires": "2026-12-01T15:36:06.098Z"
+  }
+}
