@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:9414",
+  "root": "70ea047203db5de59cc0ec10679f3b4f701c356e6d3986af21a3acaff7101004",
+  "step": "8cf89ab1ee9b459adb331d15a61360cc39572bae136c373c5a386a934e781c85",
+  "receipt": {
+    "success": true,
+    "transaction": "70ea047203db5de59cc0ec10679f3b4f701c356e6d3986af21a3acaff7101004",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5b93b128537b4560884670702372e591fc5f98e96575d0eb6ab9d011ce265a5d",
+            "id": "hgnc:9414",
+            "root": "70ea047203db5de59cc0ec10679f3b4f701c356e6d3986af21a3acaff7101004",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:35:43.565Z"
+          },
+          "sig": "x52uG3uZxkgzXhm_rhe1SByz31iD55jWGOcflgckuhCMS8h4EfGsNeemZRZxoQVMlMISSC2YvKFJVcirx2JfBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9414",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9414",
+        "predicate": "label",
+        "object": {
+          "lit": "protein kinase cGMP-dependent 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9414",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6c858eb591f531e0c5613261853fb93983168b3af42d6697a9aa627273424b11"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9414",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000185532"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9414",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:be1ff862e6de842ab4786746f57ad4c5e7387ec4d03dbfac49cd91c85ebdb4ac"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bd97ad35934147e8aba570f6b0648115",
+    "nonce": "d2041f6c3361c73c95c97128fea5d6f9f1b9537a34cd707a670a66d4ccfa52f9",
+    "expires": "2026-12-01T14:40:43.109Z"
+  }
+}
