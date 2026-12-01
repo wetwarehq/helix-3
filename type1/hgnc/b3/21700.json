@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:21700",
+  "root": "df337e5046395d9e31efbeb3c367e36338c54e6fe488691753930dacbc0e5bec",
+  "step": "00efd362c21f79f1228fdbdffe01346b9d23b331f8f67b7a1c34c959fff86316",
+  "receipt": {
+    "success": true,
+    "transaction": "df337e5046395d9e31efbeb3c367e36338c54e6fe488691753930dacbc0e5bec",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "603dedfde5d8d4a3ca0d2ba5ceb9f5e731e1bd118e34de76040c9be05a819d61",
+            "id": "hgnc:21700",
+            "root": "df337e5046395d9e31efbeb3c367e36338c54e6fe488691753930dacbc0e5bec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:28.503Z"
+          },
+          "sig": "BEWD2ascLTZyJkpw_FOrBTkalTPNPSaqbIw6J2aGVgFClrllyqXj03llgYDP7cPXBxF0EUJ4JMiS4K8c8-1ABw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:21700",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:21700",
+        "predicate": "label",
+        "object": {
+          "lit": "RAD9 checkpoint clamp component B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21700",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8572a17085bf0369c33f2ec8aeff2f6645b89104e07dd419993cd3f16fd5cdae"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21700",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q24.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21700",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:830f8285887bbe82c749aba9b3e73a41797a5459b63f1cf20bc37bdf1c5a5130"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21700",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000151164"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21700",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:82ac85ce706460fdc38ebd51f299341adae11594e83bbdc51880d6360677d1fa"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5d4579a652b546a7a6cd383cc05b1ea9",
+    "nonce": "b589e808ecc70eb8bbe0453de6916c5545a873c8f02489f004254b25a43b86d7",
+    "expires": "2026-12-01T14:43:27.986Z"
+  }
+}
