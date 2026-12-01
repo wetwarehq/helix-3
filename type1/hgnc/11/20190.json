@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20190",
+  "root": "d475cbdf1504ed424248b6197db4adf072fbaff58c9713cc79e9e671e62465bd",
+  "step": "10c83843be1052f4c0a973196a3dff089667cfe8b5d5966aa496abfbe83c3968",
+  "receipt": {
+    "success": true,
+    "transaction": "d475cbdf1504ed424248b6197db4adf072fbaff58c9713cc79e9e671e62465bd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "477d35b31c3b75b9f6c81e957767eef85ed897882cbd42ecd5fd6e5f179db116",
+            "id": "hgnc:20190",
+            "root": "d475cbdf1504ed424248b6197db4adf072fbaff58c9713cc79e9e671e62465bd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:13:40.305Z"
+          },
+          "sig": "kvGQ-StamhJwczUNd4N9b097s3V6HbH4nBj9_Thc6Yaq9ot_Y8QwiyEvWllxnyyQFLXImCOjAv4ZKT4yhXHYCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20190",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20190",
+        "predicate": "label",
+        "object": {
+          "lit": "MIS18 binding protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20190",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1c91043ddd03b71c52b881b27f558ea82184783405873e4759a3bfdc6670a643"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20190",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20190",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ff011339d6f013eaba034b9584533846c5af48a395862c6d68fe34570b3f3231"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20190",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000129534"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20190",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:fdbbd755477eddb3154de1bd965eaaf1817a03208aa55edb81611a28b14b6c6a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2531bb22faee4b798e13f3ffba3cb916",
+    "nonce": "182e0d3512f5363667e6519ca00450ca36bd1f4fd232ec3ec764aa3d259bafa5",
+    "expires": "2026-12-01T14:18:39.751Z"
+  }
+}
