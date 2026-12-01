@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30410",
+  "root": "92bd01684b5dbe2b78bed012ab75c356015d9e91705b69f9778befb0f05fb87c",
+  "step": "ab832fbc510f220ae0fc0a190053a0b9ca939cc312210b210cf99fd630cb55c3",
+  "receipt": {
+    "success": true,
+    "transaction": "92bd01684b5dbe2b78bed012ab75c356015d9e91705b69f9778befb0f05fb87c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3cc794fbbd372a03a5bbdfdae016234980ba767745339ae0e8d943693924df56",
+            "id": "hgnc:30410",
+            "root": "92bd01684b5dbe2b78bed012ab75c356015d9e91705b69f9778befb0f05fb87c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:21:19.905Z"
+          },
+          "sig": "14D3VEY9N1QmiAYSMvR6QxSdXchAtczgJKXe_pXyYW-dKZL3mJyzm1A2D8VucunRXAFOa4bKWzAWPkrSRDI4Ag"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30410",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30410",
+        "predicate": "label",
+        "object": {
+          "lit": "testis specific serine kinase 6"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30410",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ef107ce724e60749bfe91348a3758e4731c9b25bff6d274d5c5363de9fed1439"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30410",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30410",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:247bbf898f51686b9bee83adbd0fe3c16a0402ccdf6d11396b366ce579c165df"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30410",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000178093"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30410",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e158f70c23a8449e649ee65061421b767c8ebcca12614ffaa7d92b36aaeb8ec2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "52f29d9ab3494e519df59c977bf1e03b",
+    "nonce": "3160ad6398a96e5c6af3afccbb4659710c17e1344b5c7d404f805c17ed891b57",
+    "expires": "2026-12-01T15:26:19.256Z"
+  }
+}
