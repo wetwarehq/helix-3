@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8877",
+  "root": "9521e0b9f84c978ecc114bfdfc6741b950351550f648663cdea9302418c794ca",
+  "step": "3314dc0dccaa2111cd76e1f1b84cf5301c4e196932c47aa1fa9415c1e716a6aa",
+  "receipt": {
+    "success": true,
+    "transaction": "9521e0b9f84c978ecc114bfdfc6741b950351550f648663cdea9302418c794ca",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "255476f4bb3da1dedb4b6d7493ec10841d01b02b0266629da55a974161e308dc",
+            "id": "hgnc:8877",
+            "root": "9521e0b9f84c978ecc114bfdfc6741b950351550f648663cdea9302418c794ca",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:28:27.213Z"
+          },
+          "sig": "CXReHtJ766T1xvNsjst2545xJjhysSS1XnlaZ2k_-CcJ4OFNC0ciJz8TGOvcpDdUzbRIICG3qUm-vfAqsf3rCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8877",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8877",
+        "predicate": "label",
+        "object": {
+          "lit": "phosphofructokinase, muscle"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8877",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c93a910fd4c0cda1d46a01226573bc5fc99b90574a176b7fea22af119607da59"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8877",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q13.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8877",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:11877bc777044319e7f8fa38b52d504dcdca63a9fc48b6ddf26291cf0d68d4fc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8877",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000152556"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8877",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:906ca07cd5588385e7a3a8d0c8cc73623b6214f4ef1231c6acf5b53d4d3ea81b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b124473abb5741c8aadae7de15bc7f1b",
+    "nonce": "3d1f683d324df282b5ecb3e1422998d7f172e52fe8bd032a95ce391d409df873",
+    "expires": "2026-12-01T14:33:26.835Z"
+  }
+}
