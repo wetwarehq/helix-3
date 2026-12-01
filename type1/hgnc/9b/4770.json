@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4770",
+  "root": "104181b1e6ae36eee9f0f493c6a1a25ef5fa6c6014c7685e1c689ae045370bd8",
+  "receipt": {
+    "success": true,
+    "transaction": "104181b1e6ae36eee9f0f493c6a1a25ef5fa6c6014c7685e1c689ae045370bd8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0bf5ec2dd6112d7e4789d10ee0f272d1a471bf8c3f2fe7bff66aefccd9403f35",
+            "id": "hgnc:4770",
+            "root": "104181b1e6ae36eee9f0f493c6a1a25ef5fa6c6014c7685e1c689ae045370bd8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:21:22.202Z"
+          },
+          "sig": "125log6B3uvWNJG3q3UQzxT2GcVYys0gMyQFjOzhOnKVg5ZEt8TtH8M_zVxyn0RV_7scE9EIOZvK0ZTMwtI7BA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4770",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4770",
+        "predicate": "label",
+        "object": {
+          "lit": "H3 histone pseudogene 26"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4770",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8adb6cb10e98828244b40b7fbd0c29f219ffcd9bf5aed75a882ca01dae19b92b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4770",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4770",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:378a9d2f4194ab834911735fab79a7ccf88260c1c17d81998ad95934cbe79f94"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4770",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000224447"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4770",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:da83db4966116f219529a203342eb0141c5dfc63259164035e9c58b93c4f2901"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fb5253bbfa7c4969b7c748528c6aaa04",
+    "nonce": "1a2486c14d18f3831e2bd1b09a15ad97ddc9f7fa3613f56e7ae4cbbce3c9f00f",
+    "expires": "2026-12-01T13:26:21.754Z"
+  }
+}
