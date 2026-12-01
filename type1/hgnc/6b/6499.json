@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6499",
+  "root": "d1ac7148bc2660571cde22a828b7af513f282ea6e127ab408812ebb03765c7bd",
+  "step": "af16dcb4fc6b48830697b35227356891697f562ede3cc3b37e843999fa48e341",
+  "receipt": {
+    "success": true,
+    "transaction": "d1ac7148bc2660571cde22a828b7af513f282ea6e127ab408812ebb03765c7bd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "aea775813c183a2a067e5a73293d1d66ac9eb782d98dd0ac2db0d3a3a23ca32c",
+            "id": "hgnc:6499",
+            "root": "d1ac7148bc2660571cde22a828b7af513f282ea6e127ab408812ebb03765c7bd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:44:13.942Z"
+          },
+          "sig": "o7wk4F1bJ78x1ULdwETiDuPPMbRCDy_bbYWqc-7B3i8H2DP4iB9zcVCyvOOMKyFSl-HGKWsqWcFr4wi0qs93CQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6499",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6499",
+        "predicate": "label",
+        "object": {
+          "lit": "lysosome associated membrane protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6499",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7bdb94b24fa4fe3ab7d72726cadf528f27709e6978e4b72f5f32bd521a7dda91"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6499",
+        "predicate": "located-at",
+        "object": {
+          "lit": "13q34"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6499",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:97a23eb3cbeb2866fd669a2e442a66e6ff9dbae5607a556653e5dcc288a5e8c2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6499",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000185896"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6499",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f5e79151d20f71b4cdd4a49cb09cfeb48fcc520f65bf723a17c98672caa03a13"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d3a91e7b99ae4c2cbae9a48260a4461a",
+    "nonce": "248c979924dcea044cbb4ff7c862916c04b66fd8f030a94a9fb8d18b49dbfaba",
+    "expires": "2026-12-01T13:49:13.537Z"
+  }
+}
