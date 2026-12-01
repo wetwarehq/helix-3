@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7820",
+  "root": "35b3fa87f897fa416b34812d74400da7a902adad8927e7243f778900307005a6",
+  "step": "03adef180b004e6aceb42a2a62ea2fd302e1e69637abca8c528eb5b4fd80db46",
+  "receipt": {
+    "success": true,
+    "transaction": "35b3fa87f897fa416b34812d74400da7a902adad8927e7243f778900307005a6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "61fdf100cc5e128f431243f9e5493af23447efed07d0cfed74c9a6b812e24258",
+            "id": "hgnc:7820",
+            "root": "35b3fa87f897fa416b34812d74400da7a902adad8927e7243f778900307005a6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:19:49.435Z"
+          },
+          "sig": "3xYeQGpx0Y4yPE_ors3s4HfEJMO734xMVNmj7yDc146hh8YzexZlccV6-JLlLhgeXhfFjlKk6zvzyWBgRU88Dw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7820",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7820",
+        "predicate": "label",
+        "object": {
+          "lit": "NHS actin remodeling regulator"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7820",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:b490492031c3860d966ea2448b3b96eacb8b32862e03d7d4303ebdc989f77a31"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7820",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000188158"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7820",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c6c8e0190a7165279e4b5b1d1dbd347f61b1a16161ea665f3bfa1e272520e39a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a8ea2384598e4245b5e8d118dd4095f1",
+    "nonce": "994f3238e38cb5baaa9809cc7fe96c4461eab3027a845270707fdb30c42540cc",
+    "expires": "2026-12-01T14:24:48.855Z"
+  }
+}
