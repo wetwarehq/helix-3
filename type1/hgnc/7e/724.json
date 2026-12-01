@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:724",
+  "root": "45990c50e9e473f67ed3c730d90e8bb70e4459d76af0df21aa9ab93275da38d0",
+  "step": "bdae7cb5edf50ea9d26cf78e3b645be15595273574a5fdc739092d92fbd65dbd",
+  "receipt": {
+    "success": true,
+    "transaction": "45990c50e9e473f67ed3c730d90e8bb70e4459d76af0df21aa9ab93275da38d0",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "690e393b8a1300de55fa24f636776ed4e40311d71b08bb40358132aeb820e03e",
+            "id": "hgnc:724",
+            "root": "45990c50e9e473f67ed3c730d90e8bb70e4459d76af0df21aa9ab93275da38d0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:01:32.974Z"
+          },
+          "sig": "OIxbYSTYRcneyINjLwhvlPXrNH7MUJfLhpEyaYSQ6ktVHpDNQ0zGh-E4cPRUY7OXFPqY--bqh8TiEvFp74cYBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:724",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:724",
+        "predicate": "label",
+        "object": {
+          "lit": "ADP-ribosyltransferase 2, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/724",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:b72504190c782de89d9250d24c75cec36eb45db8d82818576ec70cd31506f48d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:724",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q13.4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/724",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:df64c67a397138be7441abc4875c3b1560d8b840eb91b297f0995a078b4d509c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:724",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000238048"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/724",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ad19c8be1bc7a2cc0ecd5e93ea03e434212c7bb56fd87c700b7307d984188fc9"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b654fd1c099245eba5f30b897304e5f6",
+    "nonce": "1442f57bd12e9c3795f0e6e87e303ab9d73fa041216f892928712eb2baff39dc",
+    "expires": "2026-12-01T14:06:32.599Z"
+  }
+}
