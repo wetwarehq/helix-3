@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2020",
+  "root": "13d7cf1f17e5d58a5aaad2af0891838a3a7e1ac041985789545aff3c5635f123",
+  "step": "cbd38e0ed227ec5a9c78b804e6534a3ea34672c7efb2f9916aa59ad5bc0b75d7",
+  "receipt": {
+    "success": true,
+    "transaction": "13d7cf1f17e5d58a5aaad2af0891838a3a7e1ac041985789545aff3c5635f123",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b3c636fbcb26714b09fbde87f05dc6e95c98e1db8cec12b362e2bc7444b16c31",
+            "id": "hgnc:2020",
+            "root": "13d7cf1f17e5d58a5aaad2af0891838a3a7e1ac041985789545aff3c5635f123",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:59.109Z"
+          },
+          "sig": "4EtegwKkgDysrn9Pr4S6-_KUQy8ZMdLolFo5iCvV3_9vRe7QnNTQSQAFiB9TCxpoEghFKqZ6lPm_d9rOahPoDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2020",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2020",
+        "predicate": "label",
+        "object": {
+          "lit": "chloride voltage-gated channel 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2020",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c6243c2bdcc8f8f4b215cd23ae430e8a232b76c049df50dd31db4ca47444c0c6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2020",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q27.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2020",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:00a7d2f6d116792fc211fe6c4ebfa879cfb3e68f5fdd695c50229c5ffb74fdc0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2020",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000114859"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2020",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c25aa376b814f741abbf456093a6f6738d9bae34e0bbbf11ea44416409bffaf4"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9a042c169d3e42a5bc2e362c2e83c1a1",
+    "nonce": "5d56bd9cb2e25d76c0e03a58557f619dd769d8efe94c72bed24e1a77478f126d",
+    "expires": "2026-12-01T15:38:58.584Z"
+  }
+}
