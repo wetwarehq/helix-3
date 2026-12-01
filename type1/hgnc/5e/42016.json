@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:42016",
+  "root": "f1243017c9dcf80392d6c6039a7fbcee0a13b650783967e65cd0bd5919a71011",
+  "step": "de21bae92dd67269094e907333f4793e70466b8a5d231479c19a873ccf087795",
+  "receipt": {
+    "success": true,
+    "transaction": "f1243017c9dcf80392d6c6039a7fbcee0a13b650783967e65cd0bd5919a71011",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "efa9849eecb506f6e2ebec6601395a46bfd081716bb3688b5dbc88ab192e7a52",
+            "id": "hgnc:42016",
+            "root": "f1243017c9dcf80392d6c6039a7fbcee0a13b650783967e65cd0bd5919a71011",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:31:47.963Z"
+          },
+          "sig": "k-mKzA5JGu3I_j_BNA_JNEh_P3m3qHljdR2MbskLKjsmtE8a9jo-BOnAbINfPiopqgZer_WGBvhA968mVGDTBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:42016",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:42016",
+        "predicate": "label",
+        "object": {
+          "lit": "protein phosphatase 1 regulatory subunit 26 pseudogene 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42016",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:bdaa10efae09e8d75afa5b709ac3a3307d58442e1d9b2b1d581b5b2c0df79684"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42016",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q11.21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42016",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:25871b123d46ccf50f77bc639cf5f900547b2a9c0581d31918d249272e201939"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42016",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000273643"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42016",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:773df9b9c32c84250cb35bf558bcb911ac2c11f736ad4266e78a9dd93c47069b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8dbc43c7b26b426c91447ec9044a5b00",
+    "nonce": "d15d8e1e3ecaebc258c2de573912aa40503435b7c14f0030c4b1c675927c1d1d",
+    "expires": "2026-12-01T14:36:47.364Z"
+  }
+}
