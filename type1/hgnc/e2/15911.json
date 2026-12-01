@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:15911",
+  "root": "c978764c2df3c65af21ed474a53ea78f676da7b5a49f181c6477d9238469c2ad",
+  "step": "76acbb04740bed8306fd98694ae87a26453667a6249710ce6ace163a039f979a",
+  "receipt": {
+    "success": true,
+    "transaction": "c978764c2df3c65af21ed474a53ea78f676da7b5a49f181c6477d9238469c2ad",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "67cf60fac2838a901f5f24ab4bd7d2a9479a120d9b915a35898c24194883d304",
+            "id": "hgnc:15911",
+            "root": "c978764c2df3c65af21ed474a53ea78f676da7b5a49f181c6477d9238469c2ad",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:20:41.871Z"
+          },
+          "sig": "um5jcluYB5Ao02nSpMtd6wnFWu0DXfiLoouEzo-_4bvqT9UWsfNbOnJymeNb1yqdR8YUssDZEqHA3CfK2rkABw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:15911",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:15911",
+        "predicate": "label",
+        "object": {
+          "lit": "NOP56 ribonucleoprotein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15911",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:fed5fa5986e18d306aaa5ca19190f44c25bb8a67569448bd4c06cf736ba1dcd0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:15911",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20p13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15911",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c31d40903e259108f0e65169b7c5834768383da1d3f50b4f71780d56100018ec"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:15911",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000101361"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15911",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2e0325f92ca4e09db13e1ccfd390f41a6410d5ab3a92620ad639b0da3f3ae314"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d9fd62fc2f90413c8af169417771d3c7",
+    "nonce": "566c8f1fec4beb8a649060b894538027842eca77a4d85abbe0663e490a02b0a6",
+    "expires": "2026-12-01T14:25:41.481Z"
+  }
+}
