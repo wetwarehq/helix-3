@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4323",
+  "root": "73a939a1dfca183a4b8d368f364ed31816f35e6d2a22c186d71965163b322311",
+  "receipt": {
+    "success": true,
+    "transaction": "73a939a1dfca183a4b8d368f364ed31816f35e6d2a22c186d71965163b322311",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9529db6a0b38bd749c9c93838415eb5ee6e41c94e7a4218073f3f17cda91ea04",
+            "id": "hgnc:4323",
+            "root": "73a939a1dfca183a4b8d368f364ed31816f35e6d2a22c186d71965163b322311",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:36:20.906Z"
+          },
+          "sig": "CvBVvpVrOxELZqOMcrrnwmmOhByuxylY3Nev43LIERPPfAZ7Tftu3qMPhZ91OIk435csTgVkywfVQsWhJOs4Aw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4323",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4323",
+        "predicate": "label",
+        "object": {
+          "lit": "glyoxalase I"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4323",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4eb692ebca1207e54899b2fd396e4542c33265cefabc5314bd0a0ba63bea5932"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4323",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4323",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b7359de0f3ea9e04e94132d52ba4237b414949595212d192379096a7da43ecd4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4323",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000124767"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4323",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0743841b969158bb83b9ab28ffffc1b0f246284ede76c245be9a64848813442b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "839b54abb4d44e6b92accdff7d4526e6",
+    "nonce": "bcb717bf4801ac7f660f98169432c174934212c3cc276bf2a32cca3848d6a978",
+    "expires": "2026-12-01T12:41:20.494Z"
+  }
+}
