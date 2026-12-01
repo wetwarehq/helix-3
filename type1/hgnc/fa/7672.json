@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7672",
+  "root": "6749aac3351a415215963e4e9f1554342b287a9d0994405b9bac2fc8fbc3af1b",
+  "step": "b6d06b080066249b919a986ae59d8641d75c38f2b2b3931cad97a806356c0c97",
+  "receipt": {
+    "success": true,
+    "transaction": "6749aac3351a415215963e4e9f1554342b287a9d0994405b9bac2fc8fbc3af1b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7e4e38d2e0ef6c17021fabc5d24189667674670c875f02257f8f6bab7d3d72a7",
+            "id": "hgnc:7672",
+            "root": "6749aac3351a415215963e4e9f1554342b287a9d0994405b9bac2fc8fbc3af1b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:18:48.915Z"
+          },
+          "sig": "aAj-VcYoUItqUX5P4HAWg1ZTMuiMU_M4bB2GDxGDNpi3kNdE40mirCogkfhs2cavq8E27yUsv5AnXBfsUSDcBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7672",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7672",
+        "predicate": "label",
+        "object": {
+          "lit": "nuclear receptor corepressor 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7672",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:06ec8013cbbbd836d96af736615c6adcd15f928551eebc2ec1ad7d10f4654842"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7672",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000141027"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7672",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:83ad561bb421ccb9269ea8e539677c0f061f9106a5262dec2d37a3e498ed5aae"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "47ff044bec18494ba14abfcecd4f9519",
+    "nonce": "f8caca71e3289a17ab23da7cff47c59d701431105e10055eaeeb156866593ac5",
+    "expires": "2026-12-01T14:23:48.428Z"
+  }
+}
