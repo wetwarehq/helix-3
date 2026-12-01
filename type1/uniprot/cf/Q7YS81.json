@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q7YS81",
+  "root": "eca755ab38c234085ee4cb2339fe5ba0fee9fdc41197ed38fc7c11bff91da66b",
+  "step": "cc57bdfe3222db161e2841f918f28ddb2ee1ba01fc3a26c37a33ec285bdd9c10",
+  "receipt": {
+    "success": true,
+    "transaction": "eca755ab38c234085ee4cb2339fe5ba0fee9fdc41197ed38fc7c11bff91da66b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c30c78f8e8cd5fba0844328b9f6ae94c62e6cf11be26be2793cea32e32803af4",
+            "id": "uniprot:Q7YS81",
+            "root": "eca755ab38c234085ee4cb2339fe5ba0fee9fdc41197ed38fc7c11bff91da66b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T19:34:35.818Z"
+          },
+          "sig": "hPqxVJuiOGXlXNMpLf37MpOhL6DezUgm-CRZxPa_cvD040YP_X4FwtWQVmpE0Xsc-RpjlkLqwi68rOaNIxN8Ag"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q7YS81",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q7YS81",
+        "predicate": "label",
+        "object": {
+          "lit": "Myogenin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q7YS81.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:2c6d1d198ee842267c9aba585859b96a2e815accbded51fe4e16c221ca47c06c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q7YS81",
+        "predicate": "length",
+        "object": {
+          "lit": "224"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q7YS81.json",
+          "field": "/sequence/length",
+          "digest": "sha256:84a5092e4a5b6fe968fd523fb2fc917dbffae44105f82b6b94c8ed5b9a800223"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5e35880ec40748c4834722bf90378580",
+    "nonce": "703a4489d71e281868aa4a80322efa52c8cd5fc8d8d3b87f565407a63414448b",
+    "expires": "2026-12-01T19:39:34.796Z"
+  }
+}
