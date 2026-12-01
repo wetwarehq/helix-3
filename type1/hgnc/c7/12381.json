@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:12381",
+  "root": "ef66782235f4a6379aef6728d5778061c3baacab2503a3980d330c7c742771c9",
+  "step": "c43863f573771cef76d78d16d06d4c165480a66ff6479b442bdd30e55414ded6",
+  "receipt": {
+    "success": true,
+    "transaction": "ef66782235f4a6379aef6728d5778061c3baacab2503a3980d330c7c742771c9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4d13a237a33127fa74c3e23e5c70045c345200839d5ee161779577ed0934c002",
+            "id": "hgnc:12381",
+            "root": "ef66782235f4a6379aef6728d5778061c3baacab2503a3980d330c7c742771c9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:21:14.646Z"
+          },
+          "sig": "odOW9u4IfkQCROXG3JovrOGxIJKYYx1QObsbEtn6_6nOGuZdEKQPIO-6-8nQuk63uJVoorngou0YLaEjCZQXBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12381",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12381",
+        "predicate": "label",
+        "object": {
+          "lit": "testis specific protein Y-linked 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12381",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6b05d8a4865b3812d5ac96ead8617616d7efe200e97f7efc7830ebaa751ee907"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12381",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Yp11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12381",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:cbccc208191c1266cda6aad98b3c3c9b4d67d2c192e425851dd7a81aa478ab97"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12381",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000258992"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12381",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:cbf5eb6b8afc9475e34e2b33dc28d74a6d1aee2b85c5d87ca6a9aaeea0e2846b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b1192358fe074dc08d3d3ffbab02cc16",
+    "nonce": "3a4d5aff5966fc3dd27de45447f08cb34ddb8db1175d3a752ea1c1c48f2a6574",
+    "expires": "2026-12-01T15:26:14.060Z"
+  }
+}
