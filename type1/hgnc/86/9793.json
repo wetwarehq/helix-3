@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:9793",
+  "root": "c18e312e30d7890c4c0a5c0bf1a531e1119ecb1e2ada5f20e625bc783f26a82b",
+  "step": "be3c8810bca6bb57e1606a9189c9c04377e8e86eb76dc43b0c3f6b99ce67e12a",
+  "receipt": {
+    "success": true,
+    "transaction": "c18e312e30d7890c4c0a5c0bf1a531e1119ecb1e2ada5f20e625bc783f26a82b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4ff507cd04e2cf932cf4659b929ea79dd9c0d532c5557dd202e651495b53b372",
+            "id": "hgnc:9793",
+            "root": "c18e312e30d7890c4c0a5c0bf1a531e1119ecb1e2ada5f20e625bc783f26a82b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:27.282Z"
+          },
+          "sig": "Eg4Yr8vA-z8goHNJ9NHQ84EwJCj3SRWGDr5zEa-lVBDy3YEU8m-10u7MTOrUXkR3oock--X8lmo073XDn0-7Aw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9793",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9793",
+        "predicate": "label",
+        "object": {
+          "lit": "RAB9B, member RAS oncogene family pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9793",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4f291cc334554a455da8a5ab8f7fc4473a3abab714b937acb664094e0ad548f9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9793",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000232159"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9793",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:58e6c9aa5e897bb392aff875c3353759a79f8613740abe39d042f39c4f12c5bc"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6cc825d8bdae4becbcc1ce5f4cd79c87",
+    "nonce": "3e1196a478234644547645d59c5aa7b6c140ff8b7d84c98aca8e56c0f4ffc4e2",
+    "expires": "2026-12-01T14:43:26.745Z"
+  }
+}
