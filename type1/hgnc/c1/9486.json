@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9486",
+  "root": "5f3843008f984fca64636c1e673eabfae237e5596275e559e20fcd0beb7033a9",
+  "step": "b18b2c12384fa85f58521e8007cf3936abcf8552603dde560d536f5cc71dd3f5",
+  "receipt": {
+    "success": true,
+    "transaction": "5f3843008f984fca64636c1e673eabfae237e5596275e559e20fcd0beb7033a9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a1a31f40e23df14b034e53eb03993152f0855a775fe382bd40cfc71710298978",
+            "id": "hgnc:9486",
+            "root": "5f3843008f984fca64636c1e673eabfae237e5596275e559e20fcd0beb7033a9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:36:21.758Z"
+          },
+          "sig": "iTVXscu9Joika8yQgaPKIu2o2FxEqmFdccZ70zuaSy2Q3vFea0uZ3yP6cvnkD1jWkkuXAchsoOmVkca94jeTBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9486",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9486",
+        "predicate": "label",
+        "object": {
+          "lit": "serine protease 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9486",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:be6a69d8ca12b220164531e9d65b7a5154f707a5eee9987ac49a4976818281ae"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9486",
+        "predicate": "located-at",
+        "object": {
+          "lit": "9p13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9486",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3f1bb2857545bf726994bfde61ac0a55dd4fae592173b099da8ecc94ff241f31"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9486",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000010438"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9486",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:dc88dbdc4f978812a4df3f55e79283ce5b2f11d8afb920b285fafc42239ad071"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b9e17f2358c04153a0a48401612bab84",
+    "nonce": "da4ee400252f3a25ca4ed104d3a9a5679177e7d9fbe64d01fb578cdc097835cd",
+    "expires": "2026-12-01T14:41:21.357Z"
+  }
+}
