@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9863",
+  "root": "eb9528162021a14b707f53e8bd0ae29e584d91b0b88c98e713068551c2851681",
+  "step": "7c8d7d937d136832f852f695b15f1b838b8e201f4cdcc221e1fe8a0f94070788",
+  "receipt": {
+    "success": true,
+    "transaction": "eb9528162021a14b707f53e8bd0ae29e584d91b0b88c98e713068551c2851681",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eae9526cf4ae6436294289e83e19c060df0c51de5f63e1028161253f15cb7870",
+            "id": "hgnc:9863",
+            "root": "eb9528162021a14b707f53e8bd0ae29e584d91b0b88c98e713068551c2851681",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:43.444Z"
+          },
+          "sig": "bCWt-hSewN_V95FEWu1DYbWHDNH0fGyfXYkNuu9cJrQSsothBa_KrD5z7qhtUhx8NfFzmuR9eUkCg_DLY2XHBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9863",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9863",
+        "predicate": "label",
+        "object": {
+          "lit": "receptor associated protein of the synapse"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9863",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d98808835340a7317cc7606a65ea3818f7b6ee744c26806167f911bbd04b42f0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9863",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9863",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b2871f24c1ef611129464968d491bf216b9474fefbd2a2f9882beaf0af476c65"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9863",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000165917"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9863",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:48e8f1cd64ad00b27123cdef9647deb20787786985811a390872a7677723f636"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ea4e94bae61346ceb543f7117dce2ab1",
+    "nonce": "5050d96bd7dec90f4495741744e6587b6b3789f4a8670037c153e41544fa863b",
+    "expires": "2026-12-01T14:43:42.996Z"
+  }
+}
