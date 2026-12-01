@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:G5EBL2",
+  "root": "6ae11d283cb38e3edc4bcbdbed0ca767d38d2a25568bb470c4979a336310fc15",
+  "step": "e01e329b4067e27c0003bf71b5bd444dd878e9ee7218207d4c858389051ee8db",
+  "receipt": {
+    "success": true,
+    "transaction": "6ae11d283cb38e3edc4bcbdbed0ca767d38d2a25568bb470c4979a336310fc15",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e402ade2b19494054c67f783a43b011517715362dcbed751a5b62548e476e98e",
+            "id": "uniprot:G5EBL2",
+            "root": "6ae11d283cb38e3edc4bcbdbed0ca767d38d2a25568bb470c4979a336310fc15",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:46:41.557Z"
+          },
+          "sig": "S-y-nx73K73yLEj0VbDDgc7bEaQ5SO8PMSYkUT5gHmtrtjSxfLxCVOmyopIyjB0YVMoyEGxM8PcyNUrFrFveCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:G5EBL2",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:G5EBL2",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein mes-1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/G5EBL2.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:1999bbad728087b58210b62e0082b00ea38a5af9dc2c2437710a6bffd5f03903"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:G5EBL2",
+        "predicate": "length",
+        "object": {
+          "lit": "966"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/G5EBL2.json",
+          "field": "/sequence/length",
+          "digest": "sha256:339d9d13edbaa267cb977f39e0a9da194e07c1dc9ec3a2567eec6f45776e3018"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "126115d2683b41e6ae5c9e161fc34490",
+    "nonce": "22353dc7dc55cf33f3fb2769963680c6f44a09da5486b64cb4f3757e8d96c2ad",
+    "expires": "2026-12-01T13:51:37.566Z"
+  }
+}
