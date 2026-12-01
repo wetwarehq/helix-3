@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7680",
+  "root": "bd834770c33da6fe0aa27053347782960734310f53dd02bc91323ba46ec45b6c",
+  "step": "0dd20bb9f24103a72771448d4b9688b82c270c6a4a55d28db4a728ca14b6c36a",
+  "receipt": {
+    "success": true,
+    "transaction": "bd834770c33da6fe0aa27053347782960734310f53dd02bc91323ba46ec45b6c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7f9a038a8fc9edcb7e4eba168348d4f6121f9b01d157e47d0bacb76af6546266",
+            "id": "hgnc:7680",
+            "root": "bd834770c33da6fe0aa27053347782960734310f53dd02bc91323ba46ec45b6c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:19:00.392Z"
+          },
+          "sig": "emIcKda4fYIUuQq3jun7-Vj6KHl_n92BBweYQqYW_NUAntyuvjuHf8TXjMWnbq_9DK0lLKgS0ANNQ1QXtYjLCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7680",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7680",
+        "predicate": "label",
+        "object": {
+          "lit": "N-deacetylase and N-sulfotransferase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7680",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:07733b6c35dce6255798517f901c7b82581e3d1ccf992b8cb59df53b01321474"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7680",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q33.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7680",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:96092827940ace069089ef4bd19580baeddb1d8be1e4962e4e099928d0ac98e1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7680",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000070614"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7680",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f639d5413a4e38424ba09ab627f5819b0e7ee938b6eb1aaa418a287bb1a77da8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "209926da13844f8bab292f019dd843af",
+    "nonce": "f9d1709d9543b53c50d547640621798ebb9473aa88dc26cf0e4bd117e39fab6c",
+    "expires": "2026-12-01T14:23:59.955Z"
+  }
+}
