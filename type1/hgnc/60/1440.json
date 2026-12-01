@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1440",
+  "root": "b1c69b283f2397d181b86d2bd120cef05e7b06587160d74a2aed9ad3aef09903",
+  "step": "08853d12ed2dba9d8c9dd89806d7b3ab9a5b318fea5fe8da9b1a88bada30c2ca",
+  "receipt": {
+    "success": true,
+    "transaction": "b1c69b283f2397d181b86d2bd120cef05e7b06587160d74a2aed9ad3aef09903",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "85729746d53eac7b67477dc5920e0ee0487ec7bd5d679a9dff6a5285466b03a7",
+            "id": "hgnc:1440",
+            "root": "b1c69b283f2397d181b86d2bd120cef05e7b06587160d74a2aed9ad3aef09903",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:05:13.791Z"
+          },
+          "sig": "iwmhC03S0pC_0mavUOUb-h9OX7dJT79r3M7Zt4RwKqPHV9sdcBoAtV2naXVnihCllwXeXhj-a-2vyIz-uxCPAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1440",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1440",
+        "predicate": "label",
+        "object": {
+          "lit": "calcitonin receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1440",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c1043fe0640c51c67d43c8c455f88177a03550b784cb6b03e76b0e7f96a572de"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1440",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1440",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9ac12deebc0494f8de71cacc8717a2759eb02a176ae4a1251613644f56452e6e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1440",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000004948"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1440",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0367c04d544252651e14ac3c8436cabc5f6b01d4f7457c2e82aa09157e2a820e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8da7dbd712b34f6dbf2eb79a91b0bedb",
+    "nonce": "62073df7b5fea17148cbdd508ea57afe5b9dcb5066bb2bd842cf8695b8091a69",
+    "expires": "2026-12-01T15:10:13.353Z"
+  }
+}
