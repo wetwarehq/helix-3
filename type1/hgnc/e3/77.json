@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:77",
+  "root": "a3c9eaaa7fadae1ac62fab69d52b28c6e6e67cbae52de91d7010c7952d9be5c2",
+  "receipt": {
+    "success": true,
+    "transaction": "a3c9eaaa7fadae1ac62fab69d52b28c6e6e67cbae52de91d7010c7952d9be5c2",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2be9cd6d9626d564143806c4cbdff6907a9dfd0cdb2d8252081a4a764d7e1f96",
+            "id": "hgnc:77",
+            "root": "a3c9eaaa7fadae1ac62fab69d52b28c6e6e67cbae52de91d7010c7952d9be5c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:19:25.917Z"
+          },
+          "sig": "Go3Qf44mjU6XQndjAzV2WlQ5kS1fKo2BEJAve4zmBdlUlzx7GF_uWvMXy1NujQexav7mGxsEPq-EDkD6TAkGCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:77",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:77",
+        "predicate": "label",
+        "object": {
+          "lit": "ABL proto-oncogene 2, non-receptor tyrosine kinase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/77",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5a11c7a99aee673b0b33ac6acdabbe20787454e89507eb39315dcf0734bcb0e9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:77",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q25.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/77",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ae0fa6dad437c375192271907ecc483a9ae450a91a320ebe8ccb0737ff1373cd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:77",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000143322"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/77",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9623bf0277380ded9760ddcf40c1793c9b517a02a31111fc1064ce9ee0798f49"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ba4c2e2ab34449a8a4f5a9d00417013b",
+    "nonce": "882de034b21efbb99103754daf21b702ae6dddf3f676538fac861cacd4725d96",
+    "expires": "2026-12-01T12:24:25.552Z"
+  }
+}
