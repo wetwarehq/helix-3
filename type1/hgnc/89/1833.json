@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1833",
+  "root": "0efbee9777273b1f3fcbf68afa6831828236aeda408e66d42db01522ed4f93d8",
+  "step": "44e14563d4792f2283421ee351bf3e1790589b5738619d2bc905591bbf23e217",
+  "receipt": {
+    "success": true,
+    "transaction": "0efbee9777273b1f3fcbf68afa6831828236aeda408e66d42db01522ed4f93d8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "500c747a051c8cfb55c2a9d1eaf25b9fd5c10db28c3ef07d755eaea6f8c51be9",
+            "id": "hgnc:1833",
+            "root": "0efbee9777273b1f3fcbf68afa6831828236aeda408e66d42db01522ed4f93d8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:32:06.676Z"
+          },
+          "sig": "Ui4pOuNajAYk_UC0rY13VANG4g7sjsRvsWfHAeFb8_YAnhoJA1876uqrsDBtUOgmP9gVsp5GExu4q4ifzQVHAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1833",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1833",
+        "predicate": "label",
+        "object": {
+          "lit": "CCAAT enhancer binding protein alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1833",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2f78ab4825d20bdc0eaa31820542314f685d3f830b1321f1fd726c86587ea855"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1833",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1833",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:431f726d93937368e7c8bcdf7365f8f0387f9047c0dde0cf89bc22b9b09eb00c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1833",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000245848"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1833",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:01b464227f076deba53120b287658d91ccf876a8e5ecdb15b7828b78d7c4b5fa"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c5a8058b034e42c8812c74132bd26480",
+    "nonce": "bb3c054a87cd0a7b5fdd097e4cdd983471f142171b07e147db68c534a203f165",
+    "expires": "2026-12-01T15:37:06.212Z"
+  }
+}
