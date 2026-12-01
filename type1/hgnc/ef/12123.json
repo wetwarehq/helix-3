@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:12123",
+  "root": "5637afa4c83592f34e375bbde57a935877b6abd974ab8896ca10ebf0ffb4e5af",
+  "step": "e9df428f9a50befa30c314f7335b584f6dc690c46a8db74a6dbb60c102a30f4c",
+  "receipt": {
+    "success": true,
+    "transaction": "5637afa4c83592f34e375bbde57a935877b6abd974ab8896ca10ebf0ffb4e5af",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b498958e01ef4317699bb524780833022a2f13f9db6cc42045450e81c7397aa1",
+            "id": "hgnc:12123",
+            "root": "5637afa4c83592f34e375bbde57a935877b6abd974ab8896ca10ebf0ffb4e5af",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:17:57.274Z"
+          },
+          "sig": "BvuPNhQCeRP2B8vD4uFmX_TXFD31uXHxezKieTk8hDUmt2tYldE4Vuhp2_IrpJGs76_yMGaY5SXZOlN6Yzs1Ag"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12123",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12123",
+        "predicate": "label",
+        "object": {
+          "lit": "T cell receptor alpha variable 26-1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12123",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6aecaf5d460f5d42ccbea3147c254b2e1c54a94b086356c9978f04279037bef3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12123",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12123",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:59d3b7d7f37395d54dccf29132a7db70b31c87d2b915500608d81eb22737ef7f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12123",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000211807"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12123",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4bf3d4807796ed452223c8d679f709790c15a7b8cdacdbe52a740a9873b37600"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cf6fb4490b4541a2bb62a6ae9ec345a0",
+    "nonce": "5e9b33572f373d9c23e01d518c0e7cebbfbafbcda06805ed47b251ee343234eb",
+    "expires": "2026-12-01T15:22:56.849Z"
+  }
+}
