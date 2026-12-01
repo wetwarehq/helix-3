@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:13481",
+  "root": "7c3fddba3780ad607976e0c62787565ccee5194bf806347a98001b2c01538f73",
+  "step": "3f43ac91b1f88c2749a027abdd452adaeef5b513ee33a391e31087f25c25a219",
+  "receipt": {
+    "success": true,
+    "transaction": "7c3fddba3780ad607976e0c62787565ccee5194bf806347a98001b2c01538f73",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4672bcd430776a3237bf374c7001f490bc287d21bc43f66e69c3b49ca6c08e53",
+            "id": "hgnc:13481",
+            "root": "7c3fddba3780ad607976e0c62787565ccee5194bf806347a98001b2c01538f73",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:23:13.206Z"
+          },
+          "sig": "cwkwd1iwylWGNmMe7QIy7JCV3YE6Ab3OkzlZEfH7WWstYVTq48Cd8YcVw14o_J8TYK8z0ATB13fEUIm1jICzDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:13481",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:13481",
+        "predicate": "label",
+        "object": {
+          "lit": "unc-93B1 regulator of TLR signaling"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13481",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a69f168f53dea0d8abc74cada785d16d3751c39ffdb8f623cdc11925dad2dcd4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13481",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13481",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5ee88c62e4ba05bfe1939aca4a5e616bf2467be506e7b3c94d2902043c3b3c0a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13481",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000110057"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13481",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:42584dd2761d97d43bb5c956db6b3d31e095467e621de6f2b696ddf23666ddd1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8c73cfded98b43b3a37a498cd992b82a",
+    "nonce": "53e7d3ee71709d3bf342b14276aa68162c3615f410116cfa9311187f07705af0",
+    "expires": "2026-12-01T15:28:12.704Z"
+  }
+}
