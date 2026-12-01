@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:40022",
+  "root": "2337bf571c01ef9b17c600ba30e2e18ac1a704726006636531ec8148cad67aaa",
+  "step": "651d18abe3fd34d1ab689cd8e97b266dc1620e2c3b40b883fde28e6d5cc76bf8",
+  "receipt": {
+    "success": true,
+    "transaction": "2337bf571c01ef9b17c600ba30e2e18ac1a704726006636531ec8148cad67aaa",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8082e5daf40ca95e4723be339d15f05eb55eee0265dfb249244d7d83dccb610d",
+            "id": "hgnc:40022",
+            "root": "2337bf571c01ef9b17c600ba30e2e18ac1a704726006636531ec8148cad67aaa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:31:13.566Z"
+          },
+          "sig": "WF24ordRccLtzg6y6Nw1XJXvagSF51n2hqlOODPY_xC8QODxIWi7h-YW4I71R9woayd3CR9rV-dW54N3j52vBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:40022",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:40022",
+        "predicate": "label",
+        "object": {
+          "lit": "interferon induced transmembrane protein 10"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40022",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ee520817ec05d6b7aaacafd2423bceea8823aaebb206a1127a9cad004509b3b1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:40022",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p15.5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40022",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d9cd2ab4886fbb1a3ea5ef2713f1370411b3e79d71b3957200fd9ceb10158cf9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:40022",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000244242"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40022",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8c73b7950d2b037d74afb90c4a2f761ba902dd518e79123d1fa0003f2813af19"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0e5b953ed1b04adeb83b7e2141183451",
+    "nonce": "ace5c906cc0bd80d7ebb87c5340c1e25c5ed91f30cbd2d39ad5b43500eb5e846",
+    "expires": "2026-12-01T13:36:13.083Z"
+  }
+}
