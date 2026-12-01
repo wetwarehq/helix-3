@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:13182",
+  "root": "7304ad02fa2d8729232b437ace5e98be368b4beef26976bdb8405bdb293015f5",
+  "step": "b2f8476be6e00228a54b07e77107f888eb16e461dac1ec92759fec9b07537d81",
+  "receipt": {
+    "success": true,
+    "transaction": "7304ad02fa2d8729232b437ace5e98be368b4beef26976bdb8405bdb293015f5",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8c003508a74482c767f821aadf72cbf253d230b315374350d17eddcf0da017a7",
+            "id": "hgnc:13182",
+            "root": "7304ad02fa2d8729232b437ace5e98be368b4beef26976bdb8405bdb293015f5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:30:44.958Z"
+          },
+          "sig": "XIAtq5UBb7pLpAyYWCsWc0EE6XConCLeOtvR-G5jWp8DqKerKHZnVtf6WHVCXd_7gOtTXZj00a6se9MjicBMCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:13182",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:13182",
+        "predicate": "label",
+        "object": {
+          "lit": "RNA polymerase I subunit H"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13182",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ad2c31271b5bcbdbdac0627e68db1d0fdf6ff05fa2d3e698a408b4096cf93edc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13182",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13182",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6223955961a22ef7aaa6eb6f51fc4ff5feba51b16db80f1a4ae9e2b595f92909"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13182",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000066379"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13182",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:027fb1b487628269b287548cae8818f729bc9dc419dd87187a18e4e81ca596df"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3c7d5622823345a29bdaa552b0d964c9",
+    "nonce": "9dc8e5a28164e3fc1ff80ae481072c41e7059ffc45951913bd2404119d9d33a1",
+    "expires": "2026-12-01T14:35:44.518Z"
+  }
+}
