@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:23456",
+  "root": "d0c0029e91396c52314be9076879ba7fe95069a5649c88cd293e43f2299a3dd8",
+  "step": "1de53d9bf201cbe608a2fb0e85d93d7e1e380d30dc8a6e7b9cd42f5e398a541d",
+  "receipt": {
+    "success": true,
+    "transaction": "d0c0029e91396c52314be9076879ba7fe95069a5649c88cd293e43f2299a3dd8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3392b22e9c0f385960f06cd8163df42a39f5d202791db946a373ab94d3b9d6c3",
+            "id": "hgnc:23456",
+            "root": "d0c0029e91396c52314be9076879ba7fe95069a5649c88cd293e43f2299a3dd8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:01:35.183Z"
+          },
+          "sig": "CuGETum74J5uYNre_0hJ83IWQQOmKdc7tVYPM9cbCFD2LFMGbrSkrOw3INvr8y33YKtkA8yzEhRQfBsqT7eBBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23456",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23456",
+        "predicate": "label",
+        "object": {
+          "lit": "N-acylsphingosine amidohydrolase 2B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23456",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f13044be3e19abe00af0a6d9c2cb219196579b08625367fbf87ffc5014b2908e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23456",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q11.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23456",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3690f2ce9eec7450d07c963dbfe3aaf60b1abb3acab9282966d74d91f470e02c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23456",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000204147"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23456",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b2a1e86d6793a20652a550be49a77081d6f08a66118f6e38f14ebb8523959dab"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "91112df087324c48927608545863d201",
+    "nonce": "b7a525cca353dc2984328859e5fdcc345eac2ba51ced1ddd96c795535fd8da45",
+    "expires": "2026-12-01T14:06:34.752Z"
+  }
+}
