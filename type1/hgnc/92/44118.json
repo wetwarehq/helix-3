@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:44118",
+  "root": "ea8db175b0670bdf23e21d2dd61363efa85cd122dcda916dea32d6543a49ff02",
+  "step": "b99a09c095ea3bc8baad7692c6b18007b5c9884c4dd20f3cc5cbc850d8389161",
+  "receipt": {
+    "success": true,
+    "transaction": "ea8db175b0670bdf23e21d2dd61363efa85cd122dcda916dea32d6543a49ff02",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "986dd96f69edda620ac649d6b53348c64741891d3ab2cf94e139e864ae53d873",
+            "id": "hgnc:44118",
+            "root": "ea8db175b0670bdf23e21d2dd61363efa85cd122dcda916dea32d6543a49ff02",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:18:30.665Z"
+          },
+          "sig": "_dNR7r8X1dilTCPFfkbPjcQrANkIgWduTAayjrJpitXmes1LFQUH6G66baelj-ysPRYPMoQKRzjvYuF2c575Dw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:44118",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:44118",
+        "predicate": "label",
+        "object": {
+          "lit": "NAPA antisense RNA 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44118",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d6c4e49d97104f1f48f5a5b8fb7bba7247f39bf2a3e7df362c33a327e87ec2a7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:44118",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000268061"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44118",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:603cc1cd87231dafa7cbd0b0b924fa4e51aecd426268695a2ef53f60a4065d65"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6d8a1aa47f50486e87aaa1aed687b4d3",
+    "nonce": "88ab8579c19d6fcb664052c514e8cfd2a43fc572262339af1dc777fb6d082dc3",
+    "expires": "2026-12-01T14:23:30.230Z"
+  }
+}
