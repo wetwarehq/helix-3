@@ -1,0 +1,68 @@
+{
+  "page": "hgnc:3668",
+  "root": "6dd907e9688db73d279bb5f6d317f992491826fc20ee3036d73c812f85e0f17e",
+  "receipt": {
+    "success": true,
+    "transaction": "6dd907e9688db73d279bb5f6d317f992491826fc20ee3036d73c812f85e0f17e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c51eb83996b1adb0f50f88d84c28282eabcf8f4c5a349c79e8db87607bf02f49",
+            "id": "hgnc:3668",
+            "root": "6dd907e9688db73d279bb5f6d317f992491826fc20ee3036d73c812f85e0f17e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:31:38.834Z"
+          },
+          "sig": "V01Z_XT6Nvo1bn8Q0jxIXAYAlu6psg4Tf7bIXIZkDwQRLzecXjY3jlbm-u6qSHz8a70KF81nEtlN-9oVHp5cBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3668",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3668",
+        "predicate": "label",
+        "object": {
+          "lit": "fibroblast growth factor 12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3668",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4548893221eade62f61bf4678f224f27f91582c933f9142b6394803484d1840e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3668",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000114279"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3668",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:447d392cc167c38df40f29efe2f209152f4914c363f4b9dfc4e383c3a4ae65ae"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "87a98cb3d49d470798d8f37b6d40d75f",
+    "nonce": "33786d6dd202516f707e9b8810aa6cca76c15b825014fc6a7811460b4764a23d",
+    "expires": "2026-12-01T12:36:37.724Z"
+  }
+}
