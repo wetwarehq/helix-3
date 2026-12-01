@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:150",
+  "root": "b12f0fcc7cea060f368d48e64f5c7ac5a35a49acaec4439b664d89ea0ac84776",
+  "receipt": {
+    "success": true,
+    "transaction": "b12f0fcc7cea060f368d48e64f5c7ac5a35a49acaec4439b664d89ea0ac84776",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fb17bdf29ea5fde6108cbb51af7cfc39dfd6f371a13a12d47cb6fe228df0d337",
+            "id": "hgnc:150",
+            "root": "b12f0fcc7cea060f368d48e64f5c7ac5a35a49acaec4439b664d89ea0ac84776",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:20:18.272Z"
+          },
+          "sig": "WdYPEoxEcVlgQSB7vbZeCgFc1mdOdNBRJVpzYScsS04oFuUjdSRufxJqHalrSOpQTepR8ULo5dHXLdrs4nORDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:150",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:150",
+        "predicate": "label",
+        "object": {
+          "lit": "ACTB pseudogene 12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/150",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7a64d1417a077027ffb62cdba389d5dd3db1dba75f3d8d3e118f9efc595d250b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:150",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/150",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:450264585930938ddb871455652362e65fc59bb01891ad337599f6f1641ff55e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:150",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000233125"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/150",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b67453f7755a55c018331291ea1286f7e0957ae09777fdb5231eb6f4bcebbde1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1c7eed32502540f1b90cd2262cfeba54",
+    "nonce": "46acf64fbee7536779894a0282f7910490bafe1212504f36cfdd256af85d4614",
+    "expires": "2026-12-01T12:25:17.905Z"
+  }
+}
