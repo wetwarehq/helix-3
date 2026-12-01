@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7920",
+  "root": "76fce090e9da3922c4386813a51b1328749e39385f1a496c54dc0147a729e8a1",
+  "step": "eeb8878fef1881a50d26cf5e07c256e559eed354c3938561ea1c919ff707106a",
+  "receipt": {
+    "success": true,
+    "transaction": "76fce090e9da3922c4386813a51b1328749e39385f1a496c54dc0147a729e8a1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "55ef2b2f47620a5878cc1cdf50173f2707b3c98b51044d72c884b41358e1ace6",
+            "id": "hgnc:7920",
+            "root": "76fce090e9da3922c4386813a51b1328749e39385f1a496c54dc0147a729e8a1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:20:57.560Z"
+          },
+          "sig": "joZu3cv273Cx4efPr9isxEmjeVxOX4t61RPNoD-10z3VmIrTS5chw3TcJV8x80f-HS1NJU29l9TuXafxcJSNCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7920",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7920",
+        "predicate": "label",
+        "object": {
+          "lit": "nucleophosmin 1 pseudogene 18"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7920",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:66462c260e49338b2571d2b36bfc03d41c6c0836720f60206930aea040c69725"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7920",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7p14.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7920",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:7613dba9c84de84757b5bc2c5c786307962e6b866e1ccd2afb95cbdb39e61c2d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7920",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000225739"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7920",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7b23c988931e8469dbec16589589484956c430c650ffd581e2e43c5638c37f51"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bbb7bd9309c445a8b8feacc41625b5d7",
+    "nonce": "938e0869fb1995781383c429f1e5ebe60570afebcc297b4b8b6614c153cb729f",
+    "expires": "2026-12-01T14:25:57.015Z"
+  }
+}
