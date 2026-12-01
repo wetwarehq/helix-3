@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6664",
+  "root": "506b991bb62af7c715e273b48a82797c62f2dcc92356f5b72077249732030585",
+  "step": "05806b0b65dd1bc01485ff9dd5e205ea04812766ad5ae6a4c0a3478fc2527c60",
+  "receipt": {
+    "success": true,
+    "transaction": "506b991bb62af7c715e273b48a82797c62f2dcc92356f5b72077249732030585",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fc7c801278f81f63d9378a374e1b6f6f010f4cd94802e027c92f1380a93112e6",
+            "id": "hgnc:6664",
+            "root": "506b991bb62af7c715e273b48a82797c62f2dcc92356f5b72077249732030585",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:56:28.298Z"
+          },
+          "sig": "dMKHLbyyHry_xGhQOEJvyQW-gH39jqkNGpBIVO-w9oRgmT-vonWBsmYYfklLmNWCUGn2sCgtkqKmmtGVRlJxAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6664",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6664",
+        "predicate": "label",
+        "object": {
+          "lit": "lysyl oxidase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6664",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:12b52d00a05304823e8bd1e993b78208aa463b67181e2f004129341fb348c1e7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6664",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q23.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6664",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2201da116815aea05674cebe3175835f4fdfa6b60d4a889186fdb6bc6e36718c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6664",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000113083"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6664",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:957c8fcde94ca678d5664d6f7e990d86117e4439e32cc03cc6e42a5f7365460b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "729c6c3920114f6cac48009b3c35940b",
+    "nonce": "1e98add4c12a2c7c4009117322516291772f09f7f8f7a934caa44b0fa7ed6a80",
+    "expires": "2026-12-01T14:01:27.867Z"
+  }
+}
