@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7553",
+  "root": "0874bcbc80e95c158a674cd40ae33d25085b1f9af759621059b679c78a362116",
+  "step": "9dfe13f356a0f184dd327b9d328effdb78ced5fdc25eef77074df7033510dff9",
+  "receipt": {
+    "success": true,
+    "transaction": "0874bcbc80e95c158a674cd40ae33d25085b1f9af759621059b679c78a362116",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cdce5be8525c346fea2d94be80857ef908f6615674963213690343eaa5a947ff",
+            "id": "hgnc:7553",
+            "root": "0874bcbc80e95c158a674cd40ae33d25085b1f9af759621059b679c78a362116",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:17:33.759Z"
+          },
+          "sig": "yQePVwi2gp6KeAgk70gE7joF6hGLJbM3zcZhn2uk5aDA5IrDQB8-P367hYSCRtelV-9dk0kGHkjJHxkBjXfFAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7553",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7553",
+        "predicate": "label",
+        "object": {
+          "lit": "MYC proto-oncogene, bHLH transcription factor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7553",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:aa3c690ff7bb069ffaf919b4e39bc4d189f4184bf1e66b3e8431d1962fa6ea3c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7553",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q24.21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7553",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:dedf0d50366f335243450861447833b77f8c3f67ddcfde5a9700f9510b5a7610"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7553",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000136997"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7553",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:318717681b98d9eb14600db5f5c8c40ac0071759f11c47a2c08fbad147543c68"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "28424b33d5964f33a43e57d15d02462a",
+    "nonce": "db498a000508da0dcc1851850b9fb30667d486c46f7e37a25641ffcc78ada2df",
+    "expires": "2026-12-01T14:22:33.346Z"
+  }
+}
