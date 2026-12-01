@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8090",
+  "root": "b7b5499efb125bf76bb21df64866b706119be5174578f575ede707468e379eb6",
+  "step": "1b817e2339fcc04c241f04de8bfc1c4bea0309015868fb8036a63798d5b41414",
+  "receipt": {
+    "success": true,
+    "transaction": "b7b5499efb125bf76bb21df64866b706119be5174578f575ede707468e379eb6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ea3cfe10aeb3ee658d67621070a968fa737be8344b1410780f3aef6f6137f155",
+            "id": "hgnc:8090",
+            "root": "b7b5499efb125bf76bb21df64866b706119be5174578f575ede707468e379eb6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:22:26.391Z"
+          },
+          "sig": "SH7bdAQ7CQ_zWs_kBvqQ4G39erIE-ysDQ1beERo7Iu85-wErS-185d_ZUcC_g-5R1dp4CgVqAr7xRbiGF60VBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8090",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8090",
+        "predicate": "label",
+        "object": {
+          "lit": "2'-5'-oligoadenylate synthetase like"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8090",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7b1f7fe917fbe34e43465101ce9b5df26810b24d9ed7005bee2b8c12b1089a57"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8090",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q24.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8090",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:790bb5ba634973d69ff32318f24658804e26cb52e996885e04975f9ad8101048"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8090",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000135114"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8090",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a5027bb2f069203cf68056c7b6c2fc3c7f84307666e2f0e7f3412e85d8cab58e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "362c7ad447fa4e909647ced31afe20f8",
+    "nonce": "1f4c2eebf6f3b994dce1c4a5b490957ed3620a3735b6cdde13275510e20b6576",
+    "expires": "2026-12-01T14:27:25.848Z"
+  }
+}
