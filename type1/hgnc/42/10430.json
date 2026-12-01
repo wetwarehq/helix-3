@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10430",
+  "root": "82cf864efec62135ceb530864abbcbd62e22a553d575eea56b9652bd55ea4a16",
+  "step": "eaab6fe390becc90e38a1db4ef4a34eba833108be83d74e1bc418ce926d2ddf1",
+  "receipt": {
+    "success": true,
+    "transaction": "82cf864efec62135ceb530864abbcbd62e22a553d575eea56b9652bd55ea4a16",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "06ea7dffead9b3326a5f0c6c3027962b11cfe6cdc236b38291e4059aa093f5ed",
+            "id": "hgnc:10430",
+            "root": "82cf864efec62135ceb530864abbcbd62e22a553d575eea56b9652bd55ea4a16",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:56:30.542Z"
+          },
+          "sig": "BXNPbPU1_JNB6fhWhS52LWoKf47Ms7YDOKe3FxRrmMWdmwJqCbZtxMQcx1woRwyvaRmUuDUQVT2SHegss6edAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10430",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10430",
+        "predicate": "label",
+        "object": {
+          "lit": "ribosomal protein S6 kinase A1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10430",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a96c734a76f604dfeb506efdd1c77a69d4a882550d415dc73f18d7f99a159858"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10430",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p36.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10430",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:088122fb42dcb2d4a56709c926cdfb47977f4d7c7c06ea9090f31cd53e96b198"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10430",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000117676"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10430",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8f040fc31334509ae1665381a9f101307b2d4618d1a62e9481519c52b9e23b2d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4dd4f8c9422649cd9aeca67d84c4230e",
+    "nonce": "4edaefb6a356fceddc8bae8489ea0af13bfd6ce68bdc28924c70243fff958a87",
+    "expires": "2026-12-01T15:01:30.111Z"
+  }
+}
