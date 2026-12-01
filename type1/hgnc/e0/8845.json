@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8845",
+  "root": "f39c568a338ad9422a36f2f9820602e334cdb8781b70018962b88a877c38ac26",
+  "step": "5f01dbec32ed29d603866450202ffc579827b4567b877c5aa85d0b690eea44cd",
+  "receipt": {
+    "success": true,
+    "transaction": "f39c568a338ad9422a36f2f9820602e334cdb8781b70018962b88a877c38ac26",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2839b675a47c3808ec92d850aba7fe432cd3515d42b3c9cddb9f4d12d322ad91",
+            "id": "hgnc:8845",
+            "root": "f39c568a338ad9422a36f2f9820602e334cdb8781b70018962b88a877c38ac26",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:27:44.885Z"
+          },
+          "sig": "fRqGO3ylVrmjszhVLaDdjXf9J10LFvmGoIKam-g_WEOvq02xSvtfcd6GubM5UHnRHvZhwrhEgwIr5xKEUoh-Dg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8845",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8845",
+        "predicate": "label",
+        "object": {
+          "lit": "period circadian regulator 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8845",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:97d183595fa182726b0171f7da7e41efed98e9c95b7ddb594aa208d7e22e8676"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8845",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17p13.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8845",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d544d57f4f174fd4caad6af34b2ff29750a0e0697988fb7cfcab2c64b2a054aa"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8845",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000179094"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8845",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5cce2ccdb1f557fe61a38cc2a484e55a42fa295be4efecc9645fede111a73690"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b058c5165bfd426186dd829b02669518",
+    "nonce": "95990af8c412194158dfdf61cd43da841c395b5a4c79591cf141378f780a8720",
+    "expires": "2026-12-01T14:32:44.485Z"
+  }
+}
