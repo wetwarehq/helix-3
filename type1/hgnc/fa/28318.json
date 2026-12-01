@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:28318",
+  "root": "93074fdcdcb3201e24056e481cfdacfe45d38b4205a31583058743e70c21a3b1",
+  "step": "56a7b95222b1706f341b57ce748d17b4fe42e9d945a66494855a5505126b67b0",
+  "receipt": {
+    "success": true,
+    "transaction": "93074fdcdcb3201e24056e481cfdacfe45d38b4205a31583058743e70c21a3b1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "91e795effad858c2af3330567e86ed203aa1b3a987dd53105152d9d304f46562",
+            "id": "hgnc:28318",
+            "root": "93074fdcdcb3201e24056e481cfdacfe45d38b4205a31583058743e70c21a3b1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:02:47.454Z"
+          },
+          "sig": "6NBlYi7109s0T8alQhdDiS9vheBNmeBRTmVx5ZRMOTmZKjKEBALXkJ_L1QKFXOsl2CVGxZas33ktL_7qWwESAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:28318",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:28318",
+        "predicate": "label",
+        "object": {
+          "lit": "leucine rich repeats and IQ motif containing 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/28318",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7c6b5bcda322b316334510781dc11004b3572727ea5fd611a988cdaf9405ed66"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:28318",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p31.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/28318",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d7552c64cb651d392f0f3083887606e599abe912252ae290f7177f57dfdc8f49"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:28318",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000162620"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/28318",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2b9d61294f252a028c817c16e756e44b4ef6389559fbd52a16bef74e0b5d7ce0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "42d61dd192ed44edabe9e2d663840b10",
+    "nonce": "a5cc3f2144fd6170d83d16354d334b1ac16a70178544ac15372fb5633376f3d1",
+    "expires": "2026-12-01T14:07:47.093Z"
+  }
+}
