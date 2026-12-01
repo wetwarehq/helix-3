@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:11800",
+  "root": "3b156d555c35c49d92d6c20d6c87a76eb488ff099e916f8cfa7569c199941822",
+  "step": "81aee2cb10b396b67d05411d0e86e0115c70bba490145bd79e34c7feb5d44782",
+  "receipt": {
+    "success": true,
+    "transaction": "3b156d555c35c49d92d6c20d6c87a76eb488ff099e916f8cfa7569c199941822",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "67037aef9de49b90b738de02db271a1a5177e5f6f002e9de091f5752bd517250",
+            "id": "hgnc:11800",
+            "root": "3b156d555c35c49d92d6c20d6c87a76eb488ff099e916f8cfa7569c199941822",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:14:35.477Z"
+          },
+          "sig": "0xjBCkSDBHHONoVGTkOIy2fIYNEtm07oeh8C7y239ddTV_eP9OZaoRgFGeVPm6ZH6Qvyaa7Otluik0tXibUFCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:11800",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:11800",
+        "predicate": "label",
+        "object": {
+          "lit": "thyroid hormone responsive"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11800",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:43acf0eba81eacdb9bc742892ba0f0a8784f258785c03abf7fad6f242809c194"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11800",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q14.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11800",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c981605c30a7132899f44a536557ca21637a9d50098955f4bce62a6636beaabe"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11800",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000151365"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11800",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ebac3b0dd200aab1006d7fa6c556298051a1899a12cc4e9255e2ca286cdf106d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b3b97b13e8f14a3ba87177f586e3a5d9",
+    "nonce": "2304f64259aea04866aeb8d78ec2ce51410e37d25a51d0f88d6f9f6973283995",
+    "expires": "2026-12-01T15:19:35.101Z"
+  }
+}
