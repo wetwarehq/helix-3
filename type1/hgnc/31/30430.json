@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30430",
+  "root": "9b75bf051557f95074585c89095bfe9523d136fce1dc3b87dbd7a6b34eb86190",
+  "step": "88362be3b897307f8ada3c1f999e7389f1d6680d4f430729da65f52469b73a91",
+  "receipt": {
+    "success": true,
+    "transaction": "9b75bf051557f95074585c89095bfe9523d136fce1dc3b87dbd7a6b34eb86190",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2693cc4aee167421aa8cc338792d76155b3d45bbb6ac119e2e141a144ad6d886",
+            "id": "hgnc:30430",
+            "root": "9b75bf051557f95074585c89095bfe9523d136fce1dc3b87dbd7a6b34eb86190",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:11:16.072Z"
+          },
+          "sig": "69ApcUi5AX1MM-RHoHpUriK5V3gyIG2ebAMgtkniStUisqOcc2Cn0sivROcLTOHgeR_T2BXYzMnSxRcsFJJUDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30430",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30430",
+        "predicate": "label",
+        "object": {
+          "lit": "signal transducing adaptor family member 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30430",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:88e5978307b094bf8af9692aeaada965a00ec96f15edad857ceac5ad9450fbd3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30430",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30430",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3813d54d19b1b9ad88d9a2b5ec391052d3d354672c6ada01fc67581ea10dd8c4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30430",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000178078"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30430",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c6c2ebada508a14abe4648d733a813ab20d26b2a2dbc3796ce9b3a1b0148a472"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "922b389724ac4e78b15adb9709bc8fdd",
+    "nonce": "c95c25eea8f635fbe2d3487ac3f5cdcdbdd937b196aecdfab9c7147d5523903b",
+    "expires": "2026-12-01T15:16:15.601Z"
+  }
+}
