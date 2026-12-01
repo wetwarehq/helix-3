@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:42365",
+  "root": "a058348af7b51efcbea1a95649769226d932940011b054e8a2c4aa42220ba6d7",
+  "step": "2f66699e2ec2752bbf484caf10f731a1142c12534a702da318c76c71a941bb4f",
+  "receipt": {
+    "success": true,
+    "transaction": "a058348af7b51efcbea1a95649769226d932940011b054e8a2c4aa42220ba6d7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fd1b4a140d14f44bf5cad2dacd8672c31d4899aca512b17bcd4c67bdc689e149",
+            "id": "hgnc:42365",
+            "root": "a058348af7b51efcbea1a95649769226d932940011b054e8a2c4aa42220ba6d7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:44:16.633Z"
+          },
+          "sig": "wVHY8boSbTTiXSi77cUCE23J_zXHjuT2gAEHBzComVxsC68xnJLWtv4XGdskL58GSQH8sh7YZCQSydY-FIVPDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:42365",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:42365",
+        "predicate": "label",
+        "object": {
+          "lit": "leucine aminopeptidase 3 pseudogene 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42365",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6609789c0d92b67a944dfff27bf36dc6f7ef65a741740ab721fc3c3219bb7a9a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42365",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42365",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b7359de0f3ea9e04e94132d52ba4237b414949595212d192379096a7da43ecd4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42365",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000213500"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42365",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:91e5f53ea05f2b14423eddc8aa1fedced738bf51db037e463fe317acf7821642"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "df6916bb15e94020a78c9737ef5c2c21",
+    "nonce": "d43ede3e522bb20b07630a941b1e4268dab8ee5db5a5d60035bb72df4ca61fd1",
+    "expires": "2026-12-01T13:49:16.173Z"
+  }
+}
