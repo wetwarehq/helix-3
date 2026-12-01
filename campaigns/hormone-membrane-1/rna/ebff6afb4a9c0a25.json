@@ -1,0 +1,116 @@
+{
+  "rna": {
+    "id": "uniprot:Q9Y2T6",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "G protein-coupled receptor 55"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y2T6.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:be34b65242dae4764883b0334cd89bf868556318d12bcccf725a8748de220ba5"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y2T6"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "319"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q9Y2T6.json",
+          "field": "/sequence/length",
+          "digest": "sha256:156091ee0884f36de9836d58b6f05f357ec6ef0620c571577ac61f7beac35f8e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y2T6"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:Q14344"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42926240%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7cd3d2f04e3e06d5166339a69e6e59c820bbc0adee5a3ed049b9461405310a18"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y2T6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Q05URcJSQWWWJE7Cc4SJqj-Fg0S6q6EXX7PwArKKJwKKEEvUBVjPUJlsKdgwZ2VpkdzzeqaqG_YjfDjuRnJTAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42926240"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42926240%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7cd3d2f04e3e06d5166339a69e6e59c820bbc0adee5a3ed049b9461405310a18"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q9Y2T6",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "PBot0wmwXwMHsaxacLyOhu2rt9-ASvqRgVO79UptIfatgYt1h4rvrc9-Ibn7j41Jj7fLeFGSzeDkk6pe7EQtAg"
+          }
+        ]
+      }
+    ],
+    "key": "5bac7257774941a0a64b3ebbce856cbf",
+    "nonce": "74a0b14bc42eaf750ccfb1fa904973598b647227aa718b23e1d693b7cb195d7b",
+    "expires": "2026-12-01T12:12:33.004Z"
+  },
+  "status": 200,
+  "root": "2fb6428e5980213a01c994c93967164e23360e11cfd400d5bda3430d836b9b43",
+  "receipt": {
+    "success": true,
+    "transaction": "2fb6428e5980213a01c994c93967164e23360e11cfd400d5bda3430d836b9b43",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8b173af2c533b9c3bbebba25a72443a23bcba26f73164390a98e409804778642",
+            "id": "uniprot:Q9Y2T6",
+            "root": "2fb6428e5980213a01c994c93967164e23360e11cfd400d5bda3430d836b9b43",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:07:40.524Z"
+          },
+          "sig": "ug306vGMjPCh8s2NuUC13kGB5lFc51tS9EpEplhsOgZHD9yxydf16F9kAofveR9r4MH96oNvEKAo-vVTbwpFBA"
+        }
+      }
+    }
+  },
+  "tautologies": 0,
+  "body": "# `uniprot:Q9Y2T6`\nname: `G protein-coupled receptor 55`\nroot: `2fb6428e5980213a01c994c93967164e23360e11cfd400d5bda3430d836b9b43`\n\n## Facts\n- `uniprot:Q9Y2T6` is named `G protein-coupled receptor 55`\n- `uniprot:Q9Y2T6` has length `319`\n- `uniprot:Q9Y2T6` binds [`uniprot:Q14344`](/wiki/uniprot:Q14344)\n- `uniprot:Q9Y2T6` cites [`pmid:42926240`](/wiki/pmid:42926240)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 2fb6428e5980213a01c994c93967164e23360e11cfd400d5bda3430d836b9b43\nlicence: MIT\n"
+}
