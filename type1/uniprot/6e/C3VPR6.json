@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:C3VPR6",
+  "root": "9e5687910f42624943409959f85e3721f9dd550557c52e6f37db7ca7877bfae2",
+  "step": "5bf7f8aa4b56b1a9fe1f8d54f3f62f344e91449759618e1bae37d7d0c45c81b8",
+  "receipt": {
+    "success": true,
+    "transaction": "9e5687910f42624943409959f85e3721f9dd550557c52e6f37db7ca7877bfae2",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6165b46454faf1b33a0b9889cf2d47092eb1a63201a932d15e312d7cdeb47f41",
+            "id": "uniprot:C3VPR6",
+            "root": "9e5687910f42624943409959f85e3721f9dd550557c52e6f37db7ca7877bfae2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:37:09.751Z"
+          },
+          "sig": "s7E8bjK26LzrvZQkr7CC8ZsA84NMbVz1TJnN8ym-r3xg7b3ITEma9OwNeFMs0NfbPtps_DoKh4dhGYCmp-IWDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:C3VPR6",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:C3VPR6",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein NLRC5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/C3VPR6.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:95ada0ea295f33f9c7b260d0770371bae4e432b4239ceed1b5a9eae9d24da0df"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:C3VPR6",
+        "predicate": "length",
+        "object": {
+          "lit": "1915"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/C3VPR6.json",
+          "field": "/sequence/length",
+          "digest": "sha256:811af1590c16fc90322a05ab17f360939077f63f674a7e0550732a36050444ac"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "549fa0f1069a4e4a9fad79b5538df6a1",
+    "nonce": "04011df572adf3329bb231b90937be66a5693bde867fe8f5d9685d63adfa649c",
+    "expires": "2026-12-01T13:42:09.371Z"
+  }
+}
