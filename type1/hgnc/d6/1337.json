@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1337",
+  "root": "3e4b10bc17c56655d0b82296e15977cb3c5f3ddd5f8005b5d6755ab24f58baf0",
+  "step": "ec855a2a963da3017987ab54350a61178c2aa8c4666a5dd3e807ece3f119417f",
+  "receipt": {
+    "success": true,
+    "transaction": "3e4b10bc17c56655d0b82296e15977cb3c5f3ddd5f8005b5d6755ab24f58baf0",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c7b207088575193c9a6fabeb7fc12e4fc94ace538cce8c674a827ff0e252fbf9",
+            "id": "hgnc:1337",
+            "root": "3e4b10bc17c56655d0b82296e15977cb3c5f3ddd5f8005b5d6755ab24f58baf0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:39:53.311Z"
+          },
+          "sig": "b_wYwC38ZEV0xSQPEHTr4pdKB-vv4TsD4QGp4jTgMu8ELwC3dMDZCod4vS-gxmT0jn4BZGCqBnSFQ8v2-s3qCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1337",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1337",
+        "predicate": "label",
+        "object": {
+          "lit": "lysine demethylase 3B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1337",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f20d5cabe0a97c86ce1ddd47d60acfbca7058793821858058802a849b6d51ae4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1337",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q31.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1337",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3625bf05158bbe9fe695cfb04c1f3d1228b97dbee94a5a1abd3858076824985d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1337",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000120733"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1337",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ef0f455975adcc85454d36915f53cf136f0703ceeab3f1c1c8940b6142e95f5e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6a48f14574c543d0b19d7db315e7bac9",
+    "nonce": "98fd1422a813c7b5af44e22ff8c6a7b60cbb54239a29e08bbba5e0466374edfb",
+    "expires": "2026-12-01T13:44:52.855Z"
+  }
+}
