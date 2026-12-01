@@ -33,6 +33,7 @@ const DEADLINE = Date.now() + Number(arg("hours", 12)) * 3600e3;
 const PUSH = arg("push", process.env.HELIX_PUSH_URL ?? "");
 const READ = "fulltext-claim-checked";
 const STATE = join(ROOT, "type1", "state.json");
+const RETRY_FILE = process.env.TYPE1_RETRY ?? join(ROOT, "..", "type1-retry.txt");
 
 export function jcs(v) {
   if (v === null || typeof v !== "object") return JSON.stringify(v);
@@ -87,8 +88,26 @@ const LIT = {
   "same-as": (v) => /^ENSG[0-9]{11}$/.test(v),
 };
 
+// Requests per second per authority, below each service's published fair-use limit.
+const HOST_RATE = { "rest.uniprot.org": 8, "www.ebi.ac.uk/chebi": 8, "www.ebi.ac.uk/europepmc": 8, "rest.genenames.org": 8, "data.rcsb.org": 15 };
+const hostNext = {};
+const LANE_HOST = { uniprot: "rest.uniprot.org", chebi: "www.ebi.ac.uk/chebi", pmid: "www.ebi.ac.uk/europepmc", hgnc: "rest.genenames.org", pdb: "data.rcsb.org" };
+function hostKey(url) {
+  const u = new URL(url);
+  return u.host in HOST_RATE ? u.host : u.host + "/" + u.pathname.split("/")[1];
+}
+async function polite(url) {
+  const key = hostKey(url);
+  const rate = HOST_RATE[key];
+  if (!rate) return;
+  const at = Math.max(Date.now(), hostNext[key] ?? 0);
+  hostNext[key] = at + 1000 / rate;
+  await sleep(at - Date.now());
+}
+
 async function getJson(url, headers = {}, tries = 4) {
   for (let i = 0; i < tries; i++) {
+    await polite(url);
     try {
       const r = await fetch(url, { headers: { Accept: "application/json", ...UA, ...headers }, redirect: "manual" });
       if (r.status === 200) return await r.json();
@@ -96,7 +115,9 @@ async function getJson(url, headers = {}, tries = 4) {
     } catch {}
     await sleep(1000 * 2 ** i);
   }
-  return null;
+  // Unreachable, not absent: cool the authority down and let the caller keep the id for later.
+  hostNext[hostKey(url)] = Math.max(hostNext[hostKey(url)] ?? 0, Date.now() + 120e3);
+  return undefined;
 }
 
 // ---- lanes: async generators of page ids ------------------------------------------------
@@ -168,7 +189,9 @@ async function* ids() {
   while (lanes.length) {
     for (let i = 0; i < lanes.length; i++) {
       // A paced lane with a full queue sits this round out instead of parking workers.
-      if (lanes[i].name === "pmid" && lanes.length > 1 && pmidNext - Date.now() > 2000) continue;
+      const name = lanes[i].name;
+      const busy = (name === "pmid" ? pmidNext : 0) - Date.now() > 2000 || (hostNext[LANE_HOST[name]] ?? 0) - Date.now() > 10e3;
+      if (busy && lanes.length > 1) { if (i === lanes.length - 1) await sleep(50); continue; }
       const { value, done } = await lanes[i].gen.next();
       if (done) lanes.splice(i--, 1);
       else yield value;
@@ -188,6 +211,7 @@ async function claimsFor(id) {
     const [tpl, field] = PIN[ns + ":" + predicate];
     const url = tpl.replace("{ref}", ref);
     if (!docs.has(url)) docs.set(url, await getJson(url));
+    if (docs.get(url) === undefined) return undefined;
     const value = pointer(docs.get(url), field);
     if ((typeof value !== "string" && typeof value !== "number") || !LIT[predicate](String(value))) {
       if (predicate === "label") return null;
@@ -210,6 +234,7 @@ async function seal(id) {
   const page = await fetch(`${BASE}/wiki/${id}`, { headers: { Accept: "application/json", ...UA } });
   if (page.status === 200) return { code: "tautology" };
   let claims = await claimsFor(id);
+  if (claims === undefined) return { code: "unreachable" };
   if (!claims || !claims.length) return { code: "no_authority_value" };
   for (let attempt = 1; attempt <= 5; attempt++) {
     try {
@@ -319,6 +344,7 @@ async function worker() {
       commit(id, out);
     } else if (out.code === "tautology") stats.tautology++;
     else {
+      if (out.code === "unreachable" || out.code === "network") appendFileSync(RETRY_FILE, id + "\n");
       const k = id.split(":")[0] + ":" + out.code;
       stats.refused[k] = (stats.refused[k] ?? 0) + 1;
     }
