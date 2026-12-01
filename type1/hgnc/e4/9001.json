@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9001",
+  "root": "7f79d9aa3371b66e6fb1de2a2a6a6a9e55e67faae7f8eae478b5aa4b965043bc",
+  "step": "b22f8a924e160439c73ec2c0f09f6e613da0ec8890cec7af64439461e7581fbf",
+  "receipt": {
+    "success": true,
+    "transaction": "7f79d9aa3371b66e6fb1de2a2a6a6a9e55e67faae7f8eae478b5aa4b965043bc",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cb2e86550bc5e2e1c5f6f56ccafde09ebb07535ff84b11679c33f121ac6300ad",
+            "id": "hgnc:9001",
+            "root": "7f79d9aa3371b66e6fb1de2a2a6a6a9e55e67faae7f8eae478b5aa4b965043bc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:29:34.920Z"
+          },
+          "sig": "22QFUQ4JI_dJOSeJbinXf0egRe_5c7yuT1LMoTli8-fl9hldf7acxfMhvJo-CILOdfczr52LlCZiOuLgpyC3AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9001",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9001",
+        "predicate": "label",
+        "object": {
+          "lit": "phosphatidylinositol transfer protein alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9001",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:86161eaa3d966ce81b8b47f7194335ad0c0e38a1d62230a9a02ea39e9c605e4f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9001",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17p13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9001",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:56641b26c46f8899914b7f97b18a72b9d1e7c3166651951230a700af38f54d5b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9001",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000174238"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9001",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1ebae814f68399ac49f40d0cf0be30ed08f27e8c5e16fa257a50dc02c83c2b16"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "22bacc2a612347a5ae83f31fb0517cd4",
+    "nonce": "cc24184b02880ac8f08ba91d77a0bb173436f7a6364652c5ecd6e833a41da494",
+    "expires": "2026-12-01T14:34:34.492Z"
+  }
+}
