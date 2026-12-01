@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:35927",
+  "root": "9e8520729ac635ac8912bc95668869340e19127e1c265141946a8d77022dad0a",
+  "step": "2c8646d085ee1ebae56dd107816e8729996f91fbbb05ad6c3bbbd781dc2bb443",
+  "receipt": {
+    "success": true,
+    "transaction": "9e8520729ac635ac8912bc95668869340e19127e1c265141946a8d77022dad0a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3e4d839f7c32cfbceb20cd7f0698a0dc068f101b11bfe6ba5842fc4dceb4e3e1",
+            "id": "hgnc:35927",
+            "root": "9e8520729ac635ac8912bc95668869340e19127e1c265141946a8d77022dad0a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:55:21.714Z"
+          },
+          "sig": "bUEMHrpEoE9LfFFzIYdoLHke4UTeupzQexEHSy7DI8_vhoJgHYylXENTcTPhLbMSAyer3RUK9VNJI_9WPVryCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:35927",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:35927",
+        "predicate": "label",
+        "object": {
+          "lit": "ribosomal protein L34 pseudogene 14"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/35927",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:dd8c3941c21934268fa8d7607c39ccc40a3dc9aba2b3bc78f4c2426d2fd03401"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:35927",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p21.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/35927",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c02695dc16bed225a95c0a9702a617a09d1069933c325bbc4559f694e6f6804e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:35927",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000220614"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/35927",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:648c9af34b652f2e4c78ca7bbc54f1c349443e1a2d900986ef4dab8f865ab7b2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e5641733ffb943cbb40586a90fe9fc1f",
+    "nonce": "71838a2dfed4e98842ccbae560978641874eea3f0eb01af6134ff8ff38a20492",
+    "expires": "2026-12-01T15:00:21.281Z"
+  }
+}
