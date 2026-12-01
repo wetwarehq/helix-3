@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20365",
+  "root": "8e75979a919c8e38d77db1e32a7783189707facbb7619ca8f655762a4e3da809",
+  "step": "5a837886e22b41a1016c8ab7f8f4416de0b2ef1b774652c796685f701b5fbf49",
+  "receipt": {
+    "success": true,
+    "transaction": "8e75979a919c8e38d77db1e32a7783189707facbb7619ca8f655762a4e3da809",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ab875626cef4b1bf2d08dcbde4f35ee6dcea3048d619e24aca6d0853f4679fe9",
+            "id": "hgnc:20365",
+            "root": "8e75979a919c8e38d77db1e32a7783189707facbb7619ca8f655762a4e3da809",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:59.287Z"
+          },
+          "sig": "vvXYVipdEAtphTwdGO6MyAnaCh5rxfqwF0TVG_OwrZfYmYH904zoNNB7GYZUUvIIEVk25wzXTscuLS2hZ3qKDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20365",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20365",
+        "predicate": "label",
+        "object": {
+          "lit": "CLOCK interacting pacemaker"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20365",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5d50ec1a28ad6a0afff0d278ba0d31c91e088043f04dba9448611dfbad9ab410"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20365",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q24.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20365",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0c518e8691466fb2a9be5ce11e7a9f54485d4855da9ba003b85a3f474b05a766"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20365",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000198894"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20365",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2a7ab0d21a3d43de2063d0528e154e9413aa16ae100c30c5a19245f68abae050"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ca259e1c9cd54c8db3c5957f43cca60a",
+    "nonce": "e0ec4791e2b582df22611e47b5c42bdb77bc857932387df1429d6604d286a4c9",
+    "expires": "2026-12-01T15:38:58.751Z"
+  }
+}
