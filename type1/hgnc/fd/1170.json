@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:1170",
+  "root": "d8be3ae5c57c8f88304ba55ef5751811433fd5c8fadbbc107132e9630591eb35",
+  "receipt": {
+    "success": true,
+    "transaction": "d8be3ae5c57c8f88304ba55ef5751811433fd5c8fadbbc107132e9630591eb35",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a6c44a65af1e5fccd502e931c2579badcd615d4e80ca81f82982731cd98894f6",
+            "id": "hgnc:1170",
+            "root": "d8be3ae5c57c8f88304ba55ef5751811433fd5c8fadbbc107132e9630591eb35",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:31.884Z"
+          },
+          "sig": "uXHB3uRXWyTW8KS07ySXQqkiN7kthiG5cJddi_4Ec-a-I7qR-TZaiBWV9hmHQLETwpMpoZX43BOeEUdyghi0AA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1170",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1170",
+        "predicate": "label",
+        "object": {
+          "lit": "A-kinase interacting protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1170",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8f7d690674f109eee6b2e1da773a1506202cea51f37e136f46248c91be6f826a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1170",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p15.4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1170",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:314c6b95e836a54d980260cb2c428cfd83ddb2f2b33f1b2d885cb6865ed22e36"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1170",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000166452"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1170",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:056d368760c002f8823c5590f13e2d147d5e347edc970f982c9a7fc167e1a70a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b9b4c3c562424bc3a11bd6e227da48d0",
+    "nonce": "cc3d23bcacb7aa478ed621249ef5a0273344470d591decdc109273c86d002493",
+    "expires": "2026-12-01T12:31:31.505Z"
+  }
+}
