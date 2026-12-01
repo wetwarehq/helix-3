@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9232",
+  "root": "9471f922d197b899b263ef650ada005950ec4ddcd8425a7dc88bec29af4eb235",
+  "step": "fbda76ab9130fb050a9edba8db2116354898cf1cc84ab7fdf1c981f467770490",
+  "receipt": {
+    "success": true,
+    "transaction": "9471f922d197b899b263ef650ada005950ec4ddcd8425a7dc88bec29af4eb235",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6ce4bc9bce512af967e709715f7cb29ec5f9c74b082f22c2d711d784ccdc0e32",
+            "id": "hgnc:9232",
+            "root": "9471f922d197b899b263ef650ada005950ec4ddcd8425a7dc88bec29af4eb235",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:31:19.276Z"
+          },
+          "sig": "w9RTe0KYzwZ4KRpkanoQvgcK7CIiTDFLFHOlwIkYb_9EGkp7oMGjS4X7OUvms_0tO9nuM_N7GpmxfX6KJ2NnCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9232",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9232",
+        "predicate": "label",
+        "object": {
+          "lit": "peroxisome proliferator activated receptor alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9232",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:b11a3c84a03f9def00b9e40a52e20c509f83d434d2b50872b1e6a47561672985"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9232",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q13.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9232",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5d92895a2cbaa73e986814d2ed589c4e5aef0df19eb971cdab7ca65ee5cb5ada"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9232",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000186951"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9232",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:89596694e9c3f933e88cadc2b51edcd9fa3fed8a89ba72b4c6f091b316f8eeb9"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "60b0411d67084bc7b12916a570323adb",
+    "nonce": "c8d705009a7ec108b0cbe88f88b8531f7e5f8fb1700392f535596c9fc3946906",
+    "expires": "2026-12-01T14:36:18.491Z"
+  }
+}
