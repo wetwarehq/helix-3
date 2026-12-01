@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:19339",
+  "root": "ca3493f5f3869c547bbbd84bf91355bd1ddd8f93e3109517394646fb37121db0",
+  "step": "2c95b230eb16a8984536c7f550dd220c258a85bf09549568abdb8fee49050bb1",
+  "receipt": {
+    "success": true,
+    "transaction": "ca3493f5f3869c547bbbd84bf91355bd1ddd8f93e3109517394646fb37121db0",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "91d18b283ceb95b5c76a3fe15f8bc2ddda4702967c13549c54ff4918fdafa942",
+            "id": "hgnc:19339",
+            "root": "ca3493f5f3869c547bbbd84bf91355bd1ddd8f93e3109517394646fb37121db0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:21:26.369Z"
+          },
+          "sig": "QGOpziNIhsHno_9EvxswCd3LS43KMKqbj--X1MnXv6lbnPGBin1XgcGS5btSuZG2LV5wEEpAdvcZpy8w7J4BAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:19339",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:19339",
+        "predicate": "label",
+        "object": {
+          "lit": "nuclear receptor binding protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19339",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c6681cee54082cf751536c82d3fabb455be6f90c52bd71609e5fe2e17108b9f6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19339",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q24.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19339",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:780d0130cce22c0e3d13ff5b70f5284172e40f52442d428c61487d8ef1ccab9a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19339",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000185189"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19339",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5fb14395e35a2039d69023b5d881098f50084a08868328317964a15c192e8e28"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fe19a6e3f25c4fcd9648d7d25296a166",
+    "nonce": "f042623573265b39a0f8af5ed1459e8a05acc875c4abfe739ddecfb3c5be9615",
+    "expires": "2026-12-01T14:26:25.975Z"
+  }
+}
