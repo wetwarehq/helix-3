@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:4567",
+  "root": "8130f07d62af3f969eea1795bcca77fc0a6a456ccdbf065b7b85d0935a87d422",
+  "step": "6ecc93e77ce8f462b1156a028cbeb733f14f62a970b509a4ea6d3914f14fb455",
+  "receipt": {
+    "success": true,
+    "transaction": "8130f07d62af3f969eea1795bcca77fc0a6a456ccdbf065b7b85d0935a87d422",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "249812fe69750cfb0191657fd7b45981b73f54e73efd4cc208623538094034ba",
+            "id": "hgnc:4567",
+            "root": "8130f07d62af3f969eea1795bcca77fc0a6a456ccdbf065b7b85d0935a87d422",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:03:21.990Z"
+          },
+          "sig": "g8W5eAOMGp3Mwudoern9LuOQup7UdOa5LnCsiRLcXOfw9mMeQT7FMlQDoiq3vX-oZcL4SJJilvncqVPiD2gFAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4567",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4567",
+        "predicate": "label",
+        "object": {
+          "lit": "growth factor receptor bound protein 7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4567",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:31090d5a00a9d62534ac8b7abc2ae200f50ac621b1d7c81711efbc2b91a78d50"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4567",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4567",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f4a0741d42eceb52a010710fa0cf62b244f3b1d314cb88cccae139db95c4f678"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4567",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000141738"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4567",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c59ae0cc17429cc284c887c7aa23c9a9b228c157e0fe84743485d1a891f3f6f3"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ce93f9fc81864e4aaa9cf48a9a9b3e1d",
+    "nonce": "b27343afcfc241ac88f18edfb4d979c0a28a0daa86c2ed0476b3b10d5ef238ef",
+    "expires": "2026-12-01T14:08:21.615Z"
+  }
+}
