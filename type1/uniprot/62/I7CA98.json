@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:I7CA98",
+  "root": "14c09e0d1bcd36f3c44aa664e3654a36039b2dea7781e943cb3a8fe2f5c1ef78",
+  "step": "02b7de9a22dca2699948dae4067ca1ac392ec9ce63f1eb145464085f58222b19",
+  "receipt": {
+    "success": true,
+    "transaction": "14c09e0d1bcd36f3c44aa664e3654a36039b2dea7781e943cb3a8fe2f5c1ef78",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bd525eb0978a855d34c87576c253a0bee808fb9d7cfd29d519aa91c935eb3848",
+            "id": "uniprot:I7CA98",
+            "root": "14c09e0d1bcd36f3c44aa664e3654a36039b2dea7781e943cb3a8fe2f5c1ef78",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:50:16.780Z"
+          },
+          "sig": "ZASnYUltRvIi5gAsrS6c0Ns97pPZLNz7q89B9gcqo-H5R87A3iIaWEo3HrZb_KrGoqciDJqtslNXe8ZsBYCXBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:I7CA98",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:I7CA98",
+        "predicate": "label",
+        "object": {
+          "lit": "Response regulator protein TodT"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/I7CA98.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:2248ce70e98225dcd13f58a666ec4ce991f38c893cc8fa2190972cfe4fb500fd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:I7CA98",
+        "predicate": "length",
+        "object": {
+          "lit": "227"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/I7CA98.json",
+          "field": "/sequence/length",
+          "digest": "sha256:dfe62e836a0a6f2633422230c81287700a56e2639652c73f264e6562220c207a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ed7a61ad3cfa48ed9ab711c56d4c97dc",
+    "nonce": "fc1b91dcda6a5c37bcb7025d0aad44c256b62acc2a8045cded5757fe5d4ca91a",
+    "expires": "2026-12-01T13:55:14.561Z"
+  }
+}
