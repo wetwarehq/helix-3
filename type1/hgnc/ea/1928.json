@@ -1,0 +1,68 @@
+{
+  "page": "hgnc:1928",
+  "root": "be8a5b580eff57f8ce8b3eb7c99190709cb1f4b38e3e119918a46bbb30bb4d07",
+  "receipt": {
+    "success": true,
+    "transaction": "be8a5b580eff57f8ce8b3eb7c99190709cb1f4b38e3e119918a46bbb30bb4d07",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0f0a00a4f826256c708d7c599410f80a811bda16e9a30b877f29a2a50a07ec07",
+            "id": "hgnc:1928",
+            "root": "be8a5b580eff57f8ce8b3eb7c99190709cb1f4b38e3e119918a46bbb30bb4d07",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:00.036Z"
+          },
+          "sig": "0OfSmj5nbzCVP5UetHWu5f0qh0lc6VO2OHwQtfjHW843wGJXNpEotCly9mewJQZVBoRgrTzoOdLLMqm6e8PxDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1928",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1928",
+        "predicate": "label",
+        "object": {
+          "lit": "forkhead box N3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1928",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1a703651e327c5fdb3a994ea036ec5b03539897faa08fc85b1ead82df5aece77"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1928",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000053254"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1928",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:db0d38509511b0e21fa3bbf9e235ac35999fc1d134fcc086fc15fd3b2d1f7bb3"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5cb1ee6ef39745b1b9e7abf607b26ea8",
+    "nonce": "4f98fbe2ab3ae25b2ed5b9397932ae04c807ec2f03f076f4f3c9c66e403068a4",
+    "expires": "2026-12-01T12:36:59.557Z"
+  }
+}
