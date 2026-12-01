@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9910",
+  "root": "df1836bf937b01362a043c004000eadde565ff8b3199a4deff709aeb5db5983f",
+  "step": "af9c05f4baa2779068a4f9573b270ca7e25ada51d20c97e091761dd82bb81a74",
+  "receipt": {
+    "success": true,
+    "transaction": "df1836bf937b01362a043c004000eadde565ff8b3199a4deff709aeb5db5983f",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7385769c925deaa400df92769e44f613cb4a68028e5bec06403d40257cca3a84",
+            "id": "hgnc:9910",
+            "root": "df1836bf937b01362a043c004000eadde565ff8b3199a4deff709aeb5db5983f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:39:16.144Z"
+          },
+          "sig": "aJ_jP9ihkKhj0xq6hGaOnlgTV15B1ixI37bpeDng9S4P7Q32zbaNkT5-yuvifuc5tepE4VNn8pYrqW96XnpTCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9910",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9910",
+        "predicate": "label",
+        "object": {
+          "lit": "RNA binding motif protein X-linked"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9910",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:cb21709c948f49e40bb4ab88b2eb124f0513807c19bbc0a31e923789780b1306"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9910",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xq26.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9910",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:e28fecd89361bb956963d0892b02a29f760a29174e9ce2c740da206e78876a88"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9910",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000147274"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9910",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:12968daacdd81dd4e1c870ab2d15ef980c2a75399fed052d7f8589bce5017f1c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "efb5394956e140469f32356d642af986",
+    "nonce": "0016fb680ea652446dd8526934a8733a31dc9d5385261e36aeb264bf2f597e8b",
+    "expires": "2026-12-01T14:44:15.702Z"
+  }
+}
