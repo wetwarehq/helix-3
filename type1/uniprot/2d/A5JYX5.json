@@ -1,0 +1,68 @@
+{
+  "page": "uniprot:A5JYX5",
+  "root": "ab9ac7ffee39ec4ee75504b730614e815012ad0755c7a3203ad52276869f328c",
+  "receipt": {
+    "success": true,
+    "transaction": "ab9ac7ffee39ec4ee75504b730614e815012ad0755c7a3203ad52276869f328c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eadc1e44fe537c38e06c2f823f928189bac1545ea6eb6638ac214a298d9e4898",
+            "id": "uniprot:A5JYX5",
+            "root": "ab9ac7ffee39ec4ee75504b730614e815012ad0755c7a3203ad52276869f328c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:27:53.512Z"
+          },
+          "sig": "lBhWi61_lbHnplBVjyv3oCBVLYhYuFmpvSZ5HVkVx6_ZEs97uB_LBuWck3vRQWA1vyVUt7hsKmp-6eG3RfXxBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:A5JYX5",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:A5JYX5",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein dhs-3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A5JYX5.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:2ae1fb755cc808f78bba7f0b13f47b3f374f1d074ebddcf9621abdafe999b995"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:A5JYX5",
+        "predicate": "length",
+        "object": {
+          "lit": "309"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A5JYX5.json",
+          "field": "/sequence/length",
+          "digest": "sha256:43c727ee4fc7250574d2ef90cfa16626388a10e1b30d36ece1c272953ad2ed9e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5f5b72859a7b46f8baef19642abb69af",
+    "nonce": "c951c70ad7d43d2da31f473c998410b828fe401e9cc4623e01666ee90454499a",
+    "expires": "2026-12-01T12:32:52.505Z"
+  }
+}
