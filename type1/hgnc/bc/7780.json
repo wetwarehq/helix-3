@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7780",
+  "root": "49396a592b339eb0ef14b17c9a107c2b382a5b78d806c5895068b6934425c619",
+  "step": "6a7d08a753d80912f66b329c389688d49a463645b3e7fa9ae3e27c5fb3c0deae",
+  "receipt": {
+    "success": true,
+    "transaction": "49396a592b339eb0ef14b17c9a107c2b382a5b78d806c5895068b6934425c619",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cb959973fe584457c0b9e9f49ca21bc75542c54191cc7bf3fd926cd9a44a6a19",
+            "id": "hgnc:7780",
+            "root": "49396a592b339eb0ef14b17c9a107c2b382a5b78d806c5895068b6934425c619",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:19:40.332Z"
+          },
+          "sig": "ExPN3xfj_ZD40lrETop9vhTMLghINnL0AYH2ekApt1ZJntrt8GAxKaj7Xv2vrovcKl4kkiIp5VsetPVndKifAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7780",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7780",
+        "predicate": "label",
+        "object": {
+          "lit": "nuclear factor, erythroid 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7780",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f862555879e8d011c9b989218a1cd863b17894c075080af98e465a9932b07111"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7780",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q13.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7780",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4ef1b9e882d04211d0626fd4c88bcb7d93821bf4bafe5ef847fc1d0d064992de"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7780",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000123405"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7780",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2544b0ac50bccd6cfc0ad66c119dd7ec40058a8ba9c9164ce3dd14a774b115df"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0e47b71354fb419684c1cd4511feb93d",
+    "nonce": "6c67d6c01b05affb12838873c4df6668fd7b7ce7331014c5d80aef1f630c834e",
+    "expires": "2026-12-01T14:24:39.846Z"
+  }
+}
