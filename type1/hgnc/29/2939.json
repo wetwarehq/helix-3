@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2939",
+  "root": "eca245ed00226f84bf7383761990422700826182151839a1d2994db45d56cccf",
+  "step": "50f380824f1c794ccaca41bdf7f8f28b829b9629cd3846bcb13c998ade89e0c3",
+  "receipt": {
+    "success": true,
+    "transaction": "eca245ed00226f84bf7383761990422700826182151839a1d2994db45d56cccf",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6d0e5898e432f7c4f4ce8e33e32853f5948d601214a3fca16ce4c11b04777236",
+            "id": "hgnc:2939",
+            "root": "eca245ed00226f84bf7383761990422700826182151839a1d2994db45d56cccf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:40:10.071Z"
+          },
+          "sig": "FnVTTE1zczOtnnh0V0vxRiTUzOc2zKYkFTrqPQRcfgCPLL-MaTJAdkmpBreYsQP5FQE8hizLUiW6oP0xdKPSDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2939",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2939",
+        "predicate": "label",
+        "object": {
+          "lit": "DNA replication helicase/nuclease 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2939",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:542648dffb65240f0be086f794e9861d32595e0d97516a498960262c3d0ef8cc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2939",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2939",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:836446645b830bb86f5c6f09201f7857c64be9934f842fbf8205aa30c587ce9d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2939",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000138346"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2939",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:97dce97a94caf3a7b440f07e8c5997cd46ca5d0db3114cbb18bbab342310e356"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "299548101e0c4ac19f72fc72bb73f5a4",
+    "nonce": "97f96eff21c166909a358040352639b5bf122647727f47417df4d550adb07c58",
+    "expires": "2026-12-01T15:45:09.610Z"
+  }
+}
