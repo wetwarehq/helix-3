@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:3535",
+  "root": "92b2a77ca5041e1548c2f72cab99ec0487349cc7a52544aa7e1c991942dc0e70",
+  "receipt": {
+    "success": true,
+    "transaction": "92b2a77ca5041e1548c2f72cab99ec0487349cc7a52544aa7e1c991942dc0e70",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8f19d03341e3c9f6561f3a250fb151b6a5ec245fbb9845e1c62e4e29b13bb156",
+            "id": "hgnc:3535",
+            "root": "92b2a77ca5041e1548c2f72cab99ec0487349cc7a52544aa7e1c991942dc0e70",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:27:23.405Z"
+          },
+          "sig": "9gDbLNj3Rrq5afzmGf7kjIz7NGL5XJGA0daNrxZO-ivax-SoSn9gOFmFVNi8Ko16PRDmzybM33DaIRP68wgXCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3535",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3535",
+        "predicate": "label",
+        "object": {
+          "lit": "coagulation factor II, thrombin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3535",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5499a59272c435ed055b947c48d8a27bd3e602035e866b002423d35dc1d6f503"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3535",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3535",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b2871f24c1ef611129464968d491bf216b9474fefbd2a2f9882beaf0af476c65"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3535",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000180210"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3535",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:317c831fe13565d55d2efd2ee9b0dce2c4242815bbaa6e5c7139a19c3d752df5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fce863a1c74f4bb0bb4b20ecb872f68c",
+    "nonce": "5e99721a225ed64a52fc61c066acfc6f7c7141bfcebc0737473215a5474212cc",
+    "expires": "2026-12-01T12:32:23.033Z"
+  }
+}
