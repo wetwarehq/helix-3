@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:17440",
+  "root": "6bc62a888a4ec901f6ebe478f74fa6740c0c70fee6a71bd414c6966120d35e1e",
+  "step": "8362a0252193875bde98c0359cee684549b56a8c596d9f9f4de158df92138c65",
+  "receipt": {
+    "success": true,
+    "transaction": "6bc62a888a4ec901f6ebe478f74fa6740c0c70fee6a71bd414c6966120d35e1e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bb6c03ec982c32d11e3b863661faf9d93f1c1e0a3f65c4235f8f020c17b5e96f",
+            "id": "hgnc:17440",
+            "root": "6bc62a888a4ec901f6ebe478f74fa6740c0c70fee6a71bd414c6966120d35e1e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:35:09.145Z"
+          },
+          "sig": "yq6V0d03uVKA1-HZXsr0AUXMNV5F23Yu0aSAytJBsLzhl0cf1PTVCbHodyko-SEBHycqSJLTiu2PBmpZvScsCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:17440",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:17440",
+        "predicate": "label",
+        "object": {
+          "lit": "COP1 E3 ubiquitin ligase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17440",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1589687f568d547fde9289216041f7da1e245d4b06d086c7e26f20b0b0c28962"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17440",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000143207"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17440",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f7ba3e4045e8c848687b255082d764fed1e679cd624ff506ba1eb5b6f7588206"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0e934efbaf5e4316b595a7b41f5e579e",
+    "nonce": "205c1f3c86ba24222cf185d51378fd0a75a1747ec977f414cdbe935ba2bacdd2",
+    "expires": "2026-12-01T15:40:08.720Z"
+  }
+}
