@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6083",
+  "root": "85ecd3ab0386d869a21f47bd82ac217619ec3fce67446f16c1790116993c7b97",
+  "step": "324c71fc07481d8f6fdc6b2ff2b465fb18f48f37f1244ed3896f0332bc47ae42",
+  "receipt": {
+    "success": true,
+    "transaction": "85ecd3ab0386d869a21f47bd82ac217619ec3fce67446f16c1790116993c7b97",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "28507cb06c14e7f0073ea5d4c22e85faa4b1be529c48555c791211af10cc9ede",
+            "id": "hgnc:6083",
+            "root": "85ecd3ab0386d869a21f47bd82ac217619ec3fce67446f16c1790116993c7b97",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:36:13.429Z"
+          },
+          "sig": "o_RjwXmneXoOfbFxZfrAXy9L3hyYnp2OA97xqTPEdfFiWFzQ3w5iKoa9Vj2Xmkh-OJyQKSHtQsySG-vXOqGkDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6083",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6083",
+        "predicate": "label",
+        "object": {
+          "lit": "insulin induced gene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6083",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:cd015527337e710b85507d23315a8c37a5b404bdfb1ca3460b63c2bf33bf3150"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6083",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q36.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6083",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8558256ba3e1298eed494a3c716d261cb5c0e23cdb445b9eab7ac305e35ad783"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6083",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000186480"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6083",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8af7c7ae0f3c708753777dac2458c9d8046401198a9f00c762b978346943d231"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "f4233a69fcaf4c42a7be03dd716cbd67",
+    "nonce": "3e013f66e6de5c9dc8e713e946f995fe760c0919714d13a9c45715bbd46f5a92",
+    "expires": "2026-12-01T13:41:13.053Z"
+  }
+}
