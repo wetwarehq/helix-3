@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:32222",
+  "root": "7c589ec65173fcc075262a85221ac0cad7851fd641ef5a911a30096c5e948542",
+  "receipt": {
+    "success": true,
+    "transaction": "7c589ec65173fcc075262a85221ac0cad7851fd641ef5a911a30096c5e948542",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9dfc971509b75cb71f1c51a67753e5da969aee5fe04f28035cdbf34ecd4ab5d8",
+            "id": "hgnc:32222",
+            "root": "7c589ec65173fcc075262a85221ac0cad7851fd641ef5a911a30096c5e948542",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:27:50.543Z"
+          },
+          "sig": "33xmUuw9m4N8cbvIR1omiF_wK2aFhGeDSqX93mSbm_ZTFShNvq2TkTqSAVW6jRSa3hFYASv-wnP9IuO8GG9sDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:32222",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:32222",
+        "predicate": "label",
+        "object": {
+          "lit": "family with sequence similarity 86 member B2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/32222",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:33d14315a6601e7f145c9d835aae21cb7d95e6ff90c1ba995f3126f5d7fa42dd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:32222",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8p23.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/32222",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:12498ec77a7cd1b41a24fbaab6830eeaa70a4dcf4d14eb055247f2ada92015a3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:32222",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000145002"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/32222",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4c90700eef0a89dde36f3daca9eade079e4de1277a5d76346f55643a3cf1d7a1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cabc8def383b4d3ba6c3cdbdb706fde6",
+    "nonce": "a9546ce51e07e011a835dcf9057e8b7eec7ce47e489849e358bdb98367f2afcd",
+    "expires": "2026-12-01T12:32:50.178Z"
+  }
+}
