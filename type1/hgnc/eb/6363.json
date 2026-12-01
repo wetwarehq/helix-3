@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6363",
+  "root": "9bcef2ab89f074faca9db726aa86085119ae38acd3668045b5572b8a3479605c",
+  "step": "9f67e3c50357891580546a06c993990e07fbb48f3cd24ce4eafb2364aca024a9",
+  "receipt": {
+    "success": true,
+    "transaction": "9bcef2ab89f074faca9db726aa86085119ae38acd3668045b5572b8a3479605c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d0afc5c3f232b110678228f871eb9f768070e7b634588ba2fa2843c4dd4cbd2d",
+            "id": "hgnc:6363",
+            "root": "9bcef2ab89f074faca9db726aa86085119ae38acd3668045b5572b8a3479605c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:42:48.989Z"
+          },
+          "sig": "-otTtd3GciDNdJm3kYqe_mBGPNoj6vHsc_t1ADcTvXdY6WXiHLFfBG3hRwzc8Op3O-eG_uaGQL868TDRHxYiBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6363",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6363",
+        "predicate": "label",
+        "object": {
+          "lit": "kallikrein related peptidase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6363",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d05614bdb7923cc3158204e6f740cbc11e26fef21883cc14c6d2234e206ae21e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6363",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6363",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0128527d5cdff2ea6600be06dce6f31b9bf5e228ea94c0419ea795bf4cb749f9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6363",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000167751"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6363",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5a16791f7d85a941b6d950c7ffc17cc04369ea58f48db575393ac1710dd4ca05"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "42ade3c9eca24127bb23240e3b1b8b03",
+    "nonce": "e985adfc187f07442c0229093c502aa8ea59127fcace7229dc2ec5323e4c6d1d",
+    "expires": "2026-12-01T13:47:48.600Z"
+  }
+}
