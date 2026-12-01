@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:12597",
+  "root": "1c447a0b2391ac2a51ff48bed5519adb7415db386d427673e13f119669f336f2",
+  "step": "4b9e23f3a968cb9a2a59441d976cb85b9bfb4890bbb6a348bd6eb3ede2e68346",
+  "receipt": {
+    "success": true,
+    "transaction": "1c447a0b2391ac2a51ff48bed5519adb7415db386d427673e13f119669f336f2",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "431931a4653bd92d9980a63664ea1dcdc334b6fb1eb3b64edba2e50fc1625c0a",
+            "id": "hgnc:12597",
+            "root": "1c447a0b2391ac2a51ff48bed5519adb7415db386d427673e13f119669f336f2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:23:24.415Z"
+          },
+          "sig": "kulsxn13wY4iAJQbzk_OSacL51n7lgRh4FmS65y9Gl9R415d6OxCNzX2MlII7dF7QkiD6ksBcKVKcRSNQtGdCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12597",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12597",
+        "predicate": "label",
+        "object": {
+          "lit": "USH1 protein network component harmonin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12597",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2abbe398c734a120e542a61d00d1ff1d11474918fdd1740b5805c6d48437191e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12597",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p15.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12597",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:453c582c477f48538fc467fe59df4c4ba123b596d6fd6de12edc4557cf98eac6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12597",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000006611"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12597",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0b0735f92aa459a282d06221a49caf010ec45c6252a11c6bc48cc91603c21097"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ef60f7e095ac46939d0ec3ef8fd1fa7f",
+    "nonce": "81eded319ad2a15160ecd52aa0e79671eeda6c227c88f1645bbb285e7d18758d",
+    "expires": "2026-12-01T15:28:23.665Z"
+  }
+}
