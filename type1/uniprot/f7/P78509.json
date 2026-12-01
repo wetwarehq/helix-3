@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:P78509",
+  "root": "99158c60758ab306a066e15190141ade1191ab18cee477552fe4cdcd75d164f6",
+  "step": "01f46cfc02d23f4c617989171f35d650b0b5918b87071af3407a04b12c395a4b",
+  "receipt": {
+    "success": true,
+    "transaction": "99158c60758ab306a066e15190141ade1191ab18cee477552fe4cdcd75d164f6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8080761125e7ee9434c985e94ccac62e0597817e765e6ac482b2e4f965c6fbe1",
+            "id": "uniprot:P78509",
+            "root": "99158c60758ab306a066e15190141ade1191ab18cee477552fe4cdcd75d164f6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T17:16:56.781Z"
+          },
+          "sig": "DCvkE9bebS9gII4iv7FI63snhjVG6Y5W9awN9JUsiVt1U3_FsTgXgAxFx7EolajVnbwOBDUsnqytBkkF1m7vAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:P78509",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:P78509",
+        "predicate": "label",
+        "object": {
+          "lit": "Reelin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P78509.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:7f338fb352708ef820bba5e8284bd9fba9d181091728846175b0762e7624e6a3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:P78509",
+        "predicate": "length",
+        "object": {
+          "lit": "3460"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P78509.json",
+          "field": "/sequence/length",
+          "digest": "sha256:c89b4e41f654eea7eb98d53066d86785177654a42694ada4fa7a99c9c2597071"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1dac4910c6ab440baf86f1665497f537",
+    "nonce": "29de8f94336054b90f70d3d31b913e136c445811161c661b5da130634c3847d2",
+    "expires": "2026-12-01T17:21:56.150Z"
+  }
+}
