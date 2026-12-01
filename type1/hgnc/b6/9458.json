@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9458",
+  "root": "334f8494aea3d15958e9680bf87ca7d1bcdaf9815dda891fb1c434a461165b60",
+  "step": "b1dc64d603563a0df163f9665e0505e05c54b0f529feafe685887500b2e0c3be",
+  "receipt": {
+    "success": true,
+    "transaction": "334f8494aea3d15958e9680bf87ca7d1bcdaf9815dda891fb1c434a461165b60",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "723861fc24aa5975b566aa60dbcc67c562d0e281205b661625b454295176d2e9",
+            "id": "hgnc:9458",
+            "root": "334f8494aea3d15958e9680bf87ca7d1bcdaf9815dda891fb1c434a461165b60",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:35:50.991Z"
+          },
+          "sig": "9Nkv-PQ7RLS_tAr51GfgH4aD3-kQWf13nmrDQ-4KLwtrLFSoxNniSKll86cuVChpZagbrPFEVbsnwHdxnoZ-DQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9458",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9458",
+        "predicate": "label",
+        "object": {
+          "lit": "protein S (beta) pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9458",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:83c52a8b1501a8a89717598a60c7ae46568cf97af2760bedae83117611c246ae"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9458",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3p11.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9458",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2ffb12041015643d6c176946787b26481c47a13fd571879034da13fdfc0400a7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9458",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000189002"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9458",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:fab5059c98e15d4d8f786b3cb7790fc41e1a10345ed31b811a6e8230729c9eef"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ba3b78ce103e4922a53a88f0528d959f",
+    "nonce": "b97096de4a1766918e7f7a99db2ee113f5c1b7217992fe6d50e32ab41190943e",
+    "expires": "2026-12-01T14:40:50.595Z"
+  }
+}
