@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20018",
+  "root": "f37d110f5d4d38741e4fcd452abc7f76300a4525bd749204f04fee97257f80d2",
+  "step": "4fa918538d97546900deb0141689a74da774768fcabb8c98a4cb20119699ecd3",
+  "receipt": {
+    "success": true,
+    "transaction": "f37d110f5d4d38741e4fcd452abc7f76300a4525bd749204f04fee97257f80d2",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fedd0825d0ca973463b89d804172b456f581a57f0431012e00d4251d004afa38",
+            "id": "hgnc:20018",
+            "root": "f37d110f5d4d38741e4fcd452abc7f76300a4525bd749204f04fee97257f80d2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:58:20.142Z"
+          },
+          "sig": "DpvUdB8GOElGkcOZ-P4l6_yC93RLW8QWxtZ1P45Qt8ONBAgjJ2zVll9O8-JtZUYM4-pd6GKiapIH05YMLABUDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20018",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20018",
+        "predicate": "label",
+        "object": {
+          "lit": "ribosomal protein SA pseudogene 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20018",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c6beaf28d8f44d3f6484e17edde17d66659bfd2fbf7cf51069b37f799c39dbbd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20018",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q32.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20018",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:80c37b3db64ce84d83339b3e3a7c09f1620658b94f1b75c923cb63fdfbb8a910"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20018",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000239269"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20018",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2c357174f02fc7918f97fbca3d423ae3f0d5373d8d19635088242bfe52b4f5a4"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b658639794d34cc29cbacacb89f8e1e1",
+    "nonce": "87740ea229fb439a46ef4342afdfb423985f88e08371302c214b8f14a6d55d43",
+    "expires": "2026-12-01T15:03:19.725Z"
+  }
+}
