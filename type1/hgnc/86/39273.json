@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:39273",
+  "root": "528bea80d7644951534437a8e02abeca5e722fbc3e542affbd07f9c442578157",
+  "step": "68bb87af6a727ba7a542068b1fb204f1bbf1ee8d53a7a7b4aee341afbd143961",
+  "receipt": {
+    "success": true,
+    "transaction": "528bea80d7644951534437a8e02abeca5e722fbc3e542affbd07f9c442578157",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ed51894dc45e30478a3617cb0cae5f91e29c25879d6167ac9219ff5646b716f4",
+            "id": "hgnc:39273",
+            "root": "528bea80d7644951534437a8e02abeca5e722fbc3e542affbd07f9c442578157",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:11:01.155Z"
+          },
+          "sig": "z-Eqw9Lyv8TL1l45YqoKUulHlK7vM3iGfsrhkEIVyWaxET8aTfEgsngNs_a8P3DVxicrq-GhC_M2WYYGNnapCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:39273",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:39273",
+        "predicate": "label",
+        "object": {
+          "lit": "signal sequence receptor subunit 1 pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/39273",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1a38d2dfa3ea2160377397b10a684efe827ed6e93a76a29081a28e75be5e7c55"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:39273",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6q25.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/39273",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:faed65b44d121dd26f91200322b34b3d71ea9ca5d6823c490e3999aeef9f923d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:39273",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000220598"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/39273",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4664d2a8a7c88044cb33c754e966360e71be722adc2ff64b61d85efa7976e604"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "11d3bfd5deba4589ae789e8b2ef47a93",
+    "nonce": "0cfaadb1c1f7b37db919659c59986626dd24099acb19556ed62dd96d2763b4d7",
+    "expires": "2026-12-01T15:16:00.601Z"
+  }
+}
