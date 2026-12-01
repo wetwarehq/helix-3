@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9341",
+  "root": "398c45c002f2c3f3444fc4a56498d037832f17bd675d0e4235cbcf963e381b8e",
+  "step": "e72acbce7b742772ab7ab05c796277ceb7d88b6b5dd368a2017d92a05c38b09c",
+  "receipt": {
+    "success": true,
+    "transaction": "398c45c002f2c3f3444fc4a56498d037832f17bd675d0e4235cbcf963e381b8e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3a05275445f13db4b2ea3e712b32c013504d020263f365bda6936c67ff233e05",
+            "id": "hgnc:9341",
+            "root": "398c45c002f2c3f3444fc4a56498d037832f17bd675d0e4235cbcf963e381b8e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:32:14.016Z"
+          },
+          "sig": "fA1A-YtkMFZWecz8pFkPVvuy3VsiMUFbsZ-qUD2NJOoO04n_P5G_hOVamTjszdfQ3aSPL2tfBvYPegcfieE1Bg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9341",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9341",
+        "predicate": "label",
+        "object": {
+          "lit": "protein regulator of cytokinesis 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9341",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:240c24c21800f4dd12355d898b09055c1a305fd74803e46d24ea79d8c9ebf3b9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9341",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q26.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9341",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b8429cd9530650b333d5ebee824a6789ca866208f4fd8b8a5191df05ea25322c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9341",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000198901"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9341",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:6953aa0e7273ff54cf12ea9e7c4f7c8e302d501d5652d7583be234e0b0042636"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "18f373170a754dad9323a992d33e6f89",
+    "nonce": "ef33897cf625b1b44dbaa685b072711a2052b80bf4eab770efd51a87ada8d213",
+    "expires": "2026-12-01T14:37:13.604Z"
+  }
+}
