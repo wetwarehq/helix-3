@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:12373",
+  "root": "bfa48bc187ea552f931eb292bc166998ca8cbafaf911ad19a26c2b1683b44ad9",
+  "step": "4a05336ed780999479a7c18044486c0dac5bfd2740ca5a0c9bf8b6df129bb330",
+  "receipt": {
+    "success": true,
+    "transaction": "bfa48bc187ea552f931eb292bc166998ca8cbafaf911ad19a26c2b1683b44ad9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d85beb7db90f1f9e18625e2141b1746eb504343ef77479eb8a4a6cfa7d218d8f",
+            "id": "hgnc:12373",
+            "root": "bfa48bc187ea552f931eb292bc166998ca8cbafaf911ad19a26c2b1683b44ad9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:21:07.145Z"
+          },
+          "sig": "IBtAQMeyUOkY99imVTmLRvXV7DMtv0Awyk15_znwe6dZy16Sh_9m5ykIzaXL4_gEl6Un-MOHI3RHv0yqygkKAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12373",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12373",
+        "predicate": "label",
+        "object": {
+          "lit": "thyroid stimulating hormone receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12373",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:b8696e7c58033bff4365bc716518dc95423f058aa6cf6e49396a1a905d09889e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12373",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000165409"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12373",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:369512965bf660fff7c5212c9201059314f9b0e31f75aaddf8d3b3c929a69091"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8943c629eabf414689cc54431d9b873e",
+    "nonce": "487350514f5aeaab01e8a0134c5e375c0a1ace138f1204f3f1519fef5b7ac710",
+    "expires": "2026-12-01T15:26:06.730Z"
+  }
+}
