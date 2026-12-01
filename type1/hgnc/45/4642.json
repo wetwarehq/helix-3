@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:4642",
+  "root": "bfa14725bee07ce9c9d7ed968839235e089075fb5ac98492939f5ef2800865a3",
+  "step": "7a304263a2a27681d1c9c1ad7388596c9ff6f245537fb97ae9eca334275b3c7c",
+  "receipt": {
+    "success": true,
+    "transaction": "bfa14725bee07ce9c9d7ed968839235e089075fb5ac98492939f5ef2800865a3",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bffd949f242d0bce58e203741c2cf69aba3d446cb7b6c39557c35928ededf2ed",
+            "id": "hgnc:4642",
+            "root": "bfa14725bee07ce9c9d7ed968839235e089075fb5ac98492939f5ef2800865a3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:04:45.772Z"
+          },
+          "sig": "i_Yw1rJ3dduKlSD0rhzl0VhpwZS-8M_C-EpaUvtmuVbySyqmliDAIWiVEwA7GJanODOjEnFEkndSdj0AUMo_Dg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4642",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4642",
+        "predicate": "label",
+        "object": {
+          "lit": "glutathione S-transferase theta 2 (gene/pseudogene)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4642",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:90a9ecd1b98d30de68920239e1e9b881fdaf30437954c951025e689412589ac6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4642",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q11.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4642",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6f0ae72d3ef7d6f10f980e0ce2c062eb5ce8b19be364839dbde424b721607e5d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4642",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000099984"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4642",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a2c24cdc7f2146c113249c8a545c1eaf86cd9eed8e402f3a7cd902a037a25501"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cad8ceae7e59492e8d14138f74931485",
+    "nonce": "d088e0878de067aae893e75ded7a18eabe44915155c38a785104e9f3249dd128",
+    "expires": "2026-12-01T14:09:45.398Z"
+  }
+}
