@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:583",
+  "root": "01843a6b06f147856cb21ff2e16092f278464eba49ef8573e5b21161fd763390",
+  "step": "524a30ef84f62cd6cbf372d1b46b6b4660d4db8de853d9064b091910e8a01f50",
+  "receipt": {
+    "success": true,
+    "transaction": "01843a6b06f147856cb21ff2e16092f278464eba49ef8573e5b21161fd763390",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4bc1128673bcbc459d825d7f8c5b971e8dab5a459ebdf12b6eb345ce79210505",
+            "id": "hgnc:583",
+            "root": "01843a6b06f147856cb21ff2e16092f278464eba49ef8573e5b21161fd763390",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:59:57.772Z"
+          },
+          "sig": "j9efhatdHU0YYYWVohdCiu7BNVBjUdcit2_9ma0xTYiOtYEIayXEEZ4OYUHu3W0T7zmrdd20xEBrN3LRg7QQCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:583",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:583",
+        "predicate": "label",
+        "object": {
+          "lit": "APC regulator of Wnt signaling pathway"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/583",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c6fffbe43472255830ee29bcfff1fea587fab888f73445e6aac659bbc03b65cc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:583",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/583",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b5e01d2ef4743b18c11dc64b7028592a292cf3e494189b92273ae2e8026662d7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:583",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000134982"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/583",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8db892ad9e3be00b606da235d737a7625be0be483ee4c380321ff34ff5795f57"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "365436fd06824937aef769355f113b79",
+    "nonce": "7b66a58214d570090882da84590098b1f73024355df5a306daf19049e607cf8e",
+    "expires": "2026-12-01T14:04:57.353Z"
+  }
+}
