@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10337",
+  "root": "d14ba51b5f136750a3cac24687a163ca1c0391a84bd916f39fdb7ebe2955541d",
+  "step": "299a43f03604cb7f6cc54cb46741c519c1982c7ac73d94e962719811c0f50882",
+  "receipt": {
+    "success": true,
+    "transaction": "d14ba51b5f136750a3cac24687a163ca1c0391a84bd916f39fdb7ebe2955541d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d09b97e45ed909cec1f849fcf3fc24768342cdbfb34b30e5ace32858ac7a3b89",
+            "id": "hgnc:10337",
+            "root": "d14ba51b5f136750a3cac24687a163ca1c0391a84bd916f39fdb7ebe2955541d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:55:15.670Z"
+          },
+          "sig": "sKkxHCCsvJ5D1EwzgIR5xIbfXr819_E4CtFpWyLcII_hiw0lXgP0AdBhO6ZfWANQg5pLmfkIB_a-Nw-3n9kIDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10337",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10337",
+        "predicate": "label",
+        "object": {
+          "lit": "ribosomal protein L32 pseudogene 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10337",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c61220a4b5ef37e354728e73e31821ed6cd3361b4f2f50c64e507bf3651b595d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10337",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10337",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:855345b8f06ea6f1d04a81dc6385b11f1d1c71801df545357642977f42124fbb"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10337",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000243761"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10337",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a6b17e260fef9c61670de813558be6b3dfb6863316d430c126c4145e8930baec"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2aae7e4555f34ca699ad4860413642a0",
+    "nonce": "05ae081232404f8a960a824dc004211be2d6fc860ccb97a4cc9e9c05cdbf6235",
+    "expires": "2026-12-01T15:00:15.210Z"
+  }
+}
