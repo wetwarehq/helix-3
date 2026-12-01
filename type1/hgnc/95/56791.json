@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:56791",
+  "root": "05e97a1cb7fa18d66534bbe74799057e32e29e66fcf6a76713948b6ceae77f75",
+  "step": "bbb140ea268773cd7ad5f752dc9623f03921f3ec242b4127310f90c426acbf0c",
+  "receipt": {
+    "success": true,
+    "transaction": "05e97a1cb7fa18d66534bbe74799057e32e29e66fcf6a76713948b6ceae77f75",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dddf26a1d53f51c99411aab34ee2521dfc4963e348a99a6f583903e33f33b74f",
+            "id": "hgnc:56791",
+            "root": "05e97a1cb7fa18d66534bbe74799057e32e29e66fcf6a76713948b6ceae77f75",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:10:07.436Z"
+          },
+          "sig": "CMCEWNQURXXI_ub9e4X1gubSfoNvETuqErG7aLmTw1p76zDuRrXxs5-YbEw4bsB89F78B1hFCM7R7o8w7Kc1AA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:56791",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:56791",
+        "predicate": "label",
+        "object": {
+          "lit": "SPOPL pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/56791",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c72767752303c59f877d01ee081f6a958250abffcc1725f2109785440a248376"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:56791",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/56791",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3b7c40bd84452cf887b919f932e77ebb517052c4f4ace24f27c02ddb9264e692"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:56791",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000251284"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/56791",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b242965e327c2d792811e777b4ca88bd0a27c52b98efeef6c6b97d11c809a08f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "803bd3f9e5064cdb806f54df3ac3744a",
+    "nonce": "e73c2845e7a4bb8f81dafeffeb7a4d1f2b2cf467dc42844fb053de834e8bb49f",
+    "expires": "2026-12-01T15:15:06.815Z"
+  }
+}
