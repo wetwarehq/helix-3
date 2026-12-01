@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2280",
+  "root": "b854312608aaba02b708c4ab5b0216268dda062b804f67461628666110037a1c",
+  "step": "038c71e8ffa8a9801fc8a5c9ec693e1af6117c6e3a0f2e36ca0a762560cd3a1f",
+  "receipt": {
+    "success": true,
+    "transaction": "b854312608aaba02b708c4ab5b0216268dda062b804f67461628666110037a1c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4e621c07488dbd323530a678146e131c64911de6681069736a816db1ad2c628d",
+            "id": "hgnc:2280",
+            "root": "b854312608aaba02b708c4ab5b0216268dda062b804f67461628666110037a1c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:35:20.361Z"
+          },
+          "sig": "t30yd7dcKhICCP5qw6U2VKYeg-NWHggN3rjqOvSYXz4IlfQqnn_xm6sBLPHpLszaQEPKSOB4Usq11LTJ8UXvCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2280",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2280",
+        "predicate": "label",
+        "object": {
+          "lit": "cytochrome c oxidase subunit 6B1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2280",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:cf82dfee281f12c1ac54453e6812e256ed710e89410a14120fec328a0333dc5b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2280",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2280",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4e7d9fddb543b1adb175a45413c6a75aa0978b34b3fa027f1c22ff7d67b082b6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2280",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000126267"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2280",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1a593ccc8eb3f3b750bfb4c21b3698471f3c488e0594c33cf39ed7f33b6109d0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "238cd08369874fb18fa906d47230af20",
+    "nonce": "7c7bcc507ee7ae6a2e340492e9be6337b22ea00e96a9abdd232e97d429e71ad2",
+    "expires": "2026-12-01T15:40:19.858Z"
+  }
+}
