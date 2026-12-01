@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:17226",
+  "root": "a240321ec6c9fb6031ea1e7c814b303842a9781a2274a61599688afc3acaedf9",
+  "step": "1a96274896aba7967c1268a054e21e39b98222cffccc9cf310b0a92ada9b06af",
+  "receipt": {
+    "success": true,
+    "transaction": "a240321ec6c9fb6031ea1e7c814b303842a9781a2274a61599688afc3acaedf9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dd7b5310de5914ca7cb576c29b14962bf9cd8fa3365b090262663a3b06d82437",
+            "id": "hgnc:17226",
+            "root": "a240321ec6c9fb6031ea1e7c814b303842a9781a2274a61599688afc3acaedf9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:39:21.625Z"
+          },
+          "sig": "fBlMH1a91wZ0yAVGdnAECaCaoz6AvgAU8aNmCiboCNUDAA-efGufOg8hyds5vSFiD4f8eJYHbglS04gCG5ZEDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:17226",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:17226",
+        "predicate": "label",
+        "object": {
+          "lit": "DiGeorge syndrome critical region gene 11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17226",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:19ba658c29cfe08721719ed5cf5325f5009950fe40ba9d021b9eb0e21794965b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17226",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q11.21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17226",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:25871b123d46ccf50f77bc639cf5f900547b2a9c0581d31918d249272e201939"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17226",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000273311"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17226",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:76f33ddcc05d703863731fb39306c019158c295b70861cb413b8028ea8a7ef09"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bc16abffc7444819b13aad480ad208f2",
+    "nonce": "e631116ad6b6a0830fb2ba6c9c47effa20a342c99ce2ca16f868d7463f9faf7f",
+    "expires": "2026-12-01T15:44:21.215Z"
+  }
+}
