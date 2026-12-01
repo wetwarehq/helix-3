@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1244",
+  "root": "e23e4b3c1f0ff64c093815ce8bbe8af058378239fc337ec2803466712058645a",
+  "step": "b48c08f4c45229408730fcacb8d6acfd44b61e2e81b7587b4d08f36c65e1606b",
+  "receipt": {
+    "success": true,
+    "transaction": "e23e4b3c1f0ff64c093815ce8bbe8af058378239fc337ec2803466712058645a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e02c44de800694fab0b392abd346a63598fdefde5799e12c5a6abb250e029dcd",
+            "id": "hgnc:1244",
+            "root": "e23e4b3c1f0ff64c093815ce8bbe8af058378239fc337ec2803466712058645a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:04:02.260Z"
+          },
+          "sig": "55cJtVoiDpbLWPF2_J0BNdACjSDgzT9aVgghGL6g3T_lGqGO16MoHZES_iCAM2xBbdvzoBPrweFvOISAacF5BA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1244",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1244",
+        "predicate": "label",
+        "object": {
+          "lit": "complement C1q binding protein pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1244",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:25c05a47187f55e82b291b02b81d072b126ed246b28e5f6ff29966f297c9ed78"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1244",
+        "predicate": "located-at",
+        "object": {
+          "lit": "21q21.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1244",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:907c253516f58d9ffbf0c408fe798ca774c2afc1fac918ae84ded19a7941e982"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1244",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000215353"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1244",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:39316d263b84be1e8875e504b12ff664710dfa3fee3ffb7c7e14e96d85aa1603"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ba95baeb6edf46f09bf951717fd2e43b",
+    "nonce": "ed0e00bee861724440bc14f1b09388048f6d1f4b2fd07d2615905834a1a7cf89",
+    "expires": "2026-12-01T15:09:01.844Z"
+  }
+}
