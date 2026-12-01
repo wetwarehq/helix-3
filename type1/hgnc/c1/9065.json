@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9065",
+  "root": "28b96fdcf38c0e8227c8485ef21eb83bda850699e6d06602250123764e840242",
+  "step": "9e23ea04f2f0af0f5d469289ed5b121fbf58933964c34462c393d80b80841fc1",
+  "receipt": {
+    "success": true,
+    "transaction": "28b96fdcf38c0e8227c8485ef21eb83bda850699e6d06602250123764e840242",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "51dc29750f9c666acfaf3c0a35ad0a76e5b620e62841f513bc7e8275832b8b5f",
+            "id": "hgnc:9065",
+            "root": "28b96fdcf38c0e8227c8485ef21eb83bda850699e6d06602250123764e840242",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:30:17.212Z"
+          },
+          "sig": "RQgMc1YdgQ9fRA_1KmsaRF3XGMNPz7ALiuYujYja6719Zqz640Wv6v7xaxkDKpSEOQVJ2IZh8uFyEzW6fB9QAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9065",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9065",
+        "predicate": "label",
+        "object": {
+          "lit": "phospholipase C gamma 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9065",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c3ebd795763deecf88559ba4db64e38a17ab13f5fb840cc02c23c48f8a3ae326"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9065",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20q12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9065",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c87fa3ad15307fd7c18c962bf875bf6416c64f4e981bc07c58c20daab09ffe22"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9065",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000124181"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9065",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ab0105854a36c7128fa37085d1b6f19eeb6c30b75373a31fcc18b289abe04ce5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "95d054e637514192b72432805b758293",
+    "nonce": "249604f7bf1ba900d84d52746ea3e6bf8ec95688017d9c56f6cfaf2d387ab410",
+    "expires": "2026-12-01T14:35:16.759Z"
+  }
+}
