@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10760",
+  "root": "1030b4fe2c68369b40f87cc3e9ad2742845477d0a12ecda85a90b24a8c8503cb",
+  "step": "b6e14ff870cf90297f13afb111c0d15054180d73fa312e623a558d272ccc579d",
+  "receipt": {
+    "success": true,
+    "transaction": "1030b4fe2c68369b40f87cc3e9ad2742845477d0a12ecda85a90b24a8c8503cb",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f5a6807de6e95248fad1691a03cc37c888c9c2bbe4260b4b91b0a8d7859344cf",
+            "id": "hgnc:10760",
+            "root": "1030b4fe2c68369b40f87cc3e9ad2742845477d0a12ecda85a90b24a8c8503cb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:00:54.300Z"
+          },
+          "sig": "d_7Nb8n3xM76ihndwO7sNxJNL0HeXSD38552ajcQeBauSjapw3iEFcQ8y-jnOeBHO7T_UgV0RfCuBzv7G1_ABg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10760",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10760",
+        "predicate": "label",
+        "object": {
+          "lit": "SET nuclear proto-oncogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10760",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:42ced71232d306f92ac79bcddecd014bce10048c104ebb8aac146771e923d877"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10760",
+        "predicate": "located-at",
+        "object": {
+          "lit": "9q34.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10760",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:83fd8de2e39b57f0afc31a8fbf3e1898ca3da29e00f8f3882d680ab938abbdfe"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10760",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000119335"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10760",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:68669f381c8ba1acc313ae6a7fa7871f7732fb94d88c5dec360ec4c160b73da5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bf4a97755d674283885aae743d739e4b",
+    "nonce": "0dfabee455702067e2d75aa38b51aab779678e7462465fee046becd201ecdd51",
+    "expires": "2026-12-01T15:05:53.649Z"
+  }
+}
