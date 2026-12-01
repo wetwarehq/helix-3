@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9201",
+  "root": "deff8390a41c77a474459dcd0c1378846ac5a2bf510d838e5273b80964e8ab37",
+  "step": "e31ca29d2bd2f56fbc8075952fb38a41022c6b05d9f01879343b182148772c2d",
+  "receipt": {
+    "success": true,
+    "transaction": "deff8390a41c77a474459dcd0c1378846ac5a2bf510d838e5273b80964e8ab37",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "574d66798888f5a5d7703d48ff8696aa41645d8d7ead5399f77b72c928646798",
+            "id": "hgnc:9201",
+            "root": "deff8390a41c77a474459dcd0c1378846ac5a2bf510d838e5273b80964e8ab37",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:31:25.487Z"
+          },
+          "sig": "O7A8hOHsetk5FcK9yZZBgbzss1UiXLDPpo79uIcRUqo69uiUoWM1a8eijxs44VDUoMIgR2fCuQHlIiEO13vJBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9201",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9201",
+        "predicate": "label",
+        "object": {
+          "lit": "proopiomelanocortin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9201",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8aad4da326db2ee54a2219e4406191d44a484b4b5e1ab61000d60b88f8e71b76"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9201",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2p23.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9201",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4b299ab4f293bdb2512084cc13950cec01ecaa6569d19924a61ec7218bd00084"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9201",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000115138"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9201",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c941fa4b91470c152f12357bd60cb9457816df5cc55b7125ecd40b3bc212bbb6"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d58bb00bde814f78a2a858597d0ff177",
+    "nonce": "2784bbda72fac4daab390bbc4900d34945805cf1fd498a93a8ff03537054f34c",
+    "expires": "2026-12-01T14:36:25.002Z"
+  }
+}
