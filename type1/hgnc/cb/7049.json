@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7049",
+  "root": "2aa92c4859a10fb25b5ad2aa3fe06b187f2f0b38a99c8220dc1fc502f265e8ff",
+  "step": "08c64af84fa7d3bbb8d4cad32429fbdcc2656f9dcc4616b9e8897d2c632b8030",
+  "receipt": {
+    "success": true,
+    "transaction": "2aa92c4859a10fb25b5ad2aa3fe06b187f2f0b38a99c8220dc1fc502f265e8ff",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "64ba906dc525341c6ca3d8064e5ab00b656f705201f967f2362be65ba61854ba",
+            "id": "hgnc:7049",
+            "root": "2aa92c4859a10fb25b5ad2aa3fe06b187f2f0b38a99c8220dc1fc502f265e8ff",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:06:41.132Z"
+          },
+          "sig": "Y0LdroDxIcqLAEk3ZbbA3iPVkgGq7wUdZEmmBJ19ZXPqeNIOA2xsbMsw09UbvIEIpZWtBVW0ylDnvSKqT0CtAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7049",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7049",
+        "predicate": "label",
+        "object": {
+          "lit": "alpha-1,6-mannosylglycoprotein 6-beta-N-acetylglucosaminyltransferase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7049",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6af39a96d1fde799a1b493d018e2b44dd190d21ad0d596043e0bcd77edb64604"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7049",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000152127"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7049",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2c21379425ce834846eca0ee55d28bba37489be9a29e26ca098474890d7b297e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b267f61430c440c2a9c225515b7cd77d",
+    "nonce": "b7b395f5329a106aefb437f0a9ae69187e31ef57674ae7b0658500d56ae43947",
+    "expires": "2026-12-01T14:11:40.721Z"
+  }
+}
