@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:777",
+  "root": "8e8862992e58213f02b5a68f78e2bf941110ac30c9a8d12ee03beaf7996df398",
+  "step": "5232c581166a1f3c929eed55c7c7d57b52ca302d6a57efb0aa51e91043f506ab",
+  "receipt": {
+    "success": true,
+    "transaction": "8e8862992e58213f02b5a68f78e2bf941110ac30c9a8d12ee03beaf7996df398",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "470df29836b7548e8bda385a1f4b5b6778be51e908365bd5e8cb01b956a749e5",
+            "id": "hgnc:777",
+            "root": "8e8862992e58213f02b5a68f78e2bf941110ac30c9a8d12ee03beaf7996df398",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:27:11.509Z"
+          },
+          "sig": "81ip68DmqUy0qWOx35ktnwLiVSiMQdHbQG76xlNfyTIPodfFX5mQ2F5s9TMgotyKxMDRyqYF2BbcQGuQAEMnCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:777",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:777",
+        "predicate": "label",
+        "object": {
+          "lit": "zinc finger homeobox 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/777",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:61e4f88455bcc9ee486184d120388f671f161540512d57043dbc0f11b951447b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:777",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000140836"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/777",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c7cc84d2ce036b0131d80751e0dd7068267a2ed8d6717f38052fc612263802eb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6d3039bc34f540479d27e6afb12ffb1e",
+    "nonce": "c1e6ca5cee91997c7ecb84316e49f82fdee3f21bc535cf28e23bc6e247e19478",
+    "expires": "2026-12-01T15:32:11.084Z"
+  }
+}
