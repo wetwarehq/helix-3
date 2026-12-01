@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:6012",
+  "root": "0f42df311dbed6e61d7e35305e84c2cb60676895a268983deff38df68b9564e0",
+  "step": "0a001055c2e76da042ef7286c9a27a742099937b04ef03d43511c3038519f708",
+  "receipt": {
+    "success": true,
+    "transaction": "0f42df311dbed6e61d7e35305e84c2cb60676895a268983deff38df68b9564e0",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2c90bb2b7c7fae4dedd37b55289b025cb71e239c502a559f21718749c8f81aa4",
+            "id": "hgnc:6012",
+            "root": "0f42df311dbed6e61d7e35305e84c2cb60676895a268983deff38df68b9564e0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:35:24.462Z"
+          },
+          "sig": "Kvj0KY1MLJAhivvsmY-eIcWwtTyJqg_bMywQC-PK1UyJZ8OEEdgdhTlKd5kKwNy5BphO5y5OvvWEZiVlT6uJDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6012",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6012",
+        "predicate": "label",
+        "object": {
+          "lit": "interleukin 3 receptor subunit alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6012",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ea3c3c0c113c68be25658c2e1d096b2c885f174b8260609376979d55d00a6281"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6012",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000185291"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6012",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9389e6ef64690088d9f387284b2d32321e3be2031381ce353c58e528b4a9b438"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ff5fd5542e5649d7badfd56779222f0b",
+    "nonce": "e0761d4d07c8037089fbc51886ad6c1ddc7ade217985aca5233b279f9a9b2f98",
+    "expires": "2026-12-01T13:40:23.997Z"
+  }
+}
