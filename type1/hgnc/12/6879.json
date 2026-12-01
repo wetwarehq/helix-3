@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6879",
+  "root": "2d4014b45a18e53ce7fc39f5f351952f78d110441d187cdea23b336e368908b6",
+  "step": "e80045ae9327b538e21802d428b058639ad662d607ad23cf9b7a65ea93a02c67",
+  "receipt": {
+    "success": true,
+    "transaction": "2d4014b45a18e53ce7fc39f5f351952f78d110441d187cdea23b336e368908b6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dc70aab578ebe4b71e079bc99d50c72bf8cc7ac307feefdb63e51cc25dfc71e0",
+            "id": "hgnc:6879",
+            "root": "2d4014b45a18e53ce7fc39f5f351952f78d110441d187cdea23b336e368908b6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:04:45.341Z"
+          },
+          "sig": "ZrkPftz8ExCcniOu5121iOm9xu9WfPMaZiXK3aLaKfM3dn_y0qIM8EFBFTzOLi1467scCUMZ5VQDs8BR5UyfCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6879",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6879",
+        "predicate": "label",
+        "object": {
+          "lit": "mitogen-activated protein kinase 6"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6879",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:af831dc7e426dacdc47d64978961ca86eed501c5df1183605f2319a1ff174f0a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6879",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6879",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1a7af501fa4be507d31caab04443af8f94557e240b5965f143f37772447d819b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6879",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000069956"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6879",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:cc2694af996b84d5f28ddc1574f44bbef4b0ca7d1cb6d8c674da57a45fd0588e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "afbda9e6e2d147a498feb217ec111d3f",
+    "nonce": "a30ad3f0b98887356f67a45721c320fdbf4d945b823f45f49b8f46302ae7a7bb",
+    "expires": "2026-12-01T14:09:44.964Z"
+  }
+}
