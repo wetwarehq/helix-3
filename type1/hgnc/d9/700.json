@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:700",
+  "root": "837671fb9f7a3b7f557d9a94e9c88344feeb237135ec1178cc87956e01900757",
+  "step": "17a772466a9ed0e1cd40fd2ea920f00a9455fa06747689badb2f2eaf3e7d39c1",
+  "receipt": {
+    "success": true,
+    "transaction": "837671fb9f7a3b7f557d9a94e9c88344feeb237135ec1178cc87956e01900757",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "23c3ebaa119c5c8f660d9784edb2df5fbdc533035b0204085ed492e9cf36937c",
+            "id": "hgnc:700",
+            "root": "837671fb9f7a3b7f557d9a94e9c88344feeb237135ec1178cc87956e01900757",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:01:22.619Z"
+          },
+          "sig": "KttvLCmtnsQONBAzI1Mo2-M7moHbD_FIqFUOgOTRbkPHrNsV2CgZWXn0-FyJANMTtjALZ3QuScz-dIS1icZBDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:700",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:700",
+        "predicate": "label",
+        "object": {
+          "lit": "aryl hydrocarbon receptor nuclear translocator"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/700",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7b56717a319b45f35c165a518dc1f2d05aa6ea685aa219e79e19c49dbb831a1b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:700",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/700",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:47c6c951481ee57fb125669685320d529b4aafdf9be1f6f919812d6a49e8cd3e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:700",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000143437"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/700",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5eea7a2352057050e6ff5d1f8d2914d2c4a2396bdf90b2b1f98d6fa82f3e0d18"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5a9a3cd514ce42e1af49c6e1baca1ddf",
+    "nonce": "a18b56fd66daef3773ba9f99b526383187919b019bca52aa8587533d33c797c7",
+    "expires": "2026-12-01T14:06:22.222Z"
+  }
+}
