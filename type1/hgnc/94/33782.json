@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:33782",
+  "root": "1dba3a6407532c909228db9e3d79bd7be46c711609b264542001f132879c6103",
+  "step": "c9efca5ac8b41a57229a87f3bd4cc4d1310d32e69642ed467767faef7fb07cdf",
+  "receipt": {
+    "success": true,
+    "transaction": "1dba3a6407532c909228db9e3d79bd7be46c711609b264542001f132879c6103",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "baf6ba14cc6625b071a3b9ebfa35ae627fbb519ebb25f73547e6cc1b1627c102",
+            "id": "hgnc:33782",
+            "root": "1dba3a6407532c909228db9e3d79bd7be46c711609b264542001f132879c6103",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:31.490Z"
+          },
+          "sig": "xiBr7m6U4OwHj7XeXVXU4wWLZ5lHShcXpL-lA5Vevs7IFIS55ju54aFPpDLN3UBN45mPbZFT1Of815GEa3kyCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33782",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33782",
+        "predicate": "label",
+        "object": {
+          "lit": "peptidyl-tRNA hydrolase domain containing 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33782",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4410eb2ed3514168e47a07ac8df7ccccb0928d71f75d505e1aae326ca8883d09"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33782",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2p23.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33782",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4b299ab4f293bdb2512084cc13950cec01ecaa6569d19924a61ec7218bd00084"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33782",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000184924"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33782",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e76128d4ac9885829e91c88fccc093b5e07d7684ee0bd9398759fa5738d43acc"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a62a61fc116043dda7c16b26b9175cfd",
+    "nonce": "7a88feeb84701ea3308d34f4831401e5a5c610dcaba6be5ded6ef9be7a5656f3",
+    "expires": "2026-12-01T14:42:31.088Z"
+  }
+}
