@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:33766",
+  "root": "2f6482171acfa81c17a0541c88bc8f517f644c27110aec263547284a95cca47e",
+  "step": "aa51ad8e70d42158f4908cf6f506ac7c7a3cd8b53f5793bd35b51b0c59707ed0",
+  "receipt": {
+    "success": true,
+    "transaction": "2f6482171acfa81c17a0541c88bc8f517f644c27110aec263547284a95cca47e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "656edc162be7a88fa360e9770184c37e0a691508a8fa82e5cc13a703c80858be",
+            "id": "hgnc:33766",
+            "root": "2f6482171acfa81c17a0541c88bc8f517f644c27110aec263547284a95cca47e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:04:14.641Z"
+          },
+          "sig": "82u-iTJ5ZN7p6M_D1S7AQUcFUIvuTVDqGOvpIhjKmJ4ZosW_gO8HO3BiVHT83EgGLTAYelxoVmm3YH4MphRvCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33766",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33766",
+        "predicate": "label",
+        "object": {
+          "lit": "chromosome 4 open reading frame 50"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33766",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:40274d4757ad8f25cf52e252b93de0cfb51dd7414b6809dc837dfd375e508f59"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33766",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000181215"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33766",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c0f1ba8d709e8242a9f19e7999aa76fa673f851f6cf1758ecc8ad8a743469fd0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "18e473c4aff34ca49a5541a92ab2c186",
+    "nonce": "ca95bc4dd3ae6c456ea5e45d2820fb9ab53d0e8f57d253ff3ccb82d350c1ddb1",
+    "expires": "2026-12-01T15:09:14.234Z"
+  }
+}
