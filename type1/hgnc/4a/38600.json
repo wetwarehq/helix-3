@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:38600",
+  "root": "4bc8129290a589b69b4ad963d28715c01fa0d229d43af748d0ddc4ae63f9263e",
+  "receipt": {
+    "success": true,
+    "transaction": "4bc8129290a589b69b4ad963d28715c01fa0d229d43af748d0ddc4ae63f9263e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "02b6d30b5f80900bee70bf049267200a95a900cf298a30d571b33ceb141f2e19",
+            "id": "hgnc:38600",
+            "root": "4bc8129290a589b69b4ad963d28715c01fa0d229d43af748d0ddc4ae63f9263e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:21:18.377Z"
+          },
+          "sig": "lTiKPEOuL7aWEtmZwoYZ28X595yge8iXELs7NdvfFyW-0HxdJpBelNId-NHULQqAJlA62m0o_dQwt_Cr6i89Aw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:38600",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:38600",
+        "predicate": "label",
+        "object": {
+          "lit": "GOLGA2 pseudogene 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/38600",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:655050c570fb14707e1f9ae8fda731adc71ff6bca2de8d66c81ab918c2499115"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:38600",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/38600",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:33e5628b82adf5f57f71055e6d41d36fce60efbe19c1ebfc7eaf2299aea6894e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:38600",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000229608"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/38600",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1e8a3128899992db802a3c83b8447d847520497b370565d016be11e34d62ea98"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "12e03f8772e343f99a33ec5ed5f7c910",
+    "nonce": "1d1b993677adfdff976151dc6fb65bf55e094e6a7ce67aa7e3f13a38f06afabe",
+    "expires": "2026-12-01T13:26:17.963Z"
+  }
+}
