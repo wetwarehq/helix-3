@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q5WPU5",
+  "root": "1c9a973ba709959552d67457ea8cc3e9611d3ce963c27d500932fed788349302",
+  "step": "5b3263f0c163a6ee3a73f3c09e04b8b0a275464688e55c71b605753160d18c0a",
+  "receipt": {
+    "success": true,
+    "transaction": "1c9a973ba709959552d67457ea8cc3e9611d3ce963c27d500932fed788349302",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "95c9883d57048629c1de27c6df216f5024496f7b1f79a5796280b5a465472828",
+            "id": "uniprot:Q5WPU5",
+            "root": "1c9a973ba709959552d67457ea8cc3e9611d3ce963c27d500932fed788349302",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T18:54:21.014Z"
+          },
+          "sig": "z3OqtsH6lP7S4aa36LzMUihWlcj0HRJkoffqyCI-5rcpm_T-VJHP7KDE6HrUfXqh868VIohyX4I7jcg9SMdlBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q5WPU5",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q5WPU5",
+        "predicate": "label",
+        "object": {
+          "lit": "Genome polyprotein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q5WPU5.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:bd4d2e81f2ee97a7acf3d6191620299f7800b2490de31479764cc6efcf5c83bc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q5WPU5",
+        "predicate": "length",
+        "object": {
+          "lit": "3434"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q5WPU5.json",
+          "field": "/sequence/length",
+          "digest": "sha256:5f395d07369071a505ef926527de2ac53e8c29e103dc63398315bc276224b81a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e552b4e1b344411680cf9e011ad5f2bb",
+    "nonce": "06806070c208616ee8f7717e4d7d44bdc8c984474a1df295ff431fd62ce0ae9b",
+    "expires": "2026-12-01T18:59:10.805Z"
+  }
+}
