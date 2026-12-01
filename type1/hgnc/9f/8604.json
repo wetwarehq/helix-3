@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:8604",
+  "root": "fc9b8e64780e0abea3ee25051ac099793657d8a872fa9e2825fc7e81ead124c1",
+  "step": "0a1b0a86db156baaf9c378e07130705544930cbe100dca2feafcbdf5625274a2",
+  "receipt": {
+    "success": true,
+    "transaction": "fc9b8e64780e0abea3ee25051ac099793657d8a872fa9e2825fc7e81ead124c1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5aa2835b0522a7e6c872a267ca40659df406c9276daafc34e35c6421b655b447",
+            "id": "hgnc:8604",
+            "root": "fc9b8e64780e0abea3ee25051ac099793657d8a872fa9e2825fc7e81ead124c1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:26:09.122Z"
+          },
+          "sig": "raw9kcsotTr_PGyBq7norkjgvlm-aEYouKNKKJ_mAhCX0ByRLjQcRhmLajQ3YhEbT5AUVUcHno-UDPzwclqSAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8604",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8604",
+        "predicate": "label",
+        "object": {
+          "lit": "3'-phosphoadenosine 5'-phosphosulfate synthase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8604",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ae5f194653d48d2c24294a34b6c5b12279b8d8dd5d324d13657b89fb26f6423d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8604",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000198682"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8604",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2fc0be26c248cd4255753f179cef9bd3111b4f69d910e2f11b4ea71927881dad"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "f0fdbad7e5b2487381235931fd783c57",
+    "nonce": "33d49a1ef45673e66569adf23e3f5365222a91f0ffab08758d925c5cf0a87432",
+    "expires": "2026-12-01T14:31:08.728Z"
+  }
+}
