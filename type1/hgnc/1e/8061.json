@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8061",
+  "root": "663adab84161100a1a62d99a97e0f62793d19790ea077ba822a72bfaff4d2380",
+  "step": "779a310d32b72211b3155aad001108432c5bc7d598217d3cf76a05adb111f683",
+  "receipt": {
+    "success": true,
+    "transaction": "663adab84161100a1a62d99a97e0f62793d19790ea077ba822a72bfaff4d2380",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a59a2e11b377e82431f054faddd93e833e978826c3113caa12524c4e975e2d4d",
+            "id": "hgnc:8061",
+            "root": "663adab84161100a1a62d99a97e0f62793d19790ea077ba822a72bfaff4d2380",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:22:25.165Z"
+          },
+          "sig": "2n8ixk23v8MmLrI_RPkpVEwhwcbBtXu8hJbuasuLQikadMA4vUR2aTawhllRzWbpdY9St5ERif4tsAbHtKwuDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8061",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8061",
+        "predicate": "label",
+        "object": {
+          "lit": "NUMB like endocytic adaptor protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8061",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ca28bf65f27e8ede7c060899611fedd8f3b62dae9a99600d007b654c38a1c375"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8061",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8061",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:dd2d13c54de19917b418cc102221746a3caf2b913cae0a9c86cf1282a60cf9af"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8061",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000105245"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8061",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ad192aba796f566f192b1672320bef9cd97f728958276c4646df1af9d78a0018"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "53df4d6e25fa49b0a8d4d0ea986eca9f",
+    "nonce": "4ac7e723b3c550f84bb4fd825edad0c59bc981982a4a876fcbfc5437a61a21e4",
+    "expires": "2026-12-01T14:27:24.500Z"
+  }
+}
