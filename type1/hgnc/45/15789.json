@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:15789",
+  "root": "fe143806afe16cee287b76830e8847d826c826de80e1dac170cd2396046d633b",
+  "step": "101db37dd7705c44a4a2f8ef4c4cf1108d924c0bf78e89d11950b0c29442e6f9",
+  "receipt": {
+    "success": true,
+    "transaction": "fe143806afe16cee287b76830e8847d826c826de80e1dac170cd2396046d633b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e91e1e8fe289504be3da94e6e628f277aed4207f53e8f8fceebf783df6e6ee66",
+            "id": "hgnc:15789",
+            "root": "fe143806afe16cee287b76830e8847d826c826de80e1dac170cd2396046d633b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:06:24.901Z"
+          },
+          "sig": "zLJXebAKET4spc3fuA8vyCpW979lz3Unk635G8QKdbqxsYfHuwO0QriHmKyxLXZCLTy_G_9yqONCbdKK0DBvAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:15789",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:15789",
+        "predicate": "label",
+        "object": {
+          "lit": "methionyl aminopeptidase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15789",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5948b1c693e57293a5360f4ec78ce94573d6fa28ee44de0eaed1f529bfb8d372"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:15789",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4q23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15789",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:12f03f1d8e158406e5182761301cb7f0f0ecf8eccd2fe9056955ac92f7f84d9f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:15789",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000164024"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15789",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:868178c59dadd51687d3687568d0a125221dd53a2749343e2b0d687813cdfec6"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5f20d0cab2fe4d93bb5b7b8e02a90b59",
+    "nonce": "39296eba371d922456379fb7c13f3ba59bc42d52531a1a49b58ea3b5edcb04b1",
+    "expires": "2026-12-01T14:11:24.486Z"
+  }
+}
