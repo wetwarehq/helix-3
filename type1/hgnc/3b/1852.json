@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1852",
+  "root": "68101b00688be9bfc110b959bf743760a15dc88bc02bc9486ecb576cfbc130dd",
+  "step": "f42f52852c70b64d17b2aba387de5774a8ae2c9e0fd43b80563c7b8b7a3051bf",
+  "receipt": {
+    "success": true,
+    "transaction": "68101b00688be9bfc110b959bf743760a15dc88bc02bc9486ecb576cfbc130dd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "482b4052a594dd6bba3c7cde0c5f2d30101d8ad200d0e008ec46e2e5e3265908",
+            "id": "hgnc:1852",
+            "root": "68101b00688be9bfc110b959bf743760a15dc88bc02bc9486ecb576cfbc130dd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:32:12.940Z"
+          },
+          "sig": "ht3d-RWlpZZRkYoBhKGbggdoW6tjjeQ1kkqPHZ-cjoXVzeJQMS-b9qaabElwDTxnAExaQH5P8Lapv_cKTeG7Ag"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1852",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1852",
+        "predicate": "label",
+        "object": {
+          "lit": "centromere protein B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1852",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c241a92512328c8878665b4d48c44eb057d6fbd0ab43ad4a41558f29d45ad761"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1852",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20p13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1852",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c31d40903e259108f0e65169b7c5834768383da1d3f50b4f71780d56100018ec"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1852",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000125817"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1852",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0671322d2d17712f28279462c731fc17814d007d699dea22e6372b787cbed384"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8cfc7e6f33ec49a289f4161abae26473",
+    "nonce": "094f0596edbb0b1a3f4364b63d6b89811ceab3409d69a289a0d8904f45badc85",
+    "expires": "2026-12-01T15:37:12.464Z"
+  }
+}
