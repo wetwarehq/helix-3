@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:51762",
+  "root": "b058429f96b28ba906c647a8380d228d7f4883551b9d24bde4530897a21f0259",
+  "receipt": {
+    "success": true,
+    "transaction": "b058429f96b28ba906c647a8380d228d7f4883551b9d24bde4530897a21f0259",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c29b0ac1cc6bb708ca0dc1fa237ddd5333ad6b4af22dd0fa053cf40bf880bf24",
+            "id": "hgnc:51762",
+            "root": "b058429f96b28ba906c647a8380d228d7f4883551b9d24bde4530897a21f0259",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:13.908Z"
+          },
+          "sig": "xNRJR45qaV-r93jzYSHcctoFS787I2-Kv6-hH73nkWik53UMIkfmRs_HAfnShktY3RXRUXGGbqb893TVyIdbDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:51762",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:51762",
+        "predicate": "label",
+        "object": {
+          "lit": "FSHD region gene 1 family member C, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/51762",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c40392314ab923dfa31e48fe741bcffa9d4771ac452a5b92c700ba4a3d4b2fd4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:51762",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20q11.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/51762",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:858cee01a8bfaf4efda911935d82620dcabebba14d3978c38188d11596050316"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:51762",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000282826"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/51762",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:bcc8c73e656de40af8f5d789128f135d34891a4b4d78712fe3757d559b102789"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "caf4a3f5441b4228a5eca22355b17b8e",
+    "nonce": "2af47e4a30f31d63f8365fa1a2b06836dace9dc7b11a8409c98a8efa3fe13661",
+    "expires": "2026-12-01T12:37:13.477Z"
+  }
+}
