@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q6PKN7",
+  "root": "c9646501ee142d5e1e294e338a43ca9e34ad3d13a5d552d2e67128ddfc471dbd",
+  "step": "de658f8edde8275696332a39541936f4522505b989c0ced0d189976b65b6d4ea",
+  "receipt": {
+    "success": true,
+    "transaction": "c9646501ee142d5e1e294e338a43ca9e34ad3d13a5d552d2e67128ddfc471dbd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cc550e28c7dd5905180fc9a5eb9eceb2b08ca9521fb1dda63c897eb3f8aa6e5f",
+            "id": "uniprot:Q6PKN7",
+            "root": "c9646501ee142d5e1e294e338a43ca9e34ad3d13a5d552d2e67128ddfc471dbd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T19:20:32.479Z"
+          },
+          "sig": "hf5kIudr71eaH9tSrDT06CpSgSfQ_5wWTQoWBBR6ueVy9XfNSHjaxWWw6crbSLEcG1DEPEtYouuFlhg6m3VsDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q6PKN7",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q6PKN7",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein INCA1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q6PKN7.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:e64a2e1c46edb4a4d854973116d530c20749decff254861efac63adc716e7fb3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q6PKN7",
+        "predicate": "length",
+        "object": {
+          "lit": "231"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q6PKN7.json",
+          "field": "/sequence/length",
+          "digest": "sha256:138d9e809e386a7b800791d1f664f56d1c55f3d1ba411b950862729bc486c5ce"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ca3ba555624040ce818b6dacb9961e02",
+    "nonce": "0e17e499115c8954dd38690b64969843150339ca49f78df396384e8630a09d85",
+    "expires": "2026-12-01T19:25:31.830Z"
+  }
+}
