@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8582",
+  "root": "769bae92da60c9311405e7bb287727dedbccf52a1dd39df53452ae873345f212",
+  "step": "7c22a51f31a792451c7e9bae75c4b62f54329fa4ee2b124ae8516d7bf20a79f6",
+  "receipt": {
+    "success": true,
+    "transaction": "769bae92da60c9311405e7bb287727dedbccf52a1dd39df53452ae873345f212",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e1a7c792fe8174d4e6af27b58ce4f9ea27d9821d892b6445b7d18e6c3049f87a",
+            "id": "hgnc:8582",
+            "root": "769bae92da60c9311405e7bb287727dedbccf52a1dd39df53452ae873345f212",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:25:56.033Z"
+          },
+          "sig": "UVzMsvzmddmFyAlotwqgx2jrBQYvb9JepNDVWWSHFuS7yfMYFzgwA8T_B4uIEsAQEk4DXzGkYThCBrwu0WdPCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8582",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8582",
+        "predicate": "label",
+        "object": {
+          "lit": "phenylalanine hydroxylase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8582",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d6e6df33e1be7821d3b14dbc32794619b0b8ecfc496c333df472f6ab93a8c4d1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8582",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q23.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8582",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9819e89cdde619cf102aff8c6584219779bf044e50b25a133a01e6d662e2827f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8582",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000171759"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8582",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8a77de7d6c4c83b530718e05e433f67c5f20533c410d0c42a600f67331d56318"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d9640012e8ad41cd8acf0de0e08b75eb",
+    "nonce": "121961e95273686165011008d5ef2eaa6f8b79abd0b3982a63eba136f7f85c73",
+    "expires": "2026-12-01T14:30:55.597Z"
+  }
+}
