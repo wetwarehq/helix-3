@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:42013",
+  "root": "6149a1e509001d838af446d3a952ae5e0bb2f5131f958acd6a46d324e74888d4",
+  "receipt": {
+    "success": true,
+    "transaction": "6149a1e509001d838af446d3a952ae5e0bb2f5131f958acd6a46d324e74888d4",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "96c9c54ef7288ea9d780448256d3d3db6ee637b65e97c7ff3e2ee674f3403300",
+            "id": "hgnc:42013",
+            "root": "6149a1e509001d838af446d3a952ae5e0bb2f5131f958acd6a46d324e74888d4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:28:21.985Z"
+          },
+          "sig": "hXp8RhXmSsETEooNtFm_SdIbzaxVmzO672KCua8p9Dh9zz5Cg0umbEAEfNR2vPL6EUI7725xpFsfLPJ6wWWhCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:42013",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:42013",
+        "predicate": "label",
+        "object": {
+          "lit": "family with sequence similarity 204 member D, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42013",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ac22b03ff028a9ea38e1f8e7b711b4803b0578d9026256c465cb29cc4f04e9fc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42013",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q24.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42013",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0c518e8691466fb2a9be5ce11e7a9f54485d4855da9ba003b85a3f474b05a766"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42013",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000258552"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42013",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:af138db5baacd22e6037a4a9f4d3095772a48388866944d0e514d49b617c8c00"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b84a32226b234c7da04faed57f43091a",
+    "nonce": "dd04546a6904a44cc4e0f9b211557967f39bff75820f6e6655d6a27505cd0231",
+    "expires": "2026-12-01T12:33:21.615Z"
+  }
+}
