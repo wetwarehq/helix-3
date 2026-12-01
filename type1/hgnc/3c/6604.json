@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:6604",
+  "root": "641cb9d65341e2a01faa628a98775f267f368f427aec280599827bb01d84600d",
+  "step": "e38f44dcc6c9a317c31157c36e18401e56807e5a5c05ff39c9b9fc75a934ddaf",
+  "receipt": {
+    "success": true,
+    "transaction": "641cb9d65341e2a01faa628a98775f267f368f427aec280599827bb01d84600d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a6da0eb275a9f133760631d15035ff05c350416159b6b29bc361d10fd572dae4",
+            "id": "hgnc:6604",
+            "root": "641cb9d65341e2a01faa628a98775f267f368f427aec280599827bb01d84600d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:45:30.238Z"
+          },
+          "sig": "U0zmFsef2zIjzWUl2BLftzZCTfLkUZhuX_FLoXCnWVtSYPRm-xP0VJ0h44E1XfS0JbTa823A9Yzku6dJANSbCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6604",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6604",
+        "predicate": "label",
+        "object": {
+          "lit": "leukocyte immunoglobulin like receptor A3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6604",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:873258a456f9f5210bf27512fd6d31e820818b0a665f19bb798267f887874959"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6604",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000276175"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6604",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b13e679e0adab7b7a808c17af2921a501c1f6ed7111e45e3ec42d1b5d50bb206"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e2e8e8bdcc76439bbcb43c600dd27923",
+    "nonce": "ccbdaf3a268fff682502d3d2f266ca0f2001f46124cabef3202854531fd6f8a7",
+    "expires": "2026-12-01T13:50:29.740Z"
+  }
+}
