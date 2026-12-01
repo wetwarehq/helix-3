@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:255",
+  "root": "af71b022f6d583d2c623fe718bdc296241517ed79d51507c29a971397934ffc6",
+  "receipt": {
+    "success": true,
+    "transaction": "af71b022f6d583d2c623fe718bdc296241517ed79d51507c29a971397934ffc6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3f112cd8f9bc7bb252b9c50bf20e89438adb50db63acd7817b1b3732b3e595f7",
+            "id": "hgnc:255",
+            "root": "af71b022f6d583d2c623fe718bdc296241517ed79d51507c29a971397934ffc6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:07.789Z"
+          },
+          "sig": "cRLk2P43xzqOnM8MPVcjhMVOQB1SNq8z_qxFkiup1RkChjxCq7KQBYf0QRZOhuwW9GV9WGWRw6Tnj_Vn-v8fBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:255",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:255",
+        "predicate": "label",
+        "object": {
+          "lit": "alcohol dehydrogenase 6 (class V)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/255",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:366c55c7dbbdbc1d87235fda23161cb5b778c9be1f32d3777931da1e4eae90b5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:255",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4q23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/255",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:12f03f1d8e158406e5182761301cb7f0f0ecf8eccd2fe9056955ac92f7f84d9f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:255",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000172955"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/255",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:efeb8595bc365802bb383402078a4cba0366c0e5d7c4976a389466bab685b084"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "417d8488ee7d41858b24d4dbfaf19227",
+    "nonce": "c6186d562aa0166823a40351ec64dcc379036f3d810527f6ed463595949fd4a6",
+    "expires": "2026-12-01T12:31:06.799Z"
+  }
+}
