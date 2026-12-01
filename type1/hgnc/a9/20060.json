@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20060",
+  "root": "7ebac6912b49ea985616f4f9fee243e8a1218cd3bb8acc74531fee5873072b03",
+  "step": "3a0aef585519eedb516393283351755bc7ae94db84a44f83b7962b9f74b46e37",
+  "receipt": {
+    "success": true,
+    "transaction": "7ebac6912b49ea985616f4f9fee243e8a1218cd3bb8acc74531fee5873072b03",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "28d6090b593d8facff67229348369ff7314522be3a97a82c7b802c95e60fbf14",
+            "id": "hgnc:20060",
+            "root": "7ebac6912b49ea985616f4f9fee243e8a1218cd3bb8acc74531fee5873072b03",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:23:39.516Z"
+          },
+          "sig": "2J4X37WUnEhiM2mNhmRE8gSf2KzL4zmHlg7XnWqOydoRxZp-K-Bb8wZRBT3VAirRkaDZRnHxSkj3I_sM1VioAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20060",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20060",
+        "predicate": "label",
+        "object": {
+          "lit": "ubiquitin specific peptidase 31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20060",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8f58a65e2bc742d5ef4fc7edcdf74489550b8a496b560d7361e1b1ea80df8be3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20060",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16p12.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20060",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:965197dc96b646eaec80cf138a861df876fc327e02258e0e74d9d229a899a1a8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20060",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000103404"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20060",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:34552a8fdf387a700699cbde69b5e0f42050e10eafc0a2c041b149bdf40ce8dd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "20133145288e44649664cd055fda3371",
+    "nonce": "5c2e0e751986a7933e9f93617ac05cdb549af6a72cacd635e3a518f2bb61eab0",
+    "expires": "2026-12-01T15:28:39.082Z"
+  }
+}
