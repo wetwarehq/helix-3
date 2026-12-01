@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10608",
+  "root": "12a0207a7bbf12345fc475d1d502e4da92283dc23a12d023b05bf16651c61f21",
+  "step": "f941a8866ca449ee209338af62bfeb91f75d670ac1be684a2e230ed1b1d96652",
+  "receipt": {
+    "success": true,
+    "transaction": "12a0207a7bbf12345fc475d1d502e4da92283dc23a12d023b05bf16651c61f21",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6b41d0fa6d8961e28a02f4b054766c72841d9e2e169c8deb604e128812b2a02c",
+            "id": "hgnc:10608",
+            "root": "12a0207a7bbf12345fc475d1d502e4da92283dc23a12d023b05bf16651c61f21",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:59:48.263Z"
+          },
+          "sig": "nk6OgSjN3Du7XiMty1hce2BYrT4xBIvC3Uatsxv7MOdp3Lj4YqrlNS8hpDIxeVLQ06Klf2ZfnTUB2qsYXJTeAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10608",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10608",
+        "predicate": "label",
+        "object": {
+          "lit": "secretin receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10608",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:08734354452f2424f223e37c4e234c6961340c6188140acbb7625099b55a5a0f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10608",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q14.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10608",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:06b26071c63e08b42f71b678ddf85515970774208c6f4a302f9341ca5d7b566c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10608",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000080293"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10608",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:48a9e66cddd933b40303528f8306bc8cf06a4fe14911ee6e81a245394b51195a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6f7ce8173b7145c19b13b3a91acc4720",
+    "nonce": "95be1679a693b7f1083fe10dc01526090fde5eb5a564fdd7cf7a676a05cb7cc3",
+    "expires": "2026-12-01T15:04:47.836Z"
+  }
+}
