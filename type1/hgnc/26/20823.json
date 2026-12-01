@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20823",
+  "root": "432cdebfa8555127f4a2036776a275d82dd8e57080ca3cb12d591e9ea372b6cd",
+  "step": "ff78edec171ad80bdecae59407b1691cdc13444bf2cb62b8c9b3180f3875a4c7",
+  "receipt": {
+    "success": true,
+    "transaction": "432cdebfa8555127f4a2036776a275d82dd8e57080ca3cb12d591e9ea372b6cd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d7a0631c2b16ee550a9cecce2207927354228af1047f134f817b82bea172d845",
+            "id": "hgnc:20823",
+            "root": "432cdebfa8555127f4a2036776a275d82dd8e57080ca3cb12d591e9ea372b6cd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:40:49.717Z"
+          },
+          "sig": "GkNGT7diX2g5KwAt6yO9PO6x5FFeCRAA6KM9EZn5bMAFYq21KM4JizHKSgUfbrEsXrsMb1-Y4a7UJHie_dgPCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20823",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20823",
+        "predicate": "label",
+        "object": {
+          "lit": "dipeptidyl peptidase like 10"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20823",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:da0c90f6905e3016cbbd8dffb66275cce7624d428178bd8211fae7a2bb799553"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20823",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q14.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20823",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:71427745f75b628d6be3620e9ce327548dcd0192508188f4c79be775bd66e95e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20823",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000175497"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20823",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b4100b4d871d63e886162dd3448a5bdd6c08614c8a20e60f7e3f965af1cbe9fe"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b8378ecbfe214271a2cf1100cc4e7715",
+    "nonce": "a253b0fa5644e198687d4f24e397d38cbb02c7318824614deea4e2f50fe8fcd5",
+    "expires": "2026-12-01T15:45:49.332Z"
+  }
+}
