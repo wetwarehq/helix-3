@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:19006",
+  "root": "38b40017314b47b9ec17b956a718ff53fb36374d38986700c9c724765f225d00",
+  "step": "e078f0d3aa6b6b5e6df7fc2e786cf045ef7912d9f1350e34b6270cab89e57102",
+  "receipt": {
+    "success": true,
+    "transaction": "38b40017314b47b9ec17b956a718ff53fb36374d38986700c9c724765f225d00",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8ab53ab2246cf5f10ecb02bdc0f9e2e37f873e05253218912defb13fffda7d3f",
+            "id": "hgnc:19006",
+            "root": "38b40017314b47b9ec17b956a718ff53fb36374d38986700c9c724765f225d00",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:26:18.524Z"
+          },
+          "sig": "AisbIQnAKYvmoylu5avVfftsAZpZk2hXEoH7WQLTm--9oqrzv9yxY2Y9vqyhzlQ9jJhRTOks-fw9dGdd2A9ODQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:19006",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:19006",
+        "predicate": "label",
+        "object": {
+          "lit": "homeodomain interacting protein kinase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19006",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c28d1554b54b93ab350b892052bc54d2eb5af917c510664b25916e9eb71404b4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19006",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19006",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4362e76938184561ee5edc9e3c50282e92bdc86c5cdc25e6e30d59885973ef01"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19006",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000163349"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19006",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:97eaba129122db6e7c1b6afdd33ad4fa4d7ccfb62adf3bbd8d5908703e37e852"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b0ca63e1d6bf46699fef0f8d5ac5de6f",
+    "nonce": "2b380bd91f12546dafb841b99b45146bffdc260ce53e532f10c26b98adcd23c4",
+    "expires": "2026-12-01T13:31:18.105Z"
+  }
+}
