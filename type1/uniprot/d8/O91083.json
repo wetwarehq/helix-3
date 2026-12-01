@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:O91083",
+  "root": "926805d7966b76d90d56baaa73c10a60c86e08ca523d611f46012e574a7f2f1c",
+  "step": "710943f1be171d6f46fcb63ee5125d87c8064789371acf9c85cfcc8a621d88e2",
+  "receipt": {
+    "success": true,
+    "transaction": "926805d7966b76d90d56baaa73c10a60c86e08ca523d611f46012e574a7f2f1c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e6b74b62c4963750d9abffffbab08e7ee1bd5efd06a7affb285dd79680551c68",
+            "id": "uniprot:O91083",
+            "root": "926805d7966b76d90d56baaa73c10a60c86e08ca523d611f46012e574a7f2f1c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:34:21.565Z"
+          },
+          "sig": "RKukTm_HOD-XhEfvMq32qCN7xdPc1ITUAc3zKqRgYhWECkp1b6lsvhnVTijS8hNhKuRcQ98AzpF8Mig2Y7h-AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:O91083",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:O91083",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein Tat"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O91083.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:b9af69771e393f767d73e0acb6726602cb366ddd1715dafd8be4c18d596c01cf"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:O91083",
+        "predicate": "length",
+        "object": {
+          "lit": "101"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O91083.json",
+          "field": "/sequence/length",
+          "digest": "sha256:16dc368a89b428b2485484313ba67a3912ca03f2b2b42429174a4f8b3dc84e44"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "75105451462e4a23b143362f3645641d",
+    "nonce": "54eaa3f941ebbc8d9783d751b6d5ea88b51a76b2e6f9b23e725bdbdd382df7d8",
+    "expires": "2026-12-01T14:39:21.138Z"
+  }
+}
