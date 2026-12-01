@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10901",
+  "root": "ecec190748e8da317c63f13eb7a754b544d07ca5739c157337d96f133dba49d2",
+  "step": "10e4f805e53d6bd5f472aa455cdcad85d345ccf1d7875a8edf8e570e03c8fd80",
+  "receipt": {
+    "success": true,
+    "transaction": "ecec190748e8da317c63f13eb7a754b544d07ca5739c157337d96f133dba49d2",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "43947ebfc9cf8ec9724b915861c08de36dd1a158e6c39c1f55c797aa8364e259",
+            "id": "hgnc:10901",
+            "root": "ecec190748e8da317c63f13eb7a754b544d07ca5739c157337d96f133dba49d2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:01:40.471Z"
+          },
+          "sig": "DsT5X_zdSivkarzAsJHjnAh9kiWiG9E48eq350md3Dm3w3F-adf5RZTP7B3PNjD2OU2ScpFVwR09W4ctrOrgDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10901",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10901",
+        "predicate": "label",
+        "object": {
+          "lit": "S-phase kinase associated protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10901",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4da9c57958e22304b096ebb82e784bc8603fd8e51226147c35760bdc2db5ab15"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10901",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10901",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b4807d4f851badcceedaa3a4bdc350a1bf37a4418bed46e7ffe5384d5b6d1829"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10901",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000145604"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10901",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d5ef0692d5272b16056752f6dd19712993e5c47ef66ef8330996b1d343762e05"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "10c9cd01a2df48c9b79f642b6303fb6f",
+    "nonce": "ead1c04483469c28f175665d694695df037a2e94518b3c2b2a11e9a0abdd6806",
+    "expires": "2026-12-01T15:06:39.995Z"
+  }
+}
