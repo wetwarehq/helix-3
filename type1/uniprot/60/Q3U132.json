@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q3U132",
+  "root": "7e522f5c6d87af70731901fec961f04702343cff13fe60cbe05902f965a228bc",
+  "step": "7abf21b06176ad0f79c74b52c783e539553934f8b5c5886fe4de7acbf2158c60",
+  "receipt": {
+    "success": true,
+    "transaction": "7e522f5c6d87af70731901fec961f04702343cff13fe60cbe05902f965a228bc",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6bfd77625b8c8820a4ea8598910c47c5cd22aa2c04bc4dd15a496603a5577eca",
+            "id": "uniprot:Q3U132",
+            "root": "7e522f5c6d87af70731901fec961f04702343cff13fe60cbe05902f965a228bc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T18:25:09.151Z"
+          },
+          "sig": "IKvy2_gQOSYCrq7ooBwLibDIgxiP_CSC5gJb8t2Xbss4QYe8bjabah-VRtDyL-v0YFg63PAd3CdJsYSCL0esAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q3U132",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q3U132",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein TESPA1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q3U132.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:e362d2eba9b067c89714ab4658de32525786aab5878c195bb30ed51090804691"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q3U132",
+        "predicate": "length",
+        "object": {
+          "lit": "458"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q3U132.json",
+          "field": "/sequence/length",
+          "digest": "sha256:ad21a2b810af49a8b9241e10dfce3a016987441cc93aa72feae47dd017ddf0bb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6b146d842d604c12b27e5e21c9ecf7d0",
+    "nonce": "d518bf62c9ce40d9842947135b3994da5d3c4647d2dd5cb8eabce1fbf9fa918c",
+    "expires": "2026-12-01T18:30:07.699Z"
+  }
+}
