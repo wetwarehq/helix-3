@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8591",
+  "root": "a6bd168a4b34ed3af981d45b25cc54f44ab20d6770384c62739ba92b24feb333",
+  "step": "da6270362e87bb6e1814818d1a35e5a1e53f830c73971b0bf404ce660b654329",
+  "receipt": {
+    "success": true,
+    "transaction": "a6bd168a4b34ed3af981d45b25cc54f44ab20d6770384c62739ba92b24feb333",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "91326c035ab7e22eccbdb13e37de6e68b28cdb54dad15d6a6ee32fd3ce3a4ef3",
+            "id": "hgnc:8591",
+            "root": "a6bd168a4b34ed3af981d45b25cc54f44ab20d6770384c62739ba92b24feb333",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:26:21.790Z"
+          },
+          "sig": "BR05R0HUgpNH_D-2QvdQRiLIZUFOMUBgU4UP2iE-cIDZncVUV3p75oVdgjjL4jDIYmJAnTt_4KEQ43vdL30fBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8591",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8591",
+        "predicate": "label",
+        "object": {
+          "lit": "p21 (RAC1) activated kinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8591",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5d5ce27350cf7962cc5dc3dca37c5db8ad61f2d5f3237f64d5b5eb23ad2ae2c7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8591",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q29"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8591",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d4fe599c535a2c9b6100293c4024a769dd364840463a6507f0635c8c26ef903b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8591",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000180370"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8591",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3b6871403c029662d895140f412a4be0b9962650015101c739ecbb010b7d4079"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5541b4d5ec6e487a889ab115801bebe9",
+    "nonce": "e1bb8d9050aeef86ceb94fb636140ddae851ea8e2d3e7be8d316218cb4c0bd33",
+    "expires": "2026-12-01T14:31:21.242Z"
+  }
+}
