@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7035",
+  "root": "001bb486dcc953f914fd306107e2c35b765d364497b402abe8d1e621dc2fdc54",
+  "step": "f052ca594bc8762aae33a15a9eaba0b31edb6a9486dfaa8f4b0a4df5f41a9514",
+  "receipt": {
+    "success": true,
+    "transaction": "001bb486dcc953f914fd306107e2c35b765d364497b402abe8d1e621dc2fdc54",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8a3b1612bf87b6b37475c0081feb021072e941504d10693f89e841c5073c71f6",
+            "id": "hgnc:7035",
+            "root": "001bb486dcc953f914fd306107e2c35b765d364497b402abe8d1e621dc2fdc54",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:06:34.041Z"
+          },
+          "sig": "DhckmQjaNIMUGjwW2CjSULCPiL8XkGus_GuImk3orMUMttNm8MJusGHDGROtS4XYuo-8HUn6kcnZ0sfSZMFsCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7035",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7035",
+        "predicate": "label",
+        "object": {
+          "lit": "microfibril associated protein 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7035",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8794b1c21c0591a76bad5913437fe616dda66f7658b2eb2344302168737d51f8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7035",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17p11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7035",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ac1f6234e31ea3e4580d2703ee697ac6a32a7fef2e02b44f2514e65f8885cbec"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7035",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000166482"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7035",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e946faeb5e36f3850a869be0649471be45816ac433eb1d6834f900bc05e34bb0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cf5a9fb5276f4ee7ab94ab4cfb528d6f",
+    "nonce": "ff35e9c94b22b59799290fd976b8044a3023db950e588be5389632d36fb1d717",
+    "expires": "2026-12-01T14:11:33.603Z"
+  }
+}
