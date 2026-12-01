@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9591",
+  "root": "e2184d925bd3fcb3f72695a06dce657baf83260610642551f2157598d0f20281",
+  "step": "913977ff7c0fea5569109dd216116572241420fb0fbad698e506176d13d0db56",
+  "receipt": {
+    "success": true,
+    "transaction": "e2184d925bd3fcb3f72695a06dce657baf83260610642551f2157598d0f20281",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4bd152f7f1abdba6803cb97942f4b542097065598ac198430f133e158a8a674f",
+            "id": "hgnc:9591",
+            "root": "e2184d925bd3fcb3f72695a06dce657baf83260610642551f2157598d0f20281",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:15.902Z"
+          },
+          "sig": "wrq33wsBQEEpf7Yfoyn1o3XlLqpVdT9eY6PjjmXpeaONx5ePE1UeciQF-CC4-3ZkWDc9Zj-0zUPaClmGd2CICQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9591",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9591",
+        "predicate": "label",
+        "object": {
+          "lit": "prostaglandin D2 receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9591",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5658c2a5f0995353bf38bb4a1e7005e1c13e5d8b53f40ba1bc24a3702d3e5a7a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9591",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9591",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:64010de4cb07527fefe9c0de56dba3bb301fc8b2a6017a78704b99b68af700e3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9591",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000168229"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9591",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:302cda15746b0dd07f7067823ac13237626fb1f1dec9ad50920a0d4b3fa5d2d5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a9a685b5226b4b0783daa7c0b0490afa",
+    "nonce": "58eaff518142d31957b93ccdfb7340f37b5501ff2319d56e6a336ed9b8c59a3f",
+    "expires": "2026-12-01T14:42:15.461Z"
+  }
+}
