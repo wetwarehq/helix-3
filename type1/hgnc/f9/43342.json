@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:43342",
+  "root": "973c823967ca98ebdfce55cfdfc9c6c524563390a204e22b001daff03e8dedcc",
+  "step": "e36e9597565bcf18f413979d08558662862952210a095de7b9eacb0cb6788b82",
+  "receipt": {
+    "success": true,
+    "transaction": "973c823967ca98ebdfce55cfdfc9c6c524563390a204e22b001daff03e8dedcc",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fc4598fe1138ddc87c50f6779bc3e78437823a42282c10bd657ecde789f9309f",
+            "id": "hgnc:43342",
+            "root": "973c823967ca98ebdfce55cfdfc9c6c524563390a204e22b001daff03e8dedcc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:45:24.400Z"
+          },
+          "sig": "yaAg6rxfpyaiEtRjxdUr4gLisqDIAEvwgIaCDOL3v_yVi689gWAxav3IL0t4BjDRKxwuWRHSplp01RtnYSIUBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:43342",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:43342",
+        "predicate": "label",
+        "object": {
+          "lit": "RNA, 5S ribosomal pseudogene 442"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/43342",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e3319e9edcf384aa166ca7207efdd7762987cc8995f39916675e42d89b64b22c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:43342",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/43342",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d50722574f7d7eac86164d36d74f0713e3aacff55b6ef876b7c95b8f2f9280f6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:43342",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000201920"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/43342",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3f8eaa70f436b074acba3e6362a534e7cad5769fa9163fb08b8b924d7b5a4916"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8b1783c5da764bacb26aaa350fc530f5",
+    "nonce": "e1e01906c8a2bcd6823c2e63294cd9297a03416799feb32742ac82545cc72f39",
+    "expires": "2026-12-01T14:50:23.853Z"
+  }
+}
