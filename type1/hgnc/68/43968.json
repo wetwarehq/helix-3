@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:43968",
+  "root": "af067880168e51c37c9cca13085832cc902119d79484055d0b65369914cee33b",
+  "step": "bb9da0839519747c6b5a1245ae4abd41ccfd98689bbad98545d7095534aae447",
+  "receipt": {
+    "success": true,
+    "transaction": "af067880168e51c37c9cca13085832cc902119d79484055d0b65369914cee33b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "253ef68bc1c05bbb16f36059764f70fb40d53ecb12e3147a7e1939b6f2832a6c",
+            "id": "hgnc:43968",
+            "root": "af067880168e51c37c9cca13085832cc902119d79484055d0b65369914cee33b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:19:12.986Z"
+          },
+          "sig": "Bssq0CTqJcEXiGehXu9ZTT0FbO4itTqchHVgEDAjFLmJTHUZvk_DUQOu6B_Iis3BEEny4M89dFca4Suk7luSDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:43968",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:43968",
+        "predicate": "label",
+        "object": {
+          "lit": "tripartite motif-containing 51C, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/43968",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f62db09bcfab12f27bab9ae8839055a53d06e88f4835d1eb89cc9ef7a26887f7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:43968",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p11.12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/43968",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5009bf111b816888fb5fe8c9645d3303b861b7a9628d05d1f7a29b0895c5f8cc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:43968",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000249910"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/43968",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ca18e2cb73e1a35dcdf93d181ef2b12c8a1bc613b6128f924187026961034d4b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d3c901d267434406a8ba31c98ba93c04",
+    "nonce": "9b91771d3fe805ff8e3e2b87537cd653e606551acceac77c0d959888ad205f7b",
+    "expires": "2026-12-01T15:24:12.477Z"
+  }
+}
