@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:23270",
+  "root": "e0d337f0d1396af098c573a393bd537321750d514b93b8053757664b608f9900",
+  "step": "0b65f32f08ab525e5422009df18ba6a780feae4e1f2c1adc5137c70efc14dad2",
+  "receipt": {
+    "success": true,
+    "transaction": "e0d337f0d1396af098c573a393bd537321750d514b93b8053757664b608f9900",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c9f275905ad200fe159af4d7574bfdd46bd268be6cab20be0f8b3d3cd784d973",
+            "id": "hgnc:23270",
+            "root": "e0d337f0d1396af098c573a393bd537321750d514b93b8053757664b608f9900",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:20:11.985Z"
+          },
+          "sig": "EEPS5v4yJUNpFPaZbtvcHWEWL7E4_GIAwCQ4rf_ZQcjvUVMRCelVqJgNkyS5FRyP65jNc75mbl3yNuqEyB5PBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23270",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23270",
+        "predicate": "label",
+        "object": {
+          "lit": "TRPC6 pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23270",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:29a07822ea941d8bb217e56b66452d316e695a164d9355b8e929d03039b11453"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23270",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000223484"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23270",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8ce37cf7641050ef5de606c2cfd5d2ca76ab4ef60d63b5bbe1e19248c8acb9c0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1eb7f653bb2646a8a85ec3e386dcdf13",
+    "nonce": "385001efcbe8c4458305cbb90b1c5880d9685ab24e2db06b45a28cbf76da4730",
+    "expires": "2026-12-01T15:25:11.386Z"
+  }
+}
