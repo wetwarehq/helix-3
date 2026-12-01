@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:44444",
+  "root": "691543387973ddb71c981b4b28a91fced2920c239a13a569dda3530904476a32",
+  "step": "788ddf25ec89329f5d187e595921c0d7be303e6430d96a05d598d87a532702ec",
+  "receipt": {
+    "success": true,
+    "transaction": "691543387973ddb71c981b4b28a91fced2920c239a13a569dda3530904476a32",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9e53fbf3df1346244710eda9ad70b0857d1b8a10c289f2ffef42e26323b618fe",
+            "id": "hgnc:44444",
+            "root": "691543387973ddb71c981b4b28a91fced2920c239a13a569dda3530904476a32",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:23:35.748Z"
+          },
+          "sig": "PmpBqKDZtqLNyj7O2Oe9S_Zx5vk1BPLDp06Umiztk4wXJ_bda1l30JOh2QQ808sbhiGo9_qcGR3OLS-F1UY-Dg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:44444",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:44444",
+        "predicate": "label",
+        "object": {
+          "lit": "ubiquitin specific peptidase 17 like family member 16, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44444",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:60617af0e8031c3f44fa014f4aa184bdd93a81977940126b1273524385449d30"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:44444",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4p16.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44444",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:05ab40ca01c72dad60242c27fe002dbdbf96ced2e7ba07f9f7c277c471ead772"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:44444",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000250231"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44444",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7575f4779055fcad0378012c794aa6e222e0c7f66d1e9071cab7d9b2c46bf536"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "95181af03f70481c9782405022b4eb5e",
+    "nonce": "7bca0c960b44130f6f7a5d9d1e0d252f44a40a539180d041288772e44d21913d",
+    "expires": "2026-12-01T15:28:35.338Z"
+  }
+}
