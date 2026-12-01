@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:P0ACF0",
+  "root": "057c9b707d982103719eb84120c7132156931ee236e41fe47151653d88f880fc",
+  "step": "2ce15592efb4d9b606ba499fd77bc3508dc5cd0f52e47414ae542580ce344543",
+  "receipt": {
+    "success": true,
+    "transaction": "057c9b707d982103719eb84120c7132156931ee236e41fe47151653d88f880fc",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4c55ec1d59e5afb26c1c571154bf206e9ab70f6acbfc8009ee04b78c71d34643",
+            "id": "uniprot:P0ACF0",
+            "root": "057c9b707d982103719eb84120c7132156931ee236e41fe47151653d88f880fc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:09:22.621Z"
+          },
+          "sig": "LGDWvjsjbxhvw_U3mxggED_jmjV1uwoeLSHOGM4z_fBSFeo0drBDqX9l2NLTf6sNBzp8PWHqEehNldQ-qHt9AA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:P0ACF0",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:P0ACF0",
+        "predicate": "label",
+        "object": {
+          "lit": "DNA-binding protein HU-alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P0ACF0.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:9db69ee84d75c5334f774d62fd9266ba78ef7c77e6ea97b4df812fd97a73fd44"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:P0ACF0",
+        "predicate": "length",
+        "object": {
+          "lit": "90"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P0ACF0.json",
+          "field": "/sequence/length",
+          "digest": "sha256:69f59c273b6e669ac32a6dd5e1b2cb63333d8b004f9696447aee2d422ce63763"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2bd17c32493c41739093ea8651dc7bec",
+    "nonce": "dc7d0af4226ea9f1ffd80af0b0cf8ce0def98eb37cf62766e24df3ec02e43175",
+    "expires": "2026-12-01T15:14:22.191Z"
+  }
+}
