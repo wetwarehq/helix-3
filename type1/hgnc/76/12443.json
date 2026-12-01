@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:12443",
+  "root": "47a50531728f879a9346cc4932f09a4b95b92e65632e5180fbb631f16bcc8a87",
+  "step": "bcf1ec27f05a273f70efbb91db1859925a585292f522f0ce000463a11087be7d",
+  "receipt": {
+    "success": true,
+    "transaction": "47a50531728f879a9346cc4932f09a4b95b92e65632e5180fbb631f16bcc8a87",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3cc6c25ae464848b85551eb28f51620dc6004b343a323559239b9ed4f7c063ee",
+            "id": "hgnc:12443",
+            "root": "47a50531728f879a9346cc4932f09a4b95b92e65632e5180fbb631f16bcc8a87",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:22:13.830Z"
+          },
+          "sig": "7lzbBZfg90uki64YbENn-sKFP34_RF5-dLx1XePmXfPGE5R8D3amV-3CRbuPtW1blGq0SA1wj9IRtYIcWDJxBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12443",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12443",
+        "predicate": "label",
+        "object": {
+          "lit": "tyrosinase like (pseudogene)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12443",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:43a9198fabf6d5f153f9e89364026e895fa8269a3c0b1d0d42ebc8d2d1d5cf5a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12443",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p11.12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12443",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5009bf111b816888fb5fe8c9645d3303b861b7a9628d05d1f7a29b0895c5f8cc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12443",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000123447"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12443",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3f6d98960002fea5373b8170fe3ae20308c083dc911e26211c85d897434d5e4f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1e8a30c64dc04df7a90340cc316aae84",
+    "nonce": "cc4f1f998595e65d98f98a29329101412fac17c687243cbb42670cf3a2de422c",
+    "expires": "2026-12-01T15:27:13.237Z"
+  }
+}
