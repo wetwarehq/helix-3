@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:17",
+  "root": "c9b52ed89c5dd2c4975f4b926d5b074b2603126db9c8f7fb127a3169ad90d313",
+  "receipt": {
+    "success": true,
+    "transaction": "c9b52ed89c5dd2c4975f4b926d5b074b2603126db9c8f7fb127a3169ad90d313",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1664ea1f9db2595945033360e6202c2f658919078101603508ca25a04726d057",
+            "id": "hgnc:17",
+            "root": "c9b52ed89c5dd2c4975f4b926d5b074b2603126db9c8f7fb127a3169ad90d313",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:19:06.276Z"
+          },
+          "sig": "ta4dht-iCD7wgxbqbw93tt5CAu0rOqQ8P7gXr3yZFHN_yhkNhpk-TzwlVIuJPDcAiZxGeFBHNZ4gFKt8EhEZCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:17",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:17",
+        "predicate": "label",
+        "object": {
+          "lit": "arylacetamide deacetylase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:642090c087e590c74dfe913d6620458d85c56f4775cec2f99f167e06552704d3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q25.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:adaea76b64a58d6472b09047afdb969d3f813f36debc8948e1124d9ced829476"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000114771"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a3d61fad5a30ae4c568782e3114b165ac79592c90cf227d8561820a532ce717c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c712dca0beda4b92ac595faaa6a89ba5",
+    "nonce": "1aa357e1563d67a0e4f076629c2bdd8667f1a68efe806640fa6bcd31ba76fb7a",
+    "expires": "2026-12-01T12:24:05.682Z"
+  }
+}
