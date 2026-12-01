@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6543",
+  "root": "93d78eb08b57cd5950d59780751a2c14fae57be087181a5b1603a7bd302dd9b7",
+  "step": "9f4d8ead01dd32873b7a2a94c2e1f53812a2989256d05be609755fdb0f142081",
+  "receipt": {
+    "success": true,
+    "transaction": "93d78eb08b57cd5950d59780751a2c14fae57be087181a5b1603a7bd302dd9b7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2e8141974e11f5e417f73966058ad5986fa4a82224afb568a0f8f31e16dba6bf",
+            "id": "hgnc:6543",
+            "root": "93d78eb08b57cd5950d59780751a2c14fae57be087181a5b1603a7bd302dd9b7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:45:07.705Z"
+          },
+          "sig": "3-IuoBo9daHAQ2gv6xulaxI6ZixhfEk1SccVRlpSgWkVOqBn_ISv_K5LLZQSS_MGPVyyUOr7-R-JrjNZ3YzaBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6543",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6543",
+        "predicate": "label",
+        "object": {
+          "lit": "lactate dehydrogenase B pseudogene 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6543",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:83dd73c233ef7ddc6539d7579eb3f921b0013959859e94dc6f639a52b502b263"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6543",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xq13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6543",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:786d76af5bb195b075d439874b795ea71ad28ddb9852d1f0ca59ddbd967d46e7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6543",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000213684"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6543",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d3773925cb6fdb572c578211519a0de8749874658b89c9fb1f59d894149dc73c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8d424452bc174c3cb9d2bdd4122a093e",
+    "nonce": "da61b0c3eaeb08b046c8e9596bbe0e3e4359e6162f60014745587f99f64c1eca",
+    "expires": "2026-12-01T13:50:07.262Z"
+  }
+}
