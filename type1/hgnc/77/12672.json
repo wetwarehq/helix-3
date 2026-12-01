@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:12672",
+  "root": "63864507547e43e91c45735799d8030fc8f85f5259f171e51539f2eabe56ed5b",
+  "step": "3cac3dddb88669b4796b003688039aa7fcd757281d042fc75424d6dda2fe2ebc",
+  "receipt": {
+    "success": true,
+    "transaction": "63864507547e43e91c45735799d8030fc8f85f5259f171e51539f2eabe56ed5b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "96bef7681f65982f2af347db4336f2b569a692f156b9152b3e53e460b0e6b4b9",
+            "id": "hgnc:12672",
+            "root": "63864507547e43e91c45735799d8030fc8f85f5259f171e51539f2eabe56ed5b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:24:09.214Z"
+          },
+          "sig": "NhfHjbDRaHAe21U89BmnMyI9SIwdo17HVwnNb_27ToRDspOMFAQS3HoIRA8ufjHpBK8nePjJGQvQhvEWwn4lBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12672",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12672",
+        "predicate": "label",
+        "object": {
+          "lit": "voltage dependent anion channel 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12672",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0cf8ad4f3f48217dd7cd3c5f879d27772a1f2f1856b6a1f977f43f59d417e332"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12672",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12672",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6cfb5a50b0a331df799e317073037293ee9852cf635cfff778746bb820a5dd08"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12672",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000165637"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12672",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:fcabb8f1c2f7fb0f6120dff333c6acf40c90bf43606f4ba97b68dcd29483b105"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "801814b841fe4489a7d9ffe9a7564c72",
+    "nonce": "31a53b3c3692c0b10f5c67426d3f60dd0f63607260fe39759a99c394e250487b",
+    "expires": "2026-12-01T15:29:08.706Z"
+  }
+}
