@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8091",
+  "root": "f9de942eefbd3ebcb268e74d2a7ee8569beee7031cae42211e43c48ffc8e5645",
+  "step": "ce89a7760bd169766a7a35ed9ec2cf8413c33bfdd91d59d7430bbcd841c3cf59",
+  "receipt": {
+    "success": true,
+    "transaction": "f9de942eefbd3ebcb268e74d2a7ee8569beee7031cae42211e43c48ffc8e5645",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3e014c1f740c7090b49184af007dcc30fed4a7e5dc3723717417151733434175",
+            "id": "hgnc:8091",
+            "root": "f9de942eefbd3ebcb268e74d2a7ee8569beee7031cae42211e43c48ffc8e5645",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:22:26.903Z"
+          },
+          "sig": "-_4reLMz0pqKdW9I6P9VkVdvl1D8k7fHuRXH0IGoxNKPie5xPJ-lXzT3Vi1P9gQ-ai7iRVCtgt0pmiIrCwMMCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8091",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8091",
+        "predicate": "label",
+        "object": {
+          "lit": "ornithine aminotransferase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8091",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d351788751b740dcdddd57aec39516865ca679becbbf7e27ff1c45035d28896f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8091",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q26.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8091",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8d9c33ead668c97afcbfdc26ee830909b2cd0cea8afd1539420af9cb359fa681"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8091",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000065154"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8091",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:6f99326c20342791e8691cca7e4680f34418ccc915dc48643f4f9319e0b012a1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "28b2498010a24c0ba5f507c877888253",
+    "nonce": "2f7e378f339cc48b3ef1ec100e0fbe6c62e8f8a5ee9233e7ffc8e38dc2353831",
+    "expires": "2026-12-01T14:27:26.236Z"
+  }
+}
