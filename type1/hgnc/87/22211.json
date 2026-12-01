@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:22211",
+  "root": "16af0d3a24bdc0ffacc9640c6c85c3039c0bf3c55d02b73cf366aba988b55b5d",
+  "receipt": {
+    "success": true,
+    "transaction": "16af0d3a24bdc0ffacc9640c6c85c3039c0bf3c55d02b73cf366aba988b55b5d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "06140ef07822c9a415b7d83263823e25ba69ea6e9b4cf0c53ca3b964017a4185",
+            "id": "hgnc:22211",
+            "root": "16af0d3a24bdc0ffacc9640c6c85c3039c0bf3c55d02b73cf366aba988b55b5d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:27:07.589Z"
+          },
+          "sig": "juw1zgMIYkO_hK83F6LvbOG9iT0N14ayXKRppW1RK3uvXIn5jWZbzkY_GA-bWi1BnPc67l-rRMOaBIBi0sCpAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:22211",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:22211",
+        "predicate": "label",
+        "object": {
+          "lit": "extended synaptotagmin 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22211",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d3e5b536dbfdecb577f2896adb1c41316963787b68bda183bdf6e2efc99988f4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:22211",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q36.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22211",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8558256ba3e1298eed494a3c716d261cb5c0e23cdb445b9eab7ac305e35ad783"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:22211",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000117868"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22211",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c497629b1dae3ddbfdd23d5d657ac290ce5da761e9d6f7e5dd4104e20dd90fb2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ed524aac2b624895894e0b7b60d9dfe4",
+    "nonce": "62568693a118d45ac77e3e196d40358b082c2eeccdaced07d91d5986a4d599dc",
+    "expires": "2026-12-01T12:32:07.094Z"
+  }
+}
