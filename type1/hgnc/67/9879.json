@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9879",
+  "root": "fd754bc027954a754c247da6fb2bb3c86866bf674e39353871463bf3e5048109",
+  "step": "7bff1f261e36549ccf1bc1df1151cd82a1b0f2bd83fb4e56e9b2012d90217f0d",
+  "receipt": {
+    "success": true,
+    "transaction": "fd754bc027954a754c247da6fb2bb3c86866bf674e39353871463bf3e5048109",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c6682eb77b6cf07357f618ae3346ca960447dcb13ac1feecafeb36b6d9f0d853",
+            "id": "hgnc:9879",
+            "root": "fd754bc027954a754c247da6fb2bb3c86866bf674e39353871463bf3e5048109",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:49.485Z"
+          },
+          "sig": "BuY7blsOBT3U2d0xEidnbhzBfxk4c3SWe-CxVjmYSMU7nIngnmIzUuC52zFkjYiVvelV7Evtu3OOHhUOiVIFAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9879",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9879",
+        "predicate": "label",
+        "object": {
+          "lit": "RAS guanyl releasing protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9879",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:efc568906770eea1ff2401d0df2e5e538cabc226047b1728a695e57e32b0ef9a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9879",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q13.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9879",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5416beb4b3fc4b1a9a6a617be7aed47757084fd0fa3402edec5ec81b48f88ef5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9879",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000068831"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9879",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1f31a9368c2c77f5622412463dfbc270541fbcca178630fb07b107664c96e07d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9f9e687cb8784cd6b8d84266e862def8",
+    "nonce": "db1312290d2c72925fccde1d122ba820faf9d8e0bfe3e78f7875bcf3d081ffc9",
+    "expires": "2026-12-01T14:43:48.981Z"
+  }
+}
