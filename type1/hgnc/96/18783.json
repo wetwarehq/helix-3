@@ -1,0 +1,68 @@
+{
+  "page": "hgnc:18783",
+  "root": "24a651e22b8704239200323e12a327bcb41df1ff81924f7959390108e944daef",
+  "receipt": {
+    "success": true,
+    "transaction": "24a651e22b8704239200323e12a327bcb41df1ff81924f7959390108e944daef",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2b0ff58b3b3fcca74b8042b315dc6b699814909e1947ca3ed45206fe27976f89",
+            "id": "hgnc:18783",
+            "root": "24a651e22b8704239200323e12a327bcb41df1ff81924f7959390108e944daef",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:31.615Z"
+          },
+          "sig": "-9t0wJPs2jjZRTXeha2L4luWCxHKFKYAs-2epCHdX5ubsdV0QttaznQjcsZJ01iztEeoHpPudi-tu6m6ecpHAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:18783",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:18783",
+        "predicate": "label",
+        "object": {
+          "lit": "A-kinase anchoring protein 17A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18783",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d4c440930be78c692a87b073e652be824d583c657bb8b6f431853ba344dc27dc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:18783",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000197976"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18783",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:475be1a2e0b5f875429ddcc6ea55c4abd71a15aac22f209b3000c081053bc6fc"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a3b1807bb01443bbb9b30516fd187f4f",
+    "nonce": "37ede06c578e68bde0757c9424fe10e9210ddde03f898f2d97ce7c0757e22b44",
+    "expires": "2026-12-01T12:31:31.206Z"
+  }
+}
