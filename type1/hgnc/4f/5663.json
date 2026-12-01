@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:5663",
+  "root": "887acdf4c018caa21f5fcf27cbcd708557de493cfe9126bd1386543e31144783",
+  "step": "b669bef5e70ee169ee492fc1101d07043171ae199015d6560dfbd822147cf0f9",
+  "receipt": {
+    "success": true,
+    "transaction": "887acdf4c018caa21f5fcf27cbcd708557de493cfe9126bd1386543e31144783",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8abd67c28b1520287c419ae5176d43884ab5400389ac4ae43b5764f6c4ea8bfc",
+            "id": "hgnc:5663",
+            "root": "887acdf4c018caa21f5fcf27cbcd708557de493cfe9126bd1386543e31144783",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:32:26.771Z"
+          },
+          "sig": "oT4J7a1p9hrBmFQaUwW9wA5c9kOwAvzR0DBnUQxsFoKIfOoYDdyFm-IFXIENxtZIg4ECCUiEMtrrJ91ZicGVAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:5663",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:5663",
+        "predicate": "label",
+        "object": {
+          "lit": "immunoglobulin heavy variable 7-27 (pseudogene)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5663",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:eeeb37f23c8712e43d7b8def7a8636b21d8f59255082491174842fa3409ec178"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5663",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q32.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5663",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b397fa0c20e68c9160f55af45e5910aedcad375775cf66676e002b7d047ea4fd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5663",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000254326"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5663",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ae2fc595d13504f9be132341d8bf38f44363ef4222338c6b97707f2d6e6b1372"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e7e594d68e1347188a28f32e2775ceb2",
+    "nonce": "f346e55f2e83cea28139e35ccc91a31ec573c3103ae1e3158d056f5e71d9770f",
+    "expires": "2026-12-01T13:37:26.251Z"
+  }
+}
