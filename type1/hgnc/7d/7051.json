@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7051",
+  "root": "756b8e49a62653f59a35e17583ef491362275e3045da03ef0dcae29aebba38a3",
+  "step": "620f7350055c71384f5be5256587b1aae23fe94376f323712da3de48c4715a72",
+  "receipt": {
+    "success": true,
+    "transaction": "756b8e49a62653f59a35e17583ef491362275e3045da03ef0dcae29aebba38a3",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ca33d54e4c107ff8b53561c87e071c2481b3a2ca95ca803095e6466f9f6f20f4",
+            "id": "hgnc:7051",
+            "root": "756b8e49a62653f59a35e17583ef491362275e3045da03ef0dcae29aebba38a3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:59:40.305Z"
+          },
+          "sig": "NA8HVRLspg13xwh93E3-r6kvFkHzSydDuedLRnBah-X5jgB8hC9E8WrbFBQgPTp0DEf5entq96IBv7LlsELhAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7051",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7051",
+        "predicate": "label",
+        "object": {
+          "lit": "secretoglobin family 2A member 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7051",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e5237200363e17bfa04db03143eec0046380fd09c0a96eeb98db4c83bbecaf7f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7051",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q12.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7051",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5d1205797893cb1f1a036a2263e0ef5a2858a5025664527fcc1e47ce390d48b3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7051",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000124939"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7051",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:dd292707b6202147ad98fb09db14ae8b93586d70aafd9a9261383f4266833414"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9109866e4c8c41d7bf9070db6b8ffa39",
+    "nonce": "1f5ab7845821609ce17d53d820829c1d21b6689e282f560463ab54b7746520ee",
+    "expires": "2026-12-01T15:04:39.827Z"
+  }
+}
