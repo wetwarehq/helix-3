@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:35884",
+  "root": "30dd850f767a1f5e3818ba1c4bc36e93d94abe54d17ae850565cff48573ba384",
+  "step": "51fe2015230206d80db05c1465079d63892ceb68dae64bce567605fe923f8ef6",
+  "receipt": {
+    "success": true,
+    "transaction": "30dd850f767a1f5e3818ba1c4bc36e93d94abe54d17ae850565cff48573ba384",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c3dc854911c597038dfec61ff2b3141f2029692ae26b8312c8025711549b3d64",
+            "id": "hgnc:35884",
+            "root": "30dd850f767a1f5e3818ba1c4bc36e93d94abe54d17ae850565cff48573ba384",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:55:30.598Z"
+          },
+          "sig": "T2bqB0bzNjRokfQW79HLVwrX2hh0d9kYCVTILYlsfIVErBut6vc19zvTa8Yg8gTDJveE_CYEYI_YcHkbbXSkCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:35884",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:35884",
+        "predicate": "label",
+        "object": {
+          "lit": "ribosomal protein L36 pseudogene 17"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/35884",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:01105f1db2ad3195de92c16eb3a06403aaad936157d053af9c206835f1743bcd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:35884",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q12.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/35884",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:85a6f6e321f55fe2eaebb8157df10acbf147d36bd6b981c59117715f077dd7af"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:35884",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000226573"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/35884",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:622ca5a50bc340db7305ba00451372a2c5a4a7b5df06311d4069b16458a2c9df"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8df440e6959546f9a9d033acf9e512ab",
+    "nonce": "b1118f446cedbbdc6219152ada416063da37ab22b2278e67205f4cc4ee92c248",
+    "expires": "2026-12-01T15:00:30.228Z"
+  }
+}
