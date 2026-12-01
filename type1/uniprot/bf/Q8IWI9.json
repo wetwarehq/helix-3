@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q8IWI9",
+  "root": "126b1af1bf24a8477431011bdd8aa303c9455531627b70afab8537e5546e2485",
+  "step": "db40a30a91d0a07b86933c507132d3ec5bb075e92c20390484353724accb8396",
+  "receipt": {
+    "success": true,
+    "transaction": "126b1af1bf24a8477431011bdd8aa303c9455531627b70afab8537e5546e2485",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f910a3a301c0f31a1efb3852ef6fd65ce91034570d304b571c610a9bf9e1368b",
+            "id": "uniprot:Q8IWI9",
+            "root": "126b1af1bf24a8477431011bdd8aa303c9455531627b70afab8537e5546e2485",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T20:12:24.470Z"
+          },
+          "sig": "7qA9rAxwue1Mb_XWQEYk22p0ZGYxXu70Cqlodq1PWegzXvhxI6WVOfUo24K0bAMXXW26KqHHsXkR10mcM4h5Cg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q8IWI9",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q8IWI9",
+        "predicate": "label",
+        "object": {
+          "lit": "MAX gene-associated protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8IWI9.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:9ca3627b2b2f4ed219bce3605c3d2aa805f05ee2a3a38ca846d96faf97e2a386"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q8IWI9",
+        "predicate": "length",
+        "object": {
+          "lit": "3065"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8IWI9.json",
+          "field": "/sequence/length",
+          "digest": "sha256:bedd4ae332286cc06b4b9a899afb25b7c07d7a0022b35329472f87a235cb292d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "69be73d37a1846b1a093399be2b70a44",
+    "nonce": "25b5b19dd42dfd3d2208bf9f9998684a79ce50294f163d1de9f4117edab38e28",
+    "expires": "2026-12-01T20:17:24.028Z"
+  }
+}
