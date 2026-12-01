@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7492",
+  "root": "4153ddc1fa8af6549a5df1c01ce34c913c675fca402879bbbf25cfac8d10747b",
+  "step": "2fb3a50d4e0569691044525ce33c60543c6b025f625b6af306bbb29ae75ddc09",
+  "receipt": {
+    "success": true,
+    "transaction": "4153ddc1fa8af6549a5df1c01ce34c913c675fca402879bbbf25cfac8d10747b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "21608366124a9ab973f32035fc3554ce664cd35d7ba649f2bf397d3c034801ca",
+            "id": "hgnc:7492",
+            "root": "4153ddc1fa8af6549a5df1c01ce34c913c675fca402879bbbf25cfac8d10747b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:29.287Z"
+          },
+          "sig": "-fdn2APJzP2ruZpeoAYL6amsLNBDzcbK_qpfDnESUIwY0j_q2LeHK89uZDNeEwp2HFRlwxOlJjke5XOvkbqHAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7492",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7492",
+        "predicate": "label",
+        "object": {
+          "lit": "mitochondrially encoded tRNA-Met (AUA/G)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7492",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:05bee19c939de20be4796085b3b72adbc85005c6c7691605a83bbe8c5f445c11"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7492",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000210112"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7492",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1bfb1fe65f2763c99d2f1c7f1d9792e9a1e8f8cd8f4364454a48215fbb938cdb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8dbbf5034cd34606bdd39eadbc47245c",
+    "nonce": "de36a0500394a3fbd5521e06088500c2ceff9cb86a4ff5d8a262e75b19d086ef",
+    "expires": "2026-12-01T14:20:28.569Z"
+  }
+}
