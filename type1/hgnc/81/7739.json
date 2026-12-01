@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7739",
+  "root": "f30eae321842056375ef436ed284320169672d27df88a9216c7a318e37f1e694",
+  "step": "94ceea5c628443fca687777a84a65e07f93adbfe3702af0b96e8a7dbb227b308",
+  "receipt": {
+    "success": true,
+    "transaction": "f30eae321842056375ef436ed284320169672d27df88a9216c7a318e37f1e694",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "34d4b56d269832de5b715fe334b1da8e31f714192cf3628eb10aca2aadafd22b",
+            "id": "hgnc:7739",
+            "root": "f30eae321842056375ef436ed284320169672d27df88a9216c7a318e37f1e694",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:19:27.269Z"
+          },
+          "sig": "djITHhAytqR8knaEj3AFlvi5BOAwNjgxwLpNB8RKpEZ9E0jfvYTF2YqR6l1GSbcjhD5hfSpEtvUuqnhbBH5CDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7739",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7739",
+        "predicate": "label",
+        "object": {
+          "lit": "neurofilament light chain"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7739",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:917db212bf1035d3361f58cd724c684f78d95920f4a7ab5ea1b1fd65c2ca84fa"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7739",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8p21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7739",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6e65b33c1e94c487d780ae6f577bf191f2cfefec1b45271235aedd5a3c06c79f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7739",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000277586"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7739",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e47fa7934290b226b45b5fea76ca46e4b918201b604aecd47d5d6bd90e43bd3e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bae7ae539c0e406f95fa4c073fd47dfb",
+    "nonce": "586bea55ec6dcf8fb438283fa4f322f07560ccbf05534d77346d7841aef24686",
+    "expires": "2026-12-01T14:24:26.848Z"
+  }
+}
