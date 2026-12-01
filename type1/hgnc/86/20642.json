@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20642",
+  "root": "52b48b265433b0792220d27a7dc7cdc179805465e9055291579f997132f19529",
+  "step": "bc0b395eab93687f40e9fde86b5749a2a72e2f8b320f7436289524898bca678c",
+  "receipt": {
+    "success": true,
+    "transaction": "52b48b265433b0792220d27a7dc7cdc179805465e9055291579f997132f19529",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1e100109149caca97901e21a46eac3607f9cd861985e8025c76717c6d22c3fee",
+            "id": "hgnc:20642",
+            "root": "52b48b265433b0792220d27a7dc7cdc179805465e9055291579f997132f19529",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:13:07.367Z"
+          },
+          "sig": "iabXz48H7j_DdPERsf3lPHLKMoUScjYqe4HPKhpxfsrClNYma-R4Moy0NRErfQClVmM690VsI0uqSBs2_A35DA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20642",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20642",
+        "predicate": "label",
+        "object": {
+          "lit": "taste 2 receptor member 64, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20642",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:601f01d3e1f4a3c73d6af08259ef221dec552830e5baf88bcb4d46ad460d4bc2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20642",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20642",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3a92b63acf8ca0450cffc429a069657a991dc45bd88befc7e4492d263bedf6ac"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20642",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000256274"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20642",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:eb8224aad3ecc6dc1f39a18b9a17a2ba085b093018cbec9e0aedbb591dc53f7b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5177fe120e4342268fe57d387774634a",
+    "nonce": "12fcc6a0dbb87dbf121e7c6eac1ecb5277f498e90e5711f5dd5bb88f8bacf5d0",
+    "expires": "2026-12-01T15:18:06.967Z"
+  }
+}
