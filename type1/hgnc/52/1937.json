@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1937",
+  "root": "172feed4deed89ac183321ae1dc76a55a5dec69e654a1a2f43e48320acd217e9",
+  "step": "fc45906b67a0dcb0ecbdbc0491116d5ab305970b6f5182eec6faddff7281866f",
+  "receipt": {
+    "success": true,
+    "transaction": "172feed4deed89ac183321ae1dc76a55a5dec69e654a1a2f43e48320acd217e9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fc7b2277513719fbb2b3a549d39c545b9877bc55af8d23a61b193b16c0db67a5",
+            "id": "hgnc:1937",
+            "root": "172feed4deed89ac183321ae1dc76a55a5dec69e654a1a2f43e48320acd217e9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:13.020Z"
+          },
+          "sig": "x816HXeagGXy1wMOuRKBYqKfr91suawM0X804j-qOAb65YAH_K5net9LZYAMjYbQz7pQ4pzMAwTHxrxhTyqRAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1937",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1937",
+        "predicate": "label",
+        "object": {
+          "lit": "choline kinase alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1937",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5cb9ffd73beb6aba809db0be256ee9b25322065570a271161a08940424b01921"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1937",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1937",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5ee88c62e4ba05bfe1939aca4a5e616bf2467be506e7b3c94d2902043c3b3c0a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1937",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000110721"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1937",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:315f4fe6413b0f3c7e70869dc63397e1d5e0a829282e20dbde566ae447a805a7"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "eff27d956b8244d8b8803874d627d2ba",
+    "nonce": "ef6d16d4fa9aadf59e5f8f35cf005e97cb4cd8b71be0fe1e1c0c326aff5e0d6e",
+    "expires": "2026-12-01T15:38:12.356Z"
+  }
+}
