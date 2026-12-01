@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:555",
+  "root": "298b6acc5d54c77dd78f3147cd1bd2e41b14424bd3d7ce66fb477c3abcf273b9",
+  "step": "6fcb9bad8322f534f54a261a35bd1ce2df6542862f73d85074110d442e2581c8",
+  "receipt": {
+    "success": true,
+    "transaction": "298b6acc5d54c77dd78f3147cd1bd2e41b14424bd3d7ce66fb477c3abcf273b9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "908e8dc50b822aa57db3c6579b4e1656f310e43564f61412a22700804c6ddc13",
+            "id": "hgnc:555",
+            "root": "298b6acc5d54c77dd78f3147cd1bd2e41b14424bd3d7ce66fb477c3abcf273b9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:59:51.876Z"
+          },
+          "sig": "PE6sNFWgOwXxFRn0Qu_mRTSFFQnugs7Sqtv1HTx-RxxtZLCOwLjgn-ahhczZhV0r8woV_CEj9U_7otV2pus5BQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:555",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:555",
+        "predicate": "label",
+        "object": {
+          "lit": "adaptor related protein complex 1 subunit gamma 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/555",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ca3550e648353b08ef56333d90327b089c28f91b38e7c9f85a57f1e9afc6385e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:555",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16q22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/555",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:cb0e7505a758ef5754f8d10e97f9f5d5c13dd32f156e1d7e83def72493160fcb"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:555",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000166747"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/555",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:cba44a23ad3b16a929063c3149784f3973b65c6aba79c9891663366265f17720"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "afcd055fca0f45ac9a91f28368a7d0a4",
+    "nonce": "a3dbbb2755cd372a3bf592c54444b9768b13219514d4a949a24c821e2db1f8b2",
+    "expires": "2026-12-01T14:04:51.458Z"
+  }
+}
