@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9600",
+  "root": "c196172922e28d086aeae066f7dfb399b404d155415d26f3352403619c166b12",
+  "step": "1cb821b299cd5fc357b55ef7f7957433d5aed569bfd1b6539287e7dc5e6d2f07",
+  "receipt": {
+    "success": true,
+    "transaction": "c196172922e28d086aeae066f7dfb399b404d155415d26f3352403619c166b12",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "367f48a14f8abf70b797b7e876e2b8f00f73e0e6f8ad5ebfd0c3aa7971ba5c67",
+            "id": "hgnc:9600",
+            "root": "c196172922e28d086aeae066f7dfb399b404d155415d26f3352403619c166b12",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:18.904Z"
+          },
+          "sig": "gYPMXra3IEbkYkKXe5C6LzaqYe2VN5IlHRP79oTAutVdp51RxZ3j4drB1kL-leqL8UACn_wpvsJTyMAUpxDGCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9600",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9600",
+        "predicate": "label",
+        "object": {
+          "lit": "prostaglandin F receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9600",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:993ec987c2f3a1c9fa0450e6e4a43654e0e5a7e1b16a5b47d2f1de8d15a0b0d8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9600",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p31.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9600",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d7552c64cb651d392f0f3083887606e599abe912252ae290f7177f57dfdc8f49"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9600",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000122420"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9600",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:bd6a41bddd7d208b99102ebac4dfc10d5fe69bd1fe8237f74b6e01fc6c0c4c64"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cf2ca15bcb7a400681caa7d06f38d564",
+    "nonce": "5f36674741076dbbc0d3f0d999d3563e2854f83b69bf2a12036fd2259ed56c65",
+    "expires": "2026-12-01T14:42:18.421Z"
+  }
+}
