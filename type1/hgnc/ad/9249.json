@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:9249",
+  "root": "184e4d58d4e66c678257ddebe80ee3a6584bfa443f6927298adbe6ee5a75df5b",
+  "step": "971a1a545e861c538ae06354303ee10af70c8a050cda7668ee155f123bfcbff3",
+  "receipt": {
+    "success": true,
+    "transaction": "184e4d58d4e66c678257ddebe80ee3a6584bfa443f6927298adbe6ee5a75df5b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f55543a203a9e88f93a202f2d10ddf6c72d4c80607384f43e9e469edb1c3af21",
+            "id": "hgnc:9249",
+            "root": "184e4d58d4e66c678257ddebe80ee3a6584bfa443f6927298adbe6ee5a75df5b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:31:12.524Z"
+          },
+          "sig": "OSLNIC8HMP24GTLlqBbZXE4PVA34HOqpM2N3nA8jLIb8adN1bLijKpTdNulAK_8Kvk6SVaSUuV3h4cgeLxFBDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9249",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9249",
+        "predicate": "label",
+        "object": {
+          "lit": "PPFIB scaffold protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9249",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:036602e4bda0b5e9d6781ea7edc8ca4a29f032094aa7214e99c7173cfab7c0e5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9249",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000110841"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9249",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ea85924ba480ff0afabd2ba5ac79b10bd6aaa190ad362a4f971d3d2bce6297d4"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "babff1e27a054341811a4173fd95566b",
+    "nonce": "2843fa19766a20a8c3462d4a0d6ebc598abc3a50055a98e1c3a3b025bef2c8de",
+    "expires": "2026-12-01T14:36:12.089Z"
+  }
+}
