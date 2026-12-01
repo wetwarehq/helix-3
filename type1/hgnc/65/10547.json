@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:10547",
+  "root": "3926c5411fed597c02cba0c92e6664db4bc1b726873889519aa0b9c958a1ae07",
+  "step": "d6ddfa575e8f0cf6f07f39e37462c3b506956141b6b417288bad9c367d46378b",
+  "receipt": {
+    "success": true,
+    "transaction": "3926c5411fed597c02cba0c92e6664db4bc1b726873889519aa0b9c958a1ae07",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "826ab96c3046bd03056e8954a67bf8e73d3332f2e143f8e68993a932f5caf482",
+            "id": "hgnc:10547",
+            "root": "3926c5411fed597c02cba0c92e6664db4bc1b726873889519aa0b9c958a1ae07",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:59:29.209Z"
+          },
+          "sig": "ATQ9R-L-_6gvfxFNSOx0RaUCNQBR2HGXQN3DNx9-_NLN51g8QFV1IQxl-JEM7xUyNOrVTdb_oDpBQwlGehm_Bg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10547",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10547",
+        "predicate": "label",
+        "object": {
+          "lit": "sterol-C5-desaturase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10547",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:75ab1a3d9f55a15c5a29eda2d49ea39e9ff1e248d2a9a8059e7dbf522bdc2a88"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10547",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000109929"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10547",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4fe1bb0779b7df5abb500f6589654bd2af85ea0453a396f0c246a162b86724b1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ddb466b279da42029c5c0b216a31f01e",
+    "nonce": "289423d46beebd64e8c751e98c8ee697a1152adde8df6a2b076a6f32ceafa2a9",
+    "expires": "2026-12-01T15:04:28.732Z"
+  }
+}
