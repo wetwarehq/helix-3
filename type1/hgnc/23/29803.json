@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:29803",
+  "root": "eaf456b25069699a2d4ee668591927277cc8fde24ec67076f854e631fc885eee",
+  "step": "bb13d0d59cd79142a7fd18401a664241c99d10354dd64c9abe5a84e592847421",
+  "receipt": {
+    "success": true,
+    "transaction": "eaf456b25069699a2d4ee668591927277cc8fde24ec67076f854e631fc885eee",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8d3b6fa1f9e70b52a5eb83c6870926a9680e02f589f8bcd825cd38d03402ec2e",
+            "id": "hgnc:29803",
+            "root": "eaf456b25069699a2d4ee668591927277cc8fde24ec67076f854e631fc885eee",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:52:38.337Z"
+          },
+          "sig": "eUPNhJmsB33ZXMSwVJm4C2hs3MvDV8sJ_UaDsCKb55Te-q8fY-kKAxpINE6JLPagdwWkT6UztM3NfdmML1LlDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:29803",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:29803",
+        "predicate": "label",
+        "object": {
+          "lit": "ribosomal protein L10a pseudogene 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29803",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:20e39c9cb576e7e77d0379bd195c5827e134c32b4e374e620c8936904e4e432d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29803",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8p12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29803",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4cae90ca1d9bde517ba329cd4e6e2231e49f1286e5a193d93ffb1a17878c7055"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29803",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000215264"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29803",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a3df3f889011010a6113bf65d153faf3055a4e338bad1badd87b9b6a847ebbf8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2fa4214d4aef49cfaaba372a87ff23fa",
+    "nonce": "bb4ab9cdb2b01fed00f7f73261588c20403a9efc2251670a0544a1bc61457e6a",
+    "expires": "2026-12-01T14:57:37.883Z"
+  }
+}
