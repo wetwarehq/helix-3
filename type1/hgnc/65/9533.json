@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9533",
+  "root": "d652949b07c608346b54f438426f0bcbe24423f4b9f59583fa641b00e35919ee",
+  "step": "2ca0dd934e56a175f308698f608466319bb49ab2f35fcc9ca6adbc8e59683eba",
+  "receipt": {
+    "success": true,
+    "transaction": "d652949b07c608346b54f438426f0bcbe24423f4b9f59583fa641b00e35919ee",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "27dd18da10bbd16afcc6e1ff97fd827621002d85a059d9acee3c463682a51f6d",
+            "id": "hgnc:9533",
+            "root": "d652949b07c608346b54f438426f0bcbe24423f4b9f59583fa641b00e35919ee",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:36:33.396Z"
+          },
+          "sig": "1IlZG4LRNkNupB41ljUar4vNEcbIyaQRBYxBnWpohxco4hGo9PLFlUsT-vWC2fk9PUWKHo_M-RyTcnDJ5bSeBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9533",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9533",
+        "predicate": "label",
+        "object": {
+          "lit": "proteasome 20S subunit alpha 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9533",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ec0a623d6b3d558afac9e3739f6311a35745961dc46ac66d6473ab20b2b40115"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9533",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q25.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9533",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1df8194b6a36bdb5777dd4a9eabc7e5c134f38736a36cf244677a94046818894"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9533",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000041357"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9533",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e8d00af3f060ff7c8cce1be071a2d98eb5623847adb77189eb159bae9d3821a0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bf7dc04effcd4d60adb3da09d6946fcc",
+    "nonce": "7a6514855749f1eb357aad1c4e15c4a09494389b77346b2518cc3d6f936fd905",
+    "expires": "2026-12-01T14:41:32.970Z"
+  }
+}
