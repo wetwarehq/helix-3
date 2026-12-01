@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:29010",
+  "root": "6e3fba1c345697384d37878c66f9a3632a2bb71df8b3ebd1e33549b61103b2bc",
+  "step": "10a3f33cdf793174cae36f7f08345c9dcc8c9fafc0e9055a77d266c38c7cbb41",
+  "receipt": {
+    "success": true,
+    "transaction": "6e3fba1c345697384d37878c66f9a3632a2bb71df8b3ebd1e33549b61103b2bc",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d034c0e7157ca6bf9082dc4d02f01cc6498694d0148f2fb0727bab9e3487ad09",
+            "id": "hgnc:29010",
+            "root": "6e3fba1c345697384d37878c66f9a3632a2bb71df8b3ebd1e33549b61103b2bc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:00:54.895Z"
+          },
+          "sig": "WDp1aNmz_qrtXBQB3Nhqkm8qkueOJxhtLXX2jKXTFctQH4LgZLub6HBFIzA2zZ7PXqlhBswVzioFpQAA0sUGCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:29010",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:29010",
+        "predicate": "label",
+        "object": {
+          "lit": "SET domain containing 1A, histone lysine methyltransferase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29010",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:07cdcfebaa126bd1bd9771f6e5d31be591d3e3b3f3fac081a2edf181fd78f0fa"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29010",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16p11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29010",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:be9db06763ede578ad2f017b6eaa73566c8a3e0d83fcfd913c8964776ae2c4cd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29010",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000099381"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29010",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3b600e2dd3b5f44f70b39f83d95d0afef8a77a11c0e645399898f341632b327d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e953aad5c1aa426f9a3eabf7da7d775f",
+    "nonce": "256cf5b71d0008c9159d88fdec4f3a4fc6e46dca628032c9c78678e6da4d6bb9",
+    "expires": "2026-12-01T15:05:54.360Z"
+  }
+}
