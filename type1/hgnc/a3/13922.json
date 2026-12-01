@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:13922",
+  "root": "7be546818451a43b7d3b9283f1d34837742a67240555c0930ec3fe7ae10b77e4",
+  "step": "e20c3110bb04ec2ef3ac6dfdd1cb7d1976bf7bb1387501861d970b2e9a2671f0",
+  "receipt": {
+    "success": true,
+    "transaction": "7be546818451a43b7d3b9283f1d34837742a67240555c0930ec3fe7ae10b77e4",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b8e5dab69b05d843002cca051e3bdca48e9106817a0154af78ba72ac152399ed",
+            "id": "hgnc:13922",
+            "root": "7be546818451a43b7d3b9283f1d34837742a67240555c0930ec3fe7ae10b77e4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:21:04.403Z"
+          },
+          "sig": "IimeQVlksIIlvfkmHfPQZkyhM3IKM2MKWL0eesfCO-HClBpsGmBgCUIIOzcPOgX7_l7LL5E1rKD5bxX9YtrZCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:13922",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:13922",
+        "predicate": "label",
+        "object": {
+          "lit": "testis expressed basic protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13922",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2fd08d49ab22ddc281e9fcc071410254d808c6ed561c3095b0251d9f44d00f86"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13922",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p21.32"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13922",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:cde3fc04586a2bbb2894faadee47d640d85c77cdae2429722f480052ffee81e3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13922",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000204296"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13922",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:6ffc3488add83fce9b784640d3a3bf1b42d01c87f957bafa5aa0e12bdbef1128"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d0719d30f1914631ba31aac3e477cf18",
+    "nonce": "0dbcfec181ccae03ffc759deb02b73b551bc3cb18a195bb8d0967368fedde5c3",
+    "expires": "2026-12-01T15:26:03.845Z"
+  }
+}
