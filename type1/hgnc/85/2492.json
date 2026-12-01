@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2492",
+  "root": "455e963bda69b516f1e87646dd982137d72dac7947801eede22ee0b5ad011c7a",
+  "step": "29dff5df5d093aba1e226cba07e9f8d467ca07e160e3632baacd385983f077e2",
+  "receipt": {
+    "success": true,
+    "transaction": "455e963bda69b516f1e87646dd982137d72dac7947801eede22ee0b5ad011c7a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "766b834c1be95796647d11e932c53cede77113179503940368ec23802679a89b",
+            "id": "hgnc:2492",
+            "root": "455e963bda69b516f1e87646dd982137d72dac7947801eede22ee0b5ad011c7a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:37:00.853Z"
+          },
+          "sig": "1ool5ZxVOHkSf0joDTrZh97beZh6r7iW4eA1q6BO39DHDZ_z0JzmkZtWrKZfcB3kN7DVfxWIjXN80dsVvywdAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2492",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2492",
+        "predicate": "label",
+        "object": {
+          "lit": "cancer/testis antigen 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2492",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:bc0be8060c7209b65ffe8e92cd406a4f8e1605f03816b181a75843981fc5f0de"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2492",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xq28"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2492",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:781eaa445dba4e1b1ec26f642e697622b0506575a107108d6adce4d62a4de19f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2492",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000126890"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2492",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:29d584b62a5c8294d28878acf1e81d2d2b4046715a3f94bb537ce85cf611f9fd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4fb50caeaf03428a898bb2af6b18b479",
+    "nonce": "cff8434ee9d566c149f65c8b15c07a6bd7bfbbea3ee276bbef82143ad9fe4895",
+    "expires": "2026-12-01T15:42:00.361Z"
+  }
+}
