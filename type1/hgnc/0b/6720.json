@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6720",
+  "root": "f10f118f3d5f841579c3f8d480838ff860cfb3999011529eeda13d1c6d947863",
+  "step": "41f3a055ced77583c5138ea091ce77d64d8bf49996eb97fe31262265cbf3b3ea",
+  "receipt": {
+    "success": true,
+    "transaction": "f10f118f3d5f841579c3f8d480838ff860cfb3999011529eeda13d1c6d947863",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3155a448a253793f5d67ae9c84377dd04a35ef3f08e362a2c40bcd2789f3c13d",
+            "id": "hgnc:6720",
+            "root": "f10f118f3d5f841579c3f8d480838ff860cfb3999011529eeda13d1c6d947863",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:03:23.872Z"
+          },
+          "sig": "y0PPV7kdZ1KAR7jjhGuf2maC370FQnMLegpbMhoZDrS8x_9BupuywIyeEidiJIeCyJvK5kUhZgkevbBy-tidAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6720",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6720",
+        "predicate": "label",
+        "object": {
+          "lit": "lactotransferrin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6720",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:311d6eec590d9b1cc274580272d093e61c308f635f046e56428c7a49a1c33a4d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6720",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3p21.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6720",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:034f6953c230853380dfa24da94cb1bb7d6dd6c096ffb95d4b2f21aed16abeb0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6720",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000012223"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6720",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:633f4fef85e96e35039dd3addcbe4123d63d737036f47f47fd2fea97ccb81ca9"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1c6d61ccf5604cceb78e433c4f672084",
+    "nonce": "669064a362bf50e42b8044932872ee1d083741c364ef4299251f3417845adacc",
+    "expires": "2026-12-01T14:08:23.469Z"
+  }
+}
