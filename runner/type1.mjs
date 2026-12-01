@@ -359,7 +359,7 @@ async function worker() {
       commit(id, out);
     } else if (out.code === "tautology") stats.tautology++;
     else {
-      if (out.code === "unreachable" || out.code === "network") appendFileSync(RETRY_FILE, id + "\n");
+      if (["unreachable", "network", "gave_up", "http_402"].includes(out.code)) appendFileSync(RETRY_FILE, id + "\n");
       const k = id.split(":")[0] + ":" + out.code;
       stats.refused[k] = (stats.refused[k] ?? 0) + 1;
     }
