@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:45098",
+  "root": "e324aaf5e29011723b0bf968715d1f484dc86dd0b65489ee0e6ff339c4793aa6",
+  "step": "c4992cdcef0b1ee6dfb31967bae2f7096196e3dc06c8769d99620ea252c0b8b7",
+  "receipt": {
+    "success": true,
+    "transaction": "e324aaf5e29011723b0bf968715d1f484dc86dd0b65489ee0e6ff339c4793aa6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1332cbfd0503992df11ff4fbdfae8fc2cfea3f511cd74d41d2c73ad130fecaa9",
+            "id": "hgnc:45098",
+            "root": "e324aaf5e29011723b0bf968715d1f484dc86dd0b65489ee0e6ff339c4793aa6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:53:14.835Z"
+          },
+          "sig": "k_flUn7CzOJW_M-ssn59maVkImliROEJfw7fIylRUW3Cvsm3HjP1mS2ccIp_nwULO19GgTubZpFUi4EMS8R0Dw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:45098",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:45098",
+        "predicate": "label",
+        "object": {
+          "lit": "ribosomal protein L17 pseudogene 50"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/45098",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0800a6486fe15b76d839cafe5d9be7583cdcabad02e466407c0c63a00ae64ff3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:45098",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/45098",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c5b6142d97365931a3250e7dc0e5c961230a854efe398469f83d37e6d0d95daa"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:45098",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000213700"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/45098",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9e148b7e24742a092df6bf6a4d10b0b96d3500762d6c02049508cbd068fd7893"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ab7f0990a30f41ff82ecd444b65a5684",
+    "nonce": "ed04b21b91ff2b60683e218099b381601ec26e87c45420d50d93e2303702b829",
+    "expires": "2026-12-01T14:58:14.364Z"
+  }
+}
