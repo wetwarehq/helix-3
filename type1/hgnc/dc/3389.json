@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:3389",
+  "root": "0ce252978c27eb8eaac4b6bcbeefaf80227492cc0cf8e6394164fc5a69764867",
+  "step": "56944f87a6eb761bfd0b33de59f667948a314ecfce71f3b15f74efbb4cfb744f",
+  "receipt": {
+    "success": true,
+    "transaction": "0ce252978c27eb8eaac4b6bcbeefaf80227492cc0cf8e6394164fc5a69764867",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1ebf4f6e1f776a5f8f02354773352e7820f3a41a377868757b609b5de8121a12",
+            "id": "hgnc:3389",
+            "root": "0ce252978c27eb8eaac4b6bcbeefaf80227492cc0cf8e6394164fc5a69764867",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:44:03.119Z"
+          },
+          "sig": "ldEQMrQZ7A_XoJ41ulRF3vL13z100BoEXrYzUAAsCqHZ9XusCZJ0HE9eo82y2p_i1qzBMq9uifa4gen5zRUIAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3389",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3389",
+        "predicate": "label",
+        "object": {
+          "lit": "EPH receptor A5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3389",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a1873cf11218f32d015fdbebf9047e91347ae837664203e937bbea737ef7b250"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3389",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000145242"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3389",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9d940c81472d446d4e1e3cd026913c01c6fea64e193bb1c71d7d041568ed041e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6fbd56700e074a3ebec726747ed06b0b",
+    "nonce": "595faf32181675e6394e6e814b269969e2eb683cbf30dec36b97dbb8f9800aea",
+    "expires": "2026-12-01T15:49:02.706Z"
+  }
+}
