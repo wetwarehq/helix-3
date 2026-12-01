@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:15678",
+  "root": "dbd03b454ae69433dc3ebe4740c972f96cd77573513c0f6718c285f3e979051d",
+  "step": "426224841abf3407cba10c36987fdd1b9e1339bebd3c5083f22e7430b095bb63",
+  "receipt": {
+    "success": true,
+    "transaction": "dbd03b454ae69433dc3ebe4740c972f96cd77573513c0f6718c285f3e979051d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3b7b8bc0b2c56365bf747be1ee9baf4e9556ee87b50c1333ff41a1b07b364698",
+            "id": "hgnc:15678",
+            "root": "dbd03b454ae69433dc3ebe4740c972f96cd77573513c0f6718c285f3e979051d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:59:41.367Z"
+          },
+          "sig": "WM9CDLuy5ybYY-NvafK-268zIJLU-AH_t4FnvnqV36rHLD3zgupDQetmOHGzu07feF2YhO0w63MCmd2lvNFQBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:15678",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:15678",
+        "predicate": "label",
+        "object": {
+          "lit": "schwannomin interacting protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15678",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ac08e7aa0d48e26220531aec0343de84d98b9f71352e3909a88ca85e328105dd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:15678",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q25.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15678",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c08852d5026d057a4adf1d9c6353a9105f2cc784e4471aa987a226030f089fec"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:15678",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000151967"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15678",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a1b9069fba0ebf148944e6d77401b88a82c37ee63d69069349d3f8f2294b5f3d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9fb5d9f94f3b43649504354261eb8ffa",
+    "nonce": "f11ce8b71be219f45a5abeffb6b6fcd8bc12fdb90092ab4d28477f0c5be4d011",
+    "expires": "2026-12-01T15:04:40.964Z"
+  }
+}
