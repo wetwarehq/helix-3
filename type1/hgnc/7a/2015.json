@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2015",
+  "root": "98922f3c2730eee94ab874051ce5f166bc7fa3ddbfd813b4e7db6e45a8691391",
+  "step": "8cd29699d18c52020885bb298f25c8530192796406a6b46b16dd844ddb5e40f0",
+  "receipt": {
+    "success": true,
+    "transaction": "98922f3c2730eee94ab874051ce5f166bc7fa3ddbfd813b4e7db6e45a8691391",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6642bbc9e7ad188d6b009022ef9f640c9af9c05e9d1379fcc0d6815223cac387",
+            "id": "hgnc:2015",
+            "root": "98922f3c2730eee94ab874051ce5f166bc7fa3ddbfd813b4e7db6e45a8691391",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:44.637Z"
+          },
+          "sig": "UWJA7qjSZn8TqSj-go_PeJFyBDKgDlOmmuE6A-sflW37SVDCkAdmF4NBNsrfe45nwe6SoGtWDSo2nLqLlVL7Dw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2015",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2015",
+        "predicate": "label",
+        "object": {
+          "lit": "chloride channel accessory 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2015",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:173a4605e38fbeca2c3627290c5cce913d25c3fd9956be56e0e1b2e647f68ae5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2015",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p22.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2015",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1ee8f277e43285d0a62224c974e74df3d61ec8955e6fdffc0eb01f674af84db1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2015",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000016490"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2015",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f2ce1fcd5cf78b2e6f626084c89d9c79ff588d602d8a0228acba82d2a3e91f03"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9fd5da83ec6a4846a45d96089d9f6075",
+    "nonce": "6d387f1169b9da5fe2e00eb557f90fc258dcb5c435072db6238bfb0e0899f187",
+    "expires": "2026-12-01T15:38:44.207Z"
+  }
+}
