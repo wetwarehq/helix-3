@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8820",
+  "root": "7d49d3c89b8157cddc335112642f79dfa78ab78a0bc1c75dbed3edd96ed3b61b",
+  "step": "a6f716ac5cb456583fd536c2dfddb0f38f52cf478418feb73cfded478e67b518",
+  "receipt": {
+    "success": true,
+    "transaction": "7d49d3c89b8157cddc335112642f79dfa78ab78a0bc1c75dbed3edd96ed3b61b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a058e938906b5b28aa99938b0504cdc2265ede77275082d3d62f65fcefea2da6",
+            "id": "hgnc:8820",
+            "root": "7d49d3c89b8157cddc335112642f79dfa78ab78a0bc1c75dbed3edd96ed3b61b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:27:38.032Z"
+          },
+          "sig": "g2oSX_4Vg_4O_Fdl572CdUCAbD_x_HpFlz64CfugSZTle3Sgmfc4Q5aBclBKYnjZGFVVdnbPHhsZvht0La9UDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8820",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8820",
+        "predicate": "label",
+        "object": {
+          "lit": "prodynorphin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8820",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:97db9b00a50b9ce5c4a3c3ad9304e1b8cc2650e77771023759183ce044289d52"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8820",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20p13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8820",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c31d40903e259108f0e65169b7c5834768383da1d3f50b4f71780d56100018ec"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8820",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000101327"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8820",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c30b428abe3acadbb4f1502c46c2039ab0279c4c59a59703cc78943222420e56"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8e0b873ea97143b5b0b6635859370759",
+    "nonce": "69fca28c578f61eb6810d9160320a106abedc00715ac7d4bfd7b0de08c651704",
+    "expires": "2026-12-01T14:32:37.596Z"
+  }
+}
