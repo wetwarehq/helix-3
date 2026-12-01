@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4199",
+  "root": "2e88bf4f805b70c7ff188363975ed612656973f6f813de644c1eed87d503ee25",
+  "receipt": {
+    "success": true,
+    "transaction": "2e88bf4f805b70c7ff188363975ed612656973f6f813de644c1eed87d503ee25",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9cbf6cf5308925788e989a8e92772b5b9d98021b71d76a4571447df9bf9e0f01",
+            "id": "hgnc:4199",
+            "root": "2e88bf4f805b70c7ff188363975ed612656973f6f813de644c1eed87d503ee25",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:35:49.538Z"
+          },
+          "sig": "e7RDcXBtzIYsbZPGBuj1GLAG3oXkVMf1oRJVObGCQIYCv8iH99daZewQUeIKBaLBvtEla8UEKD8oY4XZKITMCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4199",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4199",
+        "predicate": "label",
+        "object": {
+          "lit": "GCN1 activator of EIF2AK4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4199",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ace366245e0fd6e29225a497969a01c70143db330b4078dfdc145cc54823d8e9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4199",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q24.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4199",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8a236d88991641d908023ad23bb84af5deb6694dd20c5ef6d4ba43628584dd56"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4199",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000089154"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4199",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:893e3860125705308c3d4fcbce54b3c0517e75d50ca055e9ec0fc69ed5b3cb6b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "38d5f6138f034e7b95b2c3cc8db7c493",
+    "nonce": "22f7c209970409430651149cbc85443ee388859517b8e8ce7eb00c2da696435f",
+    "expires": "2026-12-01T12:40:49.112Z"
+  }
+}
