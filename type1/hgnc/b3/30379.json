@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30379",
+  "root": "7856582a814abfba1d7eace21066f611aecaebc3b818a041eb4833c76837c410",
+  "step": "4afd4768425e0709bbfe4df203b263ae109de904bcfdac18c3eed4367326a1ef",
+  "receipt": {
+    "success": true,
+    "transaction": "7856582a814abfba1d7eace21066f611aecaebc3b818a041eb4833c76837c410",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "85a7f72352c9fba4ed799b943aa88e2ccdacad53201b0fa835dd9ab34df8d3f6",
+            "id": "hgnc:30379",
+            "root": "7856582a814abfba1d7eace21066f611aecaebc3b818a041eb4833c76837c410",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:00:05.903Z"
+          },
+          "sig": "YKd4PXVuuOrFcc1eY3IGgJTnGx49Haqcrhx9vko52T2C0QjrU0vKe5HoSNogMPjOf2Hx4k9Mk_ED53vr74bbDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30379",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30379",
+        "predicate": "label",
+        "object": {
+          "lit": "SEH1 like nucleoporin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30379",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d0eeb4be61950bb997db663c430a26682a51dfbd5be4b6383bdeb959f17c9d61"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30379",
+        "predicate": "located-at",
+        "object": {
+          "lit": "18p11.21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30379",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:08e3de7d90761b532ae2953f251ee17a4aae6b6ce0a2f3dcfcf9e09c36dea385"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30379",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000085415"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30379",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:fe8afc62b87bfacf08a1ad91267a3c558e70146674c0d62eb18c36d74378f24a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a6cb9d38e6e7400e898b8fd11cc33747",
+    "nonce": "48bce7a030d0a8c8379b5a45bb61bc17a4dbacd09ea408a54fe38257b7874643",
+    "expires": "2026-12-01T15:05:05.245Z"
+  }
+}
