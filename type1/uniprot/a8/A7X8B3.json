@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:A7X8B3",
+  "root": "d811be27e289b5866d79c437024fe1eddd48cce8451560a7340d1101bfe71218",
+  "step": "2f897bc602fd8115deb1a98967cf4ac0f11425983bf801db4c9993ba39376627",
+  "receipt": {
+    "success": true,
+    "transaction": "d811be27e289b5866d79c437024fe1eddd48cce8451560a7340d1101bfe71218",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "045b964341e3bfe10f9cc835300acea15e0722fba6ef7fa5768215ffe857b12f",
+            "id": "uniprot:A7X8B3",
+            "root": "d811be27e289b5866d79c437024fe1eddd48cce8451560a7340d1101bfe71218",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:29:21.615Z"
+          },
+          "sig": "7fnOE1r3lKApNiccWd42K42bJfYUAAYg7orj67OThxtP_h9jfSrnFImM3v30r1Nxm4SJKj41vKDFTgBn1--dCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:A7X8B3",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:A7X8B3",
+        "predicate": "label",
+        "object": {
+          "lit": "Progesterone receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A7X8B3.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:5114d7140e74d7475266b22311127fb1ccf1eedc7aa4b2679409285cb655595e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:A7X8B3",
+        "predicate": "length",
+        "object": {
+          "lit": "933"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A7X8B3.json",
+          "field": "/sequence/length",
+          "digest": "sha256:ee1a7173778d6b708b4e532f6b997fcd54053fada5b6315886211257c04aed2d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0c07e9eaa5a34eafbb85d7cab21f2c3c",
+    "nonce": "12c18f43582a9abab7aade0f1e35b6557ee1a7400c8239a4813ae2d87c137b9f",
+    "expires": "2026-12-01T13:34:21.277Z"
+  }
+}
