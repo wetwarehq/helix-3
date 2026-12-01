@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4384",
+  "root": "e80cee7e6b4f0ac0ccb63d90a5da0709374105f821cbb551e8507adb6d7fdd99",
+  "receipt": {
+    "success": true,
+    "transaction": "e80cee7e6b4f0ac0ccb63d90a5da0709374105f821cbb551e8507adb6d7fdd99",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f6cace530172250bc67353d130baee42279caa7516cf844c581349162a7ff35a",
+            "id": "hgnc:4384",
+            "root": "e80cee7e6b4f0ac0ccb63d90a5da0709374105f821cbb551e8507adb6d7fdd99",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:36:35.574Z"
+          },
+          "sig": "ABrcXWR8CBQdeRjFRhr8k4OoyPsHTw3CQ_wDZTM5z59ouLdW5Ujd3_mX-1VemD4bqikS-fzoHrT2ubrTh4EjBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4384",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4384",
+        "predicate": "label",
+        "object": {
+          "lit": "G protein subunit alpha i1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4384",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d3cfa8bcc991b1b302a8021536dca30cc966b0c8334d486097a69abca246a3c7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4384",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q21.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4384",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:939574cf33ab9319967cc2491cf6e610503a306480195f7b0516f580ca2fac3d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4384",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000127955"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4384",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d1d4f389110afb6e6116f6f6e7da05c666efe513897823954cf1076fe1fc832c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4b564079dd854f048b4c5ed2c27a16ff",
+    "nonce": "47e4aca7e9b61a5a54fb5dfd976540ad2d3a8ae4583319f583f58147fb4dedae",
+    "expires": "2026-12-01T12:41:35.205Z"
+  }
+}
