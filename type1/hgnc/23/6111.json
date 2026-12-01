@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6111",
+  "root": "17120072d03f3087af57267d2677335be8858507ef706a1dc08f91d98c281172",
+  "step": "6569820d7eb4f50501607313edf9d77bfd7c54a38ed6f930573452a51bf0b0a5",
+  "receipt": {
+    "success": true,
+    "transaction": "17120072d03f3087af57267d2677335be8858507ef706a1dc08f91d98c281172",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "39b01932136f2da82262006151f866a7c8a453f64437713bf07ebcd6953207f3",
+            "id": "hgnc:6111",
+            "root": "17120072d03f3087af57267d2677335be8858507ef706a1dc08f91d98c281172",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:36:25.566Z"
+          },
+          "sig": "586mBFRSGUMcEayznO1QP1JAGiPSXzDfFrnflPKjY4Up76QmmJe-QsV8qFHdLprgsOJ8IO-HoXzOl4UisM9PCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6111",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6111",
+        "predicate": "label",
+        "object": {
+          "lit": "IQ motif containing GTPase activating protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6111",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:df88cbcb76b026bcd9b06cb1162c02b4df0459a704f363b71e3de60236eae618"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6111",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6111",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9595ae4d829e7dfaab49c8f77ca433de14a5aa33907b5e1050b5fd829ca6e10d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6111",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000145703"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6111",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:79f465b585a1579884aa9412e86530b1fc1429baa10f3d117cec183cf359d774"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "20d97181499e460981a8abb321b83252",
+    "nonce": "6deb0595de23fb47fa1f2533b0795588e63ea6561dbdc2f37a4a57d811142467",
+    "expires": "2026-12-01T13:41:25.125Z"
+  }
+}
