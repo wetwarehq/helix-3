@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:19885",
+  "root": "1ed1f1455c5383410fd099dce957ddec7525cc7db234f9548eec2f531bcb1279",
+  "step": "6db72d64289b2854d4056bc6543746842a250b1f2a0e194652d20493af657fd7",
+  "receipt": {
+    "success": true,
+    "transaction": "1ed1f1455c5383410fd099dce957ddec7525cc7db234f9548eec2f531bcb1279",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "280bf1e8fd58a4cace03a9640985e86d18233aca77246b985bb3688a1258ca72",
+            "id": "hgnc:19885",
+            "root": "1ed1f1455c5383410fd099dce957ddec7525cc7db234f9548eec2f531bcb1279",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:27:43.255Z"
+          },
+          "sig": "UXxKa4gkPkXwNBRLlsq-hXNovX3gjYIYqlCwd895EEAqHpJQ5BuXiOYcJh2b5DjigcIP3ZrYHeylUAnx0fQlBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:19885",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:19885",
+        "predicate": "label",
+        "object": {
+          "lit": "hook microtubule tethering protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19885",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:66d43f2c41c7af6312ed30db6315d5690052829c791733bed5ef9719a5e33f98"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19885",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19885",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:78ede52296a2b7aa2fcbd024449f79ea14f2a3e29a69a74aa55904056737529f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19885",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000095066"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19885",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e2473c54842f29d9f0007d87289ecad9fac0144375966213969be17e48d1fb86"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "37a61ae0d6b744a4927cee22994911da",
+    "nonce": "4fec151a03b5330d86050d720e2864a1090e204647c4ecc312ae3573214996e5",
+    "expires": "2026-12-01T13:32:42.859Z"
+  }
+}
