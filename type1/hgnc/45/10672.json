@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10672",
+  "root": "7cc1920c5a245b819fd5832c8392355192590c40af8e436f41bf0ca905382b13",
+  "step": "bc193bc434ff44f4a2ce8eea9df17f3c82c4022d58327d682d1a4340a4b90e1a",
+  "receipt": {
+    "success": true,
+    "transaction": "7cc1920c5a245b819fd5832c8392355192590c40af8e436f41bf0ca905382b13",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9fce307285b3d82844b05c5c591ce6b6fdbabbf7a40d213294850dc729a71d7a",
+            "id": "hgnc:10672",
+            "root": "7cc1920c5a245b819fd5832c8392355192590c40af8e436f41bf0ca905382b13",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:37:13.534Z"
+          },
+          "sig": "6bppsu5C53yuCqGeLMDBUl2OH89xa4ezAPucb3HsfXgNcCcIisxOHq_1vRlKucViLsXA-Pi1JMl54nPnqY1gBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10672",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10672",
+        "predicate": "label",
+        "object": {
+          "lit": "C-X-C motif chemokine ligand 12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10672",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0a025e6f90f14f45767eb8f7552db659901a61a9a03063ee59c37ea01b4b6f90"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10672",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q11.21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10672",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1256aa8fabbfa8f4489dccf95cef50311662802d00bb337595f51b675d616fc7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10672",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000107562"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10672",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d6213fbcdb3d96708006869adfb9602c5fe3edad5d6eac0ca55ce9bb95b24e47"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b6176c47374a449a864258eb32830498",
+    "nonce": "423c8b704a71ba9098dc8116303812cacf4eab3d737f06762461ae048a4eb6f0",
+    "expires": "2026-12-01T15:42:13.097Z"
+  }
+}
