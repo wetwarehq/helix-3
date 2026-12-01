@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30808",
+  "root": "8362db065cad683ef900ec32c83847266457092ad14570fa1064767f538458f8",
+  "step": "fde145ee61cf6d1a4670df7fb94afdd21722fbe0e5903d6f2df88ccde8086a50",
+  "receipt": {
+    "success": true,
+    "transaction": "8362db065cad683ef900ec32c83847266457092ad14570fa1064767f538458f8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c1cd54bbb01b57d02ea88b3e4b2c32c97613114e0077d71380b01901a6c56efb",
+            "id": "hgnc:30808",
+            "root": "8362db065cad683ef900ec32c83847266457092ad14570fa1064767f538458f8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:18:27.459Z"
+          },
+          "sig": "xhvyhdxXUT_sBHfW2Y-BlVNmxASKLcd-G3wVP-2sPLUHlVHdKBo2eAQVZxTnx2NnbYmBEa0SgIAxmvhv1uQaCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30808",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30808",
+        "predicate": "label",
+        "object": {
+          "lit": "triggering receptor expressed on myeloid cells like 5, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30808",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a1ce8e8f55e5e6d3170d0409c52703e7bfe813749c0fe9f5ddb67452e1349e08"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30808",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p21.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30808",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c02695dc16bed225a95c0a9702a617a09d1069933c325bbc4559f694e6f6804e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30808",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000225690"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30808",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b898342a617a9e03cd98da7635b594cc6595f2f7b7e48186256f687a418f959f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "175ee466b3a04b48a64bea671d67db34",
+    "nonce": "a76c198b899141be5d86beeeeaadb41b6d8fd6858abf0bf79f9d7ffeeaa502a3",
+    "expires": "2026-12-01T15:23:26.984Z"
+  }
+}
