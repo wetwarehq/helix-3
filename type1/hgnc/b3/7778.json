@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7778",
+  "root": "1e003dcd94a9c064bf9c730109a6692258e7598479272a37479dfaf0447d42cb",
+  "step": "07e002538bcc23048f5cf37ae6bda4c92ff97bbae8a0eccc131d6da03f1a0c36",
+  "receipt": {
+    "success": true,
+    "transaction": "1e003dcd94a9c064bf9c730109a6692258e7598479272a37479dfaf0447d42cb",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c5344c1a88a365a15f886688875829fd2a121b96cee1450929a51c013e44cba8",
+            "id": "hgnc:7778",
+            "root": "1e003dcd94a9c064bf9c730109a6692258e7598479272a37479dfaf0447d42cb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:19:40.143Z"
+          },
+          "sig": "UPF3CD7JbZUXtUF74-UPJGa5oAfkqhJFeuEoNREzFmeuzoYk6SQDtiq-SwxSwDzHoM2niYKn_363rllekgEFCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7778",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7778",
+        "predicate": "label",
+        "object": {
+          "lit": "nuclear factor of activated T cells 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7778",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:61aaa174f678a0987d9a08a38fc8e18a0aaadc1b3950f6687979020b1283d986"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7778",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7778",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:022e7abd66c56aa293f489f5e32772278af21ad4a6eb2b4aa1450bd5a49d22e3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7778",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000100968"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7778",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8a54744751e4068fe088c0ea0a0ee5255901058418a5cfc35e09d7a0625f27d3"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "051f651feac7401c959e37bf2f33bf4b",
+    "nonce": "a84e954c01455228ffb496b9f64421580015e484f8d394909749828d461076b0",
+    "expires": "2026-12-01T14:24:39.733Z"
+  }
+}
