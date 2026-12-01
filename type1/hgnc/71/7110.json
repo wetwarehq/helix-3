@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7110",
+  "root": "9708dd441d93a41853308dc29746d8f685e5cd102791bd9241891306fd678e71",
+  "step": "08946da6f64b326454d9d8991a9a0300a2c45aba3b861f03f8f58179a6010598",
+  "receipt": {
+    "success": true,
+    "transaction": "9708dd441d93a41853308dc29746d8f685e5cd102791bd9241891306fd678e71",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fa15c47f5db7392f615ca4ca123bbd8b9bbdc7a78ffe5ab0bd8d1e19df36db69",
+            "id": "hgnc:7110",
+            "root": "9708dd441d93a41853308dc29746d8f685e5cd102791bd9241891306fd678e71",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:13:42.657Z"
+          },
+          "sig": "HOcxhu7BL81el_skJRzp0weD8vaErFfo5JL5-1xDzr1lkb-E9eKCDfIpwLmoqmAR9KVm-vKz5Zo0OYIhoLUADw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7110",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7110",
+        "predicate": "label",
+        "object": {
+          "lit": "MAPK interacting serine/threonine kinase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7110",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5b7e3769a5844eab344ca4c2473e84ec86e951f323eee857cda720bdda03ba30"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7110",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7110",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:aed5633a9810d49d256d29f4a7d97f6686bb12f9e33f9d4fe406661c89e19ee7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7110",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000079277"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7110",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0920c2c7723156b45ffe49fb79d084166fc1696b7009cda7ee48680a0c2ab068"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "696982d751ba471e8ec5ba5ac820c0e9",
+    "nonce": "835f0b75c6031beda3f4f70d43834239072e6dacd1f19ecb85c3cb38a2fb67a1",
+    "expires": "2026-12-01T14:18:42.206Z"
+  }
+}
