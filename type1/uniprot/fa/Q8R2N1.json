@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q8R2N1",
+  "root": "0b4621b9445d93625a987448135da805ae0152330c47b5ee45cfa58a96ef354e",
+  "step": "0b8acda61e286864fb8a1a7fe8817b68d70926bec67fdffec0d1c24ef3d57872",
+  "receipt": {
+    "success": true,
+    "transaction": "0b4621b9445d93625a987448135da805ae0152330c47b5ee45cfa58a96ef354e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a1befa1d0dfee20d26032f75147a2ddfcee9bcdc32b3287839e35fc78a7b4727",
+            "id": "uniprot:Q8R2N1",
+            "root": "0b4621b9445d93625a987448135da805ae0152330c47b5ee45cfa58a96ef354e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T20:28:01.100Z"
+          },
+          "sig": "x02BZ39wZH8kTx6ljBUQigrT7LY4yhgrxUFb_03ZlVC9WocgU7I7kn37O4vyq2M9pFP2ZirdcZKoFUen11IlAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q8R2N1",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q8R2N1",
+        "predicate": "label",
+        "object": {
+          "lit": "Aquaporin-3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8R2N1.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:778c938375c21cfce20f339f5003c49bdf84e66e6b7deeb7c383c77d25998999"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q8R2N1",
+        "predicate": "length",
+        "object": {
+          "lit": "292"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8R2N1.json",
+          "field": "/sequence/length",
+          "digest": "sha256:6db6eb4af1e18ab81d3878e44672185d60ca8c988c9e2f7783de220735534c33"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2aa15dc337384873b9bda0237c6d9b4c",
+    "nonce": "f2a8be23ad5d340d091e358627c5dbdb7c8d39268d5bdccf177ef24e2bf56c5a",
+    "expires": "2026-12-01T20:33:00.204Z"
+  }
+}
