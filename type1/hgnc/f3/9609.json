@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9609",
+  "root": "ddabe25dfbdf99053019a96db07728ba89f274c31b81a372895c725689914d35",
+  "step": "c9fafacb058623ff990c6b4a366887453be09f2678e12c3e68d51aa829883de5",
+  "receipt": {
+    "success": true,
+    "transaction": "ddabe25dfbdf99053019a96db07728ba89f274c31b81a372895c725689914d35",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "26614b412d979286d26fa044ba9ba618424a488b0342c05454ad154086bfffea",
+            "id": "hgnc:9609",
+            "root": "ddabe25dfbdf99053019a96db07728ba89f274c31b81a372895c725689914d35",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:20.292Z"
+          },
+          "sig": "k9ACXBifWABD-Xjzor6D6u7SObpwdLlsBuu1qrGuqL0L5tNI9hmgxEdQVuaeWE6Vfn-LlYAnei8yzYejPCTMBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9609",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9609",
+        "predicate": "label",
+        "object": {
+          "lit": "parathyroid hormone 2 receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9609",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6b9689d104036ceb969d24ee304abbe32eaca40876c2393549cb2b9e464d7ee4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9609",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q34"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9609",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:173caacaeb8a202bf6214878a96f1f17c88fadde906b7921a9202a5939763e72"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9609",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000144407"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9609",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c39c842cdb03d3e1235780969e8febe813682519086cac7f696da76248c1f9eb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "31998a6103394bd8a0fa8ab00f8a5a53",
+    "nonce": "dcc69040091cde689c4460bf25059e360ec546a5e64684eab0f30a76b7bf00f5",
+    "expires": "2026-12-01T14:42:19.872Z"
+  }
+}
