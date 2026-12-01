@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q96JX3",
+  "root": "9d4622e1bc7c571c48b944dcd071827cfd84cb595536cab7a424202592609784",
+  "step": "d14aed14d95aeee312b41df1c4072d2f138800ab5f57d6fb78567fb76ce0d366",
+  "receipt": {
+    "success": true,
+    "transaction": "9d4622e1bc7c571c48b944dcd071827cfd84cb595536cab7a424202592609784",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "583e9bbebeda88466e3ddca61a3969fc970714cbfa6f88729aadc3d3b00c2970",
+            "id": "uniprot:Q96JX3",
+            "root": "9d4622e1bc7c571c48b944dcd071827cfd84cb595536cab7a424202592609784",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T21:01:13.177Z"
+          },
+          "sig": "BGvtdNqER0Xg9C_erD16Kh9Qf1vDraEa77YlXwQzDNEC8r1MUZknHUppFFRSO0gWEFoQ595cJsx1QTNunvP0AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q96JX3",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q96JX3",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein SERAC1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96JX3.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:ef5ffc9ae2ea3b233aab3b59b941049fc9b9ecd9aded4ca5b17cada1e470035a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q96JX3",
+        "predicate": "length",
+        "object": {
+          "lit": "654"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q96JX3.json",
+          "field": "/sequence/length",
+          "digest": "sha256:92a6a32f99def322d70ea1167a99c6859ab4e8bbc593b997ec5994d244a82475"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3bb9d655855e4f25b736773602ca459b",
+    "nonce": "a1558ad9bb79070ad7d142192d75b24f26cd90f5a69ec3b47819e7f734cd6e65",
+    "expires": "2026-12-01T21:06:12.345Z"
+  }
+}
