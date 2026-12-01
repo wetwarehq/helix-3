@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:33552",
+  "root": "f822a376b8598f70b587e839eac7ddc384c2dfb57519f15f4e51aa6076123c14",
+  "receipt": {
+    "success": true,
+    "transaction": "f822a376b8598f70b587e839eac7ddc384c2dfb57519f15f4e51aa6076123c14",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "476d76237ad2ec94c20ba0b805106866672954f26a7754b30bc75b865fc0510d",
+            "id": "hgnc:33552",
+            "root": "f822a376b8598f70b587e839eac7ddc384c2dfb57519f15f4e51aa6076123c14",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:21:21.366Z"
+          },
+          "sig": "Xwt27i5jO5UJvanApkxQxIWQ4oXBDvsdliKKwZ3REhumvmyZd5tL4rDs8fBScHdAUOtO1y7-BcUsjbyq6b6fCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33552",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33552",
+        "predicate": "label",
+        "object": {
+          "lit": "G protein subunit gamma 5 pseudogene 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33552",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2dbfff0027fe5cfbc3537f12cb067ed8965786b022a150d0766fe51f0e6d0704"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33552",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q23.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33552",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:611146b38f40c15caffe11f33ec127c74a27c3b3472fe62e257dfc64b5d31896"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33552",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000254949"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33552",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:99df8b231bdc33ae5127d64c7a1f52386f84bdb8c73cf2d99f54189b8da2c858"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4e0fdd9650f04ceeab08d1c396617a29",
+    "nonce": "cd4a995f74c9431b0d6454e23ad2b81c0ae5f5b004a6d3790333c3e8f07986d5",
+    "expires": "2026-12-01T13:26:20.473Z"
+  }
+}
