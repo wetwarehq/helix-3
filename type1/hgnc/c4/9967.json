@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9967",
+  "root": "36164106143e3ca55877754c246b15083ce6c7f30ab80387d894712f06d67bec",
+  "step": "6c6b26c5b59d7ec30c98bbe074ee8024aa029105b12734fb12b709118a43a9eb",
+  "receipt": {
+    "success": true,
+    "transaction": "36164106143e3ca55877754c246b15083ce6c7f30ab80387d894712f06d67bec",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "06d3d9635cd0439c2d4e727a2ccd1ebaa4070026fbb2c9f2ecc15e1a975b4179",
+            "id": "hgnc:9967",
+            "root": "36164106143e3ca55877754c246b15083ce6c7f30ab80387d894712f06d67bec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:39:46.145Z"
+          },
+          "sig": "AyvPFiFmBT-IqHmDjVfCTjPLCikTFaPqI_eNN0AKgMG7E-qiNZQtQo573XeFVXSrvifTNk8Rgyb0vaBuGHogCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9967",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9967",
+        "predicate": "label",
+        "object": {
+          "lit": "ret proto-oncogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9967",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8f72c1e0f6a3c1ef9ca1d1956f5bc2378ce2008e22947fd095f9622e055d796e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9967",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q11.21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9967",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1256aa8fabbfa8f4489dccf95cef50311662802d00bb337595f51b675d616fc7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9967",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000165731"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9967",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3613b392320a9dd96254864d049fdad76addaf7036b9a261c88e55c4d87d13e6"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "98049193262743d1a287e7d5fffc1d74",
+    "nonce": "97e8bac38ee488e97acdc45ed17b2b96d36ff2f06b333fc1eded3a36473b50cf",
+    "expires": "2026-12-01T14:44:45.741Z"
+  }
+}
