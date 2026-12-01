@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7419",
+  "root": "3ea6ef2624119842d495e2e32753cba062cb65166857d32291a4b60e0d64c0ee",
+  "step": "965648e1f1bbe0b41d10e9471f918995601ffbfe6915228198c2037cb1ddfb35",
+  "receipt": {
+    "success": true,
+    "transaction": "3ea6ef2624119842d495e2e32753cba062cb65166857d32291a4b60e0d64c0ee",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5143a177a4671d8e3688a2a93885d7a571a0244e78e6ac3bd196f63d74bdb064",
+            "id": "hgnc:7419",
+            "root": "3ea6ef2624119842d495e2e32753cba062cb65166857d32291a4b60e0d64c0ee",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:19.138Z"
+          },
+          "sig": "3J7YzPHAcgUqVQpDkZmx0-88CmotMHJjpl1JXnu9JAdDaJ1v2UFP8n1Q5u46CclpMLw0kbGAYwB7wYfHy4OVCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7419",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7419",
+        "predicate": "label",
+        "object": {
+          "lit": "mitochondrially encoded cytochrome c oxidase I"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7419",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:be8be44ca6b2da61dca8e80fa60120ea5447725fc08755400dbf7230b7cd1aa4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7419",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000198804"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7419",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:189600f6315c7047e5b08901b47f3d69c60fe240abd877bb3933d95ab6e8a803"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "890d56d34d634712966ddd6b31fb9828",
+    "nonce": "f08204e762a68e579b319a76a6d5506cc8bb2d87eba1bf2a7aeadf4acbb9f4d0",
+    "expires": "2026-12-01T14:20:18.723Z"
+  }
+}
