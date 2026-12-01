@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6913",
+  "root": "6486c4e63876425f13125e6b43b5bba383214647965f06667193461ec85a01c6",
+  "step": "18bcdc608faa06eede1c36f6128e59f7cf96dffd98106181969839096d554866",
+  "receipt": {
+    "success": true,
+    "transaction": "6486c4e63876425f13125e6b43b5bba383214647965f06667193461ec85a01c6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "816f26449b765b944c9c6a9e92609f292cf5c7976b2447a9031786ea625fff7b",
+            "id": "hgnc:6913",
+            "root": "6486c4e63876425f13125e6b43b5bba383214647965f06667193461ec85a01c6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:05:29.764Z"
+          },
+          "sig": "ZFabLfnDiidCVbXCfXOD4udTIdqS3zVhIRo5scLXRHEwNSw1UAx5yD6FHAmwoyYjvIpIEfw4DgIXMY-8AHCSBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6913",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6913",
+        "predicate": "label",
+        "object": {
+          "lit": "MYC associated transcriptional regulator X"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6913",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9cbdbc1fd76db49e89c25407b0113eeff887ecedeba33f41fa4ca5bf3c698236"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6913",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q23.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6913",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f8ac92a95bf78bcbcfc6116c041a828ecad036ee87e05b337469173135f73600"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6913",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000125952"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6913",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7fdcbe7dfd0af90bd81367b62782fa7dd977debc8b00ee16cb8d2966520f293b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "7b2fd8871a4144be9072547ee696890e",
+    "nonce": "02e16f004a3a43c17586bb0ac466662945368da6b3e5e9ab39fddfcaf1b5e490",
+    "expires": "2026-12-01T14:10:29.351Z"
+  }
+}
