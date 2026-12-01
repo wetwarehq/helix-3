@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:3591",
+  "root": "ea3f6a78958d3010d338af658e480302c2b90530e34efa896bdd170ef393fc71",
+  "receipt": {
+    "success": true,
+    "transaction": "ea3f6a78958d3010d338af658e480302c2b90530e34efa896bdd170ef393fc71",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "22401ef9226a577c1ab6f337953a9529ff3af752764d0a8e9890ac0d688e8299",
+            "id": "hgnc:3591",
+            "root": "ea3f6a78958d3010d338af658e480302c2b90530e34efa896bdd170ef393fc71",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:28:38.599Z"
+          },
+          "sig": "sCDn9JR00hHa6QMBok-omV-h4YIr73AVDio-stnf5-xweFvHR3ZPpGwC5oqEhWL-dkE9yC-2Rs8wL_p1h32EAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3591",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3591",
+        "predicate": "label",
+        "object": {
+          "lit": "FERM, ARH/RhoGEF and pleckstrin domain protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3591",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4ede167593b8655496c7de60b3c6e39509d52332e763534e3da94b9505ba3d3e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3591",
+        "predicate": "located-at",
+        "object": {
+          "lit": "13q32.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3591",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8439bd554976c50bf65e9b13cad41145b016fe23a5c413a6f801f465922c052a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3591",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000152767"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3591",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:412defb141d90ba596a82ad1d9bb873317a9e127825a3566ebd14b00f15892a2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "949fcf5034e14366967ecbf9fc9d5b2c",
+    "nonce": "38dd7f4fd329af12b94726fededcbb1a55aec8035f5ce103bc9547ae325b3dd7",
+    "expires": "2026-12-01T12:33:38.144Z"
+  }
+}
