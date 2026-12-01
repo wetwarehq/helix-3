@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:4529",
+  "root": "fc558b850bbaba6a45561803d95521f22cbec4a86fcabc46a2fc202dd1bf958b",
+  "step": "d3b52e2a805e4df163fccc3e67b052a1133b76789cc2c8de9bac5d26d536fab1",
+  "receipt": {
+    "success": true,
+    "transaction": "fc558b850bbaba6a45561803d95521f22cbec4a86fcabc46a2fc202dd1bf958b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "667cbbbf8f16a09528d1a2d4609be9a9ef25222581004695c3ccd049fb741862",
+            "id": "hgnc:4529",
+            "root": "fc558b850bbaba6a45561803d95521f22cbec4a86fcabc46a2fc202dd1bf958b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:02:19.926Z"
+          },
+          "sig": "QiibN8ZX_UQB65KRr0t2ed7O7HmM-sx7Cd6QpE5G8Vs4feCjDrL_TuoJaLnPscC8yKzXGA4wyvygHkAY3Bi6CA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4529",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4529",
+        "predicate": "label",
+        "object": {
+          "lit": "G protein-coupled receptor 79, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4529",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ca42950d9806e7bea378df95d71130171458fddadb012fdc1d96e209159371e0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4529",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q25.32"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4529",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d68620ba5c01f695c45ec6a30736d6ae03c1cf8b45dddab150434926796fe942"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4529",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000232374"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4529",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:638608277796b613c281242532e941612589f2f35b7ee636025f47048d39eccb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9c3570479bd7481a9f0fef62ab7a0342",
+    "nonce": "37a2d6220247a43e02de85fbb082e6d6300a61cf42d2b8b4672d9ebd255c0d95",
+    "expires": "2026-12-01T14:07:19.486Z"
+  }
+}
