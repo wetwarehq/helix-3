@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:11269",
+  "root": "c1202282f66254c84bf0661cab13e66f90892c1825adfaeae00d139b7604bcff",
+  "step": "187bc18224f5c9a5597bd646a439db2d0e6fae3337afa0cfd1c3c07fa8405592",
+  "receipt": {
+    "success": true,
+    "transaction": "c1202282f66254c84bf0661cab13e66f90892c1825adfaeae00d139b7604bcff",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9c6781e71ac71bb0574b572a819d400c1c6172822f0d95f9127cb55737328d3a",
+            "id": "hgnc:11269",
+            "root": "c1202282f66254c84bf0661cab13e66f90892c1825adfaeae00d139b7604bcff",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:10:11.547Z"
+          },
+          "sig": "ETkmxQs0dksDgX3MOCBRVppkJEL6zj4xS_X09NIs-AZ6XqLq-vrwWRHvc0KMKa-o_ZsUyb1MHEt-7NhrXzT8CA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:11269",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:11269",
+        "predicate": "label",
+        "object": {
+          "lit": "sprouty RTK signaling antagonist 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11269",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:606a738c4a47f2aa686621c5dfa461271e730fe6ebd5750c768c19e56c624e87"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11269",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4q28.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11269",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d3661957e26cd5f7bee8b872211f7b85ffc8747384330c7e47a14c3747a113dc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11269",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000164056"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11269",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:137e32d1e76f8f23b4706109c60508ede78cd318c75d56576b055721c3a753e1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6390987856554ca7b16983a8afea3090",
+    "nonce": "501ad4e926e48e7b867793505225cb31fb9275db788a2a962361bac9f3a5661d",
+    "expires": "2026-12-01T15:15:11.102Z"
+  }
+}
