@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:49330",
+  "root": "3bf0ce56aa68ffa62377881727bbd3cdba7450d919ec1d8854a205cf04382102",
+  "step": "65efc56692005f9e4aef2ca17f1c2d44666e324559d3e5bb557a404e88786f01",
+  "receipt": {
+    "success": true,
+    "transaction": "3bf0ce56aa68ffa62377881727bbd3cdba7450d919ec1d8854a205cf04382102",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9494d7c6b208f145591285dbacea63c3482170a92aaff35b7d71498337e35433",
+            "id": "hgnc:49330",
+            "root": "3bf0ce56aa68ffa62377881727bbd3cdba7450d919ec1d8854a205cf04382102",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:30:48.504Z"
+          },
+          "sig": "u1A8oow70JXU3Itn8ym0jVAacdV0N36PhvRngJd4CDZstNpXGaNOTwcsb2aMyKcxY3VXpwE7Io7cPBJ52v6bCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:49330",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:49330",
+        "predicate": "label",
+        "object": {
+          "lit": "heat shock protein family E (Hsp10) member 1 pseudogene 11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/49330",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:fcf9329bdd4d391f605a05059339a43a0f33cab12771e693bb1bfecd8607de98"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:49330",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p21.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/49330",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:e142e6e3abaf8490709c6410cc94e09ecd71f7f848d3fbbdd178f8110b1680eb"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:49330",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000187762"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/49330",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:cdcdec0363b28973101e36b5a6728d88c44c6ec4f112b84d524d055e297fb55a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5db93fb2ebb14648932dea49896ecde3",
+    "nonce": "16b87a7c9e5405b89143c0e62f34953dcd07b55b016a8858edc3ae1a481bfc8b",
+    "expires": "2026-12-01T13:35:48.101Z"
+  }
+}
