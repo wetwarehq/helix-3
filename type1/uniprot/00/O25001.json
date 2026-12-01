@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:O25001",
+  "root": "8e2c6db3fd6e82bc6749be411105450536468be993425c6929b71c08eccc097c",
+  "step": "b0369ba1f1ff7264b82ad98533142523ae2c8c1fd093c5d040f8be44292ab980",
+  "receipt": {
+    "success": true,
+    "transaction": "8e2c6db3fd6e82bc6749be411105450536468be993425c6929b71c08eccc097c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "df2a40b6ce980a0503330b2978fe0a32cf843de8701df4d74a105b3c4987319b",
+            "id": "uniprot:O25001",
+            "root": "8e2c6db3fd6e82bc6749be411105450536468be993425c6929b71c08eccc097c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:08:31.280Z"
+          },
+          "sig": "DQvMU82MdaxfTjF-d3lKVzCq4KbBYPBQNlzRjQwkD0wg1G-S4kgWz2HyWx7-KNxWKcpGdDkT_idDsfILJXtjCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:O25001",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:O25001",
+        "predicate": "label",
+        "object": {
+          "lit": "Beta-lactamase HcpA"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O25001.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:7a212b6027abe4544389a462b02276b7c6fcb08eafe1dc814590f207c9f41fc6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:O25001",
+        "predicate": "length",
+        "object": {
+          "lit": "250"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O25001.json",
+          "field": "/sequence/length",
+          "digest": "sha256:1e472b39b105d349bcd069c4a711b44a2fffb8e274714bb07ecfff69a9a7f67b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "dd38e8d308ae40ba82529f3c0772110e",
+    "nonce": "462f68a8860245f04734f901404548512df1fe718bb05f37d431aa730234c690",
+    "expires": "2026-12-01T14:13:30.828Z"
+  }
+}
