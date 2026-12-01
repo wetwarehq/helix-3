@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6899",
+  "root": "c533447c25fee5d3917ee79370d8f2321bb3dbb6315b76144e67099b631dd194",
+  "step": "d3276d1feb9278f41e4f3390eec861b43be47375255cbba4d214ba08e265ba32",
+  "receipt": {
+    "success": true,
+    "transaction": "c533447c25fee5d3917ee79370d8f2321bb3dbb6315b76144e67099b631dd194",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "39e993473be9f84025c14f33a73ae466aedf2ef0d1f1d55c210b29e8e3900e3d",
+            "id": "hgnc:6899",
+            "root": "c533447c25fee5d3917ee79370d8f2321bb3dbb6315b76144e67099b631dd194",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:05:14.000Z"
+          },
+          "sig": "Kn0dsm1xBJii1WqjcoTbP664VnViIJyyA38LHa5McZGCyDZIAL51O6m2_3zFfqXXEGDDJM4LBpbyQYymqpG0BA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6899",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6899",
+        "predicate": "label",
+        "object": {
+          "lit": "MAS1 proto-oncogene, G protein-coupled receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6899",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:3ebdc27eb537405b543e8dd841bee264877282d09cac910c924bf6b997a86e7e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6899",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6q25.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6899",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:7f2d062bad011451e1fb0eca7ee1062a7e8525bbd3926df33add9799363eee14"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6899",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000130368"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6899",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9f54d50ed82bfe5d8b155efc60086fbabffd090504be440f0a34d7e4cf3f400b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3029b3c1833146a382b37ef306567fd5",
+    "nonce": "904b4ebdd0c1204a0f15d88c39630fc96b7bd51df8f9cbfdaef8b46b89b4049c",
+    "expires": "2026-12-01T14:10:13.581Z"
+  }
+}
