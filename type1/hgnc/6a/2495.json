@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2495",
+  "root": "e074b12c615f58b08e284819dcad9b856a3152f76adc7525601df77be6112765",
+  "step": "264985eff9c2407c681e1ca5eccb49a6cbd80d46f58927ed97ad1f5fd12f2aa9",
+  "receipt": {
+    "success": true,
+    "transaction": "e074b12c615f58b08e284819dcad9b856a3152f76adc7525601df77be6112765",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a14debb80dafc658806b6e1ae7ea4388fc2c083db031505231f2d8968e6c7a71",
+            "id": "hgnc:2495",
+            "root": "e074b12c615f58b08e284819dcad9b856a3152f76adc7525601df77be6112765",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:37:03.190Z"
+          },
+          "sig": "iYSXcoTto9ggVO-Tx4xvuWlQToSuPkHs1tpaGm3RAnBamyDx4BZnpq-5qyrk1xz9IYUQjveyA-wee5RPFNx5DA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2495",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2495",
+        "predicate": "label",
+        "object": {
+          "lit": "C-terminal binding protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2495",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:31a052fb9a73e6d671a38b20506017aa407533447aa831e0a90dfc3839c922f8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2495",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q26.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2495",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8d9c33ead668c97afcbfdc26ee830909b2cd0cea8afd1539420af9cb359fa681"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2495",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000175029"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2495",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8148728971e40e648a7e2b42cd2548a217eb141354f75530eac6607e39ce3c48"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2aab0dc019d84d19a96c2748fb83343a",
+    "nonce": "b62b59aa212af647cbb7e00bc046983807ce73bdb385b10228b513d9c489f6b0",
+    "expires": "2026-12-01T15:42:02.708Z"
+  }
+}
