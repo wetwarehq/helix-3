@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10809",
+  "root": "4a4ff52efdd3eb5fc07110e7f7699b7958b14b27c36fb0c3e984edd9274ab37a",
+  "step": "0f100d67c8ec431284727744465cf0ffcc49af507234d494d3154f5de0689841",
+  "receipt": {
+    "success": true,
+    "transaction": "4a4ff52efdd3eb5fc07110e7f7699b7958b14b27c36fb0c3e984edd9274ab37a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dc754a11fc91d98bafa86ff0210b5955821da7cfde5b05a97d6364506b232526",
+            "id": "hgnc:10809",
+            "root": "4a4ff52efdd3eb5fc07110e7f7699b7958b14b27c36fb0c3e984edd9274ab37a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:01:07.922Z"
+          },
+          "sig": "MQ_4e8wumCPkMCkrbx2hUBB5m8Silvc0yLD7ClUgY9BhnriyWOlzDhsF4muBAi67XvCQ9lb1DRx7tjy0eWHUAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10809",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10809",
+        "predicate": "label",
+        "object": {
+          "lit": "sarcoglycan gamma"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10809",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5e018b1d90f75b19e6bedbcd785a9742610f7f11561269797292ba4b12265b8d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10809",
+        "predicate": "located-at",
+        "object": {
+          "lit": "13q12.12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10809",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d99a4a3af25109603c7ea9b39feedee88bb061d1f372e255312e817c38f9aabb"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10809",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000102683"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10809",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:496eb093d7493424702a410f56878175e1109818ffdd80e7eee72413ef368edf"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6338f8b79b1545e59ccfecf06c1f7819",
+    "nonce": "dde1f166f71249941d966b997ec2ad3e7eb4d3290926024d747c8619ccd856c2",
+    "expires": "2026-12-01T15:06:07.381Z"
+  }
+}
