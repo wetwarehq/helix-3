@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9288",
+  "root": "43550b0379c1374cab307b08e13774e8f5c31922eb841a5aefa9359f8ccd644a",
+  "step": "9434f88fee64ec768a57c6d394407d42a43d9cd3c106a46405ee3cd131e6c40c",
+  "receipt": {
+    "success": true,
+    "transaction": "43550b0379c1374cab307b08e13774e8f5c31922eb841a5aefa9359f8ccd644a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a597ef31d604c69a52f1ad05891edf67c7681efc954bc40dcd7a10e59a056cf4",
+            "id": "hgnc:9288",
+            "root": "43550b0379c1374cab307b08e13774e8f5c31922eb841a5aefa9359f8ccd644a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:31:39.834Z"
+          },
+          "sig": "5jlZhy8-bcNna4WNiQCEZUTQlgBSpbQbHLVwF5rPE3NaKlQh3DxUo80EnwlwRO-jW8HIJNXHwBV4cXkmNArvDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9288",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9288",
+        "predicate": "label",
+        "object": {
+          "lit": "protein phosphatase 1 regulatory inhibitor subunit 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9288",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9d7ffb98acf704c48fc68e0a8a341a6df3b68815804406fbf383611531fd6a6e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9288",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q29"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9288",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d4fe599c535a2c9b6100293c4024a769dd364840463a6507f0635c8c26ef903b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9288",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000184203"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9288",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b70e63802c2ef267d2f627c69df3ec912e0652139376fa41503adcde1b76899e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "206c841c72b44ecbaadbcab55109aac6",
+    "nonce": "9be65bfec77618c07445a2f1ac32de5e06ea53022393e05e3d96ca24bfdf4da4",
+    "expires": "2026-12-01T14:36:39.460Z"
+  }
+}
