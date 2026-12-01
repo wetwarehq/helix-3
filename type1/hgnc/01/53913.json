@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:53913",
+  "root": "bfa5306894f3543dc4ac83b6188d59226b21ca36c94f6f3c6cba0140102215ff",
+  "step": "f9dd196e156f1ce2304396ace6251c02aa8a2cb443807fb1ccd123f2e3cac5ed",
+  "receipt": {
+    "success": true,
+    "transaction": "bfa5306894f3543dc4ac83b6188d59226b21ca36c94f6f3c6cba0140102215ff",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1a5badbf124c4e8be4df00bbaf780642e4b25e7a077980248320eda9441130e5",
+            "id": "hgnc:53913",
+            "root": "bfa5306894f3543dc4ac83b6188d59226b21ca36c94f6f3c6cba0140102215ff",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:25:08.837Z"
+          },
+          "sig": "cGZP49B0oZNhNC-nvvX8tf40gxIO3kOYZN5lTpI4vJMXHvV5XwKOrNaxt-sWeCZRFXQDoDX6Xl6iHYMz64LYDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:53913",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:53913",
+        "predicate": "label",
+        "object": {
+          "lit": "WAS protein family homolog 8, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/53913",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:04e9a8c838594a735952e7ce30b805e184b8cac2c0dc8864dbbda28a84cfbeeb"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:53913",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12p13.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/53913",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0808dd1008a4b101b3995883f219bd35da558d9ba550f10a77acaf70cb851edd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:53913",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000226210"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/53913",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d190c3f4d12545c725de7dff6293892411dc3d433a0f539b74b2e94329be5d50"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c749ab25dd104ecab7290a1fb37295b7",
+    "nonce": "46e74287e3e018204416e55c8509c5341a811e57eda83c5783961441de29dc86",
+    "expires": "2026-12-01T15:30:08.366Z"
+  }
+}
