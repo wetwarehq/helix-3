@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:39070",
+  "root": "f3fbbb7ad057d335dbc062c0ca5f443baa428aa85e2126095651984973bd2de5",
+  "step": "f50510ee639cf825fe0a9c6b01b862cba4aa5d9cbb9b611d89ffa001141d3b02",
+  "receipt": {
+    "success": true,
+    "transaction": "f3fbbb7ad057d335dbc062c0ca5f443baa428aa85e2126095651984973bd2de5",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "045a5d17c567ca85a4ec1f32a5dc71ed25a0a6d1d109bd93cc99056f88d204b8",
+            "id": "hgnc:39070",
+            "root": "f3fbbb7ad057d335dbc062c0ca5f443baa428aa85e2126095651984973bd2de5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:59:59.883Z"
+          },
+          "sig": "qDRHEn6qA_idzUepJ19T-UlLbBc1WL8DGQm3hrvCzktCivz6tvwbpMP7Id7E57Uk9zljn6wtblQGYKzL3B53CQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:39070",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:39070",
+        "predicate": "label",
+        "object": {
+          "lit": "apoptosis inhibitor 5 pseudogene 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/39070",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d54d39aac0c5ec92f939d587b242ce93bc3ef136453725587ea2a998a2ea36fe"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:39070",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q31.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/39070",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6f4dfb3ed75edec7ae9a216bec72ce8e4c996fa74eca415292d5c611ec68b679"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:39070",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000213962"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/39070",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:99669bf8ada6da1ddb2bd392e0c257ee553993b4ff290ed07bbc21dc66b8f9ab"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "339c2482a4734624abfe30c4da48b79a",
+    "nonce": "4b7a34491fec239d52cc044c6e6b72d2c80067741846736f177db2169e428f09",
+    "expires": "2026-12-01T14:04:59.477Z"
+  }
+}
