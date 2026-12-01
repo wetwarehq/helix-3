@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9039",
+  "root": "a72606157662c271937b20c75f5184daa9488f5eda9beaf7ff2c994f40512525",
+  "step": "9fc8e8b8e35f5548bbc66004ea138509f14b5be466c1bf9ee97c2a968671571b",
+  "receipt": {
+    "success": true,
+    "transaction": "a72606157662c271937b20c75f5184daa9488f5eda9beaf7ff2c994f40512525",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1e66990aa18ecb5d27ecb780a7a50db9897225f1f814e0c981dbb987114bcc95",
+            "id": "hgnc:9039",
+            "root": "a72606157662c271937b20c75f5184daa9488f5eda9beaf7ff2c994f40512525",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:29:46.428Z"
+          },
+          "sig": "uGS6JyQQqTNnUrcUIwgN5Q-Njx60X7iZHwObxNjKlQgzJooUlOrBw9wNCBltHk_oMBaAPuFApKNikqpdmvGSDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9039",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9039",
+        "predicate": "label",
+        "object": {
+          "lit": "phospholipase A2 group VI"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9039",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c586a255fbd8c43f516635bab47ad48160a90a9471c93f7837bb12a41ad46be4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9039",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q13.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9039",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:753ea24986b311202b1a13c79dd128758ef09fe5e20e141f0b895153e1eaadb1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9039",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000184381"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9039",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8d5cf0546c9dd22c09510b76a9137834ea010680d3dd4d865ae72488b96b52d3"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fbd4d675df314834919636a777e70d9a",
+    "nonce": "93cf820cb820c10d60888743a0595fd63b6767bdd06a7a34c2f3a165730d666b",
+    "expires": "2026-12-01T14:34:45.860Z"
+  }
+}
