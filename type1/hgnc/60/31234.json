@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:31234",
+  "root": "fadb115ed4f9c24907a4908ed363e794dfdd4229c550ea36b8f3a9619c59af23",
+  "step": "8c446b05c7940bd12b6353b9d2c9aee0ae13157a0c1c2b46107eee1c0fa72336",
+  "receipt": {
+    "success": true,
+    "transaction": "fadb115ed4f9c24907a4908ed363e794dfdd4229c550ea36b8f3a9619c59af23",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7d11dcec027737b37528e4c5ccaf42ce6dfeb321c1083b0c2f32aebe56e74e84",
+            "id": "hgnc:31234",
+            "root": "fadb115ed4f9c24907a4908ed363e794dfdd4229c550ea36b8f3a9619c59af23",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:24:31.208Z"
+          },
+          "sig": "s5Ene7vfI09jSsVE4T-h_p8AczGtv2fGlugDTMrxI2W7mEH8Y13haHqHTxuWdFInNKO537stXmJIbplvAhIVDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:31234",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:31234",
+        "predicate": "label",
+        "object": {
+          "lit": "olfactory receptor family 7 subfamily E member 161 pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31234",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ba6ddf3c0446024db6ac88c58c4074153d4fe318f166bb4fa05fc8265525b681"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31234",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8p23.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31234",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:12498ec77a7cd1b41a24fbaab6830eeaa70a4dcf4d14eb055247f2ada92015a3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31234",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000206014"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31234",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:fb471ca55088b9193e68377a244fa62d690b22a80de47ef552e2a58db6082d34"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "7bf8f05a0412478dae29c9a5e3366f84",
+    "nonce": "cea3023a6053618c509adbe84168bc3c4099a590393d3d290e09892100cf5c85",
+    "expires": "2026-12-01T14:29:30.731Z"
+  }
+}
