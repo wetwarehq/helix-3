@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:16809",
+  "root": "d311fee888dc1e915985ef2eba5c7073f8c0cea503c7720f4287503d4e9958fa",
+  "step": "87b939ece1100843290ec7e0bf11627669ec8100cbf8950cceb565b1fbe604db",
+  "receipt": {
+    "success": true,
+    "transaction": "d311fee888dc1e915985ef2eba5c7073f8c0cea503c7720f4287503d4e9958fa",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d1fe9382285360d08ae6fac255e8008c393ba41563ac88177bbe20fe921c8a72",
+            "id": "hgnc:16809",
+            "root": "d311fee888dc1e915985ef2eba5c7073f8c0cea503c7720f4287503d4e9958fa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:06:53.424Z"
+          },
+          "sig": "veMTYbQdmTp6c6NSGpIkWFWfeKAgysFNFuGM7FlTCD1seoKtKbgnv_YTgypYmYsK3AIIltFue1934Bl_H3LLAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:16809",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:16809",
+        "predicate": "label",
+        "object": {
+          "lit": "SMAD specific E3 ubiquitin protein ligase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/16809",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0dd06392db8219ba10295d59b6dbd80330b1e0bd659d73f072dcc9d9c9fde485"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:16809",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000108854"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/16809",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:25e18dea2fe08da993f868420c8b0e6588e93ffdb81f04444b5e79fe679b2784"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9fa5ab1df5ea472fafa3d1dd9db53015",
+    "nonce": "a6a77c11040d3cefc61ed5a5c2d999687b23c34cec024ea964205e4ae63c541e",
+    "expires": "2026-12-01T15:11:53.001Z"
+  }
+}
