@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:11139",
+  "root": "27f8c1c97eb4110abcafe912976a93a32f230723245390dded4e6bae1f8ba808",
+  "step": "06edded4e6651076b03ce32543305d81edc9e3a21244bab89f6386747ae6eea6",
+  "receipt": {
+    "success": true,
+    "transaction": "27f8c1c97eb4110abcafe912976a93a32f230723245390dded4e6bae1f8ba808",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ddababcd70ed5a7e10863720906fa25a7d857032007f591790d94dd47f8413a8",
+            "id": "hgnc:11139",
+            "root": "27f8c1c97eb4110abcafe912976a93a32f230723245390dded4e6bae1f8ba808",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:06:59.589Z"
+          },
+          "sig": "v8NJiMLj5Rax8SnYQ2tDZuqVCm92CctrgqVxbjM0pGUMFvc3Aon9zrsy6Puw_e4IxV_meh7rkv1-lcm0vpj6AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:11139",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:11139",
+        "predicate": "label",
+        "object": {
+          "lit": "synuclein alpha interacting protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11139",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9a5550f8054845ba7d818a7fd004a7f99eb64e9b1d60d4555deb1b1979ff6cca"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11139",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q23.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11139",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:47c217f4767a588dfe3d5614b660e75a20f74c12471a5dd31bee5be3376de616"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11139",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000064692"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11139",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:95b71a4d8c6d118936534a93010368e620159cd03ced9775205bb48e7cd5136d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "7b8c7f444cae426c9aab53a3903088b3",
+    "nonce": "4c43ffb7804dd605ed0efae1975847d7a104f36bedf7cc4b495bc160007914e8",
+    "expires": "2026-12-01T15:11:59.095Z"
+  }
+}
