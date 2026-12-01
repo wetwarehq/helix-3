@@ -39,7 +39,8 @@ Layout per campaign: `campaigns/<id>/campaign.json`, `lanes/<lane>/trace.jsonl`,
 
 ## Type I lanes
 
-`runner/type1.mjs` is the fast system: no model, no reader, no gate. Each lane streams page ids
+`runner/type1.mjs` is the fast system, the Type 1 half of web contract §19 (wetwareorg/web
+`84fcc11`): no model, no reader, no gate. Each lane streams page ids
 from one authority and posts the values the helix pin table already names, so the verifier
 re-reads the same pin and either agrees or refuses:
 
@@ -55,7 +56,13 @@ Values the network's literal grammar would refuse are dropped before posting, a 
 the wiki is a tautology and skipped, and conflicting or failed writes get a fresh offer and a
 retry. Every sealed page is one commit under `type1/<ns>/<shard>/`, written through a single
 `git fast-import` stream, so run it in a dedicated clone. Lane cursors are committed to
-`type1/state.json` at every push, so a rerun resumes.
+`type1/state.json` at every push, so a rerun resumes. Each commit names its step id,
+`sha256("step1" || sha256(jcs(rna)) || parent || root)`, which depends only on what the step joined.
 
-    HELIX_EDITOR_SEED=... node runner/type1.mjs --lanes uniprot,pdb,pmid,chebi,hgnc \
+Each authority is held to about 8 requests a second (15 for RCSB). An authority that stops
+answering cools down for two minutes, and the ids it held go to `../type1-retry.txt`, which the
+`retry` lane takes over on the next run. helix writes stay O(1) per page; `/dah` and A2A
+`dahJoin` still hash the whole graph on every call.
+
+    HELIX_EDITOR_SEED=... node runner/type1.mjs --lanes retry,uniprot,pdb,pmid,chebi,hgnc \
       --concurrency 256 --target 1000000 --hours 12 --push origin

@@ -299,6 +299,12 @@ function emit(message, path, content) {
   );
   first = false;
 }
+// web contract §19: a Type 1 step is committed by its own hash, which depends only on what it
+// joined (the parent root, the RNA, the new root), never on the run around it.
+const raw32 = (h) => (/^[0-9a-f]{64}$/.test(h ?? "") ? Buffer.from(h, "hex") : sha(String(h ?? "")));
+const stepId = (out) =>
+  sha(Buffer.concat([Buffer.from("step1"), sha(jcs(out.rna)), raw32(out.rna.parent), raw32(out.root)])).toString("hex");
+
 function commit(id, out) {
   const [ns, ref] = id.split(/:(.*)/s);
   const shard = createHash("sha256").update(id).digest("hex").slice(0, 2);
@@ -306,9 +312,9 @@ function commit(id, out) {
   const preds = [...new Set(out.rna.append.map((c) => c.predicate))].sort().join(", ");
   const n = out.rna.append.length;
   emit(
-    `seal ${id}: ${n} claim${n === 1 ? "" : "s"} (${preds}) [type1]\n\nroot ${out.root}\n`,
+    `seal ${id}: ${n} claim${n === 1 ? "" : "s"} (${preds}) [type1]\n\nroot ${out.root}\nstep ${stepId(out)}\n`,
     rel,
-    JSON.stringify({ page: id, root: out.root, receipt: out.receipt, rna: out.rna }, null, 2) + "\n",
+    JSON.stringify({ page: id, root: out.root, step: stepId(out), receipt: out.receipt, rna: out.rna }, null, 2) + "\n",
   );
 }
 let pushing = false;
