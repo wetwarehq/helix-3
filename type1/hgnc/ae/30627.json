@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30627",
+  "root": "9e512d03c392b166e2c06b8481aeed21efe88f754da852754cc59c4609b091d7",
+  "step": "1c8c0d766fbf2fce03b681256f548a5d401770e63419a82baacfdda197275a53",
+  "receipt": {
+    "success": true,
+    "transaction": "9e512d03c392b166e2c06b8481aeed21efe88f754da852754cc59c4609b091d7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "da8a69129726713380a207b3e23dd49eea96c599eb0016216742dfac4f203f9a",
+            "id": "hgnc:30627",
+            "root": "9e512d03c392b166e2c06b8481aeed21efe88f754da852754cc59c4609b091d7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:10:08.323Z"
+          },
+          "sig": "zXU3kahwCiJr9P4v_dDX4Pwi_s4tmHrcMpvWZbSyqLpZgHX_BuODLatpVC9F3cL0fKNtD0ILFM2J-jH_13QsCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30627",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30627",
+        "predicate": "label",
+        "object": {
+          "lit": "signal peptide peptidase like 2B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30627",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5b93ba4d323b88807f51e6166c575faf30cb83271ed2fba2854070650f5ec670"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30627",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30627",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3813d54d19b1b9ad88d9a2b5ec391052d3d354672c6ada01fc67581ea10dd8c4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30627",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000005206"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30627",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f067200bdc6f16ec8fe20cbbeb157331470e53d596a278a2698eee915912e44a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "7154144ab0474d12ad40d1d4485c2dba",
+    "nonce": "437923dc8ca59828a053d83badd3b78901ea0cca71b13a0c4499ca1b03724524",
+    "expires": "2026-12-01T15:15:07.769Z"
+  }
+}
