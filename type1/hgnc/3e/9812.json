@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9812",
+  "root": "013ed192d40fc128081135362aeecc6caee5eb9b90f309851df6783407868be1",
+  "step": "021e17bd3a616c6e3bff89ab4d23df40bc3469bbe37a1e3f25eae7b147d08c40",
+  "receipt": {
+    "success": true,
+    "transaction": "013ed192d40fc128081135362aeecc6caee5eb9b90f309851df6783407868be1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f31ddc75a98c6a200491acea76005893f2600fbeb519441f54176e0083f5c69d",
+            "id": "hgnc:9812",
+            "root": "013ed192d40fc128081135362aeecc6caee5eb9b90f309851df6783407868be1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:29.541Z"
+          },
+          "sig": "EIZaCvXyRyftgZWwI5amNghZw1nXi76HD_PyiMHOWYK3epAxeS9Bn8bY7owjUjYjBL2lmatlRfyC3y9cOcYOCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9812",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9812",
+        "predicate": "label",
+        "object": {
+          "lit": "RAD23 nucleotide excision repair protein A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9812",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8a7758af24f296591df6f8668026f1b2d66088f760ba89e21c4386850afc13ec"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9812",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9812",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:78ede52296a2b7aa2fcbd024449f79ea14f2a3e29a69a74aa55904056737529f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9812",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000179262"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9812",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:589c707e66e203a67282864634da0b114b2594ee80f99b85ff285876153ae74c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d37d552023964feaa290ce265be6f2a6",
+    "nonce": "c3f602616fe478ca22f2ce73e8881dc38fa23a953d48adc1440e4ab67fa494f2",
+    "expires": "2026-12-01T14:43:29.101Z"
+  }
+}
