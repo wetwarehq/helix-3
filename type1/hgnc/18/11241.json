@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:11241",
+  "root": "a8fb8921ad1558ffa8d189fc541404614f478397a54f1f79848da101c29ddea9",
+  "step": "70c8f94a8c693810f094b55bc885cbb73f0dca5c3c4dc3ec8c33960bca7b752a",
+  "receipt": {
+    "success": true,
+    "transaction": "a8fb8921ad1558ffa8d189fc541404614f478397a54f1f79848da101c29ddea9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "88781b3f26edd7630c00856d58ea98faa43d5b7b8704591bf34b4db8d875cb3a",
+            "id": "hgnc:11241",
+            "root": "a8fb8921ad1558ffa8d189fc541404614f478397a54f1f79848da101c29ddea9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:10:01.172Z"
+          },
+          "sig": "gmS706-1UbG4TOhWimU1auKifvbr_63hZ0IePc_LNRUdIvML7TStZgeqRnL6L7xzrKkXNnRVMm7-gdVa4795DQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:11241",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:11241",
+        "predicate": "label",
+        "object": {
+          "lit": "Spi-1 proto-oncogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11241",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9e5f15742619030c0fe81dabd2bbe77fb8d43c9b499e7ed08dc63afaecb376a8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11241",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11241",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b2871f24c1ef611129464968d491bf216b9474fefbd2a2f9882beaf0af476c65"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11241",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000066336"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11241",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f19eff73f78d83743ba79a9f8290f4047afa52008065214501a36d5f1e438963"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "de021f64e60c4e558b53ec0b0ec99d65",
+    "nonce": "ccdd51c19fcd3e3be67cc6cf3a77475e8e407cf435883cfcface4452d8847e23",
+    "expires": "2026-12-01T15:15:00.728Z"
+  }
+}
