@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9403",
+  "root": "3c0fa218997a9ff4ef81707bebbdaf4b49aa8d8783b65e1a9514d6aeae884fa6",
+  "step": "ef73e9f424956375f63afcf88dcb55310f75274cd7a395949da285cb647f8ab0",
+  "receipt": {
+    "success": true,
+    "transaction": "3c0fa218997a9ff4ef81707bebbdaf4b49aa8d8783b65e1a9514d6aeae884fa6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6b012b40f2d6107820b8e45c62893e345a35d06da9dda46c75ec3a79c0475590",
+            "id": "hgnc:9403",
+            "root": "3c0fa218997a9ff4ef81707bebbdaf4b49aa8d8783b65e1a9514d6aeae884fa6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:35:41.609Z"
+          },
+          "sig": "ClReHIGL2r5_JJB85xFqUvldFJYy2KrR65vCuNxp_NbRieT07Lm_mDIgNshb3ydSZllA3cZOYNgSSbZqGgPFDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9403",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9403",
+        "predicate": "label",
+        "object": {
+          "lit": "protein kinase C eta"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9403",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:537402c21096dcc0be3c2163026842321877f2eed5307e1a3cb6aa6c03866081"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9403",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q23.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9403",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:087ed88f21bc288ac2ac6b3d8721adc97cf3d5da73c11ae501d87d9c002fab72"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9403",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000027075"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9403",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:76857bc5a4433bb6ea25694636f9264156e2574c149102bdbb92858841130294"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fa529c4f072144ebb1bd7082d916c62c",
+    "nonce": "c14c521501f99480b658d2565ef2a85dbceda0fc7baec41f5e73e290ae85d973",
+    "expires": "2026-12-01T14:40:41.100Z"
+  }
+}
