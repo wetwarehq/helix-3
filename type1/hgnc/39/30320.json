@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:30320",
+  "root": "3eb24d0a8ff106adcfd687b4c69dc7fdd65d180ecf2033805576115678e566c8",
+  "step": "a4eed8f00437aed05099213e65bf310fda3562e0ee56115576290d9736149cdb",
+  "receipt": {
+    "success": true,
+    "transaction": "3eb24d0a8ff106adcfd687b4c69dc7fdd65d180ecf2033805576115678e566c8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2c47dca2169c2c2b4c6acbdad304132953aee4b74803b9b2b41f2ecc98606018",
+            "id": "hgnc:30320",
+            "root": "3eb24d0a8ff106adcfd687b4c69dc7fdd65d180ecf2033805576115678e566c8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:25.076Z"
+          },
+          "sig": "NYVywoOasLhRZmh-SsNlCQG_r19GeffqXUtYq309XGa5Qmmg6FIrOz29Pu3FRgFWfEhun3gZkgDX5lB1M3vOAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30320",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30320",
+        "predicate": "label",
+        "object": {
+          "lit": "Rho GTPase activating protein 22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30320",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f70b7e1e0f8d5c08eeb9ba979e909647e1fdec74930a96fe58d601d9fe1f9587"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30320",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000128805"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30320",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ca9194a28ee4137826c6dc8b825c0fddf154a4ca164c3b25a957f59167605cd6"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "495ad8bb135b4344bf02c3ebabbbb49b",
+    "nonce": "3d44608dac4ac6b711ef84e22adad9097edebd31ccb5006c2778d9466574ec09",
+    "expires": "2026-12-01T14:05:24.621Z"
+  }
+}
