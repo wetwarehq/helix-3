@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7172",
+  "root": "2efd80999db427c76a4fe2f3bd38737f435e18f639e22b4522cd1c400d996d30",
+  "step": "98308f574342c9f597b94c85c1a14a4f50464f90e296229d3093add64fc77417",
+  "receipt": {
+    "success": true,
+    "transaction": "2efd80999db427c76a4fe2f3bd38737f435e18f639e22b4522cd1c400d996d30",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d97f356f94283fabec861fc50e119320f126c84573d7e0b75549016037114ade",
+            "id": "hgnc:7172",
+            "root": "2efd80999db427c76a4fe2f3bd38737f435e18f639e22b4522cd1c400d996d30",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:14:04.664Z"
+          },
+          "sig": "hAorabM6gEudbdthJLKk1JpD_Pg5rhsKbF_ybUiwIP1rIXRGiJ74CW3Cq_gm8F3ZdZik3FtRtB_ERGqerfLQCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7172",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7172",
+        "predicate": "label",
+        "object": {
+          "lit": "matrix metallopeptidase 24"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7172",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:39c6f5ec09697762c31c7d347176f2427eb6086b53973de2a0216942fb727380"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7172",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20q11.22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7172",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f86b3182691fc6e6ed3942739a759ccdbdb3bf787252ba9558c034b3b516ad7b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7172",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000125966"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7172",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1825c172ff686bcf945a1b6fdbcac606298816dbd0b97a828bf880326a5b60cb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a02c78e280784d77b2570fce0e52790f",
+    "nonce": "03d24d3e891abdaf9500ca277538052b71ca3b36203adfe6cf861058a5f4ce93",
+    "expires": "2026-12-01T14:19:04.227Z"
+  }
+}
