@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9765",
+  "root": "aa52d56b95ea4fa147ce9d7e0187a2f0709de1dd4bf36edae490c0fde55520a9",
+  "step": "3a899c8a921df7d978786e8f2d8bac3724bcbb0b8968a3d0e80b62665579cc0f",
+  "receipt": {
+    "success": true,
+    "transaction": "aa52d56b95ea4fa147ce9d7e0187a2f0709de1dd4bf36edae490c0fde55520a9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "572b6021c9f392d66dff019f0e67fabcfc8c9772164faf9b7b81ccbeb2d68499",
+            "id": "hgnc:9765",
+            "root": "aa52d56b95ea4fa147ce9d7e0187a2f0709de1dd4bf36edae490c0fde55520a9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:17.897Z"
+          },
+          "sig": "dByyfCYxBA5BEICWOYzZZkKfbG-2QkxrGa1n3HwJ84_KUOEaAONPFjUwazU6JhaIeV3cToMyWIsEQxrg_dJzAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9765",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9765",
+        "predicate": "label",
+        "object": {
+          "lit": "RAB24, member RAS oncogene family"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9765",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7c935cc96fc152f6d4b20c5c049846cfddae3fd42e001c227c9b258fa787ed44"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9765",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q35.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9765",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9a26b479e608bf8b5908a39987af51c161eadd9e6abee5b9e9a893a308181a33"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9765",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000169228"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9765",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e722d6e4ba7d946f8ecfce59e97fea8260f5796009effbbe925730f1b8a3d7ae"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "20b2bd9531874831a3f41fa97beff7ba",
+    "nonce": "f90c0083e0d8ded843e8bf008b499e2581877e3c4a40c40b497d865b82d0035d",
+    "expires": "2026-12-01T14:43:17.481Z"
+  }
+}
