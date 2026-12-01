@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4098",
+  "root": "a7c6fbc8a798a482ffeadffe3ea834a532c1b8b294a9bdfee02bd4c565ef140c",
+  "receipt": {
+    "success": true,
+    "transaction": "a7c6fbc8a798a482ffeadffe3ea834a532c1b8b294a9bdfee02bd4c565ef140c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "54b0995723bd775543660ebe02919131fd4aade852f26d5b6f616377ec628046",
+            "id": "hgnc:4098",
+            "root": "a7c6fbc8a798a482ffeadffe3ea834a532c1b8b294a9bdfee02bd4c565ef140c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:40.754Z"
+          },
+          "sig": "al8hzbSPtnCxtSHYOoAAy3bw_S9Z12WUPCPK4y85OtmxEPzNeAnppy12l6s67PdMzJdHlmth495pbbQPLo0ABw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4098",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4098",
+        "predicate": "label",
+        "object": {
+          "lit": "G antigen 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4098",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1d33e8b2f49aa577c7839db67d7d4794a6b420090aac0624b366120248d12ea0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4098",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xp11.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4098",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3535da0a91832a3ba8565f7573204ad0fc0215f347d02e28ab6ade0bd9ddd910"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4098",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000205777"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4098",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:78aca8bc5be456f8936e281290cf62d0c6c3fc7231aef72b6d0e4b3ad5ecb264"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2159c651d7d24391a9d82f42724a86f1",
+    "nonce": "e40c5c1e316e316d1f3ae549222b50a404691766698fb7b789c8df5c76519704",
+    "expires": "2026-12-01T12:37:40.274Z"
+  }
+}
