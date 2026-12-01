@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6180",
+  "root": "7ad1955088a664025589746c48b405f4f2a57141c772afea2ee986c9bb328713",
+  "step": "496563f001d3f500335be56d4bfe3c03510f4c385ef4bc2b7c4631b324b1d357",
+  "receipt": {
+    "success": true,
+    "transaction": "7ad1955088a664025589746c48b405f4f2a57141c772afea2ee986c9bb328713",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8c88e0cf3d1d7c5ecb55a495c01efeeb0696e20649cf4b361f8d6bf3932f142e",
+            "id": "hgnc:6180",
+            "root": "7ad1955088a664025589746c48b405f4f2a57141c772afea2ee986c9bb328713",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:36:55.552Z"
+          },
+          "sig": "QKpdzEHBuWkZrP3TWEvoHwVnZu4ano_80tji8PykCapICvY_b49NHRfdUCjtgSojIkXoQF6AjFhFIVYKGYh_Dw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6180",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6180",
+        "predicate": "label",
+        "object": {
+          "lit": "inositol 1,4,5-trisphosphate receptor type 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6180",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d121697b96c6d226b0b576b7e00590705e98f811daa68962839de47755195803"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6180",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3p26.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6180",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:a77414540f4465f9539d920fd25e10a19a09218d3608aa50b0e356e92490322c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6180",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000150995"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6180",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3c711e202f24e0fe83c7d0adc1ac36c7f8426ad674e1860a40c849c4dc8731bc"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "069b214ab207431e99d8790b53025029",
+    "nonce": "572ded390e7e21720849e17efc29664c471d8cb4c255b5b773dce91ce7a2fc3a",
+    "expires": "2026-12-01T13:41:55.113Z"
+  }
+}
