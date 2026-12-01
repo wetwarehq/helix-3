@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:745",
+  "root": "3955f697892e1c6131458c3f93dcaa699ad1c96ad7ad7ffac0166acd811c88ac",
+  "step": "fd2028a96b635181509210afdb8786f32d9f3bc1a312757d378fc6614b4c648d",
+  "receipt": {
+    "success": true,
+    "transaction": "3955f697892e1c6131458c3f93dcaa699ad1c96ad7ad7ffac0166acd811c88ac",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b7e00a571fb30d6c643918e2bece9231e71cd41a788a13ad142bc3a7d2d313d1",
+            "id": "hgnc:745",
+            "root": "3955f697892e1c6131458c3f93dcaa699ad1c96ad7ad7ffac0166acd811c88ac",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:01:45.098Z"
+          },
+          "sig": "iz7KlKFkhMsL0ZLfray8c05o2-P9dIK1VhH6aKH-cU42xsdsMzkUuY4ohwBotEcdlLgJMfQ3DnjZd8iVWZDrBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:745",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:745",
+        "predicate": "label",
+        "object": {
+          "lit": "agouti signaling protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/745",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:edf6ef13d658f362dd7476c87a472ef6b14dacc2b56a3ebe247456af6561f9e0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:745",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20q11.22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/745",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f86b3182691fc6e6ed3942739a759ccdbdb3bf787252ba9558c034b3b516ad7b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:745",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000101440"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/745",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:612a667302a7fc9f52e7a720bc9ee39ca3c5e6341a5f1824c6a4a78c6b5afcee"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "7b06f1eedbfb4b7095b929bb42fbdd6f",
+    "nonce": "cbe379f6929231e234de8f90dcce52cbb8c5a37c8f98cb3957a53fc0dd7c403d",
+    "expires": "2026-12-01T14:06:44.714Z"
+  }
+}
