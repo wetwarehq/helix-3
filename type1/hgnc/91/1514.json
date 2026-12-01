@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:1514",
+  "root": "fe1f1d055e7a3f89e7a52c432fd556a8c5aec129020aa58244250957f4f5e4b1",
+  "step": "439481e8f49af9facc5bf872a794aed471fb7c491bbc9b48c64214c9443da3ca",
+  "receipt": {
+    "success": true,
+    "transaction": "fe1f1d055e7a3f89e7a52c432fd556a8c5aec129020aa58244250957f4f5e4b1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8a3080da76b88bb6fa2d1988d2f870dd845b37fcb72f67353f4a1a8a68a083a0",
+            "id": "hgnc:1514",
+            "root": "fe1f1d055e7a3f89e7a52c432fd556a8c5aec129020aa58244250957f4f5e4b1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:06:01.124Z"
+          },
+          "sig": "z9M9Zx39h2Qic_2ty5FSYjmhNF0uwjW4lam3PXEX4nbHUkH6XzZd1D2LVsf0SHdQyjJfkZQTcXloOFXk-N5IBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1514",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1514",
+        "predicate": "label",
+        "object": {
+          "lit": "calcium sensing receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1514",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6d9f96ed95957feba3cd147aea9823fb16b0bb88b248d28d7388528b904d656e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1514",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000036828"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1514",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:15ce9f01d75b690af25c749d3f0fc828ebf672ca4b97d2a7bfb66c0ed82bb2a5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6c19bced10944fbf83d3c73cabf735a2",
+    "nonce": "a4f278c23512db5b6045acacfa6aafd27f246944e7301f9976b6668608e438a4",
+    "expires": "2026-12-01T15:11:00.631Z"
+  }
+}
