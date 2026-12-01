@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9611",
+  "root": "ab244e2d11fefb6a220b31ef31c87b9bd5b7d80967dfe792a4a74a202178f595",
+  "step": "e9248aa7dfa69c6e63588e065f6a395bfdd8c579ad1928f885ce4f3a70005e06",
+  "receipt": {
+    "success": true,
+    "transaction": "ab244e2d11fefb6a220b31ef31c87b9bd5b7d80967dfe792a4a74a202178f595",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3dd1e48fbef5f848b2ba780d58336d409ba3c64d55ed63369759979a54b9cc28",
+            "id": "hgnc:9611",
+            "root": "ab244e2d11fefb6a220b31ef31c87b9bd5b7d80967dfe792a4a74a202178f595",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:20.505Z"
+          },
+          "sig": "laRTPX9ROIwoHGydIMbQzF7QnCvBW1gnFNR4bNBQ3CKWLRP12LsicwoWxzPOSl2wb2_n9Jr0bHpW1mo5sv_rBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9611",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9611",
+        "predicate": "label",
+        "object": {
+          "lit": "protein tyrosine kinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9611",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:997e5b4662b63b9ecf61e5264cd8cfd432bf25cd162fe4e483a77304e825aa22"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9611",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q24.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9611",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:780d0130cce22c0e3d13ff5b70f5284172e40f52442d428c61487d8ef1ccab9a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9611",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000169398"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9611",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5f9046dc6fc889c9f17db22604a8a587770de3cc866645855597788d54102577"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9bfaf1e07f4241d79668fdcb681835ad",
+    "nonce": "51789b201c0e65f5e292a0a9d0a41bf26838a3a9ce3847b0586f4495146da6e2",
+    "expires": "2026-12-01T14:42:20.102Z"
+  }
+}
