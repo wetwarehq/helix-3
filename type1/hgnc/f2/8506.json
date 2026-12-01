@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8506",
+  "root": "1679c6b35a6b0ac4f258a15ab05fff4519c60712588ed6e8bc6145c8ef359f01",
+  "step": "5eb185b2b30794c5ace931923f024ebddd0d61d4d7d811c659541d1e3d6b9450",
+  "receipt": {
+    "success": true,
+    "transaction": "1679c6b35a6b0ac4f258a15ab05fff4519c60712588ed6e8bc6145c8ef359f01",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d5ad46404302de54ba8a72e916146112684aef69bb591b7236836b570dc9f24a",
+            "id": "hgnc:8506",
+            "root": "1679c6b35a6b0ac4f258a15ab05fff4519c60712588ed6e8bc6145c8ef359f01",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:25:30.855Z"
+          },
+          "sig": "AqSOtEaz7fjc27tpxmLRu_gxuGYomOZvm5nZUamGbNoy2eVmZaAlTQdxC9SUlOyGp7JYdnf-HxchBmwHWB8FDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8506",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8506",
+        "predicate": "label",
+        "object": {
+          "lit": "oncostatin M"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8506",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:14296bc2b03de06cc6faddd609c98f8b899e9f02ed1966dffa960f6c3e181e23"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8506",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q12.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8506",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:85a6f6e321f55fe2eaebb8157df10acbf147d36bd6b981c59117715f077dd7af"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8506",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000099985"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8506",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a0fe6e3330fd4d70d6e43d9dd15b85c3698b7bd08ae905f431e66e8f82706142"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2b15545ab7064a0592e7f8c045fdabb8",
+    "nonce": "adadb2eb3793859f1848f84aa58c5f9a50aa2ed8206119ba3a37c0188dc5cc32",
+    "expires": "2026-12-01T14:30:30.433Z"
+  }
+}
