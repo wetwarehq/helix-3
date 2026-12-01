@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:23606",
+  "root": "6328e99f6e848ef6f6999d612d18eee4dfaca5290730f721e837487547667d39",
+  "step": "2b361787241dab5d89ebb9e3bf184eb5e521fe0c21a0f49e8f107e27f73adeb7",
+  "receipt": {
+    "success": true,
+    "transaction": "6328e99f6e848ef6f6999d612d18eee4dfaca5290730f721e837487547667d39",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cd67feaf041adc282de19daebc5cbdb4134652d2e97a84bab0dd3e9ed44a460c",
+            "id": "hgnc:23606",
+            "root": "6328e99f6e848ef6f6999d612d18eee4dfaca5290730f721e837487547667d39",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:43:56.683Z"
+          },
+          "sig": "fN-gpmK7DBhROJcl-j_czmO7M7Npj4kX1zF_m7zlWc7hcewt8vP2PftrZmG14pkbTHnvO3is2WNMjo73AUfFAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23606",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23606",
+        "predicate": "label",
+        "object": {
+          "lit": "keratin associated protein 5-11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23606",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0b47c153f0bec4dbdf89878b063ebaaa712be0ee6b1f575c7aaae5c2a143fddd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23606",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q13.4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23606",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:df64c67a397138be7441abc4875c3b1560d8b840eb91b297f0995a078b4d509c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23606",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000204571"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23606",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:693070b657af60f21457648f926b66ad23703dfbf9a9000e0fc6c568217c4cc4"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8984fb5c6ec440b8b135d9be6a4eb14a",
+    "nonce": "c8bd85a1734149a0fa4291d1c54f6f23764fd115e60c6d41816816655e680c85",
+    "expires": "2026-12-01T13:48:56.044Z"
+  }
+}
