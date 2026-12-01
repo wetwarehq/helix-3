@@ -133,6 +133,8 @@ async function* pmidLane() {
     const d = await getJson(
       `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${q}&format=json&resultType=idlist&pageSize=1000&cursorMark=${encodeURIComponent(cursor)}`,
     );
+    // Europe PMC unreachable is not the end of the list: wait out the cooldown and ask again.
+    if (d === undefined) { await sleep(60e3); continue; }
     const rows = d?.resultList?.result ?? [];
     if (!rows.length) return;
     for (const r of rows) if (r.pmid) yield "pmid:" + r.pmid;
