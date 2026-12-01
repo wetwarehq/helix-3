@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:33787",
+  "root": "650bb395539e62512003f7e2683e4af1273fcd188bbe8d712253718890fc1e59",
+  "step": "317c3d5bbe19c7cd7a2f0bfa6e0de7247332e3c96d7ef5b00b5ee6ae51f79b36",
+  "receipt": {
+    "success": true,
+    "transaction": "650bb395539e62512003f7e2683e4af1273fcd188bbe8d712253718890fc1e59",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e17500c3f74c2316739286c2b969f80613a34ab026fd94d295fb8d947f93d5f6",
+            "id": "hgnc:33787",
+            "root": "650bb395539e62512003f7e2683e4af1273fcd188bbe8d712253718890fc1e59",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:42:21.543Z"
+          },
+          "sig": "edR-tx56dRVJrOwRhyH_6F6x3ocWhU9xLMGA1bPEqwG5TX3ep-EuKl6JbbQSPMR7Y51EO6Sy9MOtrWsTocfpBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33787",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33787",
+        "predicate": "label",
+        "object": {
+          "lit": "EEF1A lysine methyltransferase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33787",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:489c0830e141be36a92367c82d13e31d0e1996b02675d1e2392545f2e2c3e6f9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33787",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q26.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33787",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8d9c33ead668c97afcbfdc26ee830909b2cd0cea8afd1539420af9cb359fa681"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33787",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000203791"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33787",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:47ab06034e33c437abc253ea57c861a36bc05fb51fd04ac7db41fd87bc8db7ac"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "98119a6ace7644149d49cc96e02d7682",
+    "nonce": "61f9a1ee905414475168c23e877d7484c1ccdcf55115ff7e4d33c6db065b1841",
+    "expires": "2026-12-01T15:47:21.089Z"
+  }
+}
