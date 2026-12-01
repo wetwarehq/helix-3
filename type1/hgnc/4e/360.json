@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:360",
+  "root": "d1c2ab68ce1b65246b7f3a85b9cf18b4cdf87f150b2b7827e3aaa01b67de9222",
+  "receipt": {
+    "success": true,
+    "transaction": "d1c2ab68ce1b65246b7f3a85b9cf18b4cdf87f150b2b7827e3aaa01b67de9222",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5d6ab1f11516bb6908f851491244e1eeb0b3897f01299647e47d689534cf648b",
+            "id": "hgnc:360",
+            "root": "d1c2ab68ce1b65246b7f3a85b9cf18b4cdf87f150b2b7827e3aaa01b67de9222",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:26.041Z"
+          },
+          "sig": "vvTs-pp6K79tR11XJhGPnumNsjMqviYkyvk2MLzas62QZ-EwRdQzMwAeeVysr0p2kYGL37kKiK5rPN42kXRgBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:360",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:360",
+        "predicate": "label",
+        "object": {
+          "lit": "autoimmune regulator"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/360",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1a69948cc9a8bd38e7b74934b0c0574908f28c536f41f815147646dcdb6e7f0a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:360",
+        "predicate": "located-at",
+        "object": {
+          "lit": "21q22.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/360",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c279eb8bf74da1971fd8a0b424ab850cd77a5122aa18783ac92b9e850ece4c5a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:360",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000160224"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/360",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8355f94d50e8dfaac6c81c7fe1032d7b9276b53ee7c5f020685c2c574411b458"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4520ae5753d74c3497c8e3bfe643b531",
+    "nonce": "f07a97871e20a000cc95fe81b860c75074e92e247c2f600c36b145001c0e8ccb",
+    "expires": "2026-12-01T12:31:25.588Z"
+  }
+}
