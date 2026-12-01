@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1991",
+  "root": "fb5f3fb148a376b714119e6792b2771f2ad062005fe8a2afd051b3c0f46b6e44",
+  "step": "2b867d5b1feb66eaaeec64d7f00e194b4271bc338ac11ffb152fb8b58a7a3e8a",
+  "receipt": {
+    "success": true,
+    "transaction": "fb5f3fb148a376b714119e6792b2771f2ad062005fe8a2afd051b3c0f46b6e44",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "716d8847d8db5bbf8e9d28fc04d6480eed050398ec22421377231d9728bd595e",
+            "id": "hgnc:1991",
+            "root": "fb5f3fb148a376b714119e6792b2771f2ad062005fe8a2afd051b3c0f46b6e44",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:34:02.957Z"
+          },
+          "sig": "OEgSb0U9Id5dVLVTyfgrIBXCnlkl2MAeCwxJHSykTMXDHdBUg7mBXBtoerOP8sL36DoIdiO2mChtJ4RqsWTnDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1991",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1991",
+        "predicate": "label",
+        "object": {
+          "lit": "creatine kinase B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1991",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f7935f2c0fd61b52f316edbb6a6ab06736c57809eea3cd12cf68430124f93482"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1991",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q32.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1991",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b397fa0c20e68c9160f55af45e5910aedcad375775cf66676e002b7d047ea4fd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1991",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000166165"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1991",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f3df472c699ca0af779ee3e77e3c216b26256358092bb7f9bb0420ca8a3f0502"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "47553259af27463e89691734d67d58a8",
+    "nonce": "5845c4c26d4afae776f4292b6f87f96ae678fda815e7457b0dc14021d1f0151c",
+    "expires": "2026-12-01T15:39:02.515Z"
+  }
+}
