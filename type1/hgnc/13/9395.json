@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:9395",
+  "root": "380f1f2772ca8088780d53e5e4020798c78ef3673d3d8fef933605a3a1c3356e",
+  "step": "29780f8fd4444a4de59ebf3b65abbee411d9f1e338dcb69f0ad85ccd70e4b015",
+  "receipt": {
+    "success": true,
+    "transaction": "380f1f2772ca8088780d53e5e4020798c78ef3673d3d8fef933605a3a1c3356e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6b18a5bbfc22261e70408d91c6f4d346a8aebe7e5857dcf8283f1a7f96ed3840",
+            "id": "hgnc:9395",
+            "root": "380f1f2772ca8088780d53e5e4020798c78ef3673d3d8fef933605a3a1c3356e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:35:40.750Z"
+          },
+          "sig": "Zs3CzWgOg6jB_0mPZoQXdUen4m3mRSRUc7Wqki_hEQPubuLn2wmuK7UkJdbses5pDC82ffaIjyeRIbRaF2S8AA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9395",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9395",
+        "predicate": "label",
+        "object": {
+          "lit": "protein kinase C beta"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9395",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9517752eb350efc6f031b5b074309942fc3f31b7ec00a2d64d2bc92dd6a99a52"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9395",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000166501"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9395",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c763513a9696a37b9819c37d8b2942c943b7de7f89abfeb26d979b3e54ab2675"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "57774dea86b746a6a308ea386152645b",
+    "nonce": "8830b9540c42367b4a0f90c84b9650dfa49e2be93aad17c07b80877346e780f6",
+    "expires": "2026-12-01T14:40:40.339Z"
+  }
+}
