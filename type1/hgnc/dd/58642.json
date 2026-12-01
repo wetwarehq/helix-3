@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:58642",
+  "root": "2ee6fd96baa921defc34d81a0b9263c61fbcc449cb647a89e34db7ded00cef2b",
+  "step": "55aa8a962bad8ec75ccd16bf4e160f4913f88d4ae8ba7df2eef04665527efaff",
+  "receipt": {
+    "success": true,
+    "transaction": "2ee6fd96baa921defc34d81a0b9263c61fbcc449cb647a89e34db7ded00cef2b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "285220effd3d0721d5b1340b3909077e21c1286b99dd98fbd7eb97619615a2aa",
+            "id": "hgnc:58642",
+            "root": "2ee6fd96baa921defc34d81a0b9263c61fbcc449cb647a89e34db7ded00cef2b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:20:41.663Z"
+          },
+          "sig": "PufAnm2ZeS8dVs181Oy_aaaH10OaOz3ivPBdth5dLxuxk_xZ4EpGlgDN4tkRrQ8Mz8l9qmx2hSglo6mzhHopAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:58642",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:58642",
+        "predicate": "label",
+        "object": {
+          "lit": "NOP53 pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/58642",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1bf4a1243671a3bf29b3e9b3656c13cf5b43bb1c7272401ff107831063d36b25"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:58642",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000277654"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/58642",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0387fdf14d01c398dff995b2fc4f52fd6e2da60d71a7708c6d03c787c2ead9c8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ed816e6bc2b9434b841ef0bb467c9ed5",
+    "nonce": "7e7531961bc7c5b80fe5d88d5b491ab551ffc94951ad9da185a55b058708d65a",
+    "expires": "2026-12-01T14:25:41.232Z"
+  }
+}
