@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:29847",
+  "root": "504a9cb516be9785760b723edbfa5871b528b8ac8e7367da120ae15715e78345",
+  "step": "72a35880abb0fc810aee5787bb2024de8cd7f29e3575f42a68483d2fce6e4713",
+  "receipt": {
+    "success": true,
+    "transaction": "504a9cb516be9785760b723edbfa5871b528b8ac8e7367da120ae15715e78345",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e7057275395a17ea48092cf695dde74d19a8b530047b3c36e88abd1e8e04c0e0",
+            "id": "hgnc:29847",
+            "root": "504a9cb516be9785760b723edbfa5871b528b8ac8e7367da120ae15715e78345",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:18:46.129Z"
+          },
+          "sig": "eotQ7q9nPo7xYOEoMT47wpUz8d6JTmTSsxjypvp0HM14D-EaGDKufN19loyCvGpavOWCI9E9EvhoIN1Q0W1lBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:29847",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:29847",
+        "predicate": "label",
+        "object": {
+          "lit": "NCK associated protein 5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29847",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:be7811eb973b6ff65e568c1d775206185236303f99b2d08848b699dddc2f02ba"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29847",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29847",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c26ccefdfe845ad3c5afd133cfa41dea848d400f0877506d74ec3a331eaa5b55"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29847",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000176771"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29847",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:344193f64da2dfd64380e8f6c666f64fd8946e47e5e9517e8fae81f459455dc8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9db52815d5b84a179b42b9ffbbbf5b3d",
+    "nonce": "82a15f824c7abeecad3309e3db5c030ae1fa5ce997bdba10369e243b2c3de76a",
+    "expires": "2026-12-01T14:23:45.733Z"
+  }
+}
