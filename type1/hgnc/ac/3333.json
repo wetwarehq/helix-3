@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:3333",
+  "root": "ba79f5194a2b5b88f20bf02ea20cf8411e68fdb240edbabcfc5639776f47675c",
+  "step": "22ea3b9841e62c613cd356569e23bbbea1f3b64f35d5be20164e925dc2aebb02",
+  "receipt": {
+    "success": true,
+    "transaction": "ba79f5194a2b5b88f20bf02ea20cf8411e68fdb240edbabcfc5639776f47675c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ba3320631fd7b57aabe1bb842a61ac48ddeeddaaa172ff431dcae1bf8db921bf",
+            "id": "hgnc:3333",
+            "root": "ba79f5194a2b5b88f20bf02ea20cf8411e68fdb240edbabcfc5639776f47675c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:43:43.104Z"
+          },
+          "sig": "V_HyyH6FPg_DbsOU9zXQgwviK_ogtYdUqCXg-y9ZbGF-cuygDWsakUyMbOw4x33tMQeXiWmjN6IKSzh2JL5lBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3333",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3333",
+        "predicate": "label",
+        "object": {
+          "lit": "epithelial membrane protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3333",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5168527c44e948fabac2880cb1054178e867b512da47b8f8588713bdfe1598aa"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3333",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12p13.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3333",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f53ee0d91eed03bd0f9d04be3ddac1c02b69e2fd3c0fa5c719c9e2b0922962b8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3333",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000134531"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3333",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1b1697c8cc8ff3a9c0ce2e61671be68c7c58ad8350492c22131a6112fccac9dd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cdec3ab0b460425f8b9b924ef3d689ba",
+    "nonce": "5e88da5e0c789cd330f561d97b9dce18a0fdf187eac40f7e3682c2c8b0e2958f",
+    "expires": "2026-12-01T15:48:42.719Z"
+  }
+}
