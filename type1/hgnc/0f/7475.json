@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7475",
+  "root": "6e478a8d349c7754415248560fb76117944636cbe9ce334a8c534a834a3654e1",
+  "step": "95871363d217c6b81ec0d07cc68b300f767f38ba8d19c4229b41f2aa3d334265",
+  "receipt": {
+    "success": true,
+    "transaction": "6e478a8d349c7754415248560fb76117944636cbe9ce334a8c534a834a3654e1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2d492351c5608793007ef7fec0ec336d50fae15bf7398c3c5cc1c4f99ea30a29",
+            "id": "hgnc:7475",
+            "root": "6e478a8d349c7754415248560fb76117944636cbe9ce334a8c534a834a3654e1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:26.620Z"
+          },
+          "sig": "IiH_saGucb4ti5h0ndVSKwwyCgZg6nQxfFlhfM9Q-EYM0wxeX4ylOcyE5R2pdNYYj1kn6OnyuCejqZEvhKIoAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7475",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7475",
+        "predicate": "label",
+        "object": {
+          "lit": "mitochondrially encoded tRNA-Ala (GCN)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7475",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:21e11a9e891400b5f26f15b04cbc969d4cb501bcf110d77195fd19551471ffd6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7475",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000210127"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7475",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4d1877b2108f5a82fd5ef8a21597f1b1ab8807fc012ef075b4df16ef44caf934"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "16811fcbf079409cbcc98a7f5afe5d3b",
+    "nonce": "c1e2a6791dc622bd2fd2e6961a9d69705f992f57dd4c573aa031c7a8d1ab9f5d",
+    "expires": "2026-12-01T14:20:26.112Z"
+  }
+}
