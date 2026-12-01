@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:46123",
+  "root": "bc67a0ca0155d74267626edd1075775c5be46e653264f224dfb971e28baad79d",
+  "step": "1fb8afaf79ff496ea91a0b32cbc22db685c9cfae2b80a1dfe83f1a68cdfdf074",
+  "receipt": {
+    "success": true,
+    "transaction": "bc67a0ca0155d74267626edd1075775c5be46e653264f224dfb971e28baad79d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec507b6b3419439739fe1fa15448855c659143ad825ae8807c045c835737c542",
+            "id": "hgnc:46123",
+            "root": "bc67a0ca0155d74267626edd1075775c5be46e653264f224dfb971e28baad79d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:41:44.419Z"
+          },
+          "sig": "9_XjQs9BJSUP0SzPld2o4oQ39p8tI6IX9Fi57YINK4V9RJVXJxsmNuM-Gus9sVRYtNCli7let1xVObq6S39mBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:46123",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:46123",
+        "predicate": "label",
+        "object": {
+          "lit": "RNA, 7SL, cytoplasmic 107, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/46123",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8a89d21f86b5d96381c9fe769767de26959cb33040e3960222f234bae10a601a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:46123",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q21.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/46123",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8c82b0f8af612edf58a1c75b67f7bc118b0c42baf35fe65f4f6e66297cc96ed6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:46123",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000243424"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/46123",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:888aab49212a439bc657d96ab7cbce94210e782b3008e9e016451eb3e7d1f1d7"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8aab6df4e1be4e3a85165cbd8eb0bf6d",
+    "nonce": "78aa3ffaa49ebe75bc9fa10a76c730fdb32197725f9c6331fdc86eca71187990",
+    "expires": "2026-12-01T14:46:43.964Z"
+  }
+}
