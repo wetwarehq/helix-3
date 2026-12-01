@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:90",
+  "root": "9b1137ed39362398ca9fb294c5f6c3462be3b000dcd0b2e18cc857816610af6d",
+  "receipt": {
+    "success": true,
+    "transaction": "9b1137ed39362398ca9fb294c5f6c3462be3b000dcd0b2e18cc857816610af6d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5190c04b4f3a31fac6afe379a373517ce0d1c8fef7a0c643b9d4193929430aa0",
+            "id": "hgnc:90",
+            "root": "9b1137ed39362398ca9fb294c5f6c3462be3b000dcd0b2e18cc857816610af6d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:19:39.388Z"
+          },
+          "sig": "LrbvahS--fs0H8i4-wvwzViDnM_dPLUOmilDAQMj9LGpQnnYqUjoYS5algn7dXVNxBXmMg8-zZabI-eqQr1JCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:90",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:90",
+        "predicate": "label",
+        "object": {
+          "lit": "acyl-CoA dehydrogenase short chain"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/90",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a93e07b030373896827f3a122ebd901d0200274fc7b109875284591946bc95af"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:90",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q24.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/90",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:790bb5ba634973d69ff32318f24658804e26cb52e996885e04975f9ad8101048"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:90",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000122971"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/90",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:45b7133755ef2b8adf5bccb8c0d0ad26b8828f0278c21239e409ee4faea29b70"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b8a7e559d43a48af9780ff43779e9180",
+    "nonce": "4846a63eb79f2301a4e83aa0e0da26c7474b1337b67ce41d54444e5abce88a44",
+    "expires": "2026-12-01T12:24:39.013Z"
+  }
+}
