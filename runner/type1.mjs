@@ -164,11 +164,13 @@ async function pace(id) {
 
 // Round-robin over the lanes, so every authority shares the load.
 async function* ids() {
-  const gens = LANES.map((l) => LANE_FNS[l]());
-  while (gens.length) {
-    for (let i = 0; i < gens.length; i++) {
-      const { value, done } = await gens[i].next();
-      if (done) gens.splice(i--, 1);
+  const lanes = LANES.map((l) => ({ name: l, gen: LANE_FNS[l]() }));
+  while (lanes.length) {
+    for (let i = 0; i < lanes.length; i++) {
+      // A paced lane with a full queue sits this round out instead of parking workers.
+      if (lanes[i].name === "pmid" && lanes.length > 1 && pmidNext - Date.now() > 2000) continue;
+      const { value, done } = await lanes[i].gen.next();
+      if (done) lanes.splice(i--, 1);
       else yield value;
     }
   }
@@ -322,6 +324,8 @@ async function worker() {
     }
   }
 }
+// SIGTERM drains the workers and checkpoints, so no sealed page goes uncommitted.
+process.on("SIGTERM", () => (stop ??= "signal"));
 const timers = [setInterval(report, 30e3), setInterval(() => push(), 120e3)];
 await Promise.all(Array.from({ length: CONC }, worker));
 timers.forEach(clearInterval);
