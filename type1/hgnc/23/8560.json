@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8560",
+  "root": "7cf932f5643cc59b5c3356f964333dacc9ae4726fc14f66c311cb4a579192044",
+  "step": "2ba255329ab786b7c8771a1bd42bd95deaea4d6e5144482e63136b87e8230841",
+  "receipt": {
+    "success": true,
+    "transaction": "7cf932f5643cc59b5c3356f964333dacc9ae4726fc14f66c311cb4a579192044",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a19c60b4a244fb7e79848653000c78fa65f6a9d0d3f888434d502ad323906eb0",
+            "id": "hgnc:8560",
+            "root": "7cf932f5643cc59b5c3356f964333dacc9ae4726fc14f66c311cb4a579192044",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:25:48.671Z"
+          },
+          "sig": "Ree0_AXYzPEipDmV8liGQtaV0auR0AWrwYee0UI_YiUaP9piGWYYpiPF0MFRAEfjvgzISbsglJBKpX2Cduf4Aw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8560",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8560",
+        "predicate": "label",
+        "object": {
+          "lit": "poly(A) binding protein cytoplasmic 1 pseudogene 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8560",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:b2681d610172d7a795e65038e8ef58fc876feeada10762281165fee2af5a3380"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8560",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xq13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8560",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:a023318bfaf7f3f31c45330fa06e0527c68ab9ba2a68996640e1565d876c71db"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8560",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000230673"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8560",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:75621b35c113fc366aa253a4465e342901c579b45912a670a3f1070e7e3f106d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2689ecc0d185470eae57875bbc921f4a",
+    "nonce": "d5b0db6028b53c9654db21bae6bee66cf7bc6428c34b3b555f64cb4913934199",
+    "expires": "2026-12-01T14:30:48.224Z"
+  }
+}
