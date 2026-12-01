@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:55123",
+  "root": "036da612c4138cfd30aca917885c91cec0973cd4fa455b3c3cfe39047d5ec9ba",
+  "step": "5ecf4169c885fea1ffe3d6cedfaf83b53ddf0957cd839b0aefe9867f2b20d878",
+  "receipt": {
+    "success": true,
+    "transaction": "036da612c4138cfd30aca917885c91cec0973cd4fa455b3c3cfe39047d5ec9ba",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "704024adad1a325d44396ab700e87e9944fe9788e865331d110da864ba4a1de1",
+            "id": "hgnc:55123",
+            "root": "036da612c4138cfd30aca917885c91cec0973cd4fa455b3c3cfe39047d5ec9ba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:12:57.202Z"
+          },
+          "sig": "BAS4f6P2OQ_cgg9ha6hp8-EQdJtVKw5Sgml-iBbgw1OP65Jpn8g-DvWqd85p32XneNKEfpphexn3B8zLW7TRBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:55123",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:55123",
+        "predicate": "label",
+        "object": {
+          "lit": "TARDBP pseudogene 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55123",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ed66e15067917804c7038f8d80ea30263d2b069391f5d7b8e49f61465574e85f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:55123",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q12.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55123",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2c809bad5d1c03a37e4b7b7c4135bf3c0e8de43f322e6343349c5aa3e850821c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:55123",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000253555"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55123",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:196d7e97cf9726ff80d5768288ccaaccd1d8a075efd45edc306df2c0b551cd87"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "dfc964afd25142dd9b167b399649c205",
+    "nonce": "1053707f808f56d8996050338245fc9d6c6f0f8ac28bd45b43b4a780dcd92e85",
+    "expires": "2026-12-01T15:17:56.784Z"
+  }
+}
