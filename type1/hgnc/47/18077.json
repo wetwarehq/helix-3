@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:18077",
+  "root": "30b453d12643e4ccede30726d7d887138abd7549f91ded1dba92f8676fe45afc",
+  "step": "2a599373edb34282e1260b125831f4c90f8719621f84e78f96ea149c2f4c7b4b",
+  "receipt": {
+    "success": true,
+    "transaction": "30b453d12643e4ccede30726d7d887138abd7549f91ded1dba92f8676fe45afc",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "196a0c747792aa4bcf56c148c21e89f6848897f3988e320b73a47cdd98896c86",
+            "id": "hgnc:18077",
+            "root": "30b453d12643e4ccede30726d7d887138abd7549f91ded1dba92f8676fe45afc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:19:46.667Z"
+          },
+          "sig": "jkkHRj4XKWuhiF7ghWHOgAnm95uY5UfoCAYiS4mX2_cRWsc4O2pdWhGM34tA7JXim1cpT5o1ceEPxQqQonEZBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:18077",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:18077",
+        "predicate": "label",
+        "object": {
+          "lit": "neugrin, neurite outgrowth associated"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18077",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:904b9f6135d0ab2c5050039c815d052488c5bcd19a94ecf3e95c720d02aecf30"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:18077",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q26.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18077",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b8429cd9530650b333d5ebee824a6789ca866208f4fd8b8a5191df05ea25322c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:18077",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000182768"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18077",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:405837a936fef2fa22268047cca1e06734edaa46430e74b04dce265edca6d6bd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "65f714abf32f460bb5051b99876df1b5",
+    "nonce": "e44a930310359ebbb0cc00ff0e3d76816708f8c8c2fc0da4c65a5a89e207a612",
+    "expires": "2026-12-01T14:24:46.224Z"
+  }
+}
