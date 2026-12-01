@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:17018",
+  "root": "9e9a8aa3f6a87c4ea8c9e8d3b14e9bd424599fb3d36ccec3d2084f7ea81e464a",
+  "step": "892df0e53ab90e0b383d71988a1218aa12bc9254e55ce05380b4acccb8cc0ae8",
+  "receipt": {
+    "success": true,
+    "transaction": "9e9a8aa3f6a87c4ea8c9e8d3b14e9bd424599fb3d36ccec3d2084f7ea81e464a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4c4d085a2d2c897c6ab4edbf8a6bb0453f09c75371641b3e3a43a3dda67dfa8a",
+            "id": "hgnc:17018",
+            "root": "9e9a8aa3f6a87c4ea8c9e8d3b14e9bd424599fb3d36ccec3d2084f7ea81e464a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:00:02.681Z"
+          },
+          "sig": "UL9m-QG4IuKgzp_lteSU8FD20q5fcISDzTmWJ-8JlWonTjONwPZbsbWb0T2IUe_BWyBXFrmQbvlqngMh45yGCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:17018",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:17018",
+        "predicate": "label",
+        "object": {
+          "lit": "SEC23 interacting protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17018",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5769a84947bea53510e383139c6dda43e7c950480ac859292fee9013b4d42e01"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17018",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000107651"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17018",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0ae9ab07f4c2e37de718ddee4875362c92c969021c1d6262b73004b1bfbd56b6"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0c1fc5ec3d2841e18d87a5bd3e3e4387",
+    "nonce": "c2e0032de7935055993b0e78d6c4f3c5bb3185591e55739a87b94d839f095ebb",
+    "expires": "2026-12-01T15:05:02.110Z"
+  }
+}
