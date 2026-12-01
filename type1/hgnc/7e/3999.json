@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:3999",
+  "root": "ead52d40b5dd570cdd20fa0eb468b395b321ce3a03496f3513079a0401b0814e",
+  "receipt": {
+    "success": true,
+    "transaction": "ead52d40b5dd570cdd20fa0eb468b395b321ce3a03496f3513079a0401b0814e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "52493a46f59b72c380e0a2ae71bfe6062e75c7465f03a45bb5f1ac25f42a54ea",
+            "id": "hgnc:3999",
+            "root": "ead52d40b5dd570cdd20fa0eb468b395b321ce3a03496f3513079a0401b0814e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:24.123Z"
+          },
+          "sig": "TKy8BKdOjmIG-HuGkCYKPTS2ljsSSoaZDeWz11NyQnXa6n_-IuKNtRNAg_9CwzKXAcof-iBJegIcLhxSzGJSBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3999",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3999",
+        "predicate": "label",
+        "object": {
+          "lit": "ferritin light chain"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3999",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:22a361edecdbd2c351784e8d7a2fc1ba64462c2f09ae7623a6da33ccab5572cf"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3999",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3999",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0128527d5cdff2ea6600be06dce6f31b9bf5e228ea94c0419ea795bf4cb749f9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3999",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000087086"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3999",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:208e6ee7b9e16b13e2da0886d7eb3649e5bacbfd8b515e08f460d02a894ad2c5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0df1431aa12948ae9f5bdf709ef37501",
+    "nonce": "4c694c5c942cd6fb34cad1b6bbd35afbe6cb1cf55b6a27cbe670935aee667268",
+    "expires": "2026-12-01T12:37:23.492Z"
+  }
+}
