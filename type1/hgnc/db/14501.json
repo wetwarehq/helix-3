@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:14501",
+  "root": "bb170f865cd93850f114ad71a762bed5864c165c7a98f9ef314741c8c9663970",
+  "step": "56ede1b64eb39f12337026118b39c490aae8dab1eab5f88b2f55722e10495cae",
+  "receipt": {
+    "success": true,
+    "transaction": "bb170f865cd93850f114ad71a762bed5864c165c7a98f9ef314741c8c9663970",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2f2df4747eede9af7dbb389d7d6e2268aeb3b066ca62134f231bc6a78a1482e9",
+            "id": "hgnc:14501",
+            "root": "bb170f865cd93850f114ad71a762bed5864c165c7a98f9ef314741c8c9663970",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:14:47.702Z"
+          },
+          "sig": "tBZmbO8NRvqI0z7_7eoJ5y1ftVlI98L81rNrmRsdjCqPMk-EeX9uqsc-Bu_T2V3LVCl9ErZfw7mz-D5Q2PeyCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:14501",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:14501",
+        "predicate": "label",
+        "object": {
+          "lit": "mitochondrial ribosomal protein S9"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/14501",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6c4c03127ded355e398aae87541e87f71d8511f0a360abaeee557ec542ecb80c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:14501",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q12.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/14501",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:76162184ed7873676c50e4b41607f2b7cdf6e3656157013eae118e0d864ec171"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:14501",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000135972"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/14501",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8033104ea29e457e513d4b0f5ddea913308b4df5989fd1d9b47f0f6ec83eb759"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "76f286a1e52949b2a0260ad5cec32f9e",
+    "nonce": "48534ceea9e0a7911f425147c8f5a452fa8c05a44736140166fc9b1f64ef8dcd",
+    "expires": "2026-12-01T14:19:47.235Z"
+  }
+}
