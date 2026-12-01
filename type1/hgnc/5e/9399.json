@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9399",
+  "root": "e908fbbd2be25fe82f57e63bc9c7ac76b31637ad76148d72509d533d6db82ea7",
+  "step": "9876d997627473bafedd30969c482ca666271340ce45ddfe3bd898ddeee694c8",
+  "receipt": {
+    "success": true,
+    "transaction": "e908fbbd2be25fe82f57e63bc9c7ac76b31637ad76148d72509d533d6db82ea7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "848f2599730d1c0b4aa1d7cf57ed1aedaa96f18726b8ea6ba6aa33debc0da4ae",
+            "id": "hgnc:9399",
+            "root": "e908fbbd2be25fe82f57e63bc9c7ac76b31637ad76148d72509d533d6db82ea7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:35:40.916Z"
+          },
+          "sig": "iKfXgqmeR7QEhMAcffRdwCSGgcDd2ORzVC8RmSIZyZfJx88IqO_t68HP1TjQs3qsFXzdjMhgSVLFZvhXDIw9Cg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9399",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9399",
+        "predicate": "label",
+        "object": {
+          "lit": "protein kinase C delta"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9399",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a77f2170f03cf33c742f3270ca531843cd32dc061dcd7db6ee3723067bb0b5ad"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9399",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3p21.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9399",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:261028f9a5561005f9799b521a403db549e710f6c1a82e5d1a65e1dd3ad4741e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9399",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000163932"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9399",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d016a4ed8f7e08c7dc2d6f0b2f554f5d1c30234bb932d7aecaaaaf332c1691d2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5ff466d03ffe4738af0cb0887d455ee0",
+    "nonce": "85fa0bea1f52e61b9c619f2276eb09d3a02158ef3513c9cdae13e7d4f71e49aa",
+    "expires": "2026-12-01T14:40:40.467Z"
+  }
+}
