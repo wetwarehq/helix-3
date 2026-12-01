@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:18987",
+  "root": "78a8939a095bd535fa6ca4e5556c32933b30ed863bf6b8ca541d4003d98a6a12",
+  "step": "30d848f7849c03421c54247df25ee59aa3781a2dc50714265564704754bc8f16",
+  "receipt": {
+    "success": true,
+    "transaction": "78a8939a095bd535fa6ca4e5556c32933b30ed863bf6b8ca541d4003d98a6a12",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6b1e02b25f4f5b828688374ff71378e264f7ec074a547a316aaa5839c29c9b4e",
+            "id": "hgnc:18987",
+            "root": "78a8939a095bd535fa6ca4e5556c32933b30ed863bf6b8ca541d4003d98a6a12",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:14:36.997Z"
+          },
+          "sig": "tlUtdTcWqfS3gcEfPyOV5kCvermpQObwvRDzBQAqm7CeXw55THd8z1V5rcZxyF5_nw40mJ_57IY9B47pLyluAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:18987",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:18987",
+        "predicate": "label",
+        "object": {
+          "lit": "thiamine triphosphatase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18987",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:78b339b0646eddff754a9895a65789c208f8e9dd451286c8b7f8009eb329cd62"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:18987",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18987",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:59d3b7d7f37395d54dccf29132a7db70b31c87d2b915500608d81eb22737ef7f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:18987",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000259431"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18987",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4afb6da12feb25fed9a02fddcf927e2efc17131642eff9cc42ec470f9f786984"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "08b5a1c609d74ee5b5f06e87f75ccb3a",
+    "nonce": "d9195da2dd281e9c6679e8e4325d4774e66f8c7150fcdc1405acfb17703a656d",
+    "expires": "2026-12-01T15:19:36.589Z"
+  }
+}
