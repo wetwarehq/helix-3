@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:40",
+  "root": "e7eb726e12c30eacba88f0af2eea1dd6d48b686523b04ee4f82810d1408d1672",
+  "receipt": {
+    "success": true,
+    "transaction": "e7eb726e12c30eacba88f0af2eea1dd6d48b686523b04ee4f82810d1408d1672",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bafcd57a7f3081fd6c650af8431b272d35dd8cb20b8aec61e63f8feebab7a79d",
+            "id": "hgnc:40",
+            "root": "e7eb726e12c30eacba88f0af2eea1dd6d48b686523b04ee4f82810d1408d1672",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:19:07.245Z"
+          },
+          "sig": "a0AeT9g8ESFOJCPXIxbHw3y7HkbL8yvFscm39YhYCG4U4NENjSFAbf2b5PiNzwkkNKABVOo7oiv72aNqbcgbBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:40",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:40",
+        "predicate": "label",
+        "object": {
+          "lit": "ATP binding cassette subfamily B member 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d80ec14bd3a500cd1ebf833eb89c5c1825e123a683fff6a1863b90dae7095758"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:40",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q21.12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:06f2a61e299d247e5c15e70fd3f2a6b1670b668605b64feb149bbe787571e523"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:40",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000085563"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ebe7950c52ca0436da2dfad15438f7a93c1d4f6d26898792b0b222cd4f244184"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d2ab6ca75a764ccd9ec2428576baebfd",
+    "nonce": "c34d18f95acc6959a1de58d7224bf9e9ba2834f4c0f5e1bbf11cc723a09251cd",
+    "expires": "2026-12-01T12:24:06.753Z"
+  }
+}
