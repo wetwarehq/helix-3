@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8095",
+  "root": "475a922656aa975887d20d09cec232f981355aef6c6c26b373a889f520a6bd25",
+  "step": "8aaacf92baeaadec5ac21ac351a03cb64d6f59e5a12996844400a652dfc759f0",
+  "receipt": {
+    "success": true,
+    "transaction": "475a922656aa975887d20d09cec232f981355aef6c6c26b373a889f520a6bd25",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4fd3b3d8e0442c5b58aa731e1014949546e65f8414e449ba67d901274f3a7c83",
+            "id": "hgnc:8095",
+            "root": "475a922656aa975887d20d09cec232f981355aef6c6c26b373a889f520a6bd25",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:22:27.189Z"
+          },
+          "sig": "tGDevFsy1NdEgYthAT5ZUP8CB1q79jthCvuObjEkhXbdbKkl7PEvmIMaIEv8J_-uFQ5bH6uS6aXYRtLHnpeZDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8095",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8095",
+        "predicate": "label",
+        "object": {
+          "lit": "ornithine decarboxylase antizyme 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8095",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:51f95e077a87962a23ce51c9fa9175e7eb3045b385d7113e7442be43e28699a2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8095",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8095",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3813d54d19b1b9ad88d9a2b5ec391052d3d354672c6ada01fc67581ea10dd8c4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8095",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000104904"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8095",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:844ec2cf7400bab0241bf315fd93534bfd426ed9954d66f1d1ed93653e46fde2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "60bf6823ec894877882d241a973c43b0",
+    "nonce": "cf80b1785df88e31f06ca90dfa57dd8b4101f95a6d9c0a7551052a46d54464eb",
+    "expires": "2026-12-01T14:27:26.736Z"
+  }
+}
