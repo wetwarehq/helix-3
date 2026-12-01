@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30075",
+  "root": "b26183b08709a41a036ca8c4a69842fb2df6c468733a26e2e93a98da49e63ead",
+  "step": "a91ed401ac27ed205c8539ae00460937a4ac81df50c606577f104c412070f801",
+  "receipt": {
+    "success": true,
+    "transaction": "b26183b08709a41a036ca8c4a69842fb2df6c468733a26e2e93a98da49e63ead",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "258192b059e3fd1700780b3adf26054b615abe67aca7773edf3155492c52120f",
+            "id": "hgnc:30075",
+            "root": "b26183b08709a41a036ca8c4a69842fb2df6c468733a26e2e93a98da49e63ead",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:30:49.292Z"
+          },
+          "sig": "pel6tBuGfxBuSIf5s1_9TlR1FjZEPlicfnhWGowiGaTSekPPSxhDE1rcVhBEVpdPti9NET4_C5jmMFzTyAwcCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30075",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30075",
+        "predicate": "label",
+        "object": {
+          "lit": "RNA polymerase III subunit G"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30075",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:534e79f7df2527fa2608afef940d27c4856e8d6ab330c1585bb7581b823ff67d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30075",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q14.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30075",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8a8a6a47f970dd2cf6a9df55e5e663248e37e4311e59009b5fa5a257f3091ef7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30075",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000113356"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30075",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f25f275e94bd0d87d9582f4b183607f916cdfd33c5b9bbe33ac663b34addc59e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "70db6786348243c29467273e59b33e57",
+    "nonce": "55ea2a67b8ec21a114f82ff89eb99276b235fadeca46327fe71451a05bf15346",
+    "expires": "2026-12-01T14:35:48.828Z"
+  }
+}
