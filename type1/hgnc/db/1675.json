@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1675",
+  "root": "ec61330f6576993e25c645331ceb87603e97cdb33982ebbbce07f076e9435dcf",
+  "step": "b8bd88d6600096410df75b5afd80b160d16ec598c5d314bb2149c7029b299efa",
+  "receipt": {
+    "success": true,
+    "transaction": "ec61330f6576993e25c645331ceb87603e97cdb33982ebbbce07f076e9435dcf",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cd81d8ea4740986582dd26aeddd27fc07131021c7dfa0b07b024384d43e4461e",
+            "id": "hgnc:1675",
+            "root": "ec61330f6576993e25c645331ceb87603e97cdb33982ebbbce07f076e9435dcf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:30:56.047Z"
+          },
+          "sig": "A_tqYkmbWMSTvkBJhtJvwTkoiyaQJ0XN9-0r3b8ccqBeMEmEbB4SkPJ2j2m-qGWocjbYJWEShw5Uol_Gd24SCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1675",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1675",
+        "predicate": "label",
+        "object": {
+          "lit": "CD3 gamma subunit of T-cell receptor complex"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1675",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:23272eb6655d0896aad7f1a55d7e97187cc937388005d7367af91ee9d3fb2a15"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1675",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q23.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1675",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b8bb79fa7f69bba30d73eb061e81517f1499379968521a1306e1d1bb2d61d820"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1675",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000160654"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1675",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b2d5feb6d927df88c01e15ce15176565cd443793737f7a7f64ac51f376d54944"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d7884159964b423da05e9ac821b7a85e",
+    "nonce": "932f0b5bec23ca4dac51d2a16736d5ab4c00121402095b3c91093909386aefe4",
+    "expires": "2026-12-01T15:35:55.597Z"
+  }
+}
