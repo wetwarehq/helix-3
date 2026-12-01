@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:O41803",
+  "root": "cd30e4da01a42e8a3f023f8905443e9122f01f1c7dd6b526e2bfabc4974282c9",
+  "step": "0c33810d8997daeee8023fdcb123f9af1aea97336429887d3bf79ded0a59f835",
+  "receipt": {
+    "success": true,
+    "transaction": "cd30e4da01a42e8a3f023f8905443e9122f01f1c7dd6b526e2bfabc4974282c9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5e7b9c03a577e5e8bd7dc3cc5193998ef2c59267ecbb577b732fa41842f06cdd",
+            "id": "uniprot:O41803",
+            "root": "cd30e4da01a42e8a3f023f8905443e9122f01f1c7dd6b526e2bfabc4974282c9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:12:01.205Z"
+          },
+          "sig": "EoFBBgk2YCU85YvXe5GcDb3NdjHKwMLSO4H54vDvHhghw_E5f_24XfLYBQTpz2xt61lX4xLghdoiwqi-rAMSAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:O41803",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:O41803",
+        "predicate": "label",
+        "object": {
+          "lit": "Envelope glycoprotein gp160"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O41803.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:7e343e801dd50da68e46a5f9de16e56263d13996c6a5e7cc45aaa681aac6528d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:O41803",
+        "predicate": "length",
+        "object": {
+          "lit": "849"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O41803.json",
+          "field": "/sequence/length",
+          "digest": "sha256:12e967ca0f368d0d8511518c58c6929146650bb1babce4448263e67722dd0161"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bcf2d3ca12b64e018d303dab5cc0dad2",
+    "nonce": "ff3f81e0b887848394e92e7c0493a1bdcf1bff6a0c050731773889c2544050a5",
+    "expires": "2026-12-01T14:17:00.851Z"
+  }
+}
