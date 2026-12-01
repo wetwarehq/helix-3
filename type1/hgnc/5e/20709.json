@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20709",
+  "root": "6adec60711b8ddccebee60634fe489b9913cffc5f83265a74ca64b2fe93a3225",
+  "step": "e4e24e7d65d739e2ac4cccfdcadfbfbe054619e9a6fcde57c6cd7478862aa160",
+  "receipt": {
+    "success": true,
+    "transaction": "6adec60711b8ddccebee60634fe489b9913cffc5f83265a74ca64b2fe93a3225",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1604e32410889fbd9b271ce62be333a95157d2fb34164e127ff2cc3a26a64ca1",
+            "id": "hgnc:20709",
+            "root": "6adec60711b8ddccebee60634fe489b9913cffc5f83265a74ca64b2fe93a3225",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:03:27.515Z"
+          },
+          "sig": "-a17nqc_-e_eUiEjW4fCfjXLfdvSf1t525qf5lutS6wgK9x2-BDL4cGin5AACfe3nCHnTTwOshXVvDbXLjT_DQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20709",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20709",
+        "predicate": "label",
+        "object": {
+          "lit": "SAFB like transcription modulator"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20709",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a9e4ff288952e28d424baa6787638467dced42ccb540c07890ef528525fdd896"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20709",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20709",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:93c1ea34d47684394a143f649e539dddc94bb39bd545f7958afb53394185bf73"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20709",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000137776"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20709",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:eb5ed35443586a5eba9ca884ca22f3812265bf0d63ccf666993b5751cf7134eb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "260c0f89278d4dbabbef507c602059fa",
+    "nonce": "23a7153fd46ccc4cd6a16462b62ac4019ba48c9fad8f5ae46dd87def2e1a2255",
+    "expires": "2026-12-01T15:08:27.085Z"
+  }
+}
