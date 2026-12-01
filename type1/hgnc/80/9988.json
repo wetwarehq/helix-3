@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9988",
+  "root": "2572c70b79d94580fd2c78fbdfd053add376c20acc02186736f1bfeba691f036",
+  "step": "ebe649f74870dcf89a38eff16e2befe5cee3dc804ed77fcebb197dd1f6cc6402",
+  "receipt": {
+    "success": true,
+    "transaction": "2572c70b79d94580fd2c78fbdfd053add376c20acc02186736f1bfeba691f036",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b7321d603a6fb6d2d453d8e6cd1a43179d40605786d79281a7fde273d3c2fc70",
+            "id": "hgnc:9988",
+            "root": "2572c70b79d94580fd2c78fbdfd053add376c20acc02186736f1bfeba691f036",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:40:20.245Z"
+          },
+          "sig": "d422-cMLyoHeGEOqZ4s75rp09dSTzOHDzImGucfGymuOAYOUWTmwnH7WKB8oJ1680r5rAmmtt_lliwDb6xVvAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9988",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9988",
+        "predicate": "label",
+        "object": {
+          "lit": "regulatory factor X associated protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9988",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9ebdd4adc28996853948748766eb7a4144edd9c92368b69eaf0926dbfab6a158"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9988",
+        "predicate": "located-at",
+        "object": {
+          "lit": "13q13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9988",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:14399ede54266921a8044afefbaf2a465889d8e21f9f318758446443783d884a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9988",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000133111"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9988",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d34ccc12dcf905cd2c4e9fae6fb0b5c880c996979aba66b8a60c50fbe88effd0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3cbf6e69414b4f41a73bd004dd7d02e8",
+    "nonce": "fb5b733b354373f3f2641affa372dca03571b41c0546b3a7d2563d9fc8c7e122",
+    "expires": "2026-12-01T14:45:19.732Z"
+  }
+}
