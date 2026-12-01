@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:29509",
+  "root": "dae354ba13a8c3feb527bf246ea9fd9e8f674c3664958a026a910bdaacc5cf79",
+  "step": "e230a79e42e410ed455270470b2d109b9658560501a5a7d4225d892e02b2bd01",
+  "receipt": {
+    "success": true,
+    "transaction": "dae354ba13a8c3feb527bf246ea9fd9e8f674c3664958a026a910bdaacc5cf79",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "db60c73ccb7526b3b43f87109b036614d8b98dabce56a95a6bb9b8e86f89929d",
+            "id": "hgnc:29509",
+            "root": "dae354ba13a8c3feb527bf246ea9fd9e8f674c3664958a026a910bdaacc5cf79",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:59:59.368Z"
+          },
+          "sig": "dviIe61zj_DHN08l9EpWtl840g-SLofBfYeHFQMR5aWi5U8OSUCER_PE9J21jD8ov-ff7TRe4ZIsokAL9wpICg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:29509",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:29509",
+        "predicate": "label",
+        "object": {
+          "lit": "aph-1A gamma-secretase subunit"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29509",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:941ddbb1d103b0cac207e6b452f34df4157131c12427c0d78fa2fdf31030b088"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29509",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29509",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6c896da9f051351adef694c8e46cb6b484b3de35d451f94f30d43bae15017de4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29509",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000117362"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29509",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c98c61edd4795b87e7c86052eee7f0e8ad7974ec97b1817466e453ac6fe4eb06"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1c99a54a3d4649f4be25c2aee8d8c2e7",
+    "nonce": "190185f39f684dfa67b293104128c60779fb06ef4f9ad3f9fe0834648bebad7e",
+    "expires": "2026-12-01T14:04:58.971Z"
+  }
+}
