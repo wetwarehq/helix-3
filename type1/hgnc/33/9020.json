@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9020",
+  "root": "144f2d179e75698a8669bb61c627d84a7dc86d7c0604ebe5a94b9b11fb29941e",
+  "step": "b34c8a05ef76ecd13a373134f1ffedb049d28a75b664984e43432bf6172272d8",
+  "receipt": {
+    "success": true,
+    "transaction": "144f2d179e75698a8669bb61c627d84a7dc86d7c0604ebe5a94b9b11fb29941e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "39e66bb487d53bd8f8152af628d96ee93ba1f7cc61df114bc837143912e0783b",
+            "id": "hgnc:9020",
+            "root": "144f2d179e75698a8669bb61c627d84a7dc86d7c0604ebe5a94b9b11fb29941e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:29:41.202Z"
+          },
+          "sig": "KkrSW2H7Fn9VmiJp6DatbRTxbsww15FTYAPKsaMTC8skFY5ucassbm5PMGlNySusiv2FNRc3jRbTwtwwHiPSAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9020",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9020",
+        "predicate": "label",
+        "object": {
+          "lit": "pyruvate kinase L/R"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9020",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e06cfc22ee8f6dada55460ce93bd0d11eea48e39d7e4cff4d419464686e8993b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9020",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9020",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9899193979ef20185b83b30e21fd48124e83f184ac7e1c02a8570c29d7023840"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9020",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000143627"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9020",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:387c8f19b23196ba31583054114ce4ae7af57d334652423474adf4730337646d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "75e92e5d664947b09ba2e166a4e45f0b",
+    "nonce": "a35a789519c217ffe7cabba2d48c56285cbc3aea9d3d88ea7c7c62a7ace3d624",
+    "expires": "2026-12-01T14:34:40.731Z"
+  }
+}
