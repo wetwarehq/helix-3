@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:5300",
+  "root": "4311cd4d918ee1dc24233f71ef5875571215328022b6f7a1a145b06afca70d83",
+  "step": "f51938f096d0842b6b0454b1fb942ca0a7be96a8c637907af2b1e25a36397362",
+  "receipt": {
+    "success": true,
+    "transaction": "4311cd4d918ee1dc24233f71ef5875571215328022b6f7a1a145b06afca70d83",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6c419fa6b1d3f3064970dfb9fd37a7a5c7202590d89cbb1d4008cbb5fd42072b",
+            "id": "hgnc:5300",
+            "root": "4311cd4d918ee1dc24233f71ef5875571215328022b6f7a1a145b06afca70d83",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:30:54.521Z"
+          },
+          "sig": "fAiNqM-VQwNN6t7WEi1bxBktryOo5b65Ne9h9YDzp6S2_lBlHDiF56qmoFsxgRluExdPcn54yXGXx-QwYc7ZCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:5300",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:5300",
+        "predicate": "label",
+        "object": {
+          "lit": "5-hydroxytryptamine receptor 5A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5300",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:3c85300c39edb35ebc8ab3615d748626e1485dbbdf95070a9f3897387479e2c2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5300",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q36.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5300",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:483adf5a10679907ba81ab51659ed6a0df39904976aa04d54ea4f2e59a6f3543"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5300",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000157219"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5300",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:cede2be0a664feef521ade86a11880b7d57e3dc116710c19db6ec9406c48b5d3"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2e69ea3b85c14302bbe5070769cfde8a",
+    "nonce": "3a716e105820d8bf853e942860555373819a5b2421391004ef3db30fc197fe89",
+    "expires": "2026-12-01T13:35:54.113Z"
+  }
+}
