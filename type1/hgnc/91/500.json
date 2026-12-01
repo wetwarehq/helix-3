@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:500",
+  "root": "fe29b16b425b29ac9aa013925f6db3826f6b332b5b7060e1c2df43302949ea18",
+  "step": "c948594072ec4ddee8189a13d71d21c2bc831af5cc6b022656f04bf8e2850fb9",
+  "receipt": {
+    "success": true,
+    "transaction": "fe29b16b425b29ac9aa013925f6db3826f6b332b5b7060e1c2df43302949ea18",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dcfd5b0ec9519678b2096e27166b1410d33a9a9dda2eca5608a9da4e554b4e2d",
+            "id": "hgnc:500",
+            "root": "fe29b16b425b29ac9aa013925f6db3826f6b332b5b7060e1c2df43302949ea18",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:59:45.519Z"
+          },
+          "sig": "g2gCaGhR0VaMv9E4--DwoW5_qD5g7HS9A489fn1gARoRiRR1xDBzVrESFQ7bI_A_V02kVBm_5tU8_yVAl69aDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:500",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:500",
+        "predicate": "label",
+        "object": {
+          "lit": "alanyl aminopeptidase, membrane"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/500",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ca67f8fa3fec4402d69a379729af1e75021c027c2dfd5bf5904cc85dfb7c0e21"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:500",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q26.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/500",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b8429cd9530650b333d5ebee824a6789ca866208f4fd8b8a5191df05ea25322c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:500",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000166825"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/500",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e0bc5f3d9d5ce63bf63cc13dea202b109b153ec5aaf9bc87d47b893924f4b113"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "647098d030954364940ce1950a5a0b05",
+    "nonce": "ef7a9915d42bd470cb7812c057f3ff4b4217cb9836a7ebf790b7abe6d6bc7f6f",
+    "expires": "2026-12-01T14:04:45.099Z"
+  }
+}
