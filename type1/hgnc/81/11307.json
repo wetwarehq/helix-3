@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:11307",
+  "root": "a8b40e410e1764e1c2f389b7addc28507df1454d2b12d9154044245876584e34",
+  "step": "c6b84a9236512f95824d7d604e62c6f705a05fc6fd0c06adfe600ed746af38ae",
+  "receipt": {
+    "success": true,
+    "transaction": "a8b40e410e1764e1c2f389b7addc28507df1454d2b12d9154044245876584e34",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "73c64218245bea7fabe4b3cb56ecfdde12be4a7d9ebed4a3df57b3b9bd9be8eb",
+            "id": "hgnc:11307",
+            "root": "a8b40e410e1764e1c2f389b7addc28507df1454d2b12d9154044245876584e34",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:10:25.823Z"
+          },
+          "sig": "sw1u-gxtGILIYDRIad1a4iYwQeDhQ6mGzzekYvudqQnmiVKDAev3RUyqYd7WWk3B5jNPkermlA4payZex7u0DA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:11307",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:11307",
+        "predicate": "label",
+        "object": {
+          "lit": "SRP receptor subunit alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11307",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7187bdcde0a18c142fbcc0c8d49fa376585802f00b04c21846121858ca8d199d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11307",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q24.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11307",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0c4f1cbd4ad0de66fe70aeb4d063ed75b68c2ff6067a6cdb7692df569c991805"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11307",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000182934"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11307",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:78442f89f0fda0af10eb4a4ce13752c5d983bee857288629c0b8396bf4d04760"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9da75b332d4744e687f77b0830b59936",
+    "nonce": "7c024a786d4e3cac9c14a2d345e8e254c39e30b686fdfa26954913e482236fc6",
+    "expires": "2026-12-01T15:15:25.365Z"
+  }
+}
