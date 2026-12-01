@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:400",
+  "root": "0732c1962a5f72d1bf015c765c9dc5fd317b4ea5bed28bb06fa8bb6dbe3c9eb8",
+  "receipt": {
+    "success": true,
+    "transaction": "0732c1962a5f72d1bf015c765c9dc5fd317b4ea5bed28bb06fa8bb6dbe3c9eb8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2c762756f90689b695153bc056cbaaf3baf257a413aa0bfd681adb8e47a2b582",
+            "id": "hgnc:400",
+            "root": "0732c1962a5f72d1bf015c765c9dc5fd317b4ea5bed28bb06fa8bb6dbe3c9eb8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:35.916Z"
+          },
+          "sig": "1NrCFlbFsAVKkI6EIn9MJrrKy5qRQaxtREqywAhk9FhTPFTIgwfdOX8ufF3rJPUvwEU6L57dqnY50_Nxi5iJAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:400",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:400",
+        "predicate": "label",
+        "object": {
+          "lit": "activated leukocyte cell adhesion molecule"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/400",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:15e3cf5d03428e257ad39135eb96448d22f6bc77325bdf5428c4969ad2192ab3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:400",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q13.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/400",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:a6ce772f34174b43a92e5717780e6a358d556e4f8927c174196d109126e10c1f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:400",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000170017"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/400",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:119a79f4f74a0b64b00de6410f1e7dd158842f60e9e90c17b542fe4a91439ccc"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ec4862c0ff4e4ae59dee2b01015e5aee",
+    "nonce": "9ec5497a36aacb2301f0bd967ff897383e58d04905578f97d7138e20009fe52b",
+    "expires": "2026-12-01T12:31:35.397Z"
+  }
+}
