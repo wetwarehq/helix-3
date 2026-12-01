@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6091",
+  "root": "3d24018f4738f536af0331e2dc28f4c1c09d875fa66b451adfb07fc99be5ae84",
+  "step": "9cd373ce34e15e68335b7c973e7bd01f5feb1bbca39ff8fc69cd93fb39489b98",
+  "receipt": {
+    "success": true,
+    "transaction": "3d24018f4738f536af0331e2dc28f4c1c09d875fa66b451adfb07fc99be5ae84",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bcc605886b8b3768b3c6705fad38fe11c37072706d000784ab7db04a206746fc",
+            "id": "hgnc:6091",
+            "root": "3d24018f4738f536af0331e2dc28f4c1c09d875fa66b451adfb07fc99be5ae84",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:36:15.061Z"
+          },
+          "sig": "-1V9Fa1uW78F7SXbSEBUo2nuY0bUzpn6uKTr2ApKSi1emW8u0eAmYrXNyXvFDMbXwy4lqZ64e0fjFhkNBgIHAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6091",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6091",
+        "predicate": "label",
+        "object": {
+          "lit": "insulin receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6091",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:250f5bc7139522075066a89d56453e4f7ad835df7a589eb854ef65580333359e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6091",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6091",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:cad5f35f5111ba7ef9379ef0026e5cc709992d28b63bf1d0940d05fb9e5836a3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6091",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000171105"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6091",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a2b2f261c99da049454335a63b474f38ac36f9ae6c0bd6cecfb39be4256e0af8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d7fea00d97a34f87a8e3afd9d1bd91aa",
+    "nonce": "8f50e22feee54fc904ed0222ecf7ef533c7ef944d519717a2eb69b54f5c98543",
+    "expires": "2026-12-01T13:41:14.650Z"
+  }
+}
