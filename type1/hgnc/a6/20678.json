@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20678",
+  "root": "5cfcdca01d34984becc73fedfe50c0baddc1e568989da0fb3008e87b29996f78",
+  "step": "ff0f59daa76663143c869507ea458a1179d1289f08fae90251192c912dd5ea95",
+  "receipt": {
+    "success": true,
+    "transaction": "5cfcdca01d34984becc73fedfe50c0baddc1e568989da0fb3008e87b29996f78",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "44b1189167b026fc15916029cb7e5daa7325d69b88cb5884c2962a4bdcc479fc",
+            "id": "hgnc:20678",
+            "root": "5cfcdca01d34984becc73fedfe50c0baddc1e568989da0fb3008e87b29996f78",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:29:45.973Z"
+          },
+          "sig": "MrZqWi_rqFq6RvOfIvlYmZp0jWQV35UZM4mJ4hU-kzB-YGI-U1BqW7ko3pphWlN5ECwr0qKGqb7UDCPkfzv8AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20678",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20678",
+        "predicate": "label",
+        "object": {
+          "lit": "zona pellucida binding protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20678",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:06ad73f73eb27995b401f3937baedbe5cbeb617bce0110db072dd1db36335bf3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20678",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q21.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20678",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:16f03b2711b6a23646c47a534b9b5dc89e9755087f78700001fad26cea70765b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20678",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000186075"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20678",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:25a4f71b9393f3b42279d497b8661ab5d2889ec1f4bb404a9469ffe482f1482e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "338ef63931314926a55cd54273ab08dc",
+    "nonce": "7bf97c6529499cfa30968480e5906fbf6245f987fa82966c6461903725f89461",
+    "expires": "2026-12-01T15:34:45.517Z"
+  }
+}
