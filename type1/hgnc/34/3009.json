@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:3009",
+  "root": "c8d3f9993be38171e7362875c39e6e76d37c1ec8801b6290d442d37c6bfaeb42",
+  "step": "2f3908fcd93f1232a0d558baef10fa733798f08a4983839d5b092b030dec3446",
+  "receipt": {
+    "success": true,
+    "transaction": "c8d3f9993be38171e7362875c39e6e76d37c1ec8801b6290d442d37c6bfaeb42",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1d0af88247e65f13ad81b4d0020815aaafaa49474c019926638bbd68e09cd854",
+            "id": "hgnc:3009",
+            "root": "c8d3f9993be38171e7362875c39e6e76d37c1ec8801b6290d442d37c6bfaeb42",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:40:46.069Z"
+          },
+          "sig": "jxWmzuCbiWy4Q7_xhhyqN9DgvoWbohZ4akaZbmfULnX3T5OGhBlfDopyCRdZdd1CxTuCNjKouh9bpS8j8PlwDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3009",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3009",
+        "predicate": "label",
+        "object": {
+          "lit": "dipeptidyl peptidase 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3009",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:073d82892269a6573d918deaf7906461ba0d5a943eee52abb76ac2f162d84b96"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3009",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q24.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3009",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:466fa52f112f3c5f921f677c908e268d6373481f565476c26b1c45d192722117"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3009",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000197635"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3009",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:683daa6695a20b3f0ca7c29047636db024209e33090cd774a963aefacb590e64"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bad2f104c14c4388a447a158c5c40611",
+    "nonce": "c07efadf2ad263d3f46570b473c323d608bf0bd31ff541e1a47f15fc6ee8f102",
+    "expires": "2026-12-01T15:45:45.652Z"
+  }
+}
