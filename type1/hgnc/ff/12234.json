@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:12234",
+  "root": "d4faf86b5b99f5a752f7868ac1fa3a703c2ccf25aceb6a7deaea2000a5ca63e7",
+  "step": "e39cf0173ba51be733a00107871d25cbf5c06d7f13650262ad1f1b0212bfcc42",
+  "receipt": {
+    "success": true,
+    "transaction": "d4faf86b5b99f5a752f7868ac1fa3a703c2ccf25aceb6a7deaea2000a5ca63e7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "488eca564848bf5f02879b738113669a88b447435aa6127fc7c154f82bc4c660",
+            "id": "hgnc:12234",
+            "root": "d4faf86b5b99f5a752f7868ac1fa3a703c2ccf25aceb6a7deaea2000a5ca63e7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:18:05.154Z"
+          },
+          "sig": "kn9zqo7d022sYQwAmAWPMZkKk5yYckBu1Z50KbvWNnyef0EDZduEu9C3xelswoOPyvMlAFTuW_K-mPhYDvmDAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12234",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12234",
+        "predicate": "label",
+        "object": {
+          "lit": "T cell receptor beta variable 6-9"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12234",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:486d8c5705fad7bf22180b018c49fa727420fabc9eeedb0265757afd8c3684cc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12234",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000282610"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12234",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9c66be7b6ed32c7f960c399a89d9d1d40f7108a9623c39715fd12fd23be0fb79"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "171bd23a2aff4027bdedc28504b9f8ce",
+    "nonce": "ff31d0890e06743993c698362b404c0c5869b6655cbca14e522064748902c134",
+    "expires": "2026-12-01T15:23:04.715Z"
+  }
+}
