@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9378",
+  "root": "b83d95aa700ab2e47210174a5c0aad66cba929135747cb4ded66284af2294a63",
+  "step": "73abe59bb6779eb710fd960c77729603c169e805850cb31ad5332a1d307f3902",
+  "receipt": {
+    "success": true,
+    "transaction": "b83d95aa700ab2e47210174a5c0aad66cba929135747cb4ded66284af2294a63",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5fd9ddf61b6bae71b14e33f86c5757c188e7770cfa1dfceaea4e7fa5e80234fb",
+            "id": "hgnc:9378",
+            "root": "b83d95aa700ab2e47210174a5c0aad66cba929135747cb4ded66284af2294a63",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:35:37.925Z"
+          },
+          "sig": "g7EnGLZjCXjP3vJiR-4KeUmhH5Ud3gRGNl_sfi6RMb0wfmyn7QypfqWAeLu6WN9TvLmobZezLW8NkZCvvNOYBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9378",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9378",
+        "predicate": "label",
+        "object": {
+          "lit": "protein kinase AMP-activated non-catalytic subunit beta 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9378",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a8f017b8187b6663807edf919df2853af84608932096ec718767c70d6bf92197"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9378",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q24.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9378",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8a236d88991641d908023ad23bb84af5deb6694dd20c5ef6d4ba43628584dd56"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9378",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000111725"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9378",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0cab044c2cfd73eb8b0be18d1d5ccea00be7b7d7b822f95849bfec682881afa6"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0e6493a9eaf74b9ba8caba39335d24e1",
+    "nonce": "2f6e0967b48f560354d333b7a667be85fd8941c379f086bd949afba92297d34d",
+    "expires": "2026-12-01T14:40:37.468Z"
+  }
+}
