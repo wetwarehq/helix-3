@@ -1,0 +1,68 @@
+{
+  "page": "uniprot:A1A519",
+  "root": "1cf76aba098c8dc0831946c632e5e19f0d776b94bdacabe27fdeb70735b6dce7",
+  "receipt": {
+    "success": true,
+    "transaction": "1cf76aba098c8dc0831946c632e5e19f0d776b94bdacabe27fdeb70735b6dce7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e0c12bb2e016b649d81ceba357215de1541db534957cb23a445e58aa2bf55550",
+            "id": "uniprot:A1A519",
+            "root": "1cf76aba098c8dc0831946c632e5e19f0d776b94bdacabe27fdeb70735b6dce7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:09:21.265Z"
+          },
+          "sig": "MHW0tp4lGZPThXFFuydHCTs0VmwlgI8HoARslNHWaIrl23OVxwjY6ZoPmUbTY8cUEQke2T99HAgek9IV4svbAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:A1A519",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:A1A519",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein FAM170A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A1A519.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:ba9c70bf65a042522dca14f18e265f95ee5fa6b9395f23fbbefa69f237f00c79"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:A1A519",
+        "predicate": "length",
+        "object": {
+          "lit": "330"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A1A519.json",
+          "field": "/sequence/length",
+          "digest": "sha256:5426d2ca50f244fb43fe9eafc82da08f33f3b4f8d9140802bd0102e780b629d6"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4bad3a5f6a224ef6860b558656918297",
+    "nonce": "14a7a0c48da83ca89ebeb2d56d5674f6aecb1e6ea765a8217442064523da91a0",
+    "expires": "2026-12-01T12:14:20.225Z"
+  }
+}
