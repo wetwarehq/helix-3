@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9900",
+  "root": "7b69223d968aff0ea18deabdc3465dda66accbc352610c4e4f605af7c28b1d44",
+  "step": "2d873db1c402e4a1d89fab018bae4926c5adc2d3c506bbcd8a130f4a66954148",
+  "receipt": {
+    "success": true,
+    "transaction": "7b69223d968aff0ea18deabdc3465dda66accbc352610c4e4f605af7c28b1d44",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e52163d09356a6caef00c1c3e736883b99986333f3faf45bc8bc65f21ce36908",
+            "id": "hgnc:9900",
+            "root": "7b69223d968aff0ea18deabdc3465dda66accbc352610c4e4f605af7c28b1d44",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:58.044Z"
+          },
+          "sig": "Jd2ddFPGDm_ymrjbeTZNuZDLo_dbCrxPf9FXQMdI5CY3WYUf3CDtm66oU2OtohNNPDyHf-zPljcGQUrkeiPXAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9900",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9900",
+        "predicate": "label",
+        "object": {
+          "lit": "RNA binding motif protein 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9900",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e11fd944b51ab833b8c5b8404f526804c39a6a21297996d980b0808400bb1a01"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9900",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xp11.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9900",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3535da0a91832a3ba8565f7573204ad0fc0215f347d02e28ab6ade0bd9ddd910"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9900",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000102317"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9900",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7530ec66b55d44fc8a197d0fcce3c1d8440c2f45e16ac817ebfb43bd4b98aaaa"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ab426625f234443d98e1f02c3c26a94d",
+    "nonce": "1cc78106cc1b60ed80c2b36e330be5235c6bfe88cd9d29b2eece5d773f9577af",
+    "expires": "2026-12-01T14:43:57.595Z"
+  }
+}
