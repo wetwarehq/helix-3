@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:21303",
+  "root": "f1b2985785cfe22d9ae1a32e8e24e64d417297d32bf12648924f95be0ca1012a",
+  "receipt": {
+    "success": true,
+    "transaction": "f1b2985785cfe22d9ae1a32e8e24e64d417297d32bf12648924f95be0ca1012a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "151dd2276641ed0518f03c21eab962fce725cb0e411e2e2faa3b140673d77856",
+            "id": "hgnc:21303",
+            "root": "f1b2985785cfe22d9ae1a32e8e24e64d417297d32bf12648924f95be0ca1012a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:09.388Z"
+          },
+          "sig": "ncQETPF0XLZxZL7kf_ZLBDyuCOyLqPCiXXSESe0DhFpNgciqpjTB1xti1ImkhNx7L6T4iLjcy1IOfHHz0i3xAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:21303",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:21303",
+        "predicate": "label",
+        "object": {
+          "lit": "ADP-ribosylhydrolase like 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21303",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0b4bf316bc13935d02d761710312ced3d9f7f46cf154185a224e6b133c763e4d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21303",
+        "predicate": "located-at",
+        "object": {
+          "lit": "13q34"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21303",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:97a23eb3cbeb2866fd669a2e442a66e6ff9dbae5607a556653e5dcc288a5e8c2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21303",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000153531"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21303",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5a5019b9f58ce04cd15688376629c4d0fb725fd97de4a28eaa3168b77e73ec92"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c9768238913a4b0b96a0319d29e290cd",
+    "nonce": "88d0dde7d795e5241ec58d47c38d5985e0355d27ca61082e5b0c303530bdf5d3",
+    "expires": "2026-12-01T12:31:08.683Z"
+  }
+}
