@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:5",
+  "root": "b9dfac039f1bdb277aeb871a6825dae3d6a7fa479fd29d174efa913c737ee065",
+  "receipt": {
+    "success": true,
+    "transaction": "b9dfac039f1bdb277aeb871a6825dae3d6a7fa479fd29d174efa913c737ee065",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b2ff0d5bd06d3a65ef80ded6608b613a50a94d065c532e837c3bc1678bb522d",
+            "id": "hgnc:5",
+            "root": "b9dfac039f1bdb277aeb871a6825dae3d6a7fa479fd29d174efa913c737ee065",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:16:30.779Z"
+          },
+          "sig": "IF6E-V-CDKglvlBHKLtQki-6kyZ7L0nxzUzorZ7h2MmLc1A9mefQ9g45ufBJxG6WHjP517jH6jTQHtiMHfMxAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:5",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:5",
+        "predicate": "label",
+        "object": {
+          "lit": "alpha-1-B glycoprotein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9ffc328682b7c3f3228fa9453506fd2ba35437bf0a82e42565ba56810f8105d0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.43"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f7e903a9d57398d188eca38d13c2a798f451e9f4eced3892637151546eb0d7dc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000121410"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8f3cdeeb2e746953f7571c3df7537ab445a004893fd2dbfb79da1892650973eb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ae4be164983a40f6bd36573c6663ea98",
+    "nonce": "06e6e9463f5e165d1276ef85542555da07bdd10e78ed628ed36cb452b7b87179",
+    "expires": "2026-12-01T12:21:30.207Z"
+  }
+}
