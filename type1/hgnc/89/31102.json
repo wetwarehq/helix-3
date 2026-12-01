@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:31102",
+  "root": "5c8f37a7edfbbc3b805c7deb99843527ee9e140e9cbcb1354bbebcfc8bca0cfa",
+  "step": "2ab8687c70933626ee40741c445e4c5d5d615f390436d6a4d39427421674548e",
+  "receipt": {
+    "success": true,
+    "transaction": "5c8f37a7edfbbc3b805c7deb99843527ee9e140e9cbcb1354bbebcfc8bca0cfa",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "118396c94429659240b9e8daca5b7bba21dc13ca8bcabe9c528e5eafe96ca95d",
+            "id": "hgnc:31102",
+            "root": "5c8f37a7edfbbc3b805c7deb99843527ee9e140e9cbcb1354bbebcfc8bca0cfa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:03:46.275Z"
+          },
+          "sig": "3KGfSQVGMeOcNVLe8hDb6spT5zgrK-rmEOUb7rFB9a89oqaEZErzL9Nt8e2516JoRUN5ioXPs5x1tG9_7dDyCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:31102",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:31102",
+        "predicate": "label",
+        "object": {
+          "lit": "MAFF interacting protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31102",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0e7d1a5351bef9ba3360595560aa5bdae47df5cac110fcb90603b174ac8c3d4a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31102",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000274847"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31102",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:65be917b5011724299b3d031cef206cb682f08db41c16d1fa784ec58ec82f6cb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3723f636922946f092fe652a0e43e68e",
+    "nonce": "0c186552fd30e0c493d9ab37af62f381a838feb1526abcca27447eb16f065612",
+    "expires": "2026-12-01T14:08:45.851Z"
+  }
+}
