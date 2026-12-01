@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:12021",
+  "root": "103ae7cb83ef5715114a62253b27cc7abbe47d31b5bd3bd503419041960407db",
+  "step": "746ead220f8fe417d04046e6df7e8232b57f92e91438dbf00f7dede61e3626f0",
+  "receipt": {
+    "success": true,
+    "transaction": "103ae7cb83ef5715114a62253b27cc7abbe47d31b5bd3bd503419041960407db",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5a608edc778324479c0b887e88c8e6f541453c23c493bd063f89355499478dd9",
+            "id": "hgnc:12021",
+            "root": "103ae7cb83ef5715114a62253b27cc7abbe47d31b5bd3bd503419041960407db",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:17:12.816Z"
+          },
+          "sig": "IU0jkfA-i3koe07X5ODieHNQl2YLtU_pivSPjc2TwNqSE481DMb-WiRdSAYY7J-FxtwFMHJ2NptwUHQ9kwi9AA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12021",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12021",
+        "predicate": "label",
+        "object": {
+          "lit": "tyrosylprotein sulfotransferase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12021",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:dae70efcd9af50d49f16eaa0b500d26702af47061760c26cff5eb134da0253af"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12021",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q12.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12021",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2e6e19fe0fb17275febe0c74f8b3fd81a5e33312b818f7eff4fab2f590aa9812"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12021",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000128294"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12021",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f22a69eb0884eb0fa3c7264be243543773a3204c38ad7b93ec13ddd9c1d09aae"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "af281ad5bb6743049c63044aac81827e",
+    "nonce": "08dfb37cb7d0bbabfd566a48e131ffad5f5bbd163363f76b6fe8f6853735a170",
+    "expires": "2026-12-01T15:22:12.341Z"
+  }
+}
