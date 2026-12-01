@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4141",
+  "root": "ffbce2009189125e8e72fecd51053584cec9cda5b1b0c9a414326da14c9fea88",
+  "receipt": {
+    "success": true,
+    "transaction": "ffbce2009189125e8e72fecd51053584cec9cda5b1b0c9a414326da14c9fea88",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fdadf2b62c233bc1ac2501279e2454b67aaf1bd9af75dae45e6c9f558fd53a76",
+            "id": "hgnc:4141",
+            "root": "ffbce2009189125e8e72fecd51053584cec9cda5b1b0c9a414326da14c9fea88",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:50.958Z"
+          },
+          "sig": "EM5udR53ezJbsXmsHBCE41s1zGiept9dxvqB5wOSbPF4MOyeKjsAopmYUBmLNFTg1jAw3x3HlSqcY99ukUXnAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4141",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4141",
+        "predicate": "label",
+        "object": {
+          "lit": "glyceraldehyde-3-phosphate dehydrogenase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4141",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8ec66e5690df9c5a84d4abe785ff32654f6d1a490ad7d51019acd1e93753e78b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4141",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12p13.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4141",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:38b3bff8c9359ea60228f40430fed326cccf09967ede81de4c0d14ab85f2f211"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4141",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000111640"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4141",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2c01c4f8d7b05b729c061e12d4f714823a96510c0efc9dcf27e9642f0314f3be"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a662c90750ea44a2be015a4dfd4024dd",
+    "nonce": "512682d01fbf28e8fd49e65dc439470fafbfe207a91abf7e5300041bc3754744",
+    "expires": "2026-12-01T12:37:50.400Z"
+  }
+}
