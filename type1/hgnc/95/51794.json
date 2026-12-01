@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:51794",
+  "root": "b698dc95dff638d49ba9044f14387d924d6c9b5d4b2d030b34d1941e831880be",
+  "receipt": {
+    "success": true,
+    "transaction": "b698dc95dff638d49ba9044f14387d924d6c9b5d4b2d030b34d1941e831880be",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3a8b074b28cedfc75206645a96ba92c3b0c65e1ace4317f6ce123bf2fd53fada",
+            "id": "hgnc:51794",
+            "root": "b698dc95dff638d49ba9044f14387d924d6c9b5d4b2d030b34d1941e831880be",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:15.585Z"
+          },
+          "sig": "qowJD81KoFIndWBerM_yWzbXPO2M3Aaer4XJ8yXNYAdOJ8wvnItPojkjkSmRtq7ybkrut6_f60RGZdl8dpqzDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:51794",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:51794",
+        "predicate": "label",
+        "object": {
+          "lit": "FSHD region gene 2 family member H, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/51794",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a741f36a0a974e2e363fe702f38b62f893348c52bc13e83f4dddd820767b4dcc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:51794",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16p11.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/51794",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:aa8ce1ce93f720f805c4759b1c3d8005a9d437bac847f7db28cbd887b4bddc29"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:51794",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000260846"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/51794",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:6cb5a83608fef419953eca334d97d52cf47bf8ab2a7614f983afa609a4f7a508"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4da2439a5bd7418fa5662048d93071c2",
+    "nonce": "f680391f4851cd485be5589251cd549693cef9d3239ce02c95e0313aee55ccde",
+    "expires": "2026-12-01T12:37:15.180Z"
+  }
+}
