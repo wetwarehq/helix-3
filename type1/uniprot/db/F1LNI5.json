@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:F1LNI5",
+  "root": "eb67f9baa5cb2e2f160961bed8d7b9f9d979453d2cc3300aeb168170a86d4b04",
+  "step": "1ed3312aa4bc2cf8b00b373258b23da718ab483d265e31c135f736fc33abc6c0",
+  "receipt": {
+    "success": true,
+    "transaction": "eb67f9baa5cb2e2f160961bed8d7b9f9d979453d2cc3300aeb168170a86d4b04",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e01b9b7ba99afab3cfe2b10553674aad8c1975a0550dc89e3dae224f8225c3bb",
+            "id": "uniprot:F1LNI5",
+            "root": "eb67f9baa5cb2e2f160961bed8d7b9f9d979453d2cc3300aeb168170a86d4b04",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:40:58.418Z"
+          },
+          "sig": "CPWk9GvLS_Zcg1-5vMBSs3SZkyWjv9CNeZLaUtLuXDaONrBuuzY-NQ9apROMVqxLKDVDgtLEheAOgHOyPOG0Dg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:F1LNI5",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:F1LNI5",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein phosphatase 1G"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/F1LNI5.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:4d9fb769bcd11f51717047cdc507029fbcd4bda112be7b9183e8c4eb3dbf5a9e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:F1LNI5",
+        "predicate": "length",
+        "object": {
+          "lit": "542"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/F1LNI5.json",
+          "field": "/sequence/length",
+          "digest": "sha256:2d86377d4cc3e6c85bab00dd407f8c5b657c239c6af3109de6cdf4d418aa2d89"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ba692ce3abcb4a5b8e585d85912ddf3e",
+    "nonce": "1a832ff5f96cf7db606620b7539dd878d22ee4a45659399384bad572ab8aa3b6",
+    "expires": "2026-12-01T13:45:56.504Z"
+  }
+}
