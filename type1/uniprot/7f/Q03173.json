@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q03173",
+  "root": "db58f32dcbba8cfdb0cba38d7907c031276cc7ad7323325239945502500bbe91",
+  "step": "8ec7775570f0da028c2e1628e12bc699cd7b20fc90934ae116a0d7009eb53dae",
+  "receipt": {
+    "success": true,
+    "transaction": "db58f32dcbba8cfdb0cba38d7907c031276cc7ad7323325239945502500bbe91",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5789b79c6e12adcadedf2fa0ef358eaa9a16cdc54772515675fa83ec8705e064",
+            "id": "uniprot:Q03173",
+            "root": "db58f32dcbba8cfdb0cba38d7907c031276cc7ad7323325239945502500bbe91",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T17:35:16.025Z"
+          },
+          "sig": "f7kkRYVp9wwFHg2WT3p1-69tBwlEbG2LSfYqntCnkPY-qkosXjTF8cjVa9ngwWQH73Sdn8j-Nls-uWUbB5urDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q03173",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q03173",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein enabled homolog"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q03173.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:6bbf1b3f93a97a94280c74343d946b228c0defa763b8c00b647741b0230eb060"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q03173",
+        "predicate": "length",
+        "object": {
+          "lit": "802"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q03173.json",
+          "field": "/sequence/length",
+          "digest": "sha256:477f4b2cdd3fe2b9fdd7dfb887f98252ef26cecf13eb53289116a1344382256d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2f0828994a204542987cfa25dff73a15",
+    "nonce": "22c4c0d2821730e53222dd75cb46823a548256d9f429980dab07fb4ba6b69370",
+    "expires": "2026-12-01T17:40:15.298Z"
+  }
+}
