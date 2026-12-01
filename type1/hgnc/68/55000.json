@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:55000",
+  "root": "e40a8fd1b435b1eca464093f5dc13b0a22277d7c9404991d7bb845c18d00d073",
+  "step": "e7f0eae80672fd170bcb075277e43d6dac22680440e0fa19099179637df875de",
+  "receipt": {
+    "success": true,
+    "transaction": "e40a8fd1b435b1eca464093f5dc13b0a22277d7c9404991d7bb845c18d00d073",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d683cfaf831fde8dc69cc1c6b833bdd2d24773f53feac234a76aec68cc702b4c",
+            "id": "hgnc:55000",
+            "root": "e40a8fd1b435b1eca464093f5dc13b0a22277d7c9404991d7bb845c18d00d073",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:06:28.128Z"
+          },
+          "sig": "dQkKUTqlRQnwtaTkxNUrvW-HQEwmZ8ohDUnvfPS70Ozuv8wAqfa7rtsCSMcjOXpZ7TX9t0Abs6NLsfQvv54EAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:55000",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:55000",
+        "predicate": "label",
+        "object": {
+          "lit": "small integral membrane protein 42"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55000",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d4dbabaaccda6776bdeb98061c2da20434523b8e516dc2e8ddefc1ede9565bc5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:55000",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q23.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55000",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:097a66dc3045d93d170393af958fc4a4fd8db3f303cfb3bcf6fd2b844182de4d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:55000",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000288460"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55000",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9a254d12de886f4956beb8d7ff350da394a25d66b675b45bf3b44cb353a43b76"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e198c51d4cde45d8812529a1de07c210",
+    "nonce": "f200ba8f2d161ab29a3a58c29e0ab5e82e89d00547f8a0de009d8148d0cb74cf",
+    "expires": "2026-12-01T15:11:27.604Z"
+  }
+}
