@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:31823",
+  "root": "72bf060f8002006f2236d3a5622346845266dd424512f64b6fee3ffb192ccf23",
+  "step": "e479105d7f1a0a8e587445a57248099fbed64b8ddbd85376a650a4df014d9d7e",
+  "receipt": {
+    "success": true,
+    "transaction": "72bf060f8002006f2236d3a5622346845266dd424512f64b6fee3ffb192ccf23",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c2c4a0183d76b5202e667fe338635eafec8b1da35eba2b3b65d60c4048a41187",
+            "id": "hgnc:31823",
+            "root": "72bf060f8002006f2236d3a5622346845266dd424512f64b6fee3ffb192ccf23",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:42:58.619Z"
+          },
+          "sig": "0XM0KPk3WCkBrMHCouQV6ACf019d3hjDPx2BSTeDbCY8zGJc6ozeX9WQKR-0WSXHBNci4aZok4NHxs-VSNjfAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:31823",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:31823",
+        "predicate": "label",
+        "object": {
+          "lit": "keratinocyte proline rich protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31823",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f3360a3e917f81a883d3a30de0abadcf99bb907b10005e8287e039990a8c07a6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31823",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31823",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:47c6c951481ee57fb125669685320d529b4aafdf9be1f6f919812d6a49e8cd3e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31823",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000203786"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31823",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:153ded6f6bf8215f5d199c1871ba13ab84cd1c8b812a99b887ef65d0d23775cd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e8662a3872be42a18504e247450b0dfa",
+    "nonce": "46f310a3e82a76248fdc20d840fab5782487bb321c8eaf9e4459dd7bafaaab97",
+    "expires": "2026-12-01T13:47:58.228Z"
+  }
+}
