@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:21000",
+  "root": "6fdc10b03f174127bafc129eb70d1a6886d17601269eaf95dfe49f075110c7c8",
+  "step": "7c877dcf0b4ac6b0fc54f8048e70cfe657dc4e39487fae821dcdeb7525061711",
+  "receipt": {
+    "success": true,
+    "transaction": "6fdc10b03f174127bafc129eb70d1a6886d17601269eaf95dfe49f075110c7c8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b451cb9246047b9ac3d97823150ea55a74e668ade1ab0726d2ed1635fb956460",
+            "id": "hgnc:21000",
+            "root": "6fdc10b03f174127bafc129eb70d1a6886d17601269eaf95dfe49f075110c7c8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:14.904Z"
+          },
+          "sig": "4bTgaLlkK8OVp-Cm7T8zNj1GWJBrbESPETxgMQF4H5kqvOg_e5yUWLrvS7_v8ank0hV-dxMeoHh13y0xsEplAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:21000",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:21000",
+        "predicate": "label",
+        "object": {
+          "lit": "MSS51 mitochondrial translational activator"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21000",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d281351b47efa63f6c166219de6d31d5af6c485bae4c6a66eb8301142ed59e0b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21000",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21000",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6cfb5a50b0a331df799e317073037293ee9852cf635cfff778746bb820a5dd08"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21000",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000166343"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21000",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9bac0e404c51445de254c004a82f59d1f253e8ee40229bf26d7e3ee49527f03a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ebda74daac8d4bb4adaf8a3a8418b5f2",
+    "nonce": "c32084388f1c0d350dfb6a3a61c16f559b76eda27bb1c18f401062e172de82ac",
+    "expires": "2026-12-01T14:20:14.466Z"
+  }
+}
