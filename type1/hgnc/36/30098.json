@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30098",
+  "root": "e2abc2004e06fb18836317a7f94bcaa518fad09254b37cd682003fab8a5924e1",
+  "step": "f7747492be525aada78078e0e4b0ddd524d132766a330916964b15c4cba3973c",
+  "receipt": {
+    "success": true,
+    "transaction": "e2abc2004e06fb18836317a7f94bcaa518fad09254b37cd682003fab8a5924e1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8bdd321c62ceecdde8e9c552c0ecd082cf45b78a5b6872741b384c00176a376d",
+            "id": "hgnc:30098",
+            "root": "e2abc2004e06fb18836317a7f94bcaa518fad09254b37cd682003fab8a5924e1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:36:02.262Z"
+          },
+          "sig": "7CXmYgtSWPrvEhTovx-e6SeugmhNMMkw9o3sDnhOqYw2t44c0DffCNTKNPp0TibZJ6bxl9XjL332sCQaTygPBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30098",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30098",
+        "predicate": "label",
+        "object": {
+          "lit": "cleavage and polyadenylation specific factor 7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30098",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:3da953e391332444e5c82ef20eb952d9ff9696554fd1a02ce032c5a51a731816"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30098",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q12.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30098",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:43f92656c25a1ec2b0c50a35413e346d53fa87c488774c09a38aaaa86b5bfe89"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30098",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000149532"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30098",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f3bf623fe266e17c81abebcbcdf27471396f621ceaa0e58f7bf757d69d6f71c0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9e7a0bac31624362ab33bc383cb4a9e1",
+    "nonce": "8a017540c68d762247bd44974e6176462a1a7f5061c721c21766b13c70a0f0a1",
+    "expires": "2026-12-01T15:41:01.833Z"
+  }
+}
