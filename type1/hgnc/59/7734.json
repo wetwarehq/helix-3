@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7734",
+  "root": "a5ba4f0c17b5313ccc70e15316779e949956850d43eecee2f677413787db38ba",
+  "step": "2af4f914d6bcafec41e995d0bc40910b0e4b48786277760fbeacdc586a479b72",
+  "receipt": {
+    "success": true,
+    "transaction": "a5ba4f0c17b5313ccc70e15316779e949956850d43eecee2f677413787db38ba",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5c1b43188beebfa20a0097f4e97707014975e7978c570c0d4f49c86dc5d103eb",
+            "id": "hgnc:7734",
+            "root": "a5ba4f0c17b5313ccc70e15316779e949956850d43eecee2f677413787db38ba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:19:27.665Z"
+          },
+          "sig": "RiqwOZwchJ4GAygkICfuwsYaabqo2P8_Io6cbVP1IsIHgsiAYXaQdKqJexAF4QHnOF6uj7d66vO8xKRONXkdDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7734",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7734",
+        "predicate": "label",
+        "object": {
+          "lit": "neurofilament medium chain"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7734",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7c4139bd662bb7cd5f240dc8ba7877bcd55c9a99c153c30d1a0269d294491e8c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7734",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8p21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7734",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6e65b33c1e94c487d780ae6f577bf191f2cfefec1b45271235aedd5a3c06c79f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7734",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000104722"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7734",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:bb6b8ec717586343481c508f5f5941d7797d0c70e2c21dbe578ed728140a829b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "edbb11ac391747ea9507412aa9d532dc",
+    "nonce": "d0fd709a3890daf45311b2cb30c216ec91f67476eaa833378c1551f1bd4a2ae3",
+    "expires": "2026-12-01T14:24:27.120Z"
+  }
+}
