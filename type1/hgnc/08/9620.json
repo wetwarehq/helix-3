@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9620",
+  "root": "5fe55fe85b123ed6730926611b5b838f0b45b6012bdaf7777260be29173c4c32",
+  "step": "bbe7362d8ed1169858f1334e718c438dca304baf800c65d1483845bc95a1e227",
+  "receipt": {
+    "success": true,
+    "transaction": "5fe55fe85b123ed6730926611b5b838f0b45b6012bdaf7777260be29173c4c32",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1e43a0946a2c6ddc3b337d8f7ff3c6bdb9b01a8b8e5d44de996b21208e6a6b65",
+            "id": "hgnc:9620",
+            "root": "5fe55fe85b123ed6730926611b5b838f0b45b6012bdaf7777260be29173c4c32",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:22:06.840Z"
+          },
+          "sig": "gPp6ZjH4Fh8BRENmCHdVvcpaFiZwaLoJH-0qoCjxac0C9TwJ81lOmqxxQpJH35Z3spAOCawAxJhkut0L6OYBAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9620",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9620",
+        "predicate": "label",
+        "object": {
+          "lit": "twinfilin actin binding protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9620",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:14218f6298ccc12c1bb64e2227e82d26aee3534aad58f36878dfe4f2f51bb62b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9620",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9620",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:02653528f2133d560f2210e6d5a4222c727b6ed4699812f11214248fa632464e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9620",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000151239"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9620",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:12e5ca171f74122016e2f1b5e04b40a7214862f4ee447e86085232cf497b4731"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "83dbc695462b4c12b61f47078ef0270f",
+    "nonce": "5b72f6a668ad6b10009db2872bc8789cb50f431fea4ded50b846484a65865f14",
+    "expires": "2026-12-01T15:27:06.346Z"
+  }
+}
