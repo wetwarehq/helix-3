@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30453",
+  "root": "8bc260b2e2740dc632c961fcbea61ada08c46740c4d977773f162bd5ab703c95",
+  "step": "20ae85b806d04d021bf4dafca7579738526537102ee999bcf0ebcc92d14fcc94",
+  "receipt": {
+    "success": true,
+    "transaction": "8bc260b2e2740dc632c961fcbea61ada08c46740c4d977773f162bd5ab703c95",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "79ea5d12369b517615bab82da18b970169ddfcacdce3a30344973d6249b560fc",
+            "id": "hgnc:30453",
+            "root": "8bc260b2e2740dc632c961fcbea61ada08c46740c4d977773f162bd5ab703c95",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:22:06.188Z"
+          },
+          "sig": "8TX4UeoPkeeBUqIx-_Q9eutyiCwEchnSs0Za5k-MTsm6cE6dCPxjJzQP81XoYkPakr3GT3Nb-iSIxmTCmzFkDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30453",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30453",
+        "predicate": "label",
+        "object": {
+          "lit": "trans-golgi network vesicle protein 23 homolog C"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30453",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:15682b57e24f51dbc1b5608d7709c0e69557507307cbd972d4707e519cef457e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30453",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17p12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30453",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0d5f0bbf5b05944712255994f9b8cc82aece05349fc024573210abae1e8e937c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30453",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000175106"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30453",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f5e75e6fe2380315e0e89f80b0358e22eb9df72db83380eeb0784397ce940194"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "78084fd7bcbe46edaf70f89f1bb41bd6",
+    "nonce": "7f6ca0b8b141545c76bb6bce7ad7f7800af326683f1aac117bd7c293d4ac8afc",
+    "expires": "2026-12-01T15:27:05.703Z"
+  }
+}
