@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:15990",
+  "root": "a4fa707f76e513e99955217f427928b956c92f342084a0bd2aca2e4b656613d8",
+  "receipt": {
+    "success": true,
+    "transaction": "a4fa707f76e513e99955217f427928b956c92f342084a0bd2aca2e4b656613d8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5707cc0c8b2ba75405e5d4ceb2f13310094b5b9afe4257da50a8f8babbc91e39",
+            "id": "hgnc:15990",
+            "root": "a4fa707f76e513e99955217f427928b956c92f342084a0bd2aca2e4b656613d8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:35:51.210Z"
+          },
+          "sig": "wDaw-xn6BHdqEjvtfvA39GHv4CixXatQB3TN-2HD8bTVBX5IoNFjeqEX2h_SdSNOblwxzgFswQvR4-KvT5N3Cw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:15990",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:15990",
+        "predicate": "label",
+        "object": {
+          "lit": "grancalcin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15990",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:14cf8f2fb6f12ce72eeecfe6f4327dc2b8df56edf2fa199b5a22dbf67bdd13dc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:15990",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q24.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15990",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:466fa52f112f3c5f921f677c908e268d6373481f565476c26b1c45d192722117"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:15990",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000115271"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15990",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:48de34dffc32a7188e6d1d6411d8e5333295e824269aec8731f335bd5d1fb513"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "00997f31030242a2b4aaa0af92d89750",
+    "nonce": "cfe5966d918b959d33cf0dca1c7ba3405da6a12fa162b32a9267c0494ecd3c33",
+    "expires": "2026-12-01T12:40:50.863Z"
+  }
+}
