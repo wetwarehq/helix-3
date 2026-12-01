@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q00001",
+  "root": "d37d441c7bcc8796375c1b2b64dd409514b849890d08df8353d87e093df4bb07",
+  "step": "f4c374c2cdc3b99acd9cc2e1aa431131a920b32a51368328cae8c7d8152291f1",
+  "receipt": {
+    "success": true,
+    "transaction": "d37d441c7bcc8796375c1b2b64dd409514b849890d08df8353d87e093df4bb07",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7a3eb03cfc515aaf68637cc89c69ed091b8a7afe5f2f5806eb75023b558635c3",
+            "id": "uniprot:Q00001",
+            "root": "d37d441c7bcc8796375c1b2b64dd409514b849890d08df8353d87e093df4bb07",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T17:30:58.936Z"
+          },
+          "sig": "UmyQazR0lx6NUu7RQWowW3YlUr8iSlM1KhsjfNxGM6qChbjsTzIOwEgQ6PaoAQIvY0HXuNVIXjyj-zd-T4-vCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q00001",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q00001",
+        "predicate": "label",
+        "object": {
+          "lit": "Rhamnogalacturonase A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q00001.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:dbb1dad03f17d0381e6dce7ab732d22b3d787146709fdbc7ce6b9add255c39e7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q00001",
+        "predicate": "length",
+        "object": {
+          "lit": "440"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q00001.json",
+          "field": "/sequence/length",
+          "digest": "sha256:e3f6959781c353c201d378e02d9da532601673e08a1706fa15a5ebbd9ea1bd36"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "62a0b3fd6290407a93f71e2a566e54aa",
+    "nonce": "fa2e9ca79bfe0062e3edbebbc74c19a990befc83012318543e87f25ab25f73f8",
+    "expires": "2026-12-01T17:35:58.393Z"
+  }
+}
