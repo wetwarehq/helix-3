@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:44480",
+  "root": "2dd8dbdf3ed81f20ff09f13a8502cde683b318952cb019c7a07127c11ae9200b",
+  "step": "b98b6128833bcc054d2456a567b793c4beabc27d2834551c76cbfa553e259baf",
+  "receipt": {
+    "success": true,
+    "transaction": "2dd8dbdf3ed81f20ff09f13a8502cde683b318952cb019c7a07127c11ae9200b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "21d6e9fc539a52a905f5d123d647a944dfd8a4054e25c92438565b4294804c19",
+            "id": "hgnc:44480",
+            "root": "2dd8dbdf3ed81f20ff09f13a8502cde683b318952cb019c7a07127c11ae9200b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:31:17.339Z"
+          },
+          "sig": "J8Em1V-I45EBVLUIOpNf_8G2EQeI5sj8T9U3JdnfdD7VzifwVB9JACA21ulSty9vux4vuJ4CRPPLJqViDtEoDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:44480",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:44480",
+        "predicate": "label",
+        "object": {
+          "lit": "interferon lambda 4 (gene/pseudogene)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44480",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:774e7be684dd1d7f32f479ed5286e8943130a787a83ce1d098a9642bf4e9f95e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:44480",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44480",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:dd2d13c54de19917b418cc102221746a3caf2b913cae0a9c86cf1282a60cf9af"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:44480",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000272395"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44480",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f22c905354f798414bffa8c7886c575121ebb1237b951e77259b9cd36f29c6cd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5bd95806d9c54d0bb4d7dec0103360e4",
+    "nonce": "f54f31dca5118e96710ad3f692bdf5e3da046c0deb0ba1f24b210cda5dcece7e",
+    "expires": "2026-12-01T13:36:16.935Z"
+  }
+}
