@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4123",
+  "root": "d00aaf8415d203aaf4b1db102e8245c044843af9037ed1a7cc9615dcadeb7ce9",
+  "receipt": {
+    "success": true,
+    "transaction": "d00aaf8415d203aaf4b1db102e8245c044843af9037ed1a7cc9615dcadeb7ce9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c8eda2dad06c448762d43946f997ae4f55a11b8bdafb5206211df32dde8ee3e0",
+            "id": "hgnc:4123",
+            "root": "d00aaf8415d203aaf4b1db102e8245c044843af9037ed1a7cc9615dcadeb7ce9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:44.586Z"
+          },
+          "sig": "0OG0YoQup4927CP0K89IZj6mxLXtthtTLluoRP2tUyLDCeKkUXiJ5Oq9488BRds8_PmWZheSUxvDBET2RFArDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4123",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4123",
+        "predicate": "label",
+        "object": {
+          "lit": "polypeptide N-acetylgalactosaminyltransferase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4123",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:eb0a584a222749f8eb55265c3c22031c0c80c06bf8c417a4632770ff2e2c9c72"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4123",
+        "predicate": "located-at",
+        "object": {
+          "lit": "18q12.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4123",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:96f02d2df4b01d91a67a103048c788ea6e63bec3c5e42eec2216fbe408b9e56b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4123",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000141429"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4123",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c20c2ffc5c4bfda7fcdc5ebaa15bd03a71711e5c4f44dc336d5b81555ae9c039"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "56d5d2c502d04acabd25b36f9e8a83c0",
+    "nonce": "2908cd0e4ba473f0697138df016d146a78b2206bd5305e283620e0c85f10c04f",
+    "expires": "2026-12-01T12:37:44.169Z"
+  }
+}
