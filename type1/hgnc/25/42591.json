@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:42591",
+  "root": "8077cd5f956256798e0a285c83593ad089365cfee2046227bc3f9dbfd452aa95",
+  "step": "092fd721983b2aede30dc39fb61662062754fea20c897cd619c6e87cc9094fa1",
+  "receipt": {
+    "success": true,
+    "transaction": "8077cd5f956256798e0a285c83593ad089365cfee2046227bc3f9dbfd452aa95",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8667f9e113820b800ef132205e6820602612fc3226acbe9e09b0920ad45d1905",
+            "id": "hgnc:42591",
+            "root": "8077cd5f956256798e0a285c83593ad089365cfee2046227bc3f9dbfd452aa95",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:43:48.516Z"
+          },
+          "sig": "hcXeSQpkTEhh5fdOcRnIDblbCj5HL6gPRs5tsg6izJUDCzRHSfOqLAMf0lESBXujlVhPqazrdyWJaU4Rv418BQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:42591",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:42591",
+        "predicate": "label",
+        "object": {
+          "lit": "RNA, 5S ribosomal pseudogene 23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42591",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f6d07d7ab273dc0b195f65a35c10fa030bfa3d70a0a71571bb625714eed6c2e2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42591",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p31.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42591",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d7552c64cb651d392f0f3083887606e599abe912252ae290f7177f57dfdc8f49"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42591",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000212308"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42591",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0055f56ea24d6fd6a2af26b191fe36bcef73a1e338a684803b8b31d0f9922f0d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "21df842daa734835a07825204fb43478",
+    "nonce": "d97e2d4dc38b89b047698486769cc2c4889ee71024a033f7dfd6586ede6d01e7",
+    "expires": "2026-12-01T14:48:48.098Z"
+  }
+}
