@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:20",
+  "root": "8b49637d189b5eb8d33b1c973d60233ec8f79e5f9a593dcb49b23dbdf4b85f07",
+  "receipt": {
+    "success": true,
+    "transaction": "8b49637d189b5eb8d33b1c973d60233ec8f79e5f9a593dcb49b23dbdf4b85f07",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a7a683aed9c580377de2d9552fc1a31d06ad52b7c538293467340b093cafaaed",
+            "id": "hgnc:20",
+            "root": "8b49637d189b5eb8d33b1c973d60233ec8f79e5f9a593dcb49b23dbdf4b85f07",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:19:06.211Z"
+          },
+          "sig": "Ef02dNVdeR_i6on6CCMxip6LIj1jFWXLUkWNCRGrXI6YTB_qfr6nEKv5UtJVQxUeE8lDR-pEG5QpCXfeLifhCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20",
+        "predicate": "label",
+        "object": {
+          "lit": "alanyl-tRNA synthetase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:22b79e27c06d94566f778ac2c8712b4c1df20523f0091ceca0ef99fada1dd337"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16q22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ba5cae3dffc122a4abe05aab8edad22ebabc0151642431fb450d4e173e973750"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000090861"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4cd008c7889fd2520c8d58cae0aa532a62ea32dac041d276709391e25319a9ea"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1927e63d108140cea29e1d648be6d880",
+    "nonce": "0d570e717feb5f35672138874b88819b45ae7b0ca75aad000a175afd5e74b70f",
+    "expires": "2026-12-01T12:24:05.686Z"
+  }
+}
