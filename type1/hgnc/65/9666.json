@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:9666",
+  "root": "f3c7ecdb0c8b295bcfa912f5b19a846ed068ed73f2ffb3a26458856bf9ddc9b7",
+  "step": "76d43e908ae4b31b5801ae6440b1a8ba53a6c788cb77cd15bcf9c19f2d6353e4",
+  "receipt": {
+    "success": true,
+    "transaction": "f3c7ecdb0c8b295bcfa912f5b19a846ed068ed73f2ffb3a26458856bf9ddc9b7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5fe12d787b1c2a4375bab12038bf28b8db9154e008a9f3d6f10abda7471b61d3",
+            "id": "hgnc:9666",
+            "root": "f3c7ecdb0c8b295bcfa912f5b19a846ed068ed73f2ffb3a26458856bf9ddc9b7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:26.935Z"
+          },
+          "sig": "Z0pJ3hjBac9Pp564azYlyxw4K9v1lQnY4wBG25TyJCmnjhl3SklUATWxOIePLMYipewqt1V0n0Pa9vPqvFt5BA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9666",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9666",
+        "predicate": "label",
+        "object": {
+          "lit": "protein tyrosine phosphatase receptor type C"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9666",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ba1db15deef79e12f7531bebd5be2ca3b804e184bb0a27eb0b20e3fc7cb6e9c5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9666",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000081237"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9666",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f49f48e82c02ecf9b028a7fac68ffcba0afe604eb5dc48a81317a2b5e62c1d1b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "220da87188c24a0c9e73da90f767c096",
+    "nonce": "6523243b5ac33c413b359505893bc5ba234e1848af6a8933e70381b78b0dda5a",
+    "expires": "2026-12-01T14:42:26.501Z"
+  }
+}
