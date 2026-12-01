@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9829",
+  "root": "417cf352066648d82ac56fc0458ebd9325a1f294107bdedb8b3b0a794a48ffad",
+  "step": "1b421f4ba3a1c0500603ddafd8777d908c3cb7fb2b3be821216a82e959519d8f",
+  "receipt": {
+    "success": true,
+    "transaction": "417cf352066648d82ac56fc0458ebd9325a1f294107bdedb8b3b0a794a48ffad",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5f3b8c2bf9a5d3711dbc1152749a357dec1c6989eb2bf8ad300f0f0c491ae238",
+            "id": "hgnc:9829",
+            "root": "417cf352066648d82ac56fc0458ebd9325a1f294107bdedb8b3b0a794a48ffad",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:33.391Z"
+          },
+          "sig": "oa8gz0eIhClMhK9tvo82jaDIDvVLTA3XEJUokBXldN7bTxCqoMOsAg39UQkAmaOHBovgtTGJnuKYxngDc_ELDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9829",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9829",
+        "predicate": "label",
+        "object": {
+          "lit": "Raf-1 proto-oncogene, serine/threonine kinase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9829",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d62cca314b40294926d1b32b84b173e4ca033eef514ae1859b6edce755e86939"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9829",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3p25.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9829",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f5b36a4028453978a2e1588ef313e0bafcb52d3413ce459547103e81242f0da2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9829",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000132155"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9829",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ac7df541d5116cfcf219734d6d145019851e38b10c8ab83700cb99515d24ea92"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "81dfe1c7e9254ade84257d0f0fd4f323",
+    "nonce": "5688773a1aa049b71fe3c4630b400d3e315ed477327c954e5baa99c5f0b8bdcd",
+    "expires": "2026-12-01T14:43:32.978Z"
+  }
+}
