@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:18610",
+  "root": "fb337b5bcc7db2390935f36423c36ce320b0de16e3dddc650a36fc56e70a0525",
+  "step": "786917e4ba5de5f6138ba2de8e54154a67b602c362b1340c7054171cc823edef",
+  "receipt": {
+    "success": true,
+    "transaction": "fb337b5bcc7db2390935f36423c36ce320b0de16e3dddc650a36fc56e70a0525",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3ccc98340d20558e862556d4d10fc449b168628d8c564bb04af19060d8bf8eca",
+            "id": "hgnc:18610",
+            "root": "fb337b5bcc7db2390935f36423c36ce320b0de16e3dddc650a36fc56e70a0525",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:44:06.788Z"
+          },
+          "sig": "xcDQMdNYdtJwSQi2rTqQkOJKLkJGRAVvefg_nAr-4mCzePm_ScoUuk-84-luksFkVM6T-tr-jMkeZLZUZaoSBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:18610",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:18610",
+        "predicate": "label",
+        "object": {
+          "lit": "kinase suppressor of ras 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18610",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e0b489286b0b93c09b4cf7c14609f8ee9eef401358e205718fdc707a4fc8c3e9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:18610",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000171435"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18610",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c8a245b2f3762873ec0f60955d041ff1561267c88a85d73dc222a7c2a4bcb977"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3c19cd25bc0441018e37468d1508d771",
+    "nonce": "3af712a239319a518b7cbf0e66f09e092453ab51ea6b15f82258f1ee06918e74",
+    "expires": "2026-12-01T13:49:06.395Z"
+  }
+}
