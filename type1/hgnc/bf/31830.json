@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:31830",
+  "root": "5118d04bf31de8f8ec8791ffed71b065e7ad1adfae2ca981207fa0e916655dd0",
+  "step": "addbd6180f1ca2c4c734ff9c2d0bbeb47fb4747157ac98e428cdbae9b6acc615",
+  "receipt": {
+    "success": true,
+    "transaction": "5118d04bf31de8f8ec8791ffed71b065e7ad1adfae2ca981207fa0e916655dd0",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "37a95a32cd4548370c6fd00f9bf748febd35f27cb41e64b23a13aeccd9f84789",
+            "id": "hgnc:31830",
+            "root": "5118d04bf31de8f8ec8791ffed71b065e7ad1adfae2ca981207fa0e916655dd0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:06:50.234Z"
+          },
+          "sig": "QJbhlYuovanTHlvTSp_qmWNZBEldZ9aqDPtbZcZ6_zgolicDnfdHFeKRLE8ydvrmnV5yky3pawgioVgoIXScCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:31830",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:31830",
+        "predicate": "label",
+        "object": {
+          "lit": "mitochondrial calcium uptake 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31830",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:272d81dae3bc95324face05a3a66e262ba8101daaeecf4d83d6d056e630cdf13"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31830",
+        "predicate": "located-at",
+        "object": {
+          "lit": "13q12.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31830",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:478d300823f284901edd31e7fb81580f7b4a1e79941f1a09d3ce66024460fe12"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31830",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000165487"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31830",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:db8eb723e5d98141eeba9679b13764043a10c69527e36f5c5fec28876b95d220"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "554b71af2b0c41e5a6d4cf8a0fab3880",
+    "nonce": "864bcfe36072e230ccf34a8052495e5bfdfc4c23b075e450e24acdba1c85a571",
+    "expires": "2026-12-01T14:11:49.833Z"
+  }
+}
