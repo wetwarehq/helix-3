@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:7",
+  "root": "4a7c6b4000597cbf5d3d75479871245a9da6582b9ffb937ecb8fb5cf0e48a500",
+  "receipt": {
+    "success": true,
+    "transaction": "4a7c6b4000597cbf5d3d75479871245a9da6582b9ffb937ecb8fb5cf0e48a500",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "463b7f3bb532d0db47c5a7d9871a8481f0021097575218b073cd47e267fd2256",
+            "id": "hgnc:7",
+            "root": "4a7c6b4000597cbf5d3d75479871245a9da6582b9ffb937ecb8fb5cf0e48a500",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:16:31.486Z"
+          },
+          "sig": "EIttn5hCXGQSXFpoLjbM3K_ittq6zetr1nM7BXuI7PPXdtZHzyrgi_vZ2etMJNY5dqiennyiFTt-QNlsfqIgDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7",
+        "predicate": "label",
+        "object": {
+          "lit": "alpha-2-macroglobulin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:376576a3e7641509726f8b4c01b6d0adfa023e1b1b403336b9df7654a9c55a68"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12p13.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:38b3bff8c9359ea60228f40430fed326cccf09967ede81de4c0d14ab85f2f211"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000175899"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8f80fd16af01789fdb65345ffdf33e050fbcae455de1015687501212901ea081"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "33fc477a159a4867b5d38ea5302c40dd",
+    "nonce": "73f590a5fd9924c8b881756b766169786c52123f057ba3b84678549406c86e62",
+    "expires": "2026-12-01T12:21:31.104Z"
+  }
+}
