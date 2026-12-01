@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7181",
+  "root": "b6a0454952c29c2039749734fbf98a20cdbe0290290059426b681f309b339184",
+  "step": "5e4952561c8568136df22a438fe45215519a889ef35bf967a28b8effe0d2d162",
+  "receipt": {
+    "success": true,
+    "transaction": "b6a0454952c29c2039749734fbf98a20cdbe0290290059426b681f309b339184",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "290e24c106b33a65e11de9c52db0ed7e5150ee005071a6981b74dcb032f357ee",
+            "id": "hgnc:7181",
+            "root": "b6a0454952c29c2039749734fbf98a20cdbe0290290059426b681f309b339184",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:13:55.126Z"
+          },
+          "sig": "zK3SY0Clv49cduXpVmGdBu-_npYBkDk9IFwxlLySGT3zvQRVGrqBnOHj3oQsQZtrt97ltwKSkDpU4V9NxRYABA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7181",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7181",
+        "predicate": "label",
+        "object": {
+          "lit": "MNAT1 component of CDK activating kinase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7181",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:799066221bd2ab64c9e2881970a55370478bb37a50185eeebb2cce3e876ec675"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7181",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q23.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7181",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:087ed88f21bc288ac2ac6b3d8721adc97cf3d5da73c11ae501d87d9c002fab72"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7181",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000020426"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7181",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:37510eb3d11949def1659719321ef091e1f91965570eec946345faea7e7c4ea1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "97ba0f497c254519b6a8e6d20f7c59bd",
+    "nonce": "af7cef5e79b7ed5b0042c1478b64e22e9c58effb93f7b8fa58a5d1281367254f",
+    "expires": "2026-12-01T14:18:54.731Z"
+  }
+}
