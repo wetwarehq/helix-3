@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9652",
+  "root": "68a3059a432d8b43ed396e762a62583de2ef4d0b3b2237cc9257e0aafcdc9517",
+  "step": "25629469d56e577a63be9badcd57af3d07648a1f5794977c130abf8ee82ada96",
+  "receipt": {
+    "success": true,
+    "transaction": "68a3059a432d8b43ed396e762a62583de2ef4d0b3b2237cc9257e0aafcdc9517",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "41706466837d14e9a6b80354e2e1a4f0c9c5e585cd81764f694be7037ee56cd9",
+            "id": "hgnc:9652",
+            "root": "68a3059a432d8b43ed396e762a62583de2ef4d0b3b2237cc9257e0aafcdc9517",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:26.186Z"
+          },
+          "sig": "vh831K-68QtXJ3osqVg2eykmHcva18K5_v23B98I2NqMAcqknE9HBFywix_fG7nSc059N1r241BScIOq7S2YDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9652",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9652",
+        "predicate": "label",
+        "object": {
+          "lit": "protein tyrosine phosphatase non-receptor type 22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9652",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:470d8803aff173e74fb657aad16ec2df08fd9f686544504411428f1cfc6613c1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9652",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9652",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4362e76938184561ee5edc9e3c50282e92bdc86c5cdc25e6e30d59885973ef01"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9652",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000134242"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9652",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8591a38d3df79a0a90230535f4ee0ebdf34fe313af98b87b2d2d6e20b3717eb4"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "662e0aee087842369103d5c03a1be505",
+    "nonce": "7ce45d4ec7bcfe8a2d4af0930d7fc41a4cf04d7eb501c5180b408f53987ddebb",
+    "expires": "2026-12-01T14:42:25.716Z"
+  }
+}
