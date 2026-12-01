@@ -1,0 +1,84 @@
+{
+  "rna": {
+    "id": "uniprot:Q03431",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "59c971cc01b32992ac667830e817e9777474a2ef79064d7dd56141bbb100f004",
+    "append": [
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "uniprot:P01270"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42119631%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c5ba32a7b4878f7e16e4e0d5745197fb1249950070b68a1626c8da6d918f5e9d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q03431",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "2N11oG5Dej1LfhuU75r2zCVJrktkRLO3BlrvUWRmWIXME4Y1XIvKs2cpAXOlhd2F7eSBv1kmzo19pFe_bC_oAQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42119631"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42119631%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:c5ba32a7b4878f7e16e4e0d5745197fb1249950070b68a1626c8da6d918f5e9d"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:Q03431",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "4FRZ-Ndhw-NKmCJgueqndZY5_cFa1DR29ZHpMkVkOw637Y3qzJOX1bzJHUd5q1tYUEG4yXdCHV3a3Y25KhHDCQ"
+          }
+        ]
+      }
+    ],
+    "key": "fd6e868337644f819bab5fa864534e25",
+    "nonce": "47ee529fef16714471a7310049437a07d65a3af5a8eb25db11abf6a3e18638ae",
+    "expires": "2026-12-01T12:11:56.328Z"
+  },
+  "status": 200,
+  "root": "0a1ae00928e4b88cf7dcb59bd2807c221e625109bc587d052f0080e73123b05b",
+  "receipt": {
+    "success": true,
+    "transaction": "0a1ae00928e4b88cf7dcb59bd2807c221e625109bc587d052f0080e73123b05b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "060cacdc4cacf1b98c3574102b650fefc4f68b3e195a255c5b2e4d4d2f5b2f71",
+            "id": "uniprot:Q03431",
+            "root": "0a1ae00928e4b88cf7dcb59bd2807c221e625109bc587d052f0080e73123b05b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:06:58.965Z"
+          },
+          "sig": "arNWcyqfPLXjf-ltT4ats8R3_cY42cy6UQ1QvI_ZwJBQaAjPP15lSuT7K2-XmSWJ-u0nwnqkwHpb0wIyOcOFCQ"
+        }
+      }
+    }
+  },
+  "tautologies": 0,
+  "body": "# `uniprot:Q03431`\nname: `Parathyroid hormone/parathyroid hormone-related peptide receptor`\nroot: `0a1ae00928e4b88cf7dcb59bd2807c221e625109bc587d052f0080e73123b05b`\n\n## Facts\n- `uniprot:Q03431` is named `Parathyroid hormone/parathyroid hormone-related peptide receptor`\n- `uniprot:Q03431` has length `593`\n- `uniprot:Q03431` binds [`uniprot:P84996`](/wiki/uniprot:P84996)\n- `uniprot:Q03431` binds [`uniprot:P62873`](/wiki/uniprot:P62873)\n- `uniprot:Q03431` cites [`pmid:40138341`](/wiki/pmid:40138341)\n- `uniprot:Q03431` binds [`uniprot:P01270`](/wiki/uniprot:P01270)\n- `uniprot:Q03431` cites [`pmid:42119631`](/wiki/pmid:42119631)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 0a1ae00928e4b88cf7dcb59bd2807c221e625109bc587d052f0080e73123b05b\nlicence: MIT\n"
+}
