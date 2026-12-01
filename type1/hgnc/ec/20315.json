@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:20315",
+  "root": "f0ba8dfb8aec82b7c164947c56dc686b8d3797ff2383dcf30458e560ee8953c9",
+  "step": "0206ff0b7ddcfc4c474774b63588dbf8e6c1120740af047334a852b42e0bdbc7",
+  "receipt": {
+    "success": true,
+    "transaction": "f0ba8dfb8aec82b7c164947c56dc686b8d3797ff2383dcf30458e560ee8953c9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2e02be074f665b32ff2d536df5b7baab71c6b0b1ce3b4b448e426444efe2f39c",
+            "id": "hgnc:20315",
+            "root": "f0ba8dfb8aec82b7c164947c56dc686b8d3797ff2383dcf30458e560ee8953c9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:32:40.670Z"
+          },
+          "sig": "Z-CSbtO6VNzCcDFVZwyjeH5MuWbQPx_6ptKq9kcG-VqnalaI---kXmwisd1I4TAVd1ooa6U1LKEKBGE7OQkqCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20315",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20315",
+        "predicate": "label",
+        "object": {
+          "lit": "autophagy related 10"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20315",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c518236bb58be6f9d6b4c9ce675ee5ca9256ce706c3052ece20e56a09fb75a24"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20315",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000152348"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20315",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b2752f9f34d6b4a5c4d46f4309ffd4a7eabb4f2fed7f3bf63cf28eee9641f923"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "09a32d8318d047c49a9d708fb2922143",
+    "nonce": "f68df92fa5491ef60a06002f0324aba3d8f3041745a18ac0f3c820f892f5f2dd",
+    "expires": "2026-12-01T14:37:40.229Z"
+  }
+}
