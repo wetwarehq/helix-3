@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:677",
+  "root": "854f47977ed0401e67d57e8fe3fc05a2ff4190206c3291f59896eb142f50dd22",
+  "step": "5542292eeeed6a1186c68fd6500cf0df280f86a2173ffc4827e0fbf1ce8127dd",
+  "receipt": {
+    "success": true,
+    "transaction": "854f47977ed0401e67d57e8fe3fc05a2ff4190206c3291f59896eb142f50dd22",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bac393d8b923c41e47b33e26d7b1884f08f06b3ca188fc2ff45a516a1a974a37",
+            "id": "hgnc:677",
+            "root": "854f47977ed0401e67d57e8fe3fc05a2ff4190206c3291f59896eb142f50dd22",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:22.528Z"
+          },
+          "sig": "zn8J-i_-P35GLzU-P413drIyUXtuItxJzO1LHABgU2fauUHf4qha1xTe4-VRYu6d3xAQtsclj3bEAaN9yDA4Bg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:677",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:677",
+        "predicate": "label",
+        "object": {
+          "lit": "Rho GTPase activating protein 8"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/677",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:767f723ecc5b5be825572dbeea70db1784ee1b40a376248e1a196c08cf438924"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:677",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q13.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/677",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5d92895a2cbaa73e986814d2ed589c4e5aef0df19eb971cdab7ca65ee5cb5ada"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:677",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000241484"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/677",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:050c3345fb4137f7d5cd2a407645ad9b8531e5406595f91555a9958e93c3d176"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3251bdf8e51644879dcc9ebd2ce793d9",
+    "nonce": "4d985e9aff40f894b54795df97904226adce120366664447cdf3a799e4454889",
+    "expires": "2026-12-01T14:05:22.108Z"
+  }
+}
