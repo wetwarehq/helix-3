@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1771",
+  "root": "f9db15106c9443fe653fab62726c3db375e9b3658c9c0c18d622357a00a65cbd",
+  "step": "4edd4ec2c71e5018de802c3cfa691d0100b7c58344a625abb5cbcf9f3d2f1702",
+  "receipt": {
+    "success": true,
+    "transaction": "f9db15106c9443fe653fab62726c3db375e9b3658c9c0c18d622357a00a65cbd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b9660a0440222f86e01c023f93e61b8e341dbd19a94dce25ca7308b80e641f4e",
+            "id": "hgnc:1771",
+            "root": "f9db15106c9443fe653fab62726c3db375e9b3658c9c0c18d622357a00a65cbd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:31:24.489Z"
+          },
+          "sig": "2KF4c9Fg-0p3LcuzK8g1iZnDHSY7A5Rkil4jEGPrEP6NVUA0eipJuCu8mzJGn8smllAxoSUO_tzjQfBlyosWBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1771",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1771",
+        "predicate": "label",
+        "object": {
+          "lit": "cyclin dependent kinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1771",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e20219d92553dc47a221e55097bee8ba8eaafe770e464ce4ea0ce4d3a4e0612d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1771",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1771",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:32b9111d3fd97c0ade73b641fd295b84210d233eb3e99e9219932d94255b332e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1771",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000123374"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1771",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ec0cf162ed78b1a35bec627b7f6a418f678f20d447a316718910a3ab6453034d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ca2ea64414574ba1ba6b47a1d023edcc",
+    "nonce": "b6c88c0e54f69690d022b88797ea1126e2f7ccd675631ab4f5930cd02f542839",
+    "expires": "2026-12-01T15:36:24.077Z"
+  }
+}
