@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9021",
+  "root": "d62749574c6d733b84624dd01173ab72212cd10d43cf7a62da0f96418db146bf",
+  "step": "8a79ba971a4d4c2d3ff476a7377f0ef3940b7170caaa1b599cedcefda3a25577",
+  "receipt": {
+    "success": true,
+    "transaction": "d62749574c6d733b84624dd01173ab72212cd10d43cf7a62da0f96418db146bf",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d3b8f6839540bf1a511b9442fe2638a5f99aa9fe06b80be9fcf7a8a554d6cd2d",
+            "id": "hgnc:9021",
+            "root": "d62749574c6d733b84624dd01173ab72212cd10d43cf7a62da0f96418db146bf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:29:41.266Z"
+          },
+          "sig": "XXLgOs562vuii45TXlTIvO4LOzQMa-YlMfevyl4VZKyK0YD6MqWUJWTNI5keY9UX5Z0Y21NcdiTXQbGLCkjYDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9021",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9021",
+        "predicate": "label",
+        "object": {
+          "lit": "pyruvate kinase M1/2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9021",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:217bbcd051fff01132b9e121d90c76adc8151dca1ae6973ef91e8cb90ef6d117"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9021",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9021",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d7b768854cc200424fe8fe25a919807f586a14b537462d19f067308f1c86e7e5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9021",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000067225"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9021",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e1a5b48a0ccbb03e477a361bd128baa78a17626bc19855b77d068bf4a4f4283b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2add690c75d4432ab0824f67fe6c32c2",
+    "nonce": "8e9e0c67926561fd588b0bf31e522d16cbf1703939c66bd68bb7e2dd44da743d",
+    "expires": "2026-12-01T14:34:40.844Z"
+  }
+}
