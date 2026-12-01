@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:3179",
+  "root": "7ce56aa4e23814206283ebaeb844be3932e4a286cf1825b73ebfc4ba6d2b20d8",
+  "step": "22c7e85c71809aae86eb7908ae0144f3fe61e7e453fa620ecd1de79b38dec08a",
+  "receipt": {
+    "success": true,
+    "transaction": "7ce56aa4e23814206283ebaeb844be3932e4a286cf1825b73ebfc4ba6d2b20d8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8c6c870c1093babc052f758931397ec8df65a14cec1eb69c503c3544dd859102",
+            "id": "hgnc:3179",
+            "root": "7ce56aa4e23814206283ebaeb844be3932e4a286cf1825b73ebfc4ba6d2b20d8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:42:13.815Z"
+          },
+          "sig": "W1hgM1rAm1yDmFBtE7cMiXR2A1b5Hmq-t6jSenSPa1nFQu8jow6XW0ctZsF-o-G58sLGCOTbo5GvSKPLGIWkDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3179",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3179",
+        "predicate": "label",
+        "object": {
+          "lit": "endothelin receptor type A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3179",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:abf083290b1b974e0901f4df6754c1169bed542534fe58ebf7c332f8e5f969e3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3179",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000151617"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3179",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b8a652b52bc3945c2d3cd19580a7bb38825b11077fc372b612966ca20de94991"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0d82a07f11a64ab99e76167d53359ec2",
+    "nonce": "cb7e47d73769eb9abfae77690597fead70e30a2a66f6f9a1ef0d1284932b62cf",
+    "expires": "2026-12-01T15:47:13.355Z"
+  }
+}
