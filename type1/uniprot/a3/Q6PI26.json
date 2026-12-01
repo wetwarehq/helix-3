@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q6PI26",
+  "root": "6108461655c6bd2291249dd42b5e24b06f89195efa5cd4ed78f81e800455a8aa",
+  "step": "0ba07dc8c794d4a877e800f7ddd57de7074790ba7af8917ef1b1d91085b81154",
+  "receipt": {
+    "success": true,
+    "transaction": "6108461655c6bd2291249dd42b5e24b06f89195efa5cd4ed78f81e800455a8aa",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1ee9d4d1e234e50c0601286870df0cc5ed55a734f0b0fa177897797b0f232d18",
+            "id": "uniprot:Q6PI26",
+            "root": "6108461655c6bd2291249dd42b5e24b06f89195efa5cd4ed78f81e800455a8aa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T19:20:18.457Z"
+          },
+          "sig": "rvm0oEBd5NIVkHbPlQZoKVIrfdFVdI8Oo9-enEzpAJIGgaZr96U7NtViXOC1Apzo2Ww5eeXWHLdnLa1csQsgAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q6PI26",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q6PI26",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein SHQ1 homolog"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q6PI26.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:32988bc8cbe5fe3e7325d454c168540cd4b564e6b380267c843494ace3f4d73c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q6PI26",
+        "predicate": "length",
+        "object": {
+          "lit": "577"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q6PI26.json",
+          "field": "/sequence/length",
+          "digest": "sha256:1086d35563c495c1cecbce12135cab3b945e01dd185ea2c1dc8ace5ad988977e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d89d10cd9dd547bbb862782a49874e2d",
+    "nonce": "1c16686257b7dd4d46ecc3d56e9ecd2816bc7076ffb61249e40c8ab535f657b5",
+    "expires": "2026-12-01T19:25:17.825Z"
+  }
+}
