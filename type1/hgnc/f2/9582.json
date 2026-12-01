@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9582",
+  "root": "fe54bce28028d7051383f211dcbbaacc506a16031373e39d7415416786405f3c",
+  "step": "d2a3763601631c56beb7a406f8b3336dca3463578cf3494dca727a7f080ae1de",
+  "receipt": {
+    "success": true,
+    "transaction": "fe54bce28028d7051383f211dcbbaacc506a16031373e39d7415416786405f3c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b8ae1563f8d18bc21d97df017492765b1ea3f7adb294489be395f4dfc7146da",
+            "id": "hgnc:9582",
+            "root": "fe54bce28028d7051383f211dcbbaacc506a16031373e39d7415416786405f3c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:36:48.347Z"
+          },
+          "sig": "akVWcug9ykNfbp6o1iEACVH9OZXnrtX5483nwQXajGfIqUXOWJqerGU4C8hTwvlZlp-B9DFxCfrn_0XysjL0BQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9582",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9582",
+        "predicate": "label",
+        "object": {
+          "lit": "platelet activating factor receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9582",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9455d135459f7bba2a8efb497df74dadfc1a4cfb71674aead90b615da43a5306"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9582",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p35.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9582",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:69f4ab029f7bc444076c58e61141bd4ad108845f0aaf30a3427e4876b4f6b162"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9582",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000169403"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9582",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b42b2a3ad4ef3e47a8f123d326cdbf4d62ccb4d8ca8310665168f07bad9060e5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "552c30bb34104555a9386cc2482a1741",
+    "nonce": "53e010ee408221be890c359b59deb05bcca6e058f0da9063ae384cf624dfb456",
+    "expires": "2026-12-01T14:41:47.867Z"
+  }
+}
