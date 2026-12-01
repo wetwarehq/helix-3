@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7901",
+  "root": "b118050822224a21fbad764c4d7e3877902f6b2660c836fa1c323e51e630a360",
+  "step": "0d4bfca7267bada9b37fb3a70480c4186eb1fc0e4337d5c15d43bfc5dfd58076",
+  "receipt": {
+    "success": true,
+    "transaction": "b118050822224a21fbad764c4d7e3877902f6b2660c836fa1c323e51e630a360",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "851dc72d00698f6064ca09333453f1fbf054b16faafe612be485ee2f10389332",
+            "id": "hgnc:7901",
+            "root": "b118050822224a21fbad764c4d7e3877902f6b2660c836fa1c323e51e630a360",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:20:50.469Z"
+          },
+          "sig": "qoNT2vnEIchnoY6UDNq4MtmHb__CN8tT_mwGq2ew93AKXDiYVNYw8YmJk9KAgk64HktgjawmJm36tsVzu7i0Dw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7901",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7901",
+        "predicate": "label",
+        "object": {
+          "lit": "neuropeptide FF-amide peptide precursor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7901",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f07acf218bfb904f9ced8e633d3f398ceddd615bc7c7d1448bfcec047ebd2555"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7901",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q13.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7901",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4ef1b9e882d04211d0626fd4c88bcb7d93821bf4bafe5ef847fc1d0d064992de"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7901",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000139574"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7901",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:bbd576c6741ac3d9251d78c8447048aa5b0c79550cfb3b67822f61666866d0e4"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "beff202ec2e0431d9aa02f2d0dac0cc7",
+    "nonce": "703b7af1f103f17048d3fd41d9623e72e547dc3826f0a75f499772807254792b",
+    "expires": "2026-12-01T14:25:49.974Z"
+  }
+}
