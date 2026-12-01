@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:21213",
+  "root": "88eaa327657223ef329da1cca1fb4a86e6a1a282599b1574fba199cb507ab392",
+  "step": "389a45387202e322fc9124d61a0aa5fbd41c15d5495be150b6e446bee0d607a7",
+  "receipt": {
+    "success": true,
+    "transaction": "88eaa327657223ef329da1cca1fb4a86e6a1a282599b1574fba199cb507ab392",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a50dded8d08c88eb354d5d121328a99ab9b99730de718e1460ca3eb341c351ed",
+            "id": "hgnc:21213",
+            "root": "88eaa327657223ef329da1cca1fb4a86e6a1a282599b1574fba199cb507ab392",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:19.916Z"
+          },
+          "sig": "TDx8aQ43R4O6r2QV-MboYgJ0wTV5eVORkgQ16G42zYGVppSgYZOX5mRCeU6D5qbR_Kvbj7nN4imBU2N5eTpiDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:21213",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:21213",
+        "predicate": "label",
+        "object": {
+          "lit": "ARFGEF family member 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21213",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a7c77167ef41f88692cae39b3906d49bd6420156f57255a2d2d0ae54195aa705"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21213",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000112379"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21213",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f84b7692713fc1c995655323ba92481f1fba81e714da8cfb495a4137f1e91c43"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e963ccd4c81b4da3953a62db39a018b6",
+    "nonce": "b62cb7544fb3360e67021e1cd7acade39a7dafaa193ea89ca3a4971cc2d814ab",
+    "expires": "2026-12-01T14:05:19.469Z"
+  }
+}
