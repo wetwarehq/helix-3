@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:23198",
+  "root": "260fc7b57db70d4e10f55f3aafe8704b81243a75844087d88465542434821835",
+  "step": "53e74da87ef743fd3b5def9c45ea539eb20051da04c4e1cf4988e7780a06fb86",
+  "receipt": {
+    "success": true,
+    "transaction": "260fc7b57db70d4e10f55f3aafe8704b81243a75844087d88465542434821835",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "66d18b33d90229e06c1c16531e601b6de57d99af19ca025f73ef6893d8a435af",
+            "id": "hgnc:23198",
+            "root": "260fc7b57db70d4e10f55f3aafe8704b81243a75844087d88465542434821835",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:38:02.151Z"
+          },
+          "sig": "KMPZ52j2ydZMjbe72-7D0dYm8jiOcTa9nBpBDwhjFUtTfSXg8oHriCFEy2JoRGoep2Tu8KSGpL_RaNFF3G13CA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23198",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23198",
+        "predicate": "label",
+        "object": {
+          "lit": "cytochrome P450 family 4 subfamily V member 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23198",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ce96d583dccf9ff6ab8c871b2dd6e31c14443e4c0cc1004481b40fa5ebe036c5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23198",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000145476"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23198",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:cb7d32d1ab49539bdf64bd976b267d76ca12ea78cf4646e1abbe55a84e6c665b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c5fe050445d846e59e500d7e231b206e",
+    "nonce": "2110c7e556e111d911a2fc45164b60d38495da97ed96bd36acb5d0b3f5a86e6c",
+    "expires": "2026-12-01T15:43:01.725Z"
+  }
+}
