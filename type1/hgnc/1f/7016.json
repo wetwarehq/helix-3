@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7016",
+  "root": "d90ca839e97c018fe29b0ffcfc30fea13d52bbe46bba502a05356ea50a82cdda",
+  "step": "6f7c351bf3c103c1a34302f674a302cc3eaa9aed44fc07c282577de22ee36677",
+  "receipt": {
+    "success": true,
+    "transaction": "d90ca839e97c018fe29b0ffcfc30fea13d52bbe46bba502a05356ea50a82cdda",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d1ea375d3d0eb504080b24f3dd332ca1f2050fbfbb7adc32512f9a65534c878f",
+            "id": "hgnc:7016",
+            "root": "d90ca839e97c018fe29b0ffcfc30fea13d52bbe46bba502a05356ea50a82cdda",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:06:15.789Z"
+          },
+          "sig": "eiCT518gNRc6oMheU5P56ZF9PVyKStfMmHMnjqASQfKA04PdTPaUfIsNo024PbKJV8BFUenWhIypf3OZ7huhBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7016",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7016",
+        "predicate": "label",
+        "object": {
+          "lit": "meprin A subunit alpha pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7016",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:69cb5b7e05586ea7324092f0591fe59f6596f594a11e43cadcdf2e487dd6e702"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7016",
+        "predicate": "located-at",
+        "object": {
+          "lit": "9p11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7016",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d1d7884b53946ee1848c90c994959db67a0c5037596f0c20412db536d82156b4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7016",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000283246"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7016",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8ae00bdb07ff8aba3e9a0fd3883dbd258149875a93f3e56f006a5353620345cd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1f6971981e144beebf89f5c2d72aa758",
+    "nonce": "2c9b8f742fd32d17b0bf77dc39f40d640ba63d3af8d5f120ed2ec0a365506148",
+    "expires": "2026-12-01T14:11:15.422Z"
+  }
+}
