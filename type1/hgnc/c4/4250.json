@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4250",
+  "root": "ed6795aee81485cd5c491f398c46365f90ab2d983dc61122bc67908a9a909e82",
+  "receipt": {
+    "success": true,
+    "transaction": "ed6795aee81485cd5c491f398c46365f90ab2d983dc61122bc67908a9a909e82",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fd4cdee02bb718aca700cf9359c1303dafec6bdfb6617a8d2570b7b13e80d0c9",
+            "id": "hgnc:4250",
+            "root": "ed6795aee81485cd5c491f398c46365f90ab2d983dc61122bc67908a9a909e82",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:36:05.262Z"
+          },
+          "sig": "AV2a8F8IWqg_mRuOCkAYSaZc-Et6A4dk_Rz7vqLb5QzQVcaYSVDDikUBPP-D9wVhmvaV0ODt9c-dqr5O79yLDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4250",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4250",
+        "predicate": "label",
+        "object": {
+          "lit": "gamma-glutamyltransferase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4250",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:08d4589e98d55e111eb23f87a85893641a537337b085b1167fc03de5f4a4bd73"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4250",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q11.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4250",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6f0ae72d3ef7d6f10f980e0ce2c062eb5ce8b19be364839dbde424b721607e5d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4250",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000100031"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4250",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5530f95daf112a874cd2c204791319df6d5c80faafdb9180c6c34e6c70a18ced"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "33ae9f1ff14b4c9e9615f0c8e6e86dbd",
+    "nonce": "804ea0d64029d16d6d48d020df97b565405aa13d5ab91b5cda6d741b0e8b9223",
+    "expires": "2026-12-01T12:41:04.873Z"
+  }
+}
