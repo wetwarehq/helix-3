@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:11111",
+  "root": "95c0641825583c36ee93403d5faeee3c086491697104a9e52080a0857a0b0fb4",
+  "step": "27104c95b5543279ab583fc70fa7d9d369773572528791a5d96ac99033918556",
+  "receipt": {
+    "success": true,
+    "transaction": "95c0641825583c36ee93403d5faeee3c086491697104a9e52080a0857a0b0fb4",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fca4f1c57113d520911ce674acb5db8924322d966aabf0e5149f950eb6f89ac5",
+            "id": "hgnc:11111",
+            "root": "95c0641825583c36ee93403d5faeee3c086491697104a9e52080a0857a0b0fb4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:06:16.570Z"
+          },
+          "sig": "tsqrBfNnJo8LtiHClsDXcy9wQbT9r54R6212AHIUEKhxcxgIy-ETgEojxtlhhimQhhNUAZm0GHbF5SQAwNpfCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:11111",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:11111",
+        "predicate": "label",
+        "object": {
+          "lit": "structural maintenance of chromosomes 1A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11111",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d6e06a1545f78b5d4824b085b6190ed2988152123f73779c7003ab9baaea0068"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11111",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xp11.22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11111",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c3b469a7a7aae933225fcb1cddb581947c1f10dcae17cf6d334bf880cffbc52a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11111",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000072501"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11111",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7c368159d56930a2b50949c71b4d13ee7cf4edf28c6ada7a875ac3ff4f650e18"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "eb413ab6de044c6898f114eefccdb291",
+    "nonce": "128292210d9bf7322153de38ffab5fa50fff0e3aaf9876e48373647f8ac35053",
+    "expires": "2026-12-01T15:11:16.094Z"
+  }
+}
