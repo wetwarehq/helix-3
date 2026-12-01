@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:22448",
+  "root": "2049c893f731ce3ba354a6f1a55c336037cae700a117b2d002d8ce6baeb94145",
+  "step": "223b5caf46f822820625e4245c6516bf42212644ff2e07fc13dbde67ce93870e",
+  "receipt": {
+    "success": true,
+    "transaction": "2049c893f731ce3ba354a6f1a55c336037cae700a117b2d002d8ce6baeb94145",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "69a5646c5a94ea3f1870049945f53e18d2565a85a876a7a759858d314b1930dc",
+            "id": "hgnc:22448",
+            "root": "2049c893f731ce3ba354a6f1a55c336037cae700a117b2d002d8ce6baeb94145",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:20:36.660Z"
+          },
+          "sig": "0vJ8vrup9UVQzwLD3pYE7jHo6ILWPMlhwXLVPef6P1bvpowo-4afQOR6jxCwl0Ndj2126DLh3Y70f5nFFA8BAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:22448",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:22448",
+        "predicate": "label",
+        "object": {
+          "lit": "NOBOX oogenesis homeobox"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22448",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:335ea4a6b920bab98eab84f484f3ce8dac1326ceb6a601863dd8db5ecaaee194"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:22448",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q35"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22448",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:03c671d5a048abb58e225c1b386644318200f6356e10e4d95172a337dd7f04c7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:22448",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000106410"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22448",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a201f1d080ce112d5720105d36090e350946c7a677ccc1935523743044f05070"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9ed10346f7a1485797964805acc362db",
+    "nonce": "78b11d94cfd2d01afa6a9723528437ced9d149136af555debae9c860464720a4",
+    "expires": "2026-12-01T14:25:36.119Z"
+  }
+}
