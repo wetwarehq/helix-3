@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4010",
+  "root": "ac3a22bb53201b13049cea1b6981d109d69c56d9029adb64257fc8a7097dece7",
+  "receipt": {
+    "success": true,
+    "transaction": "ac3a22bb53201b13049cea1b6981d109d69c56d9029adb64257fc8a7097dece7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "35381de394fc17654f52ac7d1c8158228983f016d53c4e0b13bf55507c6e59f6",
+            "id": "hgnc:4010",
+            "root": "ac3a22bb53201b13049cea1b6981d109d69c56d9029adb64257fc8a7097dece7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:30.483Z"
+          },
+          "sig": "9TUaBxOdQZhE932KLmA4hjCDaDxcLaiGguLwbebj5Y-kTxMTEly_CRPHECfog80JKEIx5oWTp1pllypvVwOnBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4010",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4010",
+        "predicate": "label",
+        "object": {
+          "lit": "FUS DNA/RNA binding protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4010",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0b9de1f78f31b88634fd24f90490274735e3af60f251bd68611d9c0aa4c46ea1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4010",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16p11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4010",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:be9db06763ede578ad2f017b6eaa73566c8a3e0d83fcfd913c8964776ae2c4cd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4010",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000089280"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4010",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:90c8dffeb36a15ed3ffc77ce81cdc38a597beff2ce7d4268e4e8b3cd9c464651"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "14ab7c70ef3f4f0d9450f2cac800ff20",
+    "nonce": "f89159b6ccaea199922040bbd8423bfab537656485e8e6a1050290d83ac2d53a",
+    "expires": "2026-12-01T12:37:30.076Z"
+  }
+}
