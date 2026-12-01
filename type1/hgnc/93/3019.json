@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:3019",
+  "root": "494e7ee8078048ee786312c9b066cbfd11f682a8a19934d4ae83be801f1757db",
+  "step": "a7e84b34ea7c8790e49f46eec88a8d30567f1c240a12b5247d323ad0b1ad1725",
+  "receipt": {
+    "success": true,
+    "transaction": "494e7ee8078048ee786312c9b066cbfd11f682a8a19934d4ae83be801f1757db",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c0a8b6e6b6b7657ddfbf9414ba0afddb5d3db07b8d58081bdbc337660ae53c91",
+            "id": "hgnc:3019",
+            "root": "494e7ee8078048ee786312c9b066cbfd11f682a8a19934d4ae83be801f1757db",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:41:07.354Z"
+          },
+          "sig": "P8AvrlwDlZ88Y0tiNUVWV71J4BPxPuA3FNEcPbwbTYyn1HzzKbYu9IZ6szjMWqQcX-TWzuBZRWwbEWoLgXueAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3019",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3019",
+        "predicate": "label",
+        "object": {
+          "lit": "DR1 associated protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3019",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:cf7a947645a2878e20673715f0ffb858bf7618c92e50244c6ea04eede4d7a3b0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3019",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q13.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3019",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5416beb4b3fc4b1a9a6a617be7aed47757084fd0fa3402edec5ec81b48f88ef5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3019",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000175550"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3019",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4e77dede922660145e2f6f3b5b14ddd7cd4a836dc626a65b65b57df7c238acaf"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9fe5fc44076c4bc6b08bbc98b970d6f7",
+    "nonce": "13fa6c13e3de3c97a9cb8d4d6647be7dd9302afc2acf96ea3b9641781a27447b",
+    "expires": "2026-12-01T15:46:06.840Z"
+  }
+}
