@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:26555",
+  "root": "1477141340d88db7a61fe5ef0ba2de68145cf12e39383f873af9283ffa39f7cc",
+  "step": "e1be9913c52449fad26df02ce092763d99e3affe08d634d6b1df729a678a3f94",
+  "receipt": {
+    "success": true,
+    "transaction": "1477141340d88db7a61fe5ef0ba2de68145cf12e39383f873af9283ffa39f7cc",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "885509d53ae5f0e17ccb5b329a69151cc2ea70756b41f2a5366649985f6fc610",
+            "id": "hgnc:26555",
+            "root": "1477141340d88db7a61fe5ef0ba2de68145cf12e39383f873af9283ffa39f7cc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:21:06.787Z"
+          },
+          "sig": "F0R2tE699Fp3XoEDCoOSzmGkwumRbfejW26IWakBuUpISRsIC9bKqiRWX2MiFCUJN1Dqi_kTubOccbm2kkCYDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:26555",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:26555",
+        "predicate": "label",
+        "object": {
+          "lit": "testis specific 10 interacting protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/26555",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ac90480efc51cc5f8860d788521129090fb0b51c3060d75be11ba06fd83ac3ff"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:26555",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q13.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/26555",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5416beb4b3fc4b1a9a6a617be7aed47757084fd0fa3402edec5ec81b48f88ef5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:26555",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000175513"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/26555",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d4d7a275ac90c1f30fb3dd4dbe1ced91edc19eaf3a23d2846b691f14b9227feb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cc48ee85135f40cbaf1eef5211397ee3",
+    "nonce": "806b1c97513013a84853e6f3decdac8ea97cc3c4d6a112bbe66f5984bbda4fc3",
+    "expires": "2026-12-01T15:26:06.347Z"
+  }
+}
