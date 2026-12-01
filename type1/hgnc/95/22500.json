@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:22500",
+  "root": "e90dfa587a9c90f1bc6b0570d286f60440e24833a3777dd416acf8f82e72ca74",
+  "step": "75e62c9f94ac702e4fc355be2cf228503e9c88ee7ea5f2794d5905fc348c7ba3",
+  "receipt": {
+    "success": true,
+    "transaction": "e90dfa587a9c90f1bc6b0570d286f60440e24833a3777dd416acf8f82e72ca74",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e80dde64f66a3ffbfe2381d2467fe7d27fc1332112126029ee7ffc6edd059a96",
+            "id": "hgnc:22500",
+            "root": "e90dfa587a9c90f1bc6b0570d286f60440e24833a3777dd416acf8f82e72ca74",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:16.701Z"
+          },
+          "sig": "u0uaCiA9PEE3ubuDtbJCmCPgRSa3WJr3CQAxjvFHCmOgXxI3W0IldgLtyHkQPl7R4rhkQ4IXNC58PGH8fsJoDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:22500",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:22500",
+        "predicate": "label",
+        "object": {
+          "lit": "ARF GTPase 1 pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22500",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1f2446312f3ffbb4f1c049ac2942bbba910a3ce967b6cb500f8b8f9dee8762f3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:22500",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22500",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9ac12deebc0494f8de71cacc8717a2759eb02a176ae4a1251613644f56452e6e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:22500",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000219807"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22500",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:bcb437f6a643cd6d78a4d192aa8de77edd7117684d9ba8778b119e0a4dddb85c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0e4cfab3cdfc4020b20cab853083cb93",
+    "nonce": "2bcacbfaf741f4331d433bb0ab2c2f5da6dcca8172804c5fb826f62089638b49",
+    "expires": "2026-12-01T14:05:16.141Z"
+  }
+}
