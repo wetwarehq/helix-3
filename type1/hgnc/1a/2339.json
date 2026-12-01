@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2339",
+  "root": "06cd5723abc29fe040cdfdd45260aee6e2770d08a8aaa260edd323cb57a82445",
+  "step": "a526344a69a3899bf3430d15710da0ad8ebad39159aaa75c7cede842c434e75f",
+  "receipt": {
+    "success": true,
+    "transaction": "06cd5723abc29fe040cdfdd45260aee6e2770d08a8aaa260edd323cb57a82445",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6e2ccd12c84ba4ffc7147d4313130b1cd5bc1ba1dfbc0264ce1578f595edd6d3",
+            "id": "hgnc:2339",
+            "root": "06cd5723abc29fe040cdfdd45260aee6e2770d08a8aaa260edd323cb57a82445",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:35:56.969Z"
+          },
+          "sig": "mQKLQ1Jsz-XtGMrCsHsSuLStxPBRcDqpTS-X4pJqY72DwsOCjMG_KJ7zOedn2um-uG-gk53JkJYOwDMWSnYXDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2339",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2339",
+        "predicate": "label",
+        "object": {
+          "lit": "cellular retinoic acid binding protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2339",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7e46f1ad523f3c150c462aa4e568cdc5228c179265199cb290e1e49a3cb1623d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2339",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q23.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2339",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:097a66dc3045d93d170393af958fc4a4fd8db3f303cfb3bcf6fd2b844182de4d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2339",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000143320"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2339",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c334e37f9da0dd513ac16780894f5b1b57f3bf7f6e7bf7cb8075196babd64982"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "aa98ae945e2c4987970315e29899ddd1",
+    "nonce": "106ea4d53d46524dc8c8cf56a5a7f96ac725eaa27fcb298c32421d23cd192f2a",
+    "expires": "2026-12-01T15:40:56.507Z"
+  }
+}
