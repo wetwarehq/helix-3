@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30890",
+  "root": "3e8ea6aafd485149def2107d573b984d0e03ad51aedab3a7436655e575ff671f",
+  "step": "bb01a4f16e0ade7e4dbdbd210de2cf486291b78c02d3583bb3b37c6b85133ec8",
+  "receipt": {
+    "success": true,
+    "transaction": "3e8ea6aafd485149def2107d573b984d0e03ad51aedab3a7436655e575ff671f",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3bb52d2036804dc82453c4a3949087ea8834d2166cff49c37721120b18a9c3fb",
+            "id": "hgnc:30890",
+            "root": "3e8ea6aafd485149def2107d573b984d0e03ad51aedab3a7436655e575ff671f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:23:22.406Z"
+          },
+          "sig": "OjLUWCnkkhFU2FF0w-zKXmK51aOez_DslRG1I3zC9N8cLlWLykFWmlfN-pjDAQhhGh6LEweT-QXkEl9EmjElBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30890",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30890",
+        "predicate": "label",
+        "object": {
+          "lit": "upregulator of cell proliferation"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30890",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0ac9acc527e58b5bf1221eb8bb8d458325f2269b641791cd90b39bb98d1994a1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30890",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7p13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30890",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b6a9fe74201d072e30bbadf37b96a1bb6d0e1bb5baf8d1f2b721fab49831d4ba"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30890",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000106608"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30890",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0d0c6bb0682095e7bb921b59a77d87ad8db8c651db20e787123b5c214f2e6a0e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "32adde9b51244886856f0e3defd82d99",
+    "nonce": "56e0d53099d4114c32661f6fb8fd5f64a770c397352c3719d7f88a47fc67ddde",
+    "expires": "2026-12-01T15:28:21.973Z"
+  }
+}
