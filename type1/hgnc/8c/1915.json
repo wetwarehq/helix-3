@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:1915",
+  "root": "8858b5d0b4e661110175a0fac76400d043864a50c2746e977fd8110e7872ef18",
+  "step": "d5ee939c9ca69b6849edab060125f8e1d2a3fc56592cb1618de59193a87c7e2a",
+  "receipt": {
+    "success": true,
+    "transaction": "8858b5d0b4e661110175a0fac76400d043864a50c2746e977fd8110e7872ef18",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d74a69699d97f3fa3358182142f408267c14cfb85d7945819c86c4068f0dd909",
+            "id": "hgnc:1915",
+            "root": "8858b5d0b4e661110175a0fac76400d043864a50c2746e977fd8110e7872ef18",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:07.841Z"
+          },
+          "sig": "xzvF3nrGh91x5bDhz8Sy9VK2nkK6FCsFPmbdtSVhTbh8Ryt4twxXS5wiideZ70_8E2UqEAosEpSO-kc3bNpLDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1915",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1915",
+        "predicate": "label",
+        "object": {
+          "lit": "chromodomain helicase DNA binding protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1915",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f4ce380bab8d90fcbe8bdde0f0d963e6893671ae754a7dcb6f2b2dccfd905005"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1915",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000153922"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1915",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:cde2ef6a1451f7fd21c2863c04048a0860ec8ea2fe7b9545fca8bd7fed8672ca"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d223ce21a085436fa053e418cc32ccec",
+    "nonce": "157a63129740ce71501f28839dc2a943c9f2c4e3f50b5b754f31e09dd6fd3c07",
+    "expires": "2026-12-01T15:38:07.393Z"
+  }
+}
