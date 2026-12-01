@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:21234",
+  "root": "a71141d201ec7ed9cceb7030e39bad93b29055f9cafcede353fff3a865df18d0",
+  "step": "f7a8be5206adec25e18057e89899805c5f3307d30b7bfae65c65e1e1de6a277a",
+  "receipt": {
+    "success": true,
+    "transaction": "a71141d201ec7ed9cceb7030e39bad93b29055f9cafcede353fff3a865df18d0",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "43b35aa560e29916986e25f1350d0838a308788fd65e715500f33853cd720266",
+            "id": "hgnc:21234",
+            "root": "a71141d201ec7ed9cceb7030e39bad93b29055f9cafcede353fff3a865df18d0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:36.511Z"
+          },
+          "sig": "xUElxB9uYgmlQ0B70ipC46vWtshsVC5Tkb0T0QpK1EKoZ4I7c1X48SpLNcorhktm52ydzTYT_AS19Cp93MvXAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:21234",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:21234",
+        "predicate": "label",
+        "object": {
+          "lit": "RNA guanine-7 methyltransferase activating subunit like"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21234",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ee258f392b38ad8e5a893a1a3fddefd259ecb2ddb14c8186efbc4885cb9f15cb"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21234",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6q27"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21234",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:16153b624e5a6c87b86f2c71df590a2fe4e9ea97a0f9774c7912dcc06fc05a3c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21234",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000235272"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21234",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2f6a4bbd615847d600089ff8b61da887900ba1a6beb7ceb5ed353293dee697d0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ed6a9eba5ac749eca4788b8d0269b38b",
+    "nonce": "d0a8f5af6c9bd92be8c9fdec4d9bd93f3d8c083ce45ab27fcb6252ebdd2fd17d",
+    "expires": "2026-12-01T14:43:36.099Z"
+  }
+}
