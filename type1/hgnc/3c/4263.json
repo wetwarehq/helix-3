@@ -1,0 +1,68 @@
+{
+  "page": "hgnc:4263",
+  "root": "8c7baef83f560137db4fe573ba119bec93865eca4333edc7d1f545efcbb602eb",
+  "receipt": {
+    "success": true,
+    "transaction": "8c7baef83f560137db4fe573ba119bec93865eca4333edc7d1f545efcbb602eb",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a4f449b40b68c2aaf420c94da48305cbaf7e271bb0a16008d022e5cd4060e520",
+            "id": "hgnc:4263",
+            "root": "8c7baef83f560137db4fe573ba119bec93865eca4333edc7d1f545efcbb602eb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:36:07.731Z"
+          },
+          "sig": "QkO-NrrZ6bhoGmK8vS04zo0dXEtd4SdlPHs-io8A3eM02vbSo4qQVdH53h0iHHzwaj7yu-kERMO-fGlntcoaCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4263",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4263",
+        "predicate": "label",
+        "object": {
+          "lit": "growth hormone receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4263",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1c474f1c76cf627abce52cb926a0e7f2e067457786daac43669238a973ec884d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4263",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000112964"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4263",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5e67d4986321648ca49ef4df21a9105c2ba633a862b1dd16d232870f5026d39f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fd2e9beb67d24d9c963ccc848bd659a0",
+    "nonce": "b1c2913b470fbe427ee9526dfc33f8950c4dc47523017dad74cbd846e4b27c97",
+    "expires": "2026-12-01T12:41:07.367Z"
+  }
+}
