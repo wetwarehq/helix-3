@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:12567",
+  "root": "57f4dac169d8080ea24cb05a2810c00ee2524bed34d4687003f504378588791c",
+  "step": "b8d101c79246a46dcb95d061cb08e7e9e7bc800fcb9cecda14723c1a62b53010",
+  "receipt": {
+    "success": true,
+    "transaction": "57f4dac169d8080ea24cb05a2810c00ee2524bed34d4687003f504378588791c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a6838adddef1b74647f4d7bee8ac5b9ece08d236520dd7f535bf61713f433a31",
+            "id": "hgnc:12567",
+            "root": "57f4dac169d8080ea24cb05a2810c00ee2524bed34d4687003f504378588791c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:23:10.729Z"
+          },
+          "sig": "Ve9XHmoff_gwBYvk-07dzFjb6omY3zZ-pS2t4bFHFp1jlUt6yr0sjsZYgU-kzza0JT4bPsVSlGDS0M0CGxl4Bw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12567",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12567",
+        "predicate": "label",
+        "object": {
+          "lit": "unc-5 netrin receptor A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12567",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7dcb89a74dac01cee4bd309366337e7cc7bf52985825947aedb6d2f9a8d20247"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12567",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q35.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12567",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0e4205ddc16ca4e8f50e3533f0b4007eea696934f8760d923da77a1aad08eced"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12567",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000113763"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12567",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:eb711648dba78ffb3ebbde7521549d7c86de895240d9522ed6aaa3ac0a8b8e6a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "f68ac631e8ff481a8598fc2735060f62",
+    "nonce": "8512d662dbf9df59b633fdb5a84acb90c472953bbaa19bb7fc46ba47a048ea61",
+    "expires": "2026-12-01T15:28:10.279Z"
+  }
+}
