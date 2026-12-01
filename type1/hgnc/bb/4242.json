@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4242",
+  "root": "edcce13b0a69f8b87bfcc68503f91ee56afe55a8b3d0459a36e834de1b77544d",
+  "receipt": {
+    "success": true,
+    "transaction": "edcce13b0a69f8b87bfcc68503f91ee56afe55a8b3d0459a36e834de1b77544d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3f3bd62792e51f242b738ff91f6ddc4a5ac8106b1dbc113d8076bdaa3e365b7e",
+            "id": "hgnc:4242",
+            "root": "edcce13b0a69f8b87bfcc68503f91ee56afe55a8b3d0459a36e834de1b77544d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:36:02.497Z"
+          },
+          "sig": "SfhrV5XvjlR4yNskeFbSvoQ9OyvB3aTm6f-xBUd-WocOU6uG9qDTm_ptvSSW_G03Yrpzyku2y0Y_5h2LrvARCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4242",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4242",
+        "predicate": "label",
+        "object": {
+          "lit": "glutamine--fructose-6-phosphate transaminase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4242",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7a28dd03a3cf359d67270519d921a9ffdf212f0e1652668438584fed152c8942"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4242",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q35.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4242",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9a26b479e608bf8b5908a39987af51c161eadd9e6abee5b9e9a893a308181a33"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4242",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000131459"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4242",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7d11be5c41716a54d253ec6f293eef619b9599a7a3f2bdb2e9f963c71cd379c2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "edb382fc6fb4448180394c89ed035a2f",
+    "nonce": "36cc3526084b5026a5bd9d284a54f50f4f34c687e66b8200d8113ca60470522f",
+    "expires": "2026-12-01T12:41:02.117Z"
+  }
+}
