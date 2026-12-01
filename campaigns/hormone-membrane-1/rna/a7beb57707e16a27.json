@@ -1,0 +1,95 @@
+{
+  "rna": {
+    "id": "uniprot:P43220",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Glucagon-like peptide 1 receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P43220.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:e5eef0f135a7217e3dedc3b92e4dccef8ea216fa5c39679dbdbb0e7b1bee2e52"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P43220"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "463"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P43220.json",
+          "field": "/sequence/length",
+          "digest": "sha256:06de973bb45531d52cdbd483c5e50bcddaa2095f9515e03cfad490061cc9831e"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P43220"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:73356"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43070945%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:69e8ad83369c522deed8e2f0ad85308ced77c5db25160de21677682d44132329"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P43220",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "J1S-AHqtfhqG43QbSWtLun2JbgFHil7k4wCJY13XalKbovT8GH8n8fMEDHMYdED-XS89LTnxo4y0d9sprdVjBQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:43070945"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43070945%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:69e8ad83369c522deed8e2f0ad85308ced77c5db25160de21677682d44132329"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P43220",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "Wfq5qNYztIbp6sPdtOe1N_0bmltibPMmWU529h3J_M0jXbkcQyvpM2ccnAGECDNo51inijhcNL_nfwhhfAl5DQ"
+          }
+        ]
+      }
+    ],
+    "key": "b77dc65be3cf4bf1ba176e733389f287",
+    "nonce": "a6309e22a2b0893c21c34389ef8c1c5c8c0da2a6ef67f3d16ab2b69d40e324ae",
+    "expires": "2026-12-01T12:11:44.041Z"
+  },
+  "status": 503,
+  "root": null,
+  "receipt": null,
+  "tautologies": 0,
+  "body": "{\"code\":\"unavailable\",\"id\":\"uniprot:P43220\"}"
+}
