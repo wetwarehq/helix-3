@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9994",
+  "root": "df9a9af8516d100263d58f0b50e8733bbbc2a0ed660aec9ed7a3efc67bc3e411",
+  "step": "ec74c36989949f544b939fbb88a58416d45202312e478c6b0e22f1a05f536c56",
+  "receipt": {
+    "success": true,
+    "transaction": "df9a9af8516d100263d58f0b50e8733bbbc2a0ed660aec9ed7a3efc67bc3e411",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b6a2d5e58dc84fa1db1c89c0534f247b9f9166be2518bf37d3be7b3e5057d102",
+            "id": "hgnc:9994",
+            "root": "df9a9af8516d100263d58f0b50e8733bbbc2a0ed660aec9ed7a3efc67bc3e411",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:40:01.443Z"
+          },
+          "sig": "TcWVS_2F8m7WL-SKt5TOold2Pnsatp8naa7YLop0IeufyPnE7QV2qEPU1scdCmt3zedTzf6P63RamiqLKv16AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9994",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9994",
+        "predicate": "label",
+        "object": {
+          "lit": "regulator of G protein signaling 12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9994",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a8130af947c85a9be6b79bcadc0bbbb3fe19c43c83499635ff5cdff37a508ad5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9994",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4p16.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9994",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:285601462d7c9e852b152cf43e968a7b130e08f029c85d6cf45a924a62b0b6d8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9994",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000159788"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9994",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:86e04f266daa199d5c8d98b53af151da23b97930e96c9a195b33d74430832ea8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b4d76d7ffad24d8da862b8ec799837e3",
+    "nonce": "85bdb67e949e7b8ad3bb4ccfe899e6b0866bb3027bd782750171ddc981248553",
+    "expires": "2026-12-01T14:45:00.983Z"
+  }
+}
