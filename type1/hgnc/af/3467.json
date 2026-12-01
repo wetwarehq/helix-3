@@ -1,0 +1,68 @@
+{
+  "page": "hgnc:3467",
+  "root": "3e3e107592bbd6a01146d60990e1911c9ee8596fec46c1b458d0b4087509ac8a",
+  "receipt": {
+    "success": true,
+    "transaction": "3e3e107592bbd6a01146d60990e1911c9ee8596fec46c1b458d0b4087509ac8a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0be026cbe26ccea82e17fd9927e8f0b99f221fb68ea5c089c2b18c4b7d1b2ba7",
+            "id": "hgnc:3467",
+            "root": "3e3e107592bbd6a01146d60990e1911c9ee8596fec46c1b458d0b4087509ac8a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:27:05.728Z"
+          },
+          "sig": "j6gLwFRhwSzP-6Rzg6rEFzMexf2zoFV6PRpuRRWM4MNmsrvulLasWP0HDoJZO4itMZRSysiTb1QHoUyyVudBAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3467",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3467",
+        "predicate": "label",
+        "object": {
+          "lit": "estrogen receptor 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3467",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ad1dfbe4cc0fb4cee5f926420c4acc6640a52e868f0a8225207685aecdb7ce6c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3467",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000091831"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3467",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3bd8a81b9a7dbf160182686b492935521bed83b386790e454ea3dbc84f78b623"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8a483fc2743444bab3e23d20879227b5",
+    "nonce": "a1888b9d41102bef5252c9797eab62ddaccaed7921520466802c51092d5baafd",
+    "expires": "2026-12-01T12:32:05.222Z"
+  }
+}
