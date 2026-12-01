@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:54842",
+  "root": "a051ca1e23bfbb7bf8603b462bd9584fea7c84c31237cde1a9c325a825de93de",
+  "receipt": {
+    "success": true,
+    "transaction": "a051ca1e23bfbb7bf8603b462bd9584fea7c84c31237cde1a9c325a825de93de",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b5f43a43ca3b9c1166478f4bfe0cd2daf19edef1fc55c61f34820c78bde42441",
+            "id": "hgnc:54842",
+            "root": "a051ca1e23bfbb7bf8603b462bd9584fea7c84c31237cde1a9c325a825de93de",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:28:33.898Z"
+          },
+          "sig": "KjApFeqI98Nzzsj0aSyvOIPljNrjb3HsifQo6R2I_qLq3nW-iI1pMprx8OoU_VYpDtAFsUKNq-xzSEWGs3P9Aw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:54842",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:54842",
+        "predicate": "label",
+        "object": {
+          "lit": "family with sequence similarity 246 member C (gene/pseudogene)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/54842",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:3df0e71aad7ae900421136a27e593b74ba07add8581b7b98a54f9978b39e6b1a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:54842",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q11.21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/54842",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:25871b123d46ccf50f77bc639cf5f900547b2a9c0581d31918d249272e201939"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:54842",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000286025"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/54842",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:126186163f8bfbf7af96d000faba8daaa75b3827713d590a95e615f61fe2c6ea"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "81d8ae618f7546afac3fa3dd6eb06c72",
+    "nonce": "2179aefcdf20d8417623b7ab95b737990ff42a70059c1767ee6f1899ce3f4c09",
+    "expires": "2026-12-01T12:33:33.498Z"
+  }
+}
