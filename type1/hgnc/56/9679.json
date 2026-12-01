@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9679",
+  "root": "3850e5fa87e33ccbaaa2c1c9d1761b68233a1d99113f5176127e44dd76a2ec8d",
+  "step": "0fe29c1343a09d6e8ec2bd89c0bd392421b2c81d708d882006d71a6892c9333b",
+  "receipt": {
+    "success": true,
+    "transaction": "3850e5fa87e33ccbaaa2c1c9d1761b68233a1d99113f5176127e44dd76a2ec8d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ecdc46c0087bdd108ff0393cce72618ff48b5b8aa7898203328da7636a324002",
+            "id": "hgnc:9679",
+            "root": "3850e5fa87e33ccbaaa2c1c9d1761b68233a1d99113f5176127e44dd76a2ec8d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:29.836Z"
+          },
+          "sig": "01C7SJfF9plswYZHhWDit97uV-uR6W1HFQXt12Izpp1kvc-RraaekPAf-99i4c87olUgqCLw2rDPbZ8imuvqCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9679",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9679",
+        "predicate": "label",
+        "object": {
+          "lit": "protein tyrosine phosphatase receptor type Q"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9679",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4aae6d98dc534f1515148941e2921875b67813da01532fc50759b70e9e54c42e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9679",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q21.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9679",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0e8704cfe61db0de3fadf814f312ca923fe74c75936d4ce336a552e8cbe99ed7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9679",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000139304"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9679",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ad15fc6ead1a76b5858f8d32226730d3ea0a7c025ed5903b1e8500e5c22cce45"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "f8bc316da80749cd8ee6dfe5c51eae7a",
+    "nonce": "e99328994b05866310187399e8b5484b66ccf1ea73aa84d9599935494bc0527e",
+    "expires": "2026-12-01T14:42:29.373Z"
+  }
+}
