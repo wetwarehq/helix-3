@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:14341",
+  "root": "a902676889dc098556ac57a522ca22febc83e6bd1d29b2f40ec1bc969cadba90",
+  "step": "eba495ab54e796acd31c7ac0b79d9221791289f9b324f204e8838de00d778ce4",
+  "receipt": {
+    "success": true,
+    "transaction": "a902676889dc098556ac57a522ca22febc83e6bd1d29b2f40ec1bc969cadba90",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0d99ba7fe44e0e8e1a64dbb0accee09023fb01913d5d8e3399781589f770fff7",
+            "id": "hgnc:14341",
+            "root": "a902676889dc098556ac57a522ca22febc83e6bd1d29b2f40ec1bc969cadba90",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:42:11.497Z"
+          },
+          "sig": "dRsak3oDOH4Z7xhx-SLC_5GFhDlA5dfGVHVZjHO1qnhHyvwJNBUkIGVKWQABOwsOETpG6rzFEs1BNNZ0oeyIDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:14341",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:14341",
+        "predicate": "label",
+        "object": {
+          "lit": "EDAR associated via death domain"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/14341",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e869f69a6ea3fb4f6f003166bdaa84a164beb35cd0b4810672e911a3abd20a81"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:14341",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000186197"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/14341",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:60ccebb9b3b59e74019c9366aad7cc3dda9d30627e4332a33d0bd5ec5d52ba1a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "844ca4c22bf9440697b12b90b6e09957",
+    "nonce": "3b944a5298ee550953d2f57e3515d29ca59d7f305eda44e84c5f92f44378dd66",
+    "expires": "2026-12-01T15:47:11.082Z"
+  }
+}
