@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:36789",
+  "root": "712b225bbc45414a21708df3137c15bf9fa35f25f3dd22edbe31773c19d59447",
+  "step": "ca430332aeb547b0276c49af00f5164565e7db65669c6dfd891d912a50dfd304",
+  "receipt": {
+    "success": true,
+    "transaction": "712b225bbc45414a21708df3137c15bf9fa35f25f3dd22edbe31773c19d59447",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "68e7af8d224301303fad9a2b5129e3c56c522607d3f789fc568effef5a4e4bbb",
+            "id": "hgnc:36789",
+            "root": "712b225bbc45414a21708df3137c15bf9fa35f25f3dd22edbe31773c19d59447",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:56:27.998Z"
+          },
+          "sig": "jZZPaMiN6qX7eQfFizuZEyvCtXFLrlWGrEnfLOgTy_XBC5ezuPuL_UNTaVySqg0tk-_S_2tfN8mwsBTTQZI9AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:36789",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:36789",
+        "predicate": "label",
+        "object": {
+          "lit": "ribosomal protein S4X pseudogene 17"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/36789",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:49bc77312c59708fd1e61b2ba9606feb699a7c57d51a028b6668367e9e60ceb5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:36789",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17p13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/36789",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:56641b26c46f8899914b7f97b18a72b9d1e7c3166651951230a700af38f54d5b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:36789",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000244097"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/36789",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:77996016df0165012422033f87091e61144a6427f6aa5e8bf6681fa8113977a2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "848ccba86bfa43b78f8941ef7621b4b0",
+    "nonce": "bb6ae06878ea644fde2407f8b0c92aed12b5eadf23e6134627a69e943d554f45",
+    "expires": "2026-12-01T15:01:27.589Z"
+  }
+}
