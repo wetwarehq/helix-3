@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9833",
+  "root": "7230512ec1fb729f41e785cde6fa699720f8e68ede2034299e09f94fdb067488",
+  "step": "2f5fe2d437e8946f42f3d8bc7980a6427e0f0d2e13579c931069b3ed94a97cfd",
+  "receipt": {
+    "success": true,
+    "transaction": "7230512ec1fb729f41e785cde6fa699720f8e68ede2034299e09f94fdb067488",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b481cdaf8428253428dd8e42100beb754112e89d75ed8528fae4ef01f1898061",
+            "id": "hgnc:9833",
+            "root": "7230512ec1fb729f41e785cde6fa699720f8e68ede2034299e09f94fdb067488",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:14:23.392Z"
+          },
+          "sig": "PHYyRusuF5OOXj6nnfuCyMVtnVknLMGNrLEQIih05FlbliwWvzcBl7xuoSofuZNf6_9nLTXr_i-HuZqXd0FJDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9833",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9833",
+        "predicate": "label",
+        "object": {
+          "lit": "MOK protein kinase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9833",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c103f5cd7aea8ea2662f39df80a5c682c9ed36d623f0c0c7f83e8c1821d24661"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9833",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q32.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9833",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8ac23e4cd13543d208b31ab31587efd41ceb361f0a2336d9b7dfe233f027016b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9833",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000080823"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9833",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:926b06a1bdd5901a6882c71d6f92b925423ce85a063b0a1c619fb783b6b6d9ab"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9a49ab6679914e47bab67dc4c5dca066",
+    "nonce": "d0dd879a833a7df56951831f7f6632444731205f46bad22e863f39e961d24433",
+    "expires": "2026-12-01T14:19:22.979Z"
+  }
+}
