@@ -1,0 +1,116 @@
+{
+  "rna": {
+    "id": "uniprot:P21918",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "predicate": "label",
+        "object": {
+          "lit": "Dopamine receptor D5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P21918.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:8cdfb34d65f7fb808a271b0bcae90098c8822e34cc664df49461db66bc4d9694"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21918"
+      },
+      {
+        "predicate": "length",
+        "object": {
+          "lit": "477"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P21918.json",
+          "field": "/sequence/length",
+          "digest": "sha256:6e82b8197ce29396936a07b1eb951c88650a2fc0fe1201a51b15b6ca8a73318a"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21918"
+      },
+      {
+        "predicate": "binds",
+        "object": {
+          "id": "chebi:26533"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42075963%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7c0b326eeb180bb943b2bc6b03f6ea0393f9f0cd20c1a16e56f15f76b782de7b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21918",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "ApqDm_4txXjMoEPZdqn6IYGtgjisj20TVY1CmyZyLEp0-gQgVgtoK_rRr60aOr_5RYRAE2idEy5tYBYtpG0TCQ"
+          }
+        ]
+      },
+      {
+        "predicate": "cites",
+        "object": {
+          "id": "pmid:42075963"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "pmid",
+          "release": "current",
+          "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42075963%20AND%20SRC:MED&format=json&resultType=core",
+          "field": "/resultList/result/0/pmid",
+          "digest": "sha256:7c0b326eeb180bb943b2bc6b03f6ea0393f9f0cd20c1a16e56f15f76b782de7b"
+        },
+        "read": "fulltext-claim-checked",
+        "subject": "uniprot:P21918",
+        "attest": [
+          {
+            "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+            "read": "fulltext-claim-checked",
+            "sig": "nnNxvxWpiO6FvvvM0dRF8aZqKs3nPHaFxpvxY6FupI1ct3tChO6rgUIcplmBx_uN0WeJgzZZUZ4-zb4vwdSeAw"
+          }
+        ]
+      }
+    ],
+    "key": "7dddcafe1f4b49668f3827d967192aa8",
+    "nonce": "bf4120339eee3ec57d82c9b0349f1958be516b20154fe5d86cf7ea448074c77e",
+    "expires": "2026-12-01T12:10:28.094Z"
+  },
+  "status": 200,
+  "root": "6be5e7e1821676bdfdb79c63272d72e128f8ffe14ab1baf64df3a9721fec0c46",
+  "receipt": {
+    "success": true,
+    "transaction": "6be5e7e1821676bdfdb79c63272d72e128f8ffe14ab1baf64df3a9721fec0c46",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fb8e3be963678a963e428779d12c76e873da34f6365e1af2a20498d341a1ee5e",
+            "id": "uniprot:P21918",
+            "root": "6be5e7e1821676bdfdb79c63272d72e128f8ffe14ab1baf64df3a9721fec0c46",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:05:32.436Z"
+          },
+          "sig": "nersqPkwqnt7Fi1jc6SDqA4h81aFdEOil1dJaHUh4JJGEYQWpuQb29gAtgbceIFLPFDN4ao-QtGAlGS1y7YMBA"
+        }
+      }
+    }
+  },
+  "tautologies": 0,
+  "body": "# `uniprot:P21918`\nname: `Dopamine receptor D5`\nroot: `6be5e7e1821676bdfdb79c63272d72e128f8ffe14ab1baf64df3a9721fec0c46`\n\n## Facts\n- `uniprot:P21918` is named `Dopamine receptor D5`\n- `uniprot:P21918` has length `477`\n- `uniprot:P21918` binds [`chebi:26533`](/wiki/chebi:26533)\n- `uniprot:P21918` cites [`pmid:42075963`](/wiki/pmid:42075963)\n\n---\nhelix is academic research material: it is not medical advice, a formulary, a treatment recommendation, or a protocol for synthesising any molecule; any medical or wet-lab use requires a licensed human, and an automated agent does not hold that licence.\nroot: 6be5e7e1821676bdfdb79c63272d72e128f8ffe14ab1baf64df3a9721fec0c46\nlicence: MIT\n"
+}
