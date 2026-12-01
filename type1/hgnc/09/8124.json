@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8124",
+  "root": "331e16256587cc218fc325365654e035b4fa89187aa248b19ce06abe3ad2d7e4",
+  "step": "bb69aea2d415d508acf10be234eabed0ee54c474226c17d7d95a8016bd858c66",
+  "receipt": {
+    "success": true,
+    "transaction": "331e16256587cc218fc325365654e035b4fa89187aa248b19ce06abe3ad2d7e4",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b2eabf09828a517c84009ee12fc42de780a70643d94f1992d08f850ff9835280",
+            "id": "hgnc:8124",
+            "root": "331e16256587cc218fc325365654e035b4fa89187aa248b19ce06abe3ad2d7e4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:22:35.427Z"
+          },
+          "sig": "gADb61LxkG2qpVRgPu7YRk30hkbVtVByekD4QxoNLy5fWCZibnEssjPP_cmBH-BgfhJyGc86TuPCfnLdNKXRDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8124",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8124",
+        "predicate": "label",
+        "object": {
+          "lit": "oxoglutarate dehydrogenase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8124",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e0e0e9d6565cf632a9851e66ecd0f932dc2faf1d9acb67b4ddc7bfc492d9e620"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8124",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7p13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8124",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b6a9fe74201d072e30bbadf37b96a1bb6d0e1bb5baf8d1f2b721fab49831d4ba"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8124",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000105953"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8124",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:773bd9adb9f149e10ca1607dc79fb4431875e490f3e7396da84014c2e39214c5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ad02e73a700d4744887557adf13726b5",
+    "nonce": "9eeb58d4dddd84ab6024982a57b80b93035645d2497cbc6bdbf489ccb837ae6d",
+    "expires": "2026-12-01T14:27:34.998Z"
+  }
+}
