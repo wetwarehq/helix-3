@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:11999",
+  "root": "48167a73bf4fa2a99c718bbc3f2b5702731dda2aa8e7a2417d265f5aa54cf5a1",
+  "step": "b6dff8a76a443f9093a63c3d6090397f50f103d1e60a1a1b6f1967a4f747999c",
+  "receipt": {
+    "success": true,
+    "transaction": "48167a73bf4fa2a99c718bbc3f2b5702731dda2aa8e7a2417d265f5aa54cf5a1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e42996c1970562d3c336b3d6375dfca8af4fba1d8762eaa8598aeba733443b4b",
+            "id": "hgnc:11999",
+            "root": "48167a73bf4fa2a99c718bbc3f2b5702731dda2aa8e7a2417d265f5aa54cf5a1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:16:54.359Z"
+          },
+          "sig": "22gi1BmL_OJY4joB--imjTyo8POjXfVTDntOUthJ-Edd0oEh5kQtY8iFn6qKJYscGOFOTIpA4O2HCnDqfyi8DA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:11999",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:11999",
+        "predicate": "label",
+        "object": {
+          "lit": "tumor protein p53 binding protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11999",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a94c3fad3bb9840efc3367b756903955a67ea952bd6f2a4cc05d929f79750eb1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11999",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q15.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11999",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6c6ee0c00a376146c21aba8d52fdba06242a95c709f8bf39e6e4167e3c867bd6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11999",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000067369"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11999",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:97df9d367bd954a0f2a4e431f7d23baf96100bc966c506092ebce8b80f63e98b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e277a18a49d64d1983a84452292d8cf3",
+    "nonce": "5999ad8c13dd44b10833b8f8f88b545d73e63888018833952307600a2a84fb59",
+    "expires": "2026-12-01T15:21:53.834Z"
+  }
+}
