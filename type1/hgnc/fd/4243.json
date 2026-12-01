@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4243",
+  "root": "379cb03b6fc21e17134f9df84bbd3e449338f3a935932c1b3267317921803d95",
+  "receipt": {
+    "success": true,
+    "transaction": "379cb03b6fc21e17134f9df84bbd3e449338f3a935932c1b3267317921803d95",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cf7ad1f45e4bda2dd997e753e76c55bc8a4a4206c9085472ecd43d3643b19be7",
+            "id": "hgnc:4243",
+            "root": "379cb03b6fc21e17134f9df84bbd3e449338f3a935932c1b3267317921803d95",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:36:02.613Z"
+          },
+          "sig": "EhOffZC7g6rUiyG7_V3KLIrbmRVkC5_uZC0MKJNG4rub0wbilb9BsMn5MxkzSYgRXiHRss6zeFcHz98jzqU-Cw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4243",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4243",
+        "predicate": "label",
+        "object": {
+          "lit": "GDNF family receptor alpha 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4243",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1d574331adb890d235d54e55c67fc67eeabb03f63b69bfa2bd8f99d1da031ad4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4243",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q25.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4243",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:7d68723195ced1d8d21eb388df2f6bbb7c35c29bcd329529ebdef6cd347d9504"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4243",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000151892"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4243",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c879391bbc414fc5ab9ccec7a7b1797ae7b81fbd3d219b805b3a7de90e130b40"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "be805c6a0dfc49978e2a26ca85aad945",
+    "nonce": "fe7b9bda4d10efc75de21285c059ca629d0a5622b4c9905c5e39a2e457e56c60",
+    "expires": "2026-12-01T12:41:02.234Z"
+  }
+}
