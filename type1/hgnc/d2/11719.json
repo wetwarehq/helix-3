@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:11719",
+  "root": "a20fa2d508f8fd57ecb406c8cd0558c1709bcce651746efde2f97ef57fec7689",
+  "step": "dead53a06cce22edb0ac53ec581c4160492e6c03cbaef7ad43e02aa07ce6b249",
+  "receipt": {
+    "success": true,
+    "transaction": "a20fa2d508f8fd57ecb406c8cd0558c1709bcce651746efde2f97ef57fec7689",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "661ab0dbdd377ca8d83750a108a40209d84f0f29a0fb5a7bfacb7c4055c418e3",
+            "id": "hgnc:11719",
+            "root": "a20fa2d508f8fd57ecb406c8cd0558c1709bcce651746efde2f97ef57fec7689",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:14:01.573Z"
+          },
+          "sig": "NsVYyZCSO2B_qyseWxkOh1ahNzW3E2-_CIpDpS6_iuKV7Jtp2FWj69PUssAH-X0XRg4Mce5Wg8lgRE0SrxzuBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:11719",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:11719",
+        "predicate": "label",
+        "object": {
+          "lit": "tec protein tyrosine kinase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11719",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:10d147ae93c321158b84730e047a038cdb27ab8871e7b2b199da79e7f0f01841"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11719",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000135605"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11719",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:bbf44e31a440a4791c9f8477f36a42beed8f33db55003fcfbde4bf03b2953ddf"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a323e3d3c75648bcaf1f08094c5da905",
+    "nonce": "7c4edd014a21c5f69236ef6b451834866979687fbfcf6e25a7656a4af0602805",
+    "expires": "2026-12-01T15:19:01.095Z"
+  }
+}
