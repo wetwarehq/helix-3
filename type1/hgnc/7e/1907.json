@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1907",
+  "root": "0ef25250ebda3374fe0d59ea360ccbebeb8ed7041920dd67828aafbe772c9fb5",
+  "step": "559f84fb0fe06e722b250e5867671122221015b10add908e8b36270474a8ad60",
+  "receipt": {
+    "success": true,
+    "transaction": "0ef25250ebda3374fe0d59ea360ccbebeb8ed7041920dd67828aafbe772c9fb5",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ad233757eeab7bcdfb513110f395351379fd71d45ed8faa284ce4026af30274e",
+            "id": "hgnc:1907",
+            "root": "0ef25250ebda3374fe0d59ea360ccbebeb8ed7041920dd67828aafbe772c9fb5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:01.381Z"
+          },
+          "sig": "HJ5eHlg_GH8z6qX7k4kH7uUHJu1Bj-srqADGzqVCywaBX8HMHZK-nZSijM3M3gRxndHOjGJxRvoNtn0-OPVkDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1907",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1907",
+        "predicate": "label",
+        "object": {
+          "lit": "cholesterol 25-hydroxylase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1907",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d8f6ee458366dee9110461093f3b1d34999089809e12b2166c21911d3f8ab8c7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1907",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q23.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1907",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:91ace79faf3941cd4b5fee6be61f088c570a974b668043b7e6e93934ae49b0ba"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1907",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000138135"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1907",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f22315e0df659012227ca910edcc612134f46c06836a844057cdd456b6e02088"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e06544c0f4d044bbba513d035ec6ffed",
+    "nonce": "009eef26b45a8886cc7bc7a9ecb44a2657839307bc3791c6d03fffa6bf855dd3",
+    "expires": "2026-12-01T15:38:00.847Z"
+  }
+}
