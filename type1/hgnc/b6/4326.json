@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4326",
+  "root": "11b1b4226d4548bfe15aa93acca98eb4669c7b4864e28f3d26fa91de00959b4d",
+  "receipt": {
+    "success": true,
+    "transaction": "11b1b4226d4548bfe15aa93acca98eb4669c7b4864e28f3d26fa91de00959b4d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "64285f476c767f9c6fda31c56760ee40f2fc9efe49f0a0692fcdc0730c3d5aee",
+            "id": "hgnc:4326",
+            "root": "11b1b4226d4548bfe15aa93acca98eb4669c7b4864e28f3d26fa91de00959b4d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:36:23.519Z"
+          },
+          "sig": "v-AiKraPKZoVcunEtErNYO9vE8OqLv17_1uA7jBDFdF92z2NklNYF1oD0ROVi4izwaHIi_r-yFtZaH3zJTbECw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4326",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4326",
+        "predicate": "label",
+        "object": {
+          "lit": "glycine receptor alpha 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4326",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7404fe09df9163197006bdf0cf4e6dda305a9cf4f1c618c0653e35c96e6677f0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4326",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q33.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4326",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:96092827940ace069089ef4bd19580baeddb1d8be1e4962e4e099928d0ac98e1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4326",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000145888"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4326",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1a92c549e1277387fcb1c61cbbd929572d97214bfd7022c3fe6f7d42bb8b0d6a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d04f1516234945a0a12eec3a96c80285",
+    "nonce": "6386c5ce328998271472b3dca773e40140f2746b9d9d8e4fe734107d302afa62",
+    "expires": "2026-12-01T12:41:23.149Z"
+  }
+}
