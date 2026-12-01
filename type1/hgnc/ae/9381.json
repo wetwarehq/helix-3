@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9381",
+  "root": "5cc6325e6dbb82af3e0f89b748032f1977b4a077547640e2107f1bb2c00418cd",
+  "step": "1ca96d87b749e6437721bbe976ffb99d0ade3759861e5776550e23c1a1164cf1",
+  "receipt": {
+    "success": true,
+    "transaction": "5cc6325e6dbb82af3e0f89b748032f1977b4a077547640e2107f1bb2c00418cd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e980e5aac9b04d414b8408c38d93d24b98814212836050c7ec15594a9c518113",
+            "id": "hgnc:9381",
+            "root": "5cc6325e6dbb82af3e0f89b748032f1977b4a077547640e2107f1bb2c00418cd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:35:38.588Z"
+          },
+          "sig": "AcgqryRncclz0f90iLLYrMToSQxKFREGTBb3IHrzxJ7JaUjoTo16GvyQ2cKHCwFNsJxJhxndbeNKmjFAESX_Cg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9381",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9381",
+        "predicate": "label",
+        "object": {
+          "lit": "protein kinase cAMP-activated catalytic subunit beta"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9381",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e78eb63d4527f1e26c557e273ca5c508c95c49955536daa07594d65bb0555369"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9381",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p31.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9381",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d7552c64cb651d392f0f3083887606e599abe912252ae290f7177f57dfdc8f49"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9381",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000142875"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9381",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:27c065e348412af3257c11b0bd544a6aa23544178ddedb0f2bbea3574a50300d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6062ecfd98b242b7a364fb06f1534ccf",
+    "nonce": "5326ebd534b1e892c19a6f8b5dbf025db1d85b59513bda904422ad09d3b83e3c",
+    "expires": "2026-12-01T14:40:37.960Z"
+  }
+}
