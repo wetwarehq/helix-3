@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:4624",
+  "root": "cbf87ff8ccfb5e2cea7a55791297d71464dc320d98c571157dea60bf6e24695d",
+  "step": "43b9530091bd78d5f8261be2c6da7fa6c1a317e79af483cac0b5b19939571fb4",
+  "receipt": {
+    "success": true,
+    "transaction": "cbf87ff8ccfb5e2cea7a55791297d71464dc320d98c571157dea60bf6e24695d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0b0fc29d76ec52acad293476d995d0206effa74cf6048e822bab650062bf3591",
+            "id": "hgnc:4624",
+            "root": "cbf87ff8ccfb5e2cea7a55791297d71464dc320d98c571157dea60bf6e24695d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:04:32.131Z"
+          },
+          "sig": "0R16Zbffdw4muUX91yXEIe_HQYSWUXzIyC7a5ZR5SSqRyzOl3IKDghdA-FHQZFHXvyYM77KYUSBifTscf0zrAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4624",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4624",
+        "predicate": "label",
+        "object": {
+          "lit": "glutathione synthetase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4624",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:cf58f62d8f680545e5e3eba09d7c4f947164acb32a8294ffa5ac9f6ca4fba18d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4624",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20q11.22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4624",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f86b3182691fc6e6ed3942739a759ccdbdb3bf787252ba9558c034b3b516ad7b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4624",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000100983"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4624",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a4312a94e560d14bb86d6a4b16273cd349863187fc7172e25ef60a427352f48b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "eebee3d219744ec0a6c73d569848dad9",
+    "nonce": "812f9f83c568de0f6e3cb411d80958b4bc1be52a2d112c2568549672bc09a5e9",
+    "expires": "2026-12-01T14:09:31.716Z"
+  }
+}
