@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:29831",
+  "root": "879720c3d2222bb27e83cd277f9abfa16b78c9718628d7858b463a492e998633",
+  "step": "a99a11ebfe96085e656f0d9e759ec9b9a16a88591bcb73f9e07ba8c7d139606d",
+  "receipt": {
+    "success": true,
+    "transaction": "879720c3d2222bb27e83cd277f9abfa16b78c9718628d7858b463a492e998633",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cc4758a92dd40e490eb35a574c223b92923634f2b59a3f8e76ea64f1428a15a6",
+            "id": "hgnc:29831",
+            "root": "879720c3d2222bb27e83cd277f9abfa16b78c9718628d7858b463a492e998633",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:18:24.155Z"
+          },
+          "sig": "o_739cp4TEvZtK-CCB5nr7DC76tmZNPLDZ_EBKRMMxEHJZ9-xZS1VxiRQSYN7P2U3m2c29m57Ogsa2Gc0b5QDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:29831",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:29831",
+        "predicate": "label",
+        "object": {
+          "lit": "NAD kinase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29831",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8f502dfac9992fc411824a7dc1c6f169bc061122001c86b5d77d72a7b3741fdc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29831",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p36.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29831",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:61b2e9b2cd06ceadfc393b67273eaf38511143f15ce541bdebe3ebf4142c93d5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29831",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000008130"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29831",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4c83e6051bf8577bc653c69f535efb86549b71f55fee09cadce15c4a5dee6252"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b21e51721f204215882a4a7d5b5cc137",
+    "nonce": "ea0b57a0fb0564e212050dd959af9d3046d49a09daab22b2fbcc64348c41e310",
+    "expires": "2026-12-01T14:23:23.742Z"
+  }
+}
