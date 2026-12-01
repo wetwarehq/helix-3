@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6342",
+  "root": "11cca4205560bfee182ced8af93d7b8d26bae8aad5c444b3ccc9f9f8309f1071",
+  "step": "9daa1d4ef41b70cfe9e67c330bb0dc1709d599535278bfcee6ac69b21b91c840",
+  "receipt": {
+    "success": true,
+    "transaction": "11cca4205560bfee182ced8af93d7b8d26bae8aad5c444b3ccc9f9f8309f1071",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5eebcac3b82a4c558f8c58eb70b1a2d01cc7446bda13370033a205009812f815",
+            "id": "hgnc:6342",
+            "root": "11cca4205560bfee182ced8af93d7b8d26bae8aad5c444b3ccc9f9f8309f1071",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:42:34.687Z"
+          },
+          "sig": "P0DTt42FvCTDZYI9_ETFfZzbj_7ocxWcfP1AVQVyNHrRgI4S9OyS2F5HviDDIKakqXyW61QwA2HotXCnFQWSBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6342",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6342",
+        "predicate": "label",
+        "object": {
+          "lit": "KIT proto-oncogene, receptor tyrosine kinase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6342",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:824dc54a3ba51835a9de95619f3d6989e476c692b0a12920c557b31c76359014"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6342",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4q12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6342",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:39eafd63c1d09e3bf362680ca84db2efdcbf2a26525ab0d9130c8771f557d891"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6342",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000157404"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6342",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:bad451aa9b667e63e89a045db0f7fbd998f178c67bee6b0275f16b413151262a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "89d2e5ffbb844083be4481509b2ae6b7",
+    "nonce": "e1ae57c1bc0d3a707e46bd2ab1a7df0caee819d4cc14013037178a3b95578bc3",
+    "expires": "2026-12-01T13:47:34.242Z"
+  }
+}
