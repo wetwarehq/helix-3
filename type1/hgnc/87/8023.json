@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8023",
+  "root": "2fd925750b01a645395a34badd1fcbe3de876610e83968bb5acc314c19d7f51c",
+  "step": "f1d30894967d8fd892a9b49e32ca8ab94a9f7e3e93479703841d242d7800af9b",
+  "receipt": {
+    "success": true,
+    "transaction": "2fd925750b01a645395a34badd1fcbe3de876610e83968bb5acc314c19d7f51c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7169f3b7d6b3f2ed85c6171f2515b69abac938ebda64900e242ea1d231d35d77",
+            "id": "hgnc:8023",
+            "root": "2fd925750b01a645395a34badd1fcbe3de876610e83968bb5acc314c19d7f51c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:21:40.180Z"
+          },
+          "sig": "GjSnQ-rlZlSS7opIUZhoEun51OdpLlXQu0d16rxOC5-0hGMuCDe8EQh1sG_E-nkV7yivXWWKaDomlHlbCuCfAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8023",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8023",
+        "predicate": "label",
+        "object": {
+          "lit": "neurotrophin 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8023",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:86cf575eba91d431570079c9efcae4d03de8dff66383fb84f6b439da5ab6fd3b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8023",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12p13.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8023",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:38b3bff8c9359ea60228f40430fed326cccf09967ede81de4c0d14ab85f2f211"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8023",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000185652"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8023",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f97f58ed918d2e103b36558ee5dbcf159fd1f9564907191d73f9c50627daf69c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b6d375b44c5d432bb9ad4c7651369389",
+    "nonce": "19efa181c0ee7d7762165037da718f42bee76d843e4d4711a6c1b15e59657d8f",
+    "expires": "2026-12-01T14:26:39.760Z"
+  }
+}
