@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:598",
+  "root": "5ad6e4e2bd41b665c862b9d106bd66b3cfe1a5a4c44e49d3554942acce88c034",
+  "step": "197a50d82450637593355f6cc090750952a88948b26adf7ef96c2c01272a10e9",
+  "receipt": {
+    "success": true,
+    "transaction": "5ad6e4e2bd41b665c862b9d106bd66b3cfe1a5a4c44e49d3554942acce88c034",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "29b08d5d55aab79d7d8ddffcbc5dfe68089c25bcbc84537d4aa66cb50f25badc",
+            "id": "hgnc:598",
+            "root": "5ad6e4e2bd41b665c862b9d106bd66b3cfe1a5a4c44e49d3554942acce88c034",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:00.807Z"
+          },
+          "sig": "A5Ub2KQKzDpYXQIwP-vEAFL8IOpXJpw8doa2El3XGufc5kLtX_EAQQWbrd7kQQgW_foZPtJh1mWMDiISPjqQCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:598",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:598",
+        "predicate": "label",
+        "object": {
+          "lit": "amyloid beta precursor like protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/598",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:73dd5777357b98363c734fd041ba602b897b54dead7101663f79ec504d99cf31"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:598",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q24.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/598",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b99ad38a309160ae01fac17742a56efea9898641602270d98d8288864ca82402"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:598",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000084234"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/598",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b2549a2e5b0525e366aef6b6e8e1a21c7a9d54ee48101c9e90456a5cf80e5e90"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "26c072eed23b47c69963e0c4c08225f6",
+    "nonce": "708ec45d95d6d415e93bf76e48758491c3537487e6989661aa8d518f9649f7b2",
+    "expires": "2026-12-01T14:05:00.342Z"
+  }
+}
