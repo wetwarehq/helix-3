@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:425",
+  "root": "9fe76ec7c42e65d69fbb184385805ac0151c7357c041a11b7b5caae1cbd7a094",
+  "receipt": {
+    "success": true,
+    "transaction": "9fe76ec7c42e65d69fbb184385805ac0151c7357c041a11b7b5caae1cbd7a094",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0556cc5804c4f6da858c105eb8fcda314e9ee7c6ac03a2486b151f093154e11b",
+            "id": "hgnc:425",
+            "root": "9fe76ec7c42e65d69fbb184385805ac0151c7357c041a11b7b5caae1cbd7a094",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:32.886Z"
+          },
+          "sig": "0v7vDd62ltEc5267B2kl6FsLS5AMw1elwh4KhS1jATgbn17Z2YLK2YxWbvA3w8XlyR0PpKQT0EBuODwNtpudBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:425",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:425",
+        "predicate": "label",
+        "object": {
+          "lit": "aldo-keto reductase family 1 member B1 pseudogene 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/425",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4e70918cbe73b1484d7119a837aed15162e8f9b5ca5478085e5ae7f389462e11"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:425",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3p12.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/425",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ded2a38a9903260ff73bb754836397d63e66e058c4d94fb3685fdded4d985afe"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:425",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000213452"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/425",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:45622a74d5a30bfd40464d7c25eb831a73c448086370ce165193931fbbb6b747"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4314400af8d443b5b285253f6fb42697",
+    "nonce": "e601058300e7f60b4d24963caa27ac15bd7f33c8ae19878ebed2f5b2768255c1",
+    "expires": "2026-12-01T12:31:32.469Z"
+  }
+}
