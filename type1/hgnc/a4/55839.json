@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:55839",
+  "root": "1bad30d04ae88f141764b56efbd8f843e831941952f3112785661dfec2dd06ec",
+  "step": "e2741d3bcf2d05b96e1f9f5b930587bd5254348d9c50d63aa4c9a7af90ab7a46",
+  "receipt": {
+    "success": true,
+    "transaction": "1bad30d04ae88f141764b56efbd8f843e831941952f3112785661dfec2dd06ec",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b69f575cb3ec7a6b085a4637b2b703bdc64a3b60ad7fda7361dc08ba6c916e39",
+            "id": "hgnc:55839",
+            "root": "1bad30d04ae88f141764b56efbd8f843e831941952f3112785661dfec2dd06ec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:58:48.867Z"
+          },
+          "sig": "NZtxUFKCo6WSmh3D3zycuWTj37cU4l-XJJ29S3KvTiN3cPowl4C9SXI7t1j4uyV_eNZfeTquKebvL6YiZFquDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:55839",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:55839",
+        "predicate": "label",
+        "object": {
+          "lit": "RWDD3 divergent transcript"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55839",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6192fcf5ab7390564fad2ef477ef7b41b84f321582732aab4053db2a78e41f28"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:55839",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55839",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:02e98505d688dab76b7c2259aa9dc78670b5fecbb0b66d533379441ed9b9b2d1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:55839",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000226026"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55839",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:87de75cb178484a5c44f332658267aa331771565432217185757f32c760ce980"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c80161f90dd341858dc3559be3cfe339",
+    "nonce": "c9d2d0cfb562f5b84520f04fc89087963782a30880c3ce310e5863376f45e865",
+    "expires": "2026-12-01T15:03:48.467Z"
+  }
+}
