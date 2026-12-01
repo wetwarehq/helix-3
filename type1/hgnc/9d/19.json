@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:19",
+  "root": "c2508b120786654e66112a9de174f2a4f8a0ed6c73290e887fa136fe6ba9ff9b",
+  "receipt": {
+    "success": true,
+    "transaction": "c2508b120786654e66112a9de174f2a4f8a0ed6c73290e887fa136fe6ba9ff9b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dba860cda0544daa10509d8589c264b90a7bcbafea0d1005fb18b93a176c26c1",
+            "id": "hgnc:19",
+            "root": "c2508b120786654e66112a9de174f2a4f8a0ed6c73290e887fa136fe6ba9ff9b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:19:06.036Z"
+          },
+          "sig": "6Biv3rFjQTKS5PzYhkpwkb0A5rTzDb8yM-Exps0h8hK-YxP56tWIAsn2aO6Rf7nMZX9iJTXm-b7ZSsaNW9-5Cw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:19",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:19",
+        "predicate": "label",
+        "object": {
+          "lit": "aralkylamine N-acetyltransferase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:60318ec0e859522a10b3d5360b5cbd63027de5c4499e067d02c47c800c27ad9c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q25.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3ea7d80ff1d2d0ba4357b4ae9f3ff40eb3ce0b2cb0e5b84537fb8d7954bfa6c4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000129673"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a70be9c446d903017f74aae25720bf5d64e21e16d2c0897ce4bffbe95e65bb8d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "7f21e14e553f48658dba4d9ab6e3df85",
+    "nonce": "73c185de125224df49ca0306dff24c7d2016b24a607572f93c28a13ae88eb64f",
+    "expires": "2026-12-01T12:24:05.596Z"
+  }
+}
