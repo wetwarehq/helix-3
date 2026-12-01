@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:33122",
+  "root": "9103264524e930d3bd951561f263c9076bd669824a8f54477230904887c4d6f5",
+  "step": "5d9c3cc20d64b1d1757f91952404f777fb60e4238b97d43c52d6517cde58ac24",
+  "receipt": {
+    "success": true,
+    "transaction": "9103264524e930d3bd951561f263c9076bd669824a8f54477230904887c4d6f5",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7eebcbe2f45abda8e771a1436d4ba379a790d274bbb519f8a279f0b7aaf43987",
+            "id": "hgnc:33122",
+            "root": "9103264524e930d3bd951561f263c9076bd669824a8f54477230904887c4d6f5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:14:32.722Z"
+          },
+          "sig": "e0IoVrRVFKt7ukmvGO88gdL3ir3F1w43FsrZPblUQi4L8HaEtXHWnGKuGCdTwffkU2j8onETvEdfdjEGPxFhAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33122",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33122",
+        "predicate": "label",
+        "object": {
+          "lit": "maestro heat like repeat family member 3, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33122",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:b2d7ed9ad9e4ddf7cfbea1aebe3c384cb5438a59ec2c8ba60054a0e73112c590"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33122",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q32.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33122",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f16b349679052ce8414092b5eaf0de88c31adef156aeb382ac08fd1b6923ec51"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33122",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000233217"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33122",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:149c54fa29146bcb3cb8a9ceb19d55f998da1563e5aa754179a3c6540c3f914c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "54e088924d3a4011bd4c77dbf28c0d28",
+    "nonce": "eadde83c8b2a7930e1f79541e63b652e43931741690a1af99fc30445eccc3a1a",
+    "expires": "2026-12-01T14:19:32.338Z"
+  }
+}
