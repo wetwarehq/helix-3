@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q7DNA1",
+  "root": "33eaf05d4ae36b4275e29f199110d62ad758f51c9119371a7a54541a169c549a",
+  "step": "09561fb9399c621625d22c55dba94362fa4cc2d4f826c537d8a69ed7947bc72c",
+  "receipt": {
+    "success": true,
+    "transaction": "33eaf05d4ae36b4275e29f199110d62ad758f51c9119371a7a54541a169c549a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7da36f8670fda39c367e976c4d2c43ec87260aecfcedd622d146157f28eb1b2a",
+            "id": "uniprot:Q7DNA1",
+            "root": "33eaf05d4ae36b4275e29f199110d62ad758f51c9119371a7a54541a169c549a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T19:30:32.285Z"
+          },
+          "sig": "OCiBnOSWXzAp-Ycq_pyEojSHOAS9YDoWZrIaLjfxG4Ih2NcJs7LNcQGq_2BHdB8pvS3Iw8qSsr7sdjusLmOGCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q7DNA1",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q7DNA1",
+        "predicate": "label",
+        "object": {
+          "lit": "Chitinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q7DNA1.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:27174090251472756e5ed4af3f90f3b43572817804051451916c0384f3293366"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q7DNA1",
+        "predicate": "length",
+        "object": {
+          "lit": "340"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q7DNA1.json",
+          "field": "/sequence/length",
+          "digest": "sha256:9644294ac4ffb3091eef01219b3fe4fe467f05890cc56af961dce68fddbb7704"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b4a79a57f1e84bf58f4f0011c9715ba1",
+    "nonce": "8d311559205844d50271461c80ac1db545a43739769ecc13cb3d716a5ae8c030",
+    "expires": "2026-12-01T19:35:31.809Z"
+  }
+}
