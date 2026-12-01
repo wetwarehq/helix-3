@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30581",
+  "root": "10980d3e08ad68c3dea2664a0213627d39e35142f9de3e702c51f42db128ccec",
+  "step": "0b0d85f4bb032f63737aba309ddc6ded6ddc64e297da068bffda1fa631fd9664",
+  "receipt": {
+    "success": true,
+    "transaction": "10980d3e08ad68c3dea2664a0213627d39e35142f9de3e702c51f42db128ccec",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "882ea2973aeee18c3218c818c0ce311f31064e98154c8c48be6e02df236c7607",
+            "id": "hgnc:30581",
+            "root": "10980d3e08ad68c3dea2664a0213627d39e35142f9de3e702c51f42db128ccec",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:11:00.066Z"
+          },
+          "sig": "a8w3prekg-Kz4n_lxnJPJh1VJvnZZ4U10-cjQ6CES-aOBd0Dz4BUizwki5YR5FVbgs2AogbpTzbArCJFzjF3Aw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30581",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30581",
+        "predicate": "label",
+        "object": {
+          "lit": "slingshot protein phosphatase 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30581",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0397d51c6ca339cda93bb550db3dcce51eff0a96fc4b161b10d39b217dc82880"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30581",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30581",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5ee88c62e4ba05bfe1939aca4a5e616bf2467be506e7b3c94d2902043c3b3c0a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30581",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000172830"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30581",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:208ace9568dafabcdcd46e29085c543111f664394c20e85d227288d43aeb02bc"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "03e8856484af4f2694ea7a287f11084d",
+    "nonce": "8e2db0025b3e953aa000fc27047f9f00c0fb9cc2d7ab8cc18f1769b5d156adfd",
+    "expires": "2026-12-01T15:15:59.585Z"
+  }
+}
