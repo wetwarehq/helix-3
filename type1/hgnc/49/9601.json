@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9601",
+  "root": "d96e63c56b4fc45641d28a56998bf9cd8d1e7f0289c7213fe11df5a123c5860a",
+  "step": "d15472c2453afbd3e99b8d479520979bd73594aecbad72dbefbda0ed66a7251d",
+  "receipt": {
+    "success": true,
+    "transaction": "d96e63c56b4fc45641d28a56998bf9cd8d1e7f0289c7213fe11df5a123c5860a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "138c772540d4df9d1ca0fb88c8a12c1bf0594511a4a9abc8dc8d852039b66653",
+            "id": "hgnc:9601",
+            "root": "d96e63c56b4fc45641d28a56998bf9cd8d1e7f0289c7213fe11df5a123c5860a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:18.914Z"
+          },
+          "sig": "eXge7z4TyaTp9jA60h2oVE8oI77ACSPNMASfBU4vfgn6L9SqSffaLTdmnod1Zd4cnw3F70uh7sy8buysVs_BCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9601",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9601",
+        "predicate": "label",
+        "object": {
+          "lit": "prostaglandin F2 receptor inhibitor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9601",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c160d0a3681ea37630467d485d6f49f0111622e9076eee5433eca479c0288e3c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9601",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p13.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9601",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:52e404d177dbdf15e009ed1e27daf54d1e7303393060c460178cffb479ae90f3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9601",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000134247"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9601",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e9c878aa7c5dbb1046ffe5f5539c82d287a4d9b9ffa6f1e07f305c3bdc7a90fd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "64c02dd0921e4daa8e9a22b85d0dec8e",
+    "nonce": "5c4fd8cfad0a5caf9d01896b54615201e13c0aa0c01eff7ec68241f5da386611",
+    "expires": "2026-12-01T14:42:18.482Z"
+  }
+}
