@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8769",
+  "root": "466ce67070d4aa043cfe34582c96cfb0d5b2eb1b7e749be232b02d510e7df62b",
+  "step": "5fc8cf183a3f43a7af79ab564c42417d2c63e1f99c45be32d5202923579fd199",
+  "receipt": {
+    "success": true,
+    "transaction": "466ce67070d4aa043cfe34582c96cfb0d5b2eb1b7e749be232b02d510e7df62b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4113c07ddb2c18cb081af8f0a7e029337dd4c846d5c5b149c199fb4b31ae5a43",
+            "id": "hgnc:8769",
+            "root": "466ce67070d4aa043cfe34582c96cfb0d5b2eb1b7e749be232b02d510e7df62b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:06.234Z"
+          },
+          "sig": "u620SX9MPtFHNVxrWnU9m9kMTZh2wlu3elQvckePQy5xpUmnGEX5JR9PUCz35FMt0OF6vWGE15Bz0I6eF9MpBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8769",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8769",
+        "predicate": "label",
+        "object": {
+          "lit": "mitochondrial ribosomal protein S30"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8769",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:b538f4a7c38aefd71a506f059826d0af3125bc6529b596ba95dc3a34219582c6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8769",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5p12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8769",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:e14a98df37bbc0b8e23b87e28e18ed2ddba8975e046ab47cbe28daa9be7a9471"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8769",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000112996"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8769",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3481b601cf691c37342d798f23ee5ca18bd1036e6ede46abde1279d1edfeb4ba"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a1e254fa1b0c4129b67b5188a0956cda",
+    "nonce": "df40d1f35f41c28ea20015bbd78af1752bd266c4d195babd76149f86e682e764",
+    "expires": "2026-12-01T14:20:05.728Z"
+  }
+}
