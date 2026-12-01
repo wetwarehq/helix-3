@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:13799",
+  "root": "66fd982d3f2497a3737a39915b2f7ebfe716b0e901d82fdffe57ea21da183202",
+  "receipt": {
+    "success": true,
+    "transaction": "66fd982d3f2497a3737a39915b2f7ebfe716b0e901d82fdffe57ea21da183202",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5c831e67c06ec5993a5cd15cde01c9a737ae00e60860e31dd94823ec387b0f33",
+            "id": "hgnc:13799",
+            "root": "66fd982d3f2497a3737a39915b2f7ebfe716b0e901d82fdffe57ea21da183202",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:45.916Z"
+          },
+          "sig": "_cK5gCU8AqFNWZNjw8shUWiolENTbxQwkTm-HyAhAFLK4kg9IrqSwppe7pjlKs3VLOCZuiWMFATKdn1F6gIACQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:13799",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:13799",
+        "predicate": "label",
+        "object": {
+          "lit": "endoplasmic reticulum protein 29"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13799",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:fc6ee1b3e9b81b5f8956707cd4c2a9a193f284d702f6182af43f4456cf671980"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13799",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q24.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13799",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:cdaeed24f27be68873a7bce6f1107eceba160eaf31ec128c3bfbc5f0ddbd8d9a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13799",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000089248"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13799",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:cd301b503601b30ecc9baa01f387b793c0225c4b9892dac35a8c725f5f5bfefa"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "f42552aea42d4ead9559aba5d998cb22",
+    "nonce": "448433434b7af4b1fb2d840d37dd0d9585e51156f288ccb48a9af8713773de3f",
+    "expires": "2026-12-01T12:31:45.460Z"
+  }
+}
