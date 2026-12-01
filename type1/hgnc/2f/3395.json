@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:3395",
+  "root": "5bc3416a6fa44809b65017bfbe53535c2459e531e40b15b921719a82305eb659",
+  "step": "7df9966e67699fcad9a018bf232976cf2fd300348394a5cd5840340a1e9526f9",
+  "receipt": {
+    "success": true,
+    "transaction": "5bc3416a6fa44809b65017bfbe53535c2459e531e40b15b921719a82305eb659",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8c312a373a7d09bf630a198813fbcfa95f89dbe5d93e9f44451bfc4d5a1be759",
+            "id": "hgnc:3395",
+            "root": "5bc3416a6fa44809b65017bfbe53535c2459e531e40b15b921719a82305eb659",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:44:04.752Z"
+          },
+          "sig": "QsNIGoVmF4aaBDU4Z4QbQNDX3hC8esBFgq9okIR8_EeMNS0Q1fxau9rbqkX20XXDfkB_ytaO1E9DN8hXFgj9Dg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3395",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3395",
+        "predicate": "label",
+        "object": {
+          "lit": "EPH receptor B4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3395",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8c0edd99695b7d277ac73d47290f41d0b9d1477f315deb3fb625a3d415e571a1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3395",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3395",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2ce234c5ef88611b1d18efa2ea1c415819636883a63537704c0bb717e997e068"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3395",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000196411"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3395",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7c4eb495228628d3fb588fcfe1afd0fb3cfaf38d25aa7be68c8c0a5232716181"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9a865f670aa5454491c995d77b5625ce",
+    "nonce": "1c68277b6280d246c85db9dae8d51081620160672b8053c659f842beb193040e",
+    "expires": "2026-12-01T15:49:04.340Z"
+  }
+}
