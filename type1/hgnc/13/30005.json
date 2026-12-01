@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:30005",
+  "root": "42aa492f3cacd2443518b641a36c8e69675b68a2ae4a7a27b8e6535942fbc1e7",
+  "receipt": {
+    "success": true,
+    "transaction": "42aa492f3cacd2443518b641a36c8e69675b68a2ae4a7a27b8e6535942fbc1e7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6fda80d7b7fddc019f7777f400ca03add0644d81b1cfe3247cbdd8c9e3946023",
+            "id": "hgnc:30005",
+            "root": "42aa492f3cacd2443518b641a36c8e69675b68a2ae4a7a27b8e6535942fbc1e7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:19:06.586Z"
+          },
+          "sig": "8mTESS6fXHPPjSyRZAuLNipjS0ZOWdYzlLNFYJCS1CB8-9tY5Mv_XQZ0wPMc5Rviu-BOFXYGDPFQnajnUP1HDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30005",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30005",
+        "predicate": "label",
+        "object": {
+          "lit": "alpha 1,3-galactosyltransferase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30005",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d1fb7105a8228863c9deb22b3d5669a7405667fc3fda285412a6fa6f0515a790"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30005",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p35.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30005",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:644be23e0afc2b93f2d7beec34a5cbddaf9939c77f09f5b8e11e045f954c4756"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30005",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000184389"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30005",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:89017707e3367b5db76d18ad159f5be211d5e6a60ccf0f35ac776999d627f597"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "13cf22932b3b41db953c5d2081ad1cd1",
+    "nonce": "921219c79e214173772b0a8177aaa0d0944760bd000caad466b1be953f31587c",
+    "expires": "2026-12-01T12:24:06.047Z"
+  }
+}
