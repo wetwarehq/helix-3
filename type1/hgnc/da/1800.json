@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1800",
+  "root": "066cd7602bd0d41f8e6b260ba5dc098100691945d8345f90b78f58d022438f90",
+  "step": "79e3c2327531db44703de1aa401d1fa8180bb26002327b908aeaf0ecacc1deda",
+  "receipt": {
+    "success": true,
+    "transaction": "066cd7602bd0d41f8e6b260ba5dc098100691945d8345f90b78f58d022438f90",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "000c2af4ef582752920bbbcc571afd52577f03e49cd3eccdd3c5e4b2bb84ae75",
+            "id": "hgnc:1800",
+            "root": "066cd7602bd0d41f8e6b260ba5dc098100691945d8345f90b78f58d022438f90",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:32:00.824Z"
+          },
+          "sig": "-BNu7wobt1xE4xdNivRbgbbui7-Aa4l3IK95cdPo4hwkLsTL8kBVxevdVVxftIoOmHVFKm_IUfnYDGZDRkKEBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1800",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1800",
+        "predicate": "label",
+        "object": {
+          "lit": "CDP-diacylglycerol synthase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1800",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:911ad52fba85ed160aa7906db9f6c13f265986e5b46612dc0e5d74e808898f15"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1800",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4q21.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1800",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9ed3e23d9d94edcc860424fd6ad7a285e4cf4c8a7772a07f3e4f61804d50e242"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1800",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000163624"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1800",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4fab13be5841133d16bfe80085aca7b93e04e71dbed09eabbf96d6fc0c6bcc01"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4f30dbf20d8c4665a817657741f0f15a",
+    "nonce": "045e4b5246cd360db427cdca3daa4fbc443f8e600d9121f0b35bd82983c7288f",
+    "expires": "2026-12-01T15:37:00.345Z"
+  }
+}
