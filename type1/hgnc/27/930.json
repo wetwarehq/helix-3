@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:930",
+  "root": "de6dd6396aafe637be04e9668817dbd49307cb4fe7aad61154acaf5797d5f12f",
+  "step": "60d8d0165c684beca5a82012f5f40a467054ef5a60d272518931840233516f7b",
+  "receipt": {
+    "success": true,
+    "transaction": "de6dd6396aafe637be04e9668817dbd49307cb4fe7aad61154acaf5797d5f12f",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "070788093d4d3a33b0c147bb3d16dc4663940715ef362c25d8f54d31a5e8dba8",
+            "id": "hgnc:930",
+            "root": "de6dd6396aafe637be04e9668817dbd49307cb4fe7aad61154acaf5797d5f12f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:33:37.335Z"
+          },
+          "sig": "HX0PsHiB979qdegYSHnUNm_9gI8-5lq9zYiFLoyv4lNUA3kfPIJ6wNzR-JL7lyOwNRVX5yZ44tojBOeqsGXaDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:930",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:930",
+        "predicate": "label",
+        "object": {
+          "lit": "beta-1,4-galactosyltransferase 7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/930",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4f4de61a39ece810c28326a0ee11d98be8ae6ad472dafb8d2f31ebff923ea35d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:930",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q35.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/930",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9a26b479e608bf8b5908a39987af51c161eadd9e6abee5b9e9a893a308181a33"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:930",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000027847"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/930",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:77f0724c078479b97d94179f0e6d04f3305236a520bdf057ae77551c3edebc99"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bbe177d3aa8a4b58815db2c07a21970d",
+    "nonce": "903a7c3407ab6e0b2528757b6ad7b871b1f3423797516e461074675ccbf6756e",
+    "expires": "2026-12-01T14:38:36.857Z"
+  }
+}
