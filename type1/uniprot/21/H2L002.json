@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:H2L002",
+  "root": "b8080fad7834b35e9b57c5f216788a202d2b72fb9f19e212ceac5ebedb17563c",
+  "step": "ee82cbdf375820165bce253460ebff45b123fca443f683986b36ddb94cacba47",
+  "receipt": {
+    "success": true,
+    "transaction": "b8080fad7834b35e9b57c5f216788a202d2b72fb9f19e212ceac5ebedb17563c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bd50a50d4e56df4b61e50ea8217245ba1ac3d2decbcf09cf24f9eaacdffc3a85",
+            "id": "uniprot:H2L002",
+            "root": "b8080fad7834b35e9b57c5f216788a202d2b72fb9f19e212ceac5ebedb17563c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:49:28.592Z"
+          },
+          "sig": "k6XQXCBqd4i4ds2kzAebM-xxM0ZRlUAzPDp7ZIfzKBXbxjiVn45pFmKbWE-_MEVlQL0z7QnYQjC1W9tPwLN8Dw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:H2L002",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:H2L002",
+        "predicate": "label",
+        "object": {
+          "lit": "Receptor-type guanylate cyclase gcy-7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/H2L002.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:d3cf064593f5f738ffa25d0450deab3b12047afff159aaffa4ba8e3cf0524dd9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:H2L002",
+        "predicate": "length",
+        "object": {
+          "lit": "1111"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/H2L002.json",
+          "field": "/sequence/length",
+          "digest": "sha256:0ffe1abd1a08215353c233d6e009613e95eec4253832a761af28ff37ac5a150c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6cb1e1035a5d476f80045ad5e65aa11a",
+    "nonce": "d046c6972688c70537335c09105ca17c0c13141962517a7e4a62bce4bafdf840",
+    "expires": "2026-12-01T13:54:19.709Z"
+  }
+}
