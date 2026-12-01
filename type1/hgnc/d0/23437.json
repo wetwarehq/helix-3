@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:23437",
+  "root": "329bdeece737b98ec3fd85c6cae7af1f4632d817b403358d4e3add78c0951265",
+  "receipt": {
+    "success": true,
+    "transaction": "329bdeece737b98ec3fd85c6cae7af1f4632d817b403358d4e3add78c0951265",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2110b72c12835816ffe2e78073222509e02d0b45175849c79b8bdf16d9b82e1c",
+            "id": "hgnc:23437",
+            "root": "329bdeece737b98ec3fd85c6cae7af1f4632d817b403358d4e3add78c0951265",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:34.461Z"
+          },
+          "sig": "IYS38ihMcSGDrlhLMpI47RTu8hQvGX0Dk-cnqRaPwKFLnlxuxOIWfZ3oysFge7dlIiYPnL_txdcwU2iBEGwqAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23437",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23437",
+        "predicate": "label",
+        "object": {
+          "lit": "aldo-keto reductase family 1 member E2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23437",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5ca7fe3379e4efe6aa59914a3a140a1ac87caa473ef026bdbfd7131972a31325"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23437",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10p15.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23437",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f7bf45575cf5184cda4e821aab91b2485584c22c6dbddbf3c29779f4ab81200e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23437",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000165568"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23437",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f2126299d3aecd1c451cd772df7eab8c5a58383e8989d56ab13d20cd051f5c60"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6f36d8b18c5540b3a3b35a940b336087",
+    "nonce": "d96a6d301c49e83997897338d3e17af84b1c4e58e29e07192713b3daa500233f",
+    "expires": "2026-12-01T12:31:33.978Z"
+  }
+}
