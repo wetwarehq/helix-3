@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9500",
+  "root": "19abfa1946f796665e31c4c3833b8e300b9846353cbd1e356c09e01bcb3616ed",
+  "step": "6c8fcabaaeadbe5c92a5025a07f7c1bb2a8fe3d431855eca42be63e5da6a5c8c",
+  "receipt": {
+    "success": true,
+    "transaction": "19abfa1946f796665e31c4c3833b8e300b9846353cbd1e356c09e01bcb3616ed",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d5baad72efe96c0c5c3ad9526ebeeaf9b29b776178e0244b416a0e1d628fb6ca",
+            "id": "hgnc:9500",
+            "root": "19abfa1946f796665e31c4c3833b8e300b9846353cbd1e356c09e01bcb3616ed",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:36:28.715Z"
+          },
+          "sig": "SCQBn8lGf3o5E59SjcPht-A28n9Pv08LJA82on6iiLhzvWStB0hJZyO0eAhfk2Y2Vw9_rMLasPDtAPGiu9HHBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9500",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9500",
+        "predicate": "label",
+        "object": {
+          "lit": "prostate stem cell antigen"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9500",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e8ca75e55167287e38c31f4dd32d0b5363a73c36201854b6ecf79acf7f0c9c5c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9500",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q24.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9500",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:780d0130cce22c0e3d13ff5b70f5284172e40f52442d428c61487d8ef1ccab9a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9500",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000167653"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9500",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0ff490e4251fc406176e900c3dee87b880d48cf152fab6526c1df04dba21dead"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c8b945d9b7104628b7dbd8d249a61c52",
+    "nonce": "334901695be924e7660bf85a09ac93d312879dbdeb5b56c0458894bcee4d4ddc",
+    "expires": "2026-12-01T14:41:28.215Z"
+  }
+}
