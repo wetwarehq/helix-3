@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10848",
+  "root": "ea44be6d4c22cbbafebac8f72faddf0a4b9808960c2a18b7e420605282642611",
+  "step": "f38ace12929e6250349295648f3197867de124ac93a63877d6312ab984966a6e",
+  "receipt": {
+    "success": true,
+    "transaction": "ea44be6d4c22cbbafebac8f72faddf0a4b9808960c2a18b7e420605282642611",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2105ab4801feba7de995bfc90b21d3932d48a853c75ec2d4e3f4d95bb20c19ee",
+            "id": "hgnc:10848",
+            "root": "ea44be6d4c22cbbafebac8f72faddf0a4b9808960c2a18b7e420605282642611",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:01:20.411Z"
+          },
+          "sig": "vtlft0-Qwj95dORL9N219B0idDW1wg4xrNP_7mxTLGqR0sfXl0bLTv2OFpli0NJw9k4HYHz77pZyPzbJvW_ICQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10848",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10848",
+        "predicate": "label",
+        "object": {
+          "lit": "sonic hedgehog signaling molecule"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10848",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f75d512ba1aa96f2c6494188bd77d6a3a5431c91f937abbac70f0b56689af42a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10848",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q36.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10848",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8558256ba3e1298eed494a3c716d261cb5c0e23cdb445b9eab7ac305e35ad783"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10848",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000164690"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10848",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1e9168d611350cc80ee54d3ce46381978b3d2539b386b5b037230cc955677f2b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d975cf8682724af98deee9d457cb7d3b",
+    "nonce": "73e3299a1c3393f1ee4aa6feb1d2160ca7ca48e8bca00e353d48ae6783df5131",
+    "expires": "2026-12-01T15:06:19.864Z"
+  }
+}
