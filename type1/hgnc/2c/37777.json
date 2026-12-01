@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:37777",
+  "root": "34fb9fc22fb4ef307e09f23263512d81e7ad070a92bdc6aa1e37e2702ff688fe",
+  "receipt": {
+    "success": true,
+    "transaction": "34fb9fc22fb4ef307e09f23263512d81e7ad070a92bdc6aa1e37e2702ff688fe",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b52e790be41ce5038fbf23b845116c9e853993b88b29b083d1594c5394a1e59a",
+            "id": "hgnc:37777",
+            "root": "34fb9fc22fb4ef307e09f23263512d81e7ad070a92bdc6aa1e37e2702ff688fe",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:52.492Z"
+          },
+          "sig": "9faC5beRFnAtVWMP95NjHcF8YxAM6v1dh-4YxFEjOLgIYNQTZuGxS8q0x48crnAMhnfngv-sw2vTD2Hvy-nEAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:37777",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:37777",
+        "predicate": "label",
+        "object": {
+          "lit": "glyceraldehyde 3 phosphate dehydrogenase pseudogene 25"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/37777",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:78db9cf451dd8446d0a91e01f33ffc3fce7f1928017bfdaa5837c75529c98f7e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:37777",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2p22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/37777",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8885c68e1a3135637d4d167cfb4699f97a6a864766480ca84899a4780117681b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:37777",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000213594"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/37777",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:387d001d24276b909257c594973dfa578d0568ec1f8bb5d750b430b418ce2829"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "14a737fa4fda4207a012b44d7cf317ca",
+    "nonce": "8a50e9272a66879ae20f83d2212cc888d59152d8d38dbb9bbd004685276162be",
+    "expires": "2026-12-01T12:37:52.099Z"
+  }
+}
