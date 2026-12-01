@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:33600",
+  "root": "31eccbc3ceb39a66a84fc921c571171e1c7d76a6a509babe69b19080497165c2",
+  "step": "ecf1736f37ca9e5b155d93639fafcaa5d8f0d33a918715862eaa5277b01537d9",
+  "receipt": {
+    "success": true,
+    "transaction": "31eccbc3ceb39a66a84fc921c571171e1c7d76a6a509babe69b19080497165c2",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6e250eacf642e324c2fac2f72713cd6f7ad9fb6d25263fa928e13bf7ee278de5",
+            "id": "hgnc:33600",
+            "root": "31eccbc3ceb39a66a84fc921c571171e1c7d76a6a509babe69b19080497165c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:15:57.738Z"
+          },
+          "sig": "dPySUNAV-vynn_00eu5MmeVFUSacXqV7v65kfYVYqg4eUm05CJTHLx2OtdhAPLnWef4UW5qLsZKl2wTePi61Dg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33600",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33600",
+        "predicate": "label",
+        "object": {
+          "lit": "transmembrane protein 191B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33600",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f8c31306bb210742e4fb25815aff583d8a1a0ccc62f1e6450792f78e8000e957"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33600",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q11.21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33600",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:25871b123d46ccf50f77bc639cf5f900547b2a9c0581d31918d249272e201939"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33600",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000278558"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33600",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:379d3245ef56e640518a59b02250f8bbb10c9b9f3134c221af777105df1a6920"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "216588c6fb524ce4aa71935a654dd18f",
+    "nonce": "69a50a2f2c5a512c8c4fb495844ae1915c1139c0f9b1e546a6686bc08ef1a3ce",
+    "expires": "2026-12-01T15:20:57.238Z"
+  }
+}
