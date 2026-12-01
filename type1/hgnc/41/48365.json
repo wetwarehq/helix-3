@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:48365",
+  "root": "bda5fb0593c318024f237a36c9fc9085167c426675a10a55cbc13730771f864f",
+  "step": "3318ad3049c0270edf85b72959d032a3707b9629b661b7fa57247d3fc716d526",
+  "receipt": {
+    "success": true,
+    "transaction": "bda5fb0593c318024f237a36c9fc9085167c426675a10a55cbc13730771f864f",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3d0d7e06524f4ae376885f4b0cb64f96627077c73b75ecfee88b98977c9613ca",
+            "id": "hgnc:48365",
+            "root": "bda5fb0593c318024f237a36c9fc9085167c426675a10a55cbc13730771f864f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:02:40.732Z"
+          },
+          "sig": "xnoRrg6oam9kOyzvFXfggP91Ku04VqQoLMM_9GwxO1tN_I5y1-ACK1Dr6qjnm6g5bQYzRuBMzfQlf7OJCnXHAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:48365",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:48365",
+        "predicate": "label",
+        "object": {
+          "lit": "leucine rich repeat containing 37 member A17, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/48365",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:59f8447f67f78f91ba82ed1e8303b9eb122b2926ad010380a17cacb79a028239"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:48365",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q21.32"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/48365",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ab8b47af985941f25e1f50434962e4fc72f246ba793f60d6f07a412ddaa199e3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:48365",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000263142"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/48365",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:25e484dea846e4f5383a02dcceb2610293ecbc37a7c1190abdc053fd7fcfe1ca"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2fb3b20092df4c58ad84039bcd59e21a",
+    "nonce": "ea6f4f11cea3d3c6a09330f1f3d567891bbfdaef4bd1b3d9476c6b82ca19d5bb",
+    "expires": "2026-12-01T14:07:40.343Z"
+  }
+}
