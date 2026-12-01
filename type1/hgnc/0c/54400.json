@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:54400",
+  "root": "e302dedaefd74624da17190fdd8f894e34e775b48ca0b9bb611f2adc4ad5ca2d",
+  "receipt": {
+    "success": true,
+    "transaction": "e302dedaefd74624da17190fdd8f894e34e775b48ca0b9bb611f2adc4ad5ca2d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8acdb9174d2098cf72b4fa1ab508601b9bb46a34e6650a5299bc0771ea3389b6",
+            "id": "hgnc:54400",
+            "root": "e302dedaefd74624da17190fdd8f894e34e775b48ca0b9bb611f2adc4ad5ca2d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:35:54.651Z"
+          },
+          "sig": "9_m6vKCCJ66cv14SkQTmpn9QU7ND5B3wneztvCnr1iiAvIPTVMYXuEYrWXVNa5EosaXaInaCw0HwkNqW2u0oCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:54400",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:54400",
+        "predicate": "label",
+        "object": {
+          "lit": "GPR55 cis regulatory suppressor of immune response RNA"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/54400",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9f6e4d63a0820304e9f95a29d04fd84b1fe7e004bf3cdc87566da669d209269f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:54400",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q37.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/54400",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:96f8751127b9c63e1da2de8eb8cd836e9fc4f3f6e2de69f372464494edb80303"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:54400",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000232520"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/54400",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a99d97cf4c36575d488a4dec74190f952410668363cb2aa41a4babcd5d8274c9"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3a3744f77db6406286862f45b7997401",
+    "nonce": "4021fcb742d631e4ba83ad2688085baa18e3593f0605b992070887f3c3c50766",
+    "expires": "2026-12-01T12:40:54.262Z"
+  }
+}
