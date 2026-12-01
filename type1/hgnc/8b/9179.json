@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9179",
+  "root": "11449df2f9ec4787b362d11da61024315cd24ca681d9186cbfb79c0f7b40747f",
+  "step": "3624ed60bccb10d5dc30d0e2eb44814fbb05d5fa98b787ad057051c09fe37dc6",
+  "receipt": {
+    "success": true,
+    "transaction": "11449df2f9ec4787b362d11da61024315cd24ca681d9186cbfb79c0f7b40747f",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eb3bbedb5017e108db2f19f0844ba66d989e68e089c95ce930a06727412fda6e",
+            "id": "hgnc:9179",
+            "root": "11449df2f9ec4787b362d11da61024315cd24ca681d9186cbfb79c0f7b40747f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:30:42.303Z"
+          },
+          "sig": "taDw5xMhyR1myLp32MsslyAoQzDP_-3vSZPhcQv3hbnfDOxgOdjYx2XS4aimRmPPDYFNspdp0PpfDOxMn1jIBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9179",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9179",
+        "predicate": "label",
+        "object": {
+          "lit": "DNA polymerase gamma, catalytic subunit"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9179",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:3943e23300f03cc983b7688cc6222a2700790b1312d4418c08fdb1aed43639ac"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9179",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q26.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9179",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b8429cd9530650b333d5ebee824a6789ca866208f4fd8b8a5191df05ea25322c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9179",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000140521"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9179",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8b06e258063ded908bf4bcd23a721904970cbe7cd118b3a77d902427b64bf4e0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "68fa6bba4fb4424584a76860602be2a4",
+    "nonce": "44e0e34880cf01140344828d9ceb98396275716568c0398268b962077c03a60f",
+    "expires": "2026-12-01T14:35:41.834Z"
+  }
+}
