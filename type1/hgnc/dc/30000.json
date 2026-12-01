@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30000",
+  "root": "fcfc00ebcaa61c81e4d46ddd1aeef2fb14176807ca15c252fbc2772e4650783c",
+  "step": "4b71b0cb6f61feb5ed9846b100d480b08462f146810ddb40500ac37fcb3edb54",
+  "receipt": {
+    "success": true,
+    "transaction": "fcfc00ebcaa61c81e4d46ddd1aeef2fb14176807ca15c252fbc2772e4650783c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "90855599137b656680d44eb066440879a2bb6f7ba95d7ee4b4623ccc6dedbc9c",
+            "id": "hgnc:30000",
+            "root": "fcfc00ebcaa61c81e4d46ddd1aeef2fb14176807ca15c252fbc2772e4650783c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:33:50.068Z"
+          },
+          "sig": "MECve5-BGHmPXdLCKUZJq78WwxFyzXZBgs32j5kpv3DqTFqXUb8J10NdwYclD2HdDofL3-Qqnr00PlX3m7nwBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30000",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30000",
+        "predicate": "label",
+        "object": {
+          "lit": "Bardet-Biedl syndrome 9"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30000",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9bbca0753d463a5eb2904e965bc3b351b46021611ef637b839ce4ff131ce90b3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30000",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7p14.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30000",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b8cdecfd4648189b14f47a447b05446fdbe1ebb915e515a2a78a37713618d206"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30000",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000122507"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30000",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:33a05a8b5a053f75f7191047978c7fbf742a930ef7655e600c9b2f879f5cf61a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9b9bc546af6b471688caa82610d76a3b",
+    "nonce": "f87344c6136d1d01d659274c55474b329d66782c65cf88a19202b024cc8c512b",
+    "expires": "2026-12-01T14:38:49.552Z"
+  }
+}
