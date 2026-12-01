@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1990",
+  "root": "0cab653e6e47a2448c67631452470445bd04d9935958711feceec24aa9cabc8d",
+  "step": "feae1b9cdb8223e9465b031bd9d2362bc41225f81ba7e873de320c72efb89e82",
+  "receipt": {
+    "success": true,
+    "transaction": "0cab653e6e47a2448c67631452470445bd04d9935958711feceec24aa9cabc8d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec931b053c9616f80eb84325b4243e961fd7a59a3dd4fa6330978c7311892189",
+            "id": "hgnc:1990",
+            "root": "0cab653e6e47a2448c67631452470445bd04d9935958711feceec24aa9cabc8d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:38.297Z"
+          },
+          "sig": "NZV_Ml9oq5-97F9C6Fk7KQs6DjmjtSd5RH0x5dlTWhv2lsfMJ4b6T3LfNG10qNkxbuCEp_GobFpRonQcg22rCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1990",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1990",
+        "predicate": "label",
+        "object": {
+          "lit": "cytoskeleton associated protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1990",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:214f9db5beba4e18ac21f55d65f43d406fca7c61d0238d5bf5e5307706ab51f8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1990",
+        "predicate": "located-at",
+        "object": {
+          "lit": "13q14.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1990",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:57e564e161af5b27cb9ced2a1b5458d026e9de7e6dfbd8a880a53dcef06e5a44"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1990",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000136108"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1990",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:98c628b927034cfe9a6baaaf7dbe32fdde6dba4aebbddb39e8a2d5c9f50bb744"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0e44aac4d1c140a0bf098d451c2016cc",
+    "nonce": "097d2909241a2811bf6c1bc95a93f3dfbaa61de7e7a4c40924f6d511faa04f09",
+    "expires": "2026-12-01T15:38:37.850Z"
+  }
+}
