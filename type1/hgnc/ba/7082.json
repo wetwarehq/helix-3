@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7082",
+  "root": "cdceddc8ea358afc3d20e273f9c3db7444dc50d0ada0a19f725e623a559bbfdf",
+  "step": "eb4c029cb2132593ba5dfc062a6dcb660a27a78796dabe69760b372c1cdfca75",
+  "receipt": {
+    "success": true,
+    "transaction": "cdceddc8ea358afc3d20e273f9c3db7444dc50d0ada0a19f725e623a559bbfdf",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b2aaded4bbe2468c0f0999385256dbbb1a5c1818a8b87ef074adcd323d24467a",
+            "id": "hgnc:7082",
+            "root": "cdceddc8ea358afc3d20e273f9c3db7444dc50d0ada0a19f725e623a559bbfdf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:30:51.621Z"
+          },
+          "sig": "6X0FJ1-GYBTemgKZVD8IWniHokmPnwhNx9CyePNVwxsSQ8fzv0LxXNcQrMDSZqobkKW9nVn_7OLMGCmcnR47Dg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7082",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7082",
+        "predicate": "label",
+        "object": {
+          "lit": "CD99 molecule (Xg blood group)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7082",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:85091e2dcb696cb37ca95fc474022bc47a6d38abd47a6dacb7a950cbad1748d2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7082",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000002586"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7082",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8e913f216b8245603f95006154da788331af47a4631f94e136e76f59cdc382a9"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0b5e1e5d289240c7b3cf897e95c5a56f",
+    "nonce": "422120f43f6e4ae70c3a94e79e564f586ca9db2535638e0e13286f8530b8358f",
+    "expires": "2026-12-01T15:35:51.211Z"
+  }
+}
