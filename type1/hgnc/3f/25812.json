@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:25812",
+  "root": "9a850afa2598417050ce935398309764fd9fc95e1701e99da273942fed12a4ef",
+  "step": "50132da121b973ff1b08e6fc3109371d26c63ba0ee95ae229ef4359bb3b2337a",
+  "receipt": {
+    "success": true,
+    "transaction": "9a850afa2598417050ce935398309764fd9fc95e1701e99da273942fed12a4ef",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6d6dccc5a981d1c4758588476650c8b47be6eff2143b775a98185de6b89faa4c",
+            "id": "hgnc:25812",
+            "root": "9a850afa2598417050ce935398309764fd9fc95e1701e99da273942fed12a4ef",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:10:18.164Z"
+          },
+          "sig": "43mBUUEk9YX6MnHYNN3gAFTKyoz8pwdYenUVEGOCNocGoxfKsc4hiCGEklFVX3_Gvg5GIW6e9e3gS5BuN953AA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:25812",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:25812",
+        "predicate": "label",
+        "object": {
+          "lit": "steroid 5 alpha-reductase 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/25812",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5015f25374446b597deac9e8fdd223c3d32b570dd3affc1936ebb4796915d4f6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:25812",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4q12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/25812",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:39eafd63c1d09e3bf362680ca84db2efdcbf2a26525ab0d9130c8771f557d891"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:25812",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000128039"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/25812",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9d16c91e395e4b0d28eced346825288e15fc5dde77c691d1a96a425d42d48ecb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "db03ad7ced9841ffad4d8d4e257757ce",
+    "nonce": "4882386ebefbe0b07d16068d1215b38f61804c69ebeafc80cf6dd3d379159cdb",
+    "expires": "2026-12-01T15:15:17.629Z"
+  }
+}
