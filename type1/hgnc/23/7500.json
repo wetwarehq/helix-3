@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7500",
+  "root": "21169907b1d890472e01c467f203470e1486215f39689dd756b6ed65a1fe235e",
+  "step": "9c3a6671b96453f49774a7fb72097bdfacd42ea98f7dbe6ae541cf225eea1a6f",
+  "receipt": {
+    "success": true,
+    "transaction": "21169907b1d890472e01c467f203470e1486215f39689dd756b6ed65a1fe235e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7de6d44f097caa004b5971108b2e3e7e6147bdd47eb9195347578c0682bb58e1",
+            "id": "hgnc:7500",
+            "root": "21169907b1d890472e01c467f203470e1486215f39689dd756b6ed65a1fe235e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:31.930Z"
+          },
+          "sig": "T_Xf7ymPl5LO615UPcxY7tVSivkikZHfaVvPXF8nq78wZI_XGEpc0HpuQcL6SJf8VZPMM_VQ-Jl3fyfWh-GhDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7500",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7500",
+        "predicate": "label",
+        "object": {
+          "lit": "mitochondrially encoded tRNA-Val (GUN)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7500",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8231df7043125e870df139273970222b0acea14326f16df4622aaf8d441750bc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7500",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000210077"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7500",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e9ed7a3e43560909308830a786db966a289fec2eb1fa92a1047f65d95610bebb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "645704cb5eee4425b0891aef53702460",
+    "nonce": "04611d31c6b31219d3929f4d7c23223eab2a3b0afbb474fac3e294561a047792",
+    "expires": "2026-12-01T14:20:29.249Z"
+  }
+}
