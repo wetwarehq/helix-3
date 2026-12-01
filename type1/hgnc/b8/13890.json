@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:13890",
+  "root": "04afd71109fb42247b9c79208847394c5f2ed42ef68e6f98b540aa023b744661",
+  "step": "6d73b6c6d92203d206a073bb1eda0b798b6e08dcffaba43a91c3691eeed79ac5",
+  "receipt": {
+    "success": true,
+    "transaction": "04afd71109fb42247b9c79208847394c5f2ed42ef68e6f98b540aa023b744661",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6ab515156a863c00dc37cf75fe19254a51309e014d145682bf2ea6551465e3ff",
+            "id": "hgnc:13890",
+            "root": "04afd71109fb42247b9c79208847394c5f2ed42ef68e6f98b540aa023b744661",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:36:39.122Z"
+          },
+          "sig": "KhsugrSI07xRvHOGRU6cNWhPJI1uZrhtHsnZMvtgYQ8B-XpQXiOhghPxgaotgvE6eBIgA6n8elL3Y0HzhX6dAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:13890",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:13890",
+        "predicate": "label",
+        "object": {
+          "lit": "itchy E3 ubiquitin protein ligase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13890",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f5d4961a6f599744f4766a7c1ac0989e360bcacd2826ffb8ab0fe6ced5aa36a0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13890",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20q11.22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13890",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f86b3182691fc6e6ed3942739a759ccdbdb3bf787252ba9558c034b3b516ad7b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13890",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000078747"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13890",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c2e59c30ebf1906c9bd18526c16d71df13361b66d640ffa3e3b807f7b19399a0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "97ab30861dfd4537886d5636fff1810c",
+    "nonce": "683b8965d07f673ee647e38f8c8ed2bd6a95aadc49ac42f31118c6bab29efff8",
+    "expires": "2026-12-01T13:41:38.715Z"
+  }
+}
