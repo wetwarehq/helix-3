@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:O74518",
+  "root": "74905e690d7fd124cbdabdab88379f88c99666890f4fe24545727caa28bbdb05",
+  "step": "abb5b8e70eb9c35f208de51b82f7b1e52eb61505214a8fed9b9bec323ba366b2",
+  "receipt": {
+    "success": true,
+    "transaction": "74905e690d7fd124cbdabdab88379f88c99666890f4fe24545727caa28bbdb05",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fba8a787877f8b5354a0d5170bd9a9b6e2fa8c622c5eb2d1fdaf9fb2594ab4fb",
+            "id": "uniprot:O74518",
+            "root": "74905e690d7fd124cbdabdab88379f88c99666890f4fe24545727caa28bbdb05",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:25:22.316Z"
+          },
+          "sig": "QzbBGU6Xm2Nc6GJJtgyPBd0fYhKC7B0Bt4Zt0WVBKIilprVoQV2Jg0QY-FWe_jgyv3re5QBv1QzAwtYDeiVYBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:O74518",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:O74518",
+        "predicate": "label",
+        "object": {
+          "lit": "Poly(A) RNA polymerase cid12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O74518.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:3c668d03b7423417771b165626ad1114a3fd2fa7f8d03e17a295a8420873a617"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:O74518",
+        "predicate": "length",
+        "object": {
+          "lit": "336"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O74518.json",
+          "field": "/sequence/length",
+          "digest": "sha256:eaa0689a095d4394a05fb51b84b0175a47f68221261377e4829444cbfcae23ca"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6a668a7929c346a48a5159f45ebb9ab6",
+    "nonce": "69e2ba0fc77118da770edd4345ece8a19e38848db16f1360a326aab6079ec9ee",
+    "expires": "2026-12-01T14:30:21.920Z"
+  }
+}
