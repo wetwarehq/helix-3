@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9080",
+  "root": "cf6bcd8869eac8a97eede20a948f3c2d149cde34196799d21c36d43a94fc38a6",
+  "step": "e59c9506fdde0aae36b41c7c7843aa900ffdca847296fc865055cbd05f7f8400",
+  "receipt": {
+    "success": true,
+    "transaction": "cf6bcd8869eac8a97eede20a948f3c2d149cde34196799d21c36d43a94fc38a6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b04fe665ddfb40f9f2bc8abafe2ec4817269902d89422b88c42c1740844bec76",
+            "id": "hgnc:9080",
+            "root": "cf6bcd8869eac8a97eede20a948f3c2d149cde34196799d21c36d43a94fc38a6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:30:17.521Z"
+          },
+          "sig": "8mw66H2_JMfMVkz36QzKK844m5qZhVEEwrYeyHfB44KKTRW3J3VGZNvqIThThvM8cJ-Pn2D9JYBnYpxjXRgNAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9080",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9080",
+        "predicate": "label",
+        "object": {
+          "lit": "phospholamban"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9080",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f41b78856f2cc7551d414f8d4af0dc30ef8fab2528c5bd1b5544113a5e48473c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9080",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6q22.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9080",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:a9cd06e5c6f320e4af6301d285776710122ff776c717cffffcebcd7eb17488d2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9080",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000198523"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9080",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:89b84d4da6a8854845370c61eb3693a9c52dc56d8ac146ea18e0cc9a86f1b0ad"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "597a6234f2e94f89bad10053a30e0c24",
+    "nonce": "f1d585cd0db93e17e1f96cef0811c75a61744b88644fba2bf0ec72d1f5615bc7",
+    "expires": "2026-12-01T14:35:17.108Z"
+  }
+}
