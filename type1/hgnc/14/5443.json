@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:5443",
+  "root": "dc565110ca4c67a5979bd3749206d5d07b992a2e4b9d9ac52d45de7f1a7f235f",
+  "step": "5e58828b2862bd0795997fe510f6d09ce10f63a7385580a0a005744f5ccb5f27",
+  "receipt": {
+    "success": true,
+    "transaction": "dc565110ca4c67a5979bd3749206d5d07b992a2e4b9d9ac52d45de7f1a7f235f",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0de095103658799efafa976a048b6252306a24cbc380fe9daa53725165906d27",
+            "id": "hgnc:5443",
+            "root": "dc565110ca4c67a5979bd3749206d5d07b992a2e4b9d9ac52d45de7f1a7f235f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:31:14.712Z"
+          },
+          "sig": "QekB8593CYuW4fqXsCq5pwowrKjTQe3Plh9gQ6bmclT1FsroIhO_R19GWs1iv0MDBsUtwVK03anS1veL21rQBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:5443",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:5443",
+        "predicate": "label",
+        "object": {
+          "lit": "interferon alpha 12, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5443",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d28140961163be46bd740fed837ea860fb9275bbd552c160e7e023569344e01e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5443",
+        "predicate": "located-at",
+        "object": {
+          "lit": "9p21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5443",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2ec848210de1f8779dcb8b44dc5f5f9a769e5a9a6b4ad87e685ef85a0a17a95d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5443",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000235108"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5443",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:005196b50e81829e3b275ea4c194191f073771bff16da6c52e5322d20bd52212"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1c63a8bce3a34875935cef2e569b3178",
+    "nonce": "5514c5eb697fe20efd8fe48603265c734e946eee816514d0e5a960c2e6f27fdc",
+    "expires": "2026-12-01T13:36:14.320Z"
+  }
+}
