@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6622",
+  "root": "eb374cb926a4172212dd74a6d5c4837c58df3538cec0ac309939ce2842462564",
+  "step": "06e0ea3d0dfe404c2791b07667bf8b5fb494f120b245cfd9738c9db00dc846e8",
+  "receipt": {
+    "success": true,
+    "transaction": "eb374cb926a4172212dd74a6d5c4837c58df3538cec0ac309939ce2842462564",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8e4d6593f8a385406ea252efd0fc3262d98387134eec4e3bbc5d95b1e9fc9e31",
+            "id": "hgnc:6622",
+            "root": "eb374cb926a4172212dd74a6d5c4837c58df3538cec0ac309939ce2842462564",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:55:50.894Z"
+          },
+          "sig": "7EoSAs23tkSPfMgdhvbC2YByQIJ8XmFcRzPIE1HLGkR2nfbmYN-QuUteiPwnGdmjIODv1sgR9diqd1ji7PO2Cg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6622",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6622",
+        "predicate": "label",
+        "object": {
+          "lit": "lipase F, gastric type"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6622",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2caff0f9a6e5e0870b312ec3fe97d28ef3a1432c69d436377454cad435471a1e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6622",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q23.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6622",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:91ace79faf3941cd4b5fee6be61f088c570a974b668043b7e6e93934ae49b0ba"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6622",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000182333"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6622",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7a40168c3ad045cdefe2bfbbd7c248e09b9196b70ee3fde3b6cbb477570dd84f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e1c91fa4ebd14a13bf488584f7d118ac",
+    "nonce": "81c064adf8a3d022696190c1caad453651c5e2f568cf33cb4dbad30b2628453e",
+    "expires": "2026-12-01T14:00:50.496Z"
+  }
+}
