@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30425",
+  "root": "06c20ab173d17b3d427608833f5d87bed37c305c3ad48957697c9af02b662a4c",
+  "step": "60a68b3a23a96b6b4f4cc4aed84dd2a97c1a185cb898220e490d89774d96b761",
+  "receipt": {
+    "success": true,
+    "transaction": "06c20ab173d17b3d427608833f5d87bed37c305c3ad48957697c9af02b662a4c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bc61feab2662bc62da9620503a47c9fa0b4ac3d3a1634791cf654479cf68853e",
+            "id": "hgnc:30425",
+            "root": "06c20ab173d17b3d427608833f5d87bed37c305c3ad48957697c9af02b662a4c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:59:48.906Z"
+          },
+          "sig": "093QOyQ5lgZJyby0_yPj1VSrOqt7wEODg4172zJmBU6Tbc8I9pQVnhfDPkb_rbS00QttTQeA4jbuezipl0TGDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30425",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30425",
+        "predicate": "label",
+        "object": {
+          "lit": "signal peptide, CUB domain and EGF like domain containing 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30425",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a2a454150f069f04edef8e9fb71b57fc95e96d0ae447dcc433df8f24f0ccc3d9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30425",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p15.4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30425",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:314c6b95e836a54d980260cb2c428cfd83ddb2f2b33f1b2d885cb6865ed22e36"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30425",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000175356"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30425",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:fc96a410b0beaa653c292e8d98319961e1f60fcbd973083956ff07cc22a1d06d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "06bb00e59f664fe7bf4e37a8915021cb",
+    "nonce": "0ba67835199f462f990555a8f8552e761a60a9a21198cdbb97af42951da78634",
+    "expires": "2026-12-01T15:04:48.461Z"
+  }
+}
