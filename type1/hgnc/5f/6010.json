@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6010",
+  "root": "c8e0813ba3d6e1ddef7e7a3788371fd5892fe624aa5096bd8a305dd2db83570e",
+  "step": "caebbded15f7c02b238f20d6900694d42983fb186582765de1f8636903052b9d",
+  "receipt": {
+    "success": true,
+    "transaction": "c8e0813ba3d6e1ddef7e7a3788371fd5892fe624aa5096bd8a305dd2db83570e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "88a51274a9a7deeae88a5e02ab48f9f31c9ebf3453886acc2c9fb51d863bc916",
+            "id": "hgnc:6010",
+            "root": "c8e0813ba3d6e1ddef7e7a3788371fd5892fe624aa5096bd8a305dd2db83570e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:35:24.030Z"
+          },
+          "sig": "kWLISIqRZsW_taoFETjVtXZLCF147mH0dMpRRP-PQyzCQ3boGfPefbFSE4IEQM50Qo5kW2mG0QbSX9Sio2eACw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6010",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6010",
+        "predicate": "label",
+        "object": {
+          "lit": "interleukin 2 receptor subunit gamma"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6010",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:50ffedac7ebc0e4064992d0e14fb992ff2801a8eb0b122a38b69505acb283e7c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6010",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xq13.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6010",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8be8aef208ec853e5b5537772665f52b6e5101a1e741c805c073bfb3c33243ea"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6010",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000147168"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6010",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:84420fa64b7ecb557ccb645f5df366784d2416e84462997f2e12995b2d8b194f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1327a2ba714b4ce18fe61de448ac0c27",
+    "nonce": "cc2ebbf568600169adeb9050be13fdf4a833a37e08362906c02816b7411e8028",
+    "expires": "2026-12-01T13:40:23.631Z"
+  }
+}
