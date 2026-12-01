@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:53975",
+  "root": "f202913ee0ec8e2b59d144df5599a388394651e3eb57ddde004e628b1ad68500",
+  "step": "0055b497c0b95cbae5e98495b673d53a57c867f0d4072cbe66c27bf434da2dfb",
+  "receipt": {
+    "success": true,
+    "transaction": "f202913ee0ec8e2b59d144df5599a388394651e3eb57ddde004e628b1ad68500",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5c448e58782041ccf5e8f4c0a9266051642c70cab4f2e2e61eb85c82b7f0b3d1",
+            "id": "hgnc:53975",
+            "root": "f202913ee0ec8e2b59d144df5599a388394651e3eb57ddde004e628b1ad68500",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:40:35.174Z"
+          },
+          "sig": "b81L-q-FGCh1WcaxPE04_bI48AaVK2zYtHIUtEjbeQgrBdJi1Ju8bJZHTQYKKTvh5DfeWG14UJJcfo7iM0eDBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:53975",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:53975",
+        "predicate": "label",
+        "object": {
+          "lit": "enriched in melanoma 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/53975",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1d15e228f681f166d4933da3e26ff59b559574230957a7ee7eabfaba161db455"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:53975",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/53975",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4221d23b3fd8dbb8acc28fc8f677593452f64059019d954fde96864b59f95278"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:53975",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000250961"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/53975",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5440a0d9f2706f4fae954dbebccb9cf5cebac6d0c056d32dfcddbbbc4167a8f7"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "de1c828733f64716bf02d338663f6a3c",
+    "nonce": "9ff17c600f8188047acf7fc4c7efffcfc4c580ef98c8bb0dcb5d828af06234f3",
+    "expires": "2026-12-01T14:45:34.742Z"
+  }
+}
