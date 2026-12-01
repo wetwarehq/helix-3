@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:P25519",
+  "root": "36a96c01ff0034f25f82641cb86d48cd9a7311a4f0d1d565608f9e204386109d",
+  "step": "3710ddfec15f7b8fda78ab6571479034fb5e47f811216e237b0e31718719625a",
+  "receipt": {
+    "success": true,
+    "transaction": "36a96c01ff0034f25f82641cb86d48cd9a7311a4f0d1d565608f9e204386109d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1b51d2fe29f16955602f7031fda466c42aeb3785e881a69fd99fa68de4723ea4",
+            "id": "uniprot:P25519",
+            "root": "36a96c01ff0034f25f82641cb86d48cd9a7311a4f0d1d565608f9e204386109d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:54:31.542Z"
+          },
+          "sig": "H_J23w0M6NH0y2Ng_DktV6DAM1-Eto9R7Px8wKY1cGgjxnwyz81Cc3q5k5HMCPXvg14pbOuP8VnLdqWQD6kCCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:P25519",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:P25519",
+        "predicate": "label",
+        "object": {
+          "lit": "GTPase HflX"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P25519.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:c34d14e748681ab07a879a756cb708035dd9f164d3dc18504b76aac4f5bb03a8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:P25519",
+        "predicate": "length",
+        "object": {
+          "lit": "426"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P25519.json",
+          "field": "/sequence/length",
+          "digest": "sha256:9be3da431e0a833d2b07781de97ebbd0b14c274d16c0597820d9982a5f547cb3"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3ce0d10f9fc3404f9b7139a4e97bccc3",
+    "nonce": "601b016af61d7ce2c96e1272b1ba3fe041a45a2aff4b4c605508fe414b735417",
+    "expires": "2026-12-01T15:59:29.536Z"
+  }
+}
