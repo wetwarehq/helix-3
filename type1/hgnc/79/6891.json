@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:6891",
+  "root": "4c61aacb7c139e49ca613f87b08f3e662a9e11ffaee128263a00fa49f2ed3e92",
+  "step": "4d02cfc6ac14e9086dbc79f29a5ce2dd35f892e5f1d95163aa9bb823f7640bf7",
+  "receipt": {
+    "success": true,
+    "transaction": "4c61aacb7c139e49ca613f87b08f3e662a9e11ffaee128263a00fa49f2ed3e92",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "43be01c598d346aed6332832e202f5aee3cb5a0cc4418ff5bd7bb67eecc47d9a",
+            "id": "hgnc:6891",
+            "root": "4c61aacb7c139e49ca613f87b08f3e662a9e11ffaee128263a00fa49f2ed3e92",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:04:51.203Z"
+          },
+          "sig": "H8QR5TYK0QV0U1ta0-z4XAbjptGqyYibPQMVAE6JPBBsRm4_BqCj7MYH2vd4X2N4Yd92Y-Ym8LTPB2nIBtBYDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6891",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6891",
+        "predicate": "label",
+        "object": {
+          "lit": "microtubule associated protein RP/EB family member 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6891",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6fe112f4ed78aaefd8066c20f50959cbc56d9edac6d4ab6fd351b4c0ebc17edf"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6891",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000166974"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6891",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:833ff06ae4bbf15d68f4db9d45f6b972823cb324b46c26640a94d09099ff8e88"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8890c8733e044eb6a32e78395f322f98",
+    "nonce": "6a4fe02e52224fad580b59cdc33d6ee5a7c87b43fcabb1314182a51de1b61c81",
+    "expires": "2026-12-01T14:09:50.836Z"
+  }
+}
