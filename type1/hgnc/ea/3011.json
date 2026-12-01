@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:3011",
+  "root": "3e2095ee04611fcae8cd369a6349b02be831dcd9d94891834caad260144786e1",
+  "step": "e24fb28715f7b0e53e9827ce87e77ed4d1e03930bebf2ec7659cebe164c8cdb8",
+  "receipt": {
+    "success": true,
+    "transaction": "3e2095ee04611fcae8cd369a6349b02be831dcd9d94891834caad260144786e1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c80928c4ec4af893a2cf702e904c1b714dce1c7361a0b261da2b2f02c1c7f5c1",
+            "id": "hgnc:3011",
+            "root": "3e2095ee04611fcae8cd369a6349b02be831dcd9d94891834caad260144786e1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:41:02.859Z"
+          },
+          "sig": "IycnOYOOleQ923QLFJSBSi4wZj-TDl1T9Kfk33jnuZXSPAPc3RQIFQlkpitklHAuSuFFPUIr0vCrqpHo3HvjCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3011",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3011",
+        "predicate": "label",
+        "object": {
+          "lit": "dermatopontin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3011",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c490909f6df434fa5b34bd9a3e0904a232fcf3b22bde6533a4754ba95ded4dc5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3011",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q24.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3011",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d74ebef81130a27f70fe6698cb350dcab0d6f9566c167acb43f21ea49768c1f3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3011",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000143196"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3011",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5b295fb8a0941ec971c308d857156fd572ee13a95ce7558a36818fb0a1e9221c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1edc563971aa4f6daba288271ff984a9",
+    "nonce": "b4119a80a26882fbfd70899e37b2ccd9e9aeb7cbf8c204bdb9ff4de758ffc203",
+    "expires": "2026-12-01T15:46:02.461Z"
+  }
+}
