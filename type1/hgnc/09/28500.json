@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:28500",
+  "root": "8cad724fc94a5bea77f01d64eb8e594eb5450278366b78a449122145bffb821c",
+  "step": "d825421488bc1a6ab15a18154bbf8c33b65e5fcabf30021aa0afbe00655d8431",
+  "receipt": {
+    "success": true,
+    "transaction": "8cad724fc94a5bea77f01d64eb8e594eb5450278366b78a449122145bffb821c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2adc647cbcb69348cc4a1d11438716a58b8fdf486fd3ec2cc868cb9ea179e517",
+            "id": "hgnc:28500",
+            "root": "8cad724fc94a5bea77f01d64eb8e594eb5450278366b78a449122145bffb821c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:10:03.733Z"
+          },
+          "sig": "Sjs_pwhrWx40Aze31RpiF14nvOdB8Zse8QNNfbg9jyvG_xYuxgBCHy09LKI7AYRspugtFSgZuVbpGNHY4gdyCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:28500",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:28500",
+        "predicate": "label",
+        "object": {
+          "lit": "sperm microtubule inner protein 5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/28500",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:44f6f49ec0b8f4e24600fce2f9dbd5aace8dbdfb7785bfd2600083391199e333"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:28500",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q25.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/28500",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:7d68723195ced1d8d21eb388df2f6bbb7c35c29bcd329529ebdef6cd347d9504"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:28500",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000165863"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/28500",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9d0fee9ad1892483185ea00d9094b08ed48ff34c7d12a8645282610daf970e36"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0867bd21f69a45bf9327635435b92963",
+    "nonce": "4c14ca267b9f8dc947b7decf1463ef3f35abcb824727aa1fda66d336544b9124",
+    "expires": "2026-12-01T15:15:03.120Z"
+  }
+}
