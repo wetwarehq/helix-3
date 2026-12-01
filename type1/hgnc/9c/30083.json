@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:30083",
+  "root": "73ca2aba48581e445310d578b4b97b10111c3fb83522fee53a1b1952137b8ed0",
+  "step": "8e87b260b99fe1746498a78c9d18728fc0d4e2307caadb4f25f513b53240159e",
+  "receipt": {
+    "success": true,
+    "transaction": "73ca2aba48581e445310d578b4b97b10111c3fb83522fee53a1b1952137b8ed0",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "050863ebc88f28b197dd4c55a00941b0d6c84acdd05de458965c31344747e900",
+            "id": "hgnc:30083",
+            "root": "73ca2aba48581e445310d578b4b97b10111c3fb83522fee53a1b1952137b8ed0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:39:37.632Z"
+          },
+          "sig": "BLcZom7rNx5vpcgovnK4YORHBYyexAHxY_xWOWq0ynAKjtVMaJl-9Z-P0LpQoCFzinBdVuTbAK01T48I5tDEBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30083",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30083",
+        "predicate": "label",
+        "object": {
+          "lit": "potassium voltage-gated channel interacting protein 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30083",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:625e49efc336ee1d0346435e8b73ba0c4a89030c035dd72f45c52f51de491105"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30083",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000185774"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30083",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f130e20a967cd0c9e5c6bab8624ed2d122280335c8a8350f0a34225cf01e516e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "573bc2ca007a4df0ac98470df3a766c8",
+    "nonce": "3200515c532194a4f4a77c6e61ccd17a02d7f4dd8ced1805c3471bcc2c9a37a3",
+    "expires": "2026-12-01T13:44:37.228Z"
+  }
+}
