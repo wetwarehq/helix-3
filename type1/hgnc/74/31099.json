@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:31099",
+  "root": "30b4cb152e7c22e8f5375e660c929916dcc9c01e0dde31604838f45e255db640",
+  "receipt": {
+    "success": true,
+    "transaction": "30b4cb152e7c22e8f5375e660c929916dcc9c01e0dde31604838f45e255db640",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "18a788d09e61672578d99d4debecb2d55ff647d5f8bd6c3f38ee2682d688080b",
+            "id": "hgnc:31099",
+            "root": "30b4cb152e7c22e8f5375e660c929916dcc9c01e0dde31604838f45e255db640",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:27.319Z"
+          },
+          "sig": "BktOABr5NCWh6i9Ae8eQMlUZCaQLowIaKVqoumUk7AVfUEkdsVQE4c4vodSw7V2lkf3_yg2TVD4DG8y6k_IZBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:31099",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:31099",
+        "predicate": "label",
+        "object": {
+          "lit": "AK3 pseudogene 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31099",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:697d20a2cd557cc9d184633177a85838666eefeb7e2d9b2886808b6f8c948f51"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31099",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q24.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31099",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:780d0130cce22c0e3d13ff5b70f5284172e40f52442d428c61487d8ef1ccab9a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31099",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000250115"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31099",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:bfd127ac7adb8a0349aada0869b719386aeac402c0eb1ad432cb76bfc1372a35"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "209d08fbe9fd4303b2a4cf04afd6593b",
+    "nonce": "089ca7f0de77711616bde92e11e839364fa6b1b49ebf5baf445badd52d1836e4",
+    "expires": "2026-12-01T12:31:26.908Z"
+  }
+}
