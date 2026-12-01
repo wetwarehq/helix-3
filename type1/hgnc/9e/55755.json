@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:55755",
+  "root": "9b40730353ef96f064208acce0e68b32a005b9a0d76ebe939c697abe2f727087",
+  "step": "ec04f84313a02775d4c249672aa72df36d1c858b723d830e84a24a2f2c6ffdc2",
+  "receipt": {
+    "success": true,
+    "transaction": "9b40730353ef96f064208acce0e68b32a005b9a0d76ebe939c697abe2f727087",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1787e88b239d6a805b1f22141db35b46ca3fde4c40751913c140a84f55b6c728",
+            "id": "hgnc:55755",
+            "root": "9b40730353ef96f064208acce0e68b32a005b9a0d76ebe939c697abe2f727087",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:56:14.708Z"
+          },
+          "sig": "gxQmwqhIn1iN5AQsskWQ9PkLNYh2829uSC1LO2-DGnBBI2CyA0eczTP9wtSBDDIo6Ca25RaxBrYnsZgh0hsnBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:55755",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:55755",
+        "predicate": "label",
+        "object": {
+          "lit": "lncRNA imatinib upregulated"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55755",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:304b79e2eccbebe22ce4fc0f028f8d15aa09766cfdd385b49a947d313de4032a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:55755",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55755",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9f6bae7c4f7f7abdaa440f5c65b75b8ec84277731e08c0c6401753c51040d017"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:55755",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000245552"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55755",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4105bf5976fa7bffe5cc77f210febeb3f44e45779abe9ecfbb584834939719a8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "43336a5881c3407a928bd04f6635d37e",
+    "nonce": "41c24a6c5d5402f0a0cfde6e59153bf4762f079d14e87adf7876f83e0bb52073",
+    "expires": "2026-12-01T14:01:14.255Z"
+  }
+}
