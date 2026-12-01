@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:45000",
+  "root": "042784919e1bf81933624de352791e83de9ffdd2388f7e84e9f7c8ec6bfd0280",
+  "receipt": {
+    "success": true,
+    "transaction": "042784919e1bf81933624de352791e83de9ffdd2388f7e84e9f7c8ec6bfd0280",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fd83c9c3d7ff1ef74dba62836d7b7569d8feaddad0e868f84a63bb7e9cc85faa",
+            "id": "hgnc:45000",
+            "root": "042784919e1bf81933624de352791e83de9ffdd2388f7e84e9f7c8ec6bfd0280",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:21.773Z"
+          },
+          "sig": "d4MRx0ylyD3TW5yrNtIaUPQISTwkOu6T66U5AzTAzXMZ-YnhqTLG1v6yMYHqA3MtYFCv-R-S1g5IcNekqCewDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:45000",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:45000",
+        "predicate": "label",
+        "object": {
+          "lit": "adenosylhomocysteinase pseudogene 8"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/45000",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:52882289d3a41cfe29bf7b30310428d9fb1bceb11bb2639ab1d4548f8fc1374a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:45000",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q44"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/45000",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b67aeccd54f29c2d3f4774467c08556090511c85406bb318f621080f76908821"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:45000",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000242529"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/45000",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7886f609f683578fb8176d863cfcc83cf38b68d5170e5fed6ef8ff0a61b324ce"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2aefc42791254f56b282651471b466f2",
+    "nonce": "d2ca818de63624a0fc8ca463bcbf0d3ff995d97b7c31b48ed21a27c59e9163be",
+    "expires": "2026-12-01T12:31:21.351Z"
+  }
+}
