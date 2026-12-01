@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:910",
+  "root": "dbe7eb51af2230161188c1dddfb6980d46ce08ace1c258d74ebdf365df55802c",
+  "step": "ccbd055e82acd1eb944b322b588070338653cdc95f8855c3305e6388e9e16adc",
+  "receipt": {
+    "success": true,
+    "transaction": "dbe7eb51af2230161188c1dddfb6980d46ce08ace1c258d74ebdf365df55802c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "021446bad5aacba36560878373cf9bb20574b12d3db031e8ea89c716fedda1c0",
+            "id": "hgnc:910",
+            "root": "dbe7eb51af2230161188c1dddfb6980d46ce08ace1c258d74ebdf365df55802c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:33:30.782Z"
+          },
+          "sig": "Is7n0HIA4P8CnjPjZQ0TkVA3Ww6A9z5tBUvLCErLuMf2QBTsvn1fa-M92aiKvsn8w0jwJdpKdjzy4AdTsUZfBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:910",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:910",
+        "predicate": "label",
+        "object": {
+          "lit": "alpha-2-glycoprotein 1, zinc-binding"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/910",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4b65b54dc514f0cc38977ab9b9ee59beb675d6ffc3019ff8d9f66b79673f6517"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:910",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/910",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2ce234c5ef88611b1d18efa2ea1c415819636883a63537704c0bb717e997e068"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:910",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000160862"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/910",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a0ff51cfbbf585ea7146e965297f6f12a91c6a84133320e06a824ef2c413ca88"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fb95cbcd8da7465699ed3307f9f9eb54",
+    "nonce": "f4af2a177588aed2d241313757cb4b00c8a4c0065b235da38e0d044f95e11c34",
+    "expires": "2026-12-01T14:38:30.330Z"
+  }
+}
