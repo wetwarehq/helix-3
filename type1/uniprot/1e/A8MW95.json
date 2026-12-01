@@ -1,0 +1,68 @@
+{
+  "page": "uniprot:A8MW95",
+  "root": "c1500dc5b29823cbf642cfbb16818e60085df6b47e7d711337446058058f26af",
+  "receipt": {
+    "success": true,
+    "transaction": "c1500dc5b29823cbf642cfbb16818e60085df6b47e7d711337446058058f26af",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e27479eee153bb9419dbcb517aaf967d32138df78db829ba39da1f9ed230a2e0",
+            "id": "uniprot:A8MW95",
+            "root": "c1500dc5b29823cbf642cfbb16818e60085df6b47e7d711337446058058f26af",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:09:50.588Z"
+          },
+          "sig": "NZBumihyqs3v2M095ncqNdZzP8O4RctrIiCiR-ABUmzhK7xCqzSzRrAg6-Pjz6wxd0LQTcIOJ8ZY6wxmul-IBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:A8MW95",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:A8MW95",
+        "predicate": "label",
+        "object": {
+          "lit": "Beclin-2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A8MW95.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:4a48be48fd5821cf554fcb14839e490f8a12d2c28205d42854c48daa16038b9f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:A8MW95",
+        "predicate": "length",
+        "object": {
+          "lit": "431"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A8MW95.json",
+          "field": "/sequence/length",
+          "digest": "sha256:0a1f1256f9bac68e806442aa76455bb761af5414855efa23c1b3fd54477c0ba1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "be568e534d43438eb2202f7a7f9e3410",
+    "nonce": "5d3003a2fa2ca5219f6f4ffb7860640150125465d278550a2935bf0333c0cef0",
+    "expires": "2026-12-01T12:14:50.248Z"
+  }
+}
