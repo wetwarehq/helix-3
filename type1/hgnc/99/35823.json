@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:35823",
+  "root": "6c6ed9cb7b476aeb5aa59664005fee4fd3b002a420391e18c58482c4162310e5",
+  "step": "49baef67cf4b85e3b337dd9a57d89489b8de278cdf00e3c80998b27c3002f158",
+  "receipt": {
+    "success": true,
+    "transaction": "6c6ed9cb7b476aeb5aa59664005fee4fd3b002a420391e18c58482c4162310e5",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2d271f6ff9d61b740d2c5c5665b966e03899c91120500ba241058e900095dc6e",
+            "id": "hgnc:35823",
+            "root": "6c6ed9cb7b476aeb5aa59664005fee4fd3b002a420391e18c58482c4162310e5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:55:41.894Z"
+          },
+          "sig": "eTtsRHBqab3VM8hrQ8USYj3n1TrpPuNrgUsaRerhSN0GaPLaPUMcnDfwCYR27HFPbcYc5HEOFBkiRRYD9na3CQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:35823",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:35823",
+        "predicate": "label",
+        "object": {
+          "lit": "ribosomal protein L39 pseudogene 40"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/35823",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5f7712a1973363319eb5a208e1bce45dc6601c363746adfb412f00588cd006d5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:35823",
+        "predicate": "located-at",
+        "object": {
+          "lit": "21q21.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/35823",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:907c253516f58d9ffbf0c408fe798ca774c2afc1fac918ae84ded19a7941e982"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:35823",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000226580"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/35823",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:69f5063b911018408e4c86762254359dbdebfe77484a21124970ddc0f4f59a0c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5590645bcb544c6aa4348154f4b4ccad",
+    "nonce": "ed9f4b821ce610c914b5805962d0d487b9a692440bca4edaf78358194b6098ae",
+    "expires": "2026-12-01T15:00:41.498Z"
+  }
+}
