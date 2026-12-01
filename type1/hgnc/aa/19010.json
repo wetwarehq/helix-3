@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:19010",
+  "root": "9db4f55aed2363dcdf8d9cd16092a01d92af3b89f13279c1a4e0fdd16a6504d5",
+  "receipt": {
+    "success": true,
+    "transaction": "9db4f55aed2363dcdf8d9cd16092a01d92af3b89f13279c1a4e0fdd16a6504d5",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "05ea659a8bfee16d468867bf864922127d850129b08a5628eae6d424c19124b9",
+            "id": "hgnc:19010",
+            "root": "9db4f55aed2363dcdf8d9cd16092a01d92af3b89f13279c1a4e0fdd16a6504d5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:06.800Z"
+          },
+          "sig": "-j-JyiECs1fXlVJ6P7zYJFaOyqtiuvrV6_R6RcyTWV0CTBsztkd6U8x9OY8mLLWyYrymmKAwLIMb4Ir-jWIgCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:19010",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:19010",
+        "predicate": "label",
+        "object": {
+          "lit": "adhesion G protein-coupled receptor G5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19010",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:143bd4ad0edc5b2dbff89212650869de79b16125b1182cc015a5e523dcd3a04c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19010",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16q21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19010",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c75853e68b97b68b207d256757d3d6d2085da516d9d6b635e900f397699cfa0f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19010",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000159618"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19010",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:faf916eb923a4aaf99c7efecb84a0af8d8b2401d9116706319d98044524b2253"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2065ed2d9326413ab997db2e5eeaa4d2",
+    "nonce": "5b3993bae6f58d41cd340418b6310120770b60f6b4e9f0f8c5b7fe8b98ed9468",
+    "expires": "2026-12-01T12:31:06.069Z"
+  }
+}
