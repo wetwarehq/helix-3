@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:5181",
+  "root": "54d90df59229e5158af95ec73995143e2d5a0f0edac5184e44482effd293a149",
+  "step": "9982d9af5c6f63e14f8d884bab9468598198572c88fab9782a04f67b7ec0c913",
+  "receipt": {
+    "success": true,
+    "transaction": "54d90df59229e5158af95ec73995143e2d5a0f0edac5184e44482effd293a149",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a5edf42c8a32719a1477425ee307cd81dbf3a7eacd1f4400c1dce6f51c8475cb",
+            "id": "hgnc:5181",
+            "root": "54d90df59229e5158af95ec73995143e2d5a0f0edac5184e44482effd293a149",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:27:56.886Z"
+          },
+          "sig": "fcbAqtw38m1W9a5DHm98ruwyt5B16rWQzTB0TmWZstRibHUYKQV_LMEP_BhjF3dlFYyFJ1_f9XxLEEY8WI44CQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:5181",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:5181",
+        "predicate": "label",
+        "object": {
+          "lit": "histidine rich glycoprotein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5181",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:df7a2d3845572ef1fa6d78cad4214f865b396a135756682dd1b90beec42de5da"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5181",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q27.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5181",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ec0217f1d88aa5a910544292be8da8f17890fb288761eb6497d5f1d459cd4f5d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5181",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000113905"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5181",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3dcd6a8b4a3e5a2f74391b74fa2aa2041c44e5e2c62adf22390506914f4a3598"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b1f03f021f5b418ba3e75c26b787521e",
+    "nonce": "f14b688d5a2f025d3d84604c6ba76d12669d0907c80dd44811bbd5276e85249d",
+    "expires": "2026-12-01T13:32:56.484Z"
+  }
+}
