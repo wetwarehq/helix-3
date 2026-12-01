@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:45097",
+  "root": "f453bd4b525949575d07958451c68c68c825e03bcfe74bc7645e368dd392519c",
+  "step": "4d97c54401b03ec804c39abd0e926d35244fdb82b3a6f7418d58aed0cab6c4be",
+  "receipt": {
+    "success": true,
+    "transaction": "f453bd4b525949575d07958451c68c68c825e03bcfe74bc7645e368dd392519c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "606e7d0a0dff632fc7e5121edff089a79ca39fb2e15be09a61a9c4acfa7bf048",
+            "id": "hgnc:45097",
+            "root": "f453bd4b525949575d07958451c68c68c825e03bcfe74bc7645e368dd392519c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:20:57.828Z"
+          },
+          "sig": "9W3nIGjY53_G4aqeYDVqX6K0t5bcuM8Urtbi9ygCMz3L6DgTWVsbNDCoihyb0oLRYuodotJWvDG9s59I0ShfAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:45097",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:45097",
+        "predicate": "label",
+        "object": {
+          "lit": "nucleophosmin 1 pseudogene 24"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/45097",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:25db8ac16cc55fcc944aa9ed8e94a5683150185435181219cf1f6c15c79a0ee5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:45097",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/45097",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c5b6142d97365931a3250e7dc0e5c961230a854efe398469f83d37e6d0d95daa"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:45097",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000215086"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/45097",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c40d6430f528118374fdc8f5948e2b653d31030cca7b61800feb8ec2e33c927a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "412a95623b724fb0aec2d0402ad13a75",
+    "nonce": "96ed4c86112e3ae137c518162c38d8d17020edf53b8916009ed5127b84afe12f",
+    "expires": "2026-12-01T14:25:57.353Z"
+  }
+}
