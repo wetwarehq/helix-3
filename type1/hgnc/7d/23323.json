@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:23323",
+  "root": "ca8f72b9b4da59e499a79505d64a3be3b5551953cefbb517d296775458700a24",
+  "step": "fca44beb39c88e45a6bacfb134f8da0c4e454407e786ac640f2d9b08e830f3cc",
+  "receipt": {
+    "success": true,
+    "transaction": "ca8f72b9b4da59e499a79505d64a3be3b5551953cefbb517d296775458700a24",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ec0d20770467cacc192c144c85101e3ca891f9b1bb3bee2ee0690753f867fc71",
+            "id": "hgnc:23323",
+            "root": "ca8f72b9b4da59e499a79505d64a3be3b5551953cefbb517d296775458700a24",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:02:54.230Z"
+          },
+          "sig": "U5iF2py7iy6nzXmw5UnQrHBopCwVTiRUxIt7PXhQkPz4VtoxNR8Buwl647ZcD3VENQXGCq5O81dydzFK9X8GAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23323",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23323",
+        "predicate": "label",
+        "object": {
+          "lit": "solute carrier family 25 member 51"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23323",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4e412fc56637b55f8ab1696eba22bc78cb9f50ae8a22edf7d1be692fee6fa3e6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23323",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000122696"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23323",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:730e6f44e8fefd9783f4ce6d1022420251c039742788f9359b71f153b3786362"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3b0160d09d2642f49c7e6c520ebe3694",
+    "nonce": "1e559af16e65f3eecde415d3ae587ec7ec24ff04b39d2b4c1f692fd3893bb42b",
+    "expires": "2026-12-01T15:07:53.830Z"
+  }
+}
