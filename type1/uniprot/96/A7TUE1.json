@@ -1,0 +1,68 @@
+{
+  "page": "uniprot:A7TUE1",
+  "root": "025d30ca16ae2de0f5bf95d304d612c42508bee5915688b682d2ec2e80b806fb",
+  "receipt": {
+    "success": true,
+    "transaction": "025d30ca16ae2de0f5bf95d304d612c42508bee5915688b682d2ec2e80b806fb",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3cd0829c158dd8e653db9f56f29345cb12c7ad97b6821f34838d404962d336a5",
+            "id": "uniprot:A7TUE1",
+            "root": "025d30ca16ae2de0f5bf95d304d612c42508bee5915688b682d2ec2e80b806fb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:28:31.675Z"
+          },
+          "sig": "qUBWwTfPLG5E6b5olHNIMlolBr_fxecCHNnaySVxnBHjxdal9ykpStYCpIolsJRHkQJPT-ZFVvm4nFuhPgYkDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:A7TUE1",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:A7TUE1",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein CYCLOPS"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A7TUE1.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:521f314e6d9198e74ebff05b7ff868348f46ee1fdaed08d803ee96f8ebeec02e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:A7TUE1",
+        "predicate": "length",
+        "object": {
+          "lit": "513"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A7TUE1.json",
+          "field": "/sequence/length",
+          "digest": "sha256:39700d452c77592c9710a4a34c6fe97d6150e26d550a5cfa553b0177d7b23e95"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bc3ed46cc0254c3c8ef8e0ab377afb37",
+    "nonce": "3c4610c66ec9d7a05a6eff23bf7675b02536c02397b2a2e0d720177d7aa7ed46",
+    "expires": "2026-12-01T12:33:28.510Z"
+  }
+}
