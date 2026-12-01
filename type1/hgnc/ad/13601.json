@@ -1,0 +1,68 @@
+{
+  "page": "hgnc:13601",
+  "root": "ad7d725a27b132219a5af1fe0b45a91f4956596e260597ba92e617eb35380781",
+  "receipt": {
+    "success": true,
+    "transaction": "ad7d725a27b132219a5af1fe0b45a91f4956596e260597ba92e617eb35380781",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "68328d1cfa29f87414450f2760b87d009bb537eb699afc8b10979704e7e5a39e",
+            "id": "hgnc:13601",
+            "root": "ad7d725a27b132219a5af1fe0b45a91f4956596e260597ba92e617eb35380781",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:28:47.426Z"
+          },
+          "sig": "kgnWyaWS5f0s8woS4E_6SJLvi3rhBkOubx-PZsY0YaBU84Qx3TS0XGNSnNfznigWbV3dSjwoNWLNjVvkABZnAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:13601",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:13601",
+        "predicate": "label",
+        "object": {
+          "lit": "F-box and leucine rich repeat protein 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13601",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:21a4e22c2e4e1eeea2f6cc1d842cac42e4ac4d111ec7f6595be4fb5b290c0671"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13601",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000112234"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13601",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:6f78a60438b88e5cca607c0d393c74448310b51365ae0e7ebac73a7d565ab23a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "95b7c9d5a9df4fb495eb81956a5bf5d2",
+    "nonce": "6bf995ab0b6a441a38e4a7125b89cceac815d8a20eec5617382826fa49bee1fb",
+    "expires": "2026-12-01T12:33:47.037Z"
+  }
+}
