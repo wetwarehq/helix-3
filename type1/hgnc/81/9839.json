@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9839",
+  "root": "481642f704cd400747d40e2ddc54eae167811b665a0f204324da7f0e84ea70de",
+  "step": "aaeee3f4f47f643d23c09b005ec650b24e9083bdb0a70192372a4fec2dccb65f",
+  "receipt": {
+    "success": true,
+    "transaction": "481642f704cd400747d40e2ddc54eae167811b665a0f204324da7f0e84ea70de",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d908b377a357080076435ff580a6aee33e860d3b6e0be0f2c6d08e399293b0e6",
+            "id": "hgnc:9839",
+            "root": "481642f704cd400747d40e2ddc54eae167811b665a0f204324da7f0e84ea70de",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:34.395Z"
+          },
+          "sig": "nAFR_PR76ufnrcUXldtZ8iiBAXkvVx3aQLc1gKCE1AkMVvIK89hZHz8NgKmYoBo2KYAosezG5Lnk6Pfb6-geBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9839",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9839",
+        "predicate": "label",
+        "object": {
+          "lit": "RAS like proto-oncogene A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9839",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:78228ac627c98ed5cb8e8aecef62e804d47ac25351f9332a2fce99932be25ab5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9839",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7p14.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9839",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ff93d38c38f17fbc655e474f0b19ee282d9a99b65b558ff3657b104956333591"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9839",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000006451"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9839",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:17be845a9523571f027a7c6ef2c0d77789ab490d5fb7f89d546710ccea4a30c9"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cc500c9debf34ec69b585b825390e6ab",
+    "nonce": "e558a81398218a580de84ef8e5e751e8a9144dce834b0b9c82d966448e6c11df",
+    "expires": "2026-12-01T14:43:33.964Z"
+  }
+}
