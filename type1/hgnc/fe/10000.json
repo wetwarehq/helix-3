@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10000",
+  "root": "c7d7a77c07df54f391e4118efc7f25c3ee93918234a74bb7eb9b4dd6a04bf640",
+  "step": "61560a05369bec8250f86c3f43a072c5648736fb07cf041073344cbda827f40e",
+  "receipt": {
+    "success": true,
+    "transaction": "c7d7a77c07df54f391e4118efc7f25c3ee93918234a74bb7eb9b4dd6a04bf640",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9315d7acd95ca14d43c208c4631358da607f042708bddb724f62fd50a927ca59",
+            "id": "hgnc:10000",
+            "root": "c7d7a77c07df54f391e4118efc7f25c3ee93918234a74bb7eb9b4dd6a04bf640",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:40:23.380Z"
+          },
+          "sig": "Td6iWZJh8ixuXalvGj2W4R-Dz08A7w2e8SNeF-cMKRHMzouKa_PSl_izIYouHuLCf1C-Wkh8OdyYx3DawHUmBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10000",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10000",
+        "predicate": "label",
+        "object": {
+          "lit": "regulator of G protein signaling 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10000",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:db461f04eab6cdc6c71b1ce445e8db778d7536b94622783712860bfddff831e3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10000",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q23.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10000",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9c6375880544502b75a71178c72226abd968f4d839e7d59d86620b616319d5e6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10000",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000117152"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10000",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:be8680c0d1dbfb53042b7c47325ecd4c4e86bf9b525412f30acc68287ac61705"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "97a9006417704462bea2c75d650523d8",
+    "nonce": "8120a215e4e923ba5fd51cc5623f5c1e82857249ee344775e2f3d5ebf51390de",
+    "expires": "2026-12-01T14:45:22.966Z"
+  }
+}
