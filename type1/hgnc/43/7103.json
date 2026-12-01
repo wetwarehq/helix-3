@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7103",
+  "root": "2655d00a7cf098cbd8267768240e490034ccc037d596390aba16e503d78d475d",
+  "step": "71f37af868aca5cc80124557f0b1265747f3cd09ddd790f036250284b50cf49c",
+  "receipt": {
+    "success": true,
+    "transaction": "2655d00a7cf098cbd8267768240e490034ccc037d596390aba16e503d78d475d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7d13e4ce4ef62bb91989758b6180d57ed2da1dbcc08f3bdcc94086abb9c46f34",
+            "id": "hgnc:7103",
+            "root": "2655d00a7cf098cbd8267768240e490034ccc037d596390aba16e503d78d475d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:07:34.726Z"
+          },
+          "sig": "a3pR-A08gccmRiSrVLeShm-ppmbpu2lA_xk9sofBoYfFoKJ8rl-hmLO11YFQB6KMtHhdQwZIxEbX2qSC63CjCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7103",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7103",
+        "predicate": "label",
+        "object": {
+          "lit": "major intrinsic protein of lens fiber"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7103",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f7bce508503e3f13c2228fbb05dad2604c029a5f9bc0cbb195edf11f67fb8bc5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7103",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7103",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:7001fc52b802302fbafdde6ca8ee7f9c1e0134cd6bc455a5f59a3f53cdfb85ee"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7103",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000135517"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7103",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:421fc1c849c932fb6c6f011f5a99a204934cb821d753bc44b297635006aa3972"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "39d9d656c97f482a836801f25720fe76",
+    "nonce": "146983473526a98095ca59b02cc88ceb2e03966ac2da868808e12a5704dd7d04",
+    "expires": "2026-12-01T14:12:34.344Z"
+  }
+}
