@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7883",
+  "root": "7ae7020214e70be8fb40286103587ed4cb92d60f7fc7848cf99611740b99b857",
+  "step": "1edd9c72dd6ff818947877d826d7a48d1b8c3b3025f498bd62e392035b9c5bfb",
+  "receipt": {
+    "success": true,
+    "transaction": "7ae7020214e70be8fb40286103587ed4cb92d60f7fc7848cf99611740b99b857",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9a8959f70f0e9bcf2148bae9702486d1379f95db65fbdb432f5b60b162b5966d",
+            "id": "hgnc:7883",
+            "root": "7ae7020214e70be8fb40286103587ed4cb92d60f7fc7848cf99611740b99b857",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:20:44.965Z"
+          },
+          "sig": "tDwwI2328P_PlpQsM-ZRrTuHssfqnbTFmkUEF9WsgvxRlYrqdLJHa92WZmeyMl4SXEf53W3uC1rza7F3NNHhAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7883",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7883",
+        "predicate": "label",
+        "object": {
+          "lit": "notch receptor 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7883",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:df34d93ca53cf7f4b516a87b8ef76a0d2950d3ed7fe649d5acb779a1ae0e494d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7883",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7883",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:cf703260b22c8fcd62e7f899b91c498f29c955347d088b4061bef4b5ab4faff5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7883",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000074181"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7883",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2790f66f45ce8e598aff79228bd9ea2f55c111b36ee060dd56a9e5ec988deaa7"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0f6586da746b4d0999d4553787ff203b",
+    "nonce": "55a7987d4da5349cfb04af05d8538fb8f3e12a7c9d65ea7cbcdecfdeb483806c",
+    "expires": "2026-12-01T14:25:44.478Z"
+  }
+}
