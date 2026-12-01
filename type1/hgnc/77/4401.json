@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4401",
+  "root": "27b9236dc2890dc80ac9aef1075b6b8495976de64ac16130279ff92562812961",
+  "receipt": {
+    "success": true,
+    "transaction": "27b9236dc2890dc80ac9aef1075b6b8495976de64ac16130279ff92562812961",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "442d4b05394054083d1f793fef6e535720c7e89d7aa51fdeb8ec7097076690da",
+            "id": "hgnc:4401",
+            "root": "27b9236dc2890dc80ac9aef1075b6b8495976de64ac16130279ff92562812961",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:36:35.592Z"
+          },
+          "sig": "sLW6lW0v3Kq6GtXVpGTCSeIt86dIIHA74SbT4QWQC6aR5bVluekTSQ9Dur-krO5ZCEs08TQ0GzcHAc8JmcoZAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4401",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4401",
+        "predicate": "label",
+        "object": {
+          "lit": "G protein subunit beta 5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4401",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:bac39af12dbbf6023af67148308d949de4fe658d8b254e185e99af6cbaf488c2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4401",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4401",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1a7af501fa4be507d31caab04443af8f94557e240b5965f143f37772447d819b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4401",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000069966"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4401",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9e18d06fac556a1a226b71831f9d3ba74bb2e39edbdf5e0812b3cf8206814aa6"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b7255fccf41a4d1aa8bb08dc0fb0e0ad",
+    "nonce": "263fa76eb028c0a56254d43dfc641dff04cbb9efd2a673c0d5da04fd8653dc22",
+    "expires": "2026-12-01T12:41:35.227Z"
+  }
+}
