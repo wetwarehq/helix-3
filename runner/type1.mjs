@@ -1,0 +1,331 @@
+// Type I swarm: fast, deterministic lanes with no model in the loop.
+//
+// Every claim is an authority value read through the helix pin table (label, length,
+// located-at, same-as), so nothing needs a reader or a gate: the verifier re-reads the same
+// pin and either agrees or refuses. Lanes stream page ids from public authorities, post one
+// RNA per page and commit each sealed page as its own commit in this repository.
+//
+// Commits go through one `git fast-import` stream (a commit costs microseconds, not a
+// process), so run it in a dedicated clone: the branch moves but the working tree does not.
+//
+//   HELIX_EDITOR_SEED=... node runner/type1.mjs --lanes uniprot,pdb,pmid,chebi,hgnc \
+//     --concurrency 256 --target 1000000 --hours 12 --pmid-rate 8 [--push origin]
+import { createHash, createPrivateKey, createPublicKey, randomUUID, sign } from "node:crypto";
+import { execFile, spawn } from "node:child_process";
+import { mkdirSync, existsSync, readFileSync, appendFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
+import { fileURLToPath } from "node:url";
+import { promisify } from "node:util";
+
+const run = promisify(execFile);
+const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const BASE = process.env.HELIX_BASE ?? "https://getwetware.xyz";
+const UA = { "User-Agent": "helix-3-type1/1" };
+const arg = (k, d) => {
+  const i = process.argv.indexOf("--" + k);
+  return i > 0 ? process.argv[i + 1] : d;
+};
+const LANES = arg("lanes", "uniprot,pdb,pmid,chebi,hgnc").split(",");
+const PMID_RATE = Number(arg("pmid-rate", 8));
+const CONC = Number(arg("concurrency", 16));
+const TARGET = Number(arg("target", 1e6));
+const DEADLINE = Date.now() + Number(arg("hours", 12)) * 3600e3;
+const PUSH = arg("push", process.env.HELIX_PUSH_URL ?? "");
+const READ = "fulltext-claim-checked";
+const STATE = join(ROOT, "type1", "state.json");
+
+export function jcs(v) {
+  if (v === null || typeof v !== "object") return JSON.stringify(v);
+  if (Array.isArray(v)) return "[" + v.map(jcs).join(",") + "]";
+  const keys = Object.keys(v).filter((k) => v[k] !== undefined).sort((a, b) => {
+    for (let i = 0; i < Math.min(a.length, b.length); i++) {
+      const d = a.charCodeAt(i) - b.charCodeAt(i);
+      if (d) return d;
+    }
+    return a.length - b.length;
+  });
+  return "{" + keys.map((k) => JSON.stringify(k) + ":" + jcs(v[k])).join(",") + "}";
+}
+const sha = (s) => createHash("sha256").update(s).digest();
+const seed = Buffer.from(process.env.HELIX_EDITOR_SEED ?? "", "base64url");
+if (seed.length !== 32) throw new Error("HELIX_EDITOR_SEED must be a 32-byte base64url seed");
+const sk = createPrivateKey({
+  key: Buffer.concat([Buffer.from("302e020100300506032b657004220420", "hex"), seed]),
+  format: "der",
+  type: "pkcs8",
+});
+const editor = createPublicKey(sk).export({ format: "der", type: "spki" }).subarray(-32).toString("base64url");
+const signObj = (x) => sign(null, sha(jcs(x)), sk).toString("base64url");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const pointer = (doc, path) =>
+  path.split("/").slice(1).reduce((cur, p) => (cur == null ? undefined : cur[p.replace(/~1/g, "/").replace(/~0/g, "~")]), doc);
+
+// The helix pin table rows each lane uses (endpoint/src/lib/pins.ts).
+const PIN = {
+  "hgnc:label": ["https://rest.genenames.org/fetch/hgnc_id/{ref}", "/response/docs/0/name"],
+  "hgnc:located-at": ["https://rest.genenames.org/fetch/hgnc_id/{ref}", "/response/docs/0/location"],
+  "hgnc:same-as": ["https://rest.genenames.org/fetch/hgnc_id/{ref}", "/response/docs/0/ensembl_gene_id"],
+  "uniprot:label": ["https://rest.uniprot.org/uniprotkb/{ref}.json", "/proteinDescription/recommendedName/fullName/value"],
+  "uniprot:length": ["https://rest.uniprot.org/uniprotkb/{ref}.json", "/sequence/length"],
+  "pdb:label": ["https://data.rcsb.org/rest/v1/core/entry/{ref}", "/struct/title"],
+  "chebi:label": ["https://www.ebi.ac.uk/chebi/backend/api/public/compound/{ref}/", "/name"],
+  "pmid:label": [
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:{ref}%20AND%20SRC:MED&format=json&resultType=core",
+    "/resultList/result/0/title",
+  ],
+};
+const PREDICATES = {
+  hgnc: ["label", "located-at", "same-as"], uniprot: ["label", "length"], pdb: ["label"], pmid: ["label"], chebi: ["label"],
+};
+
+// The literal grammar of endpoint/src/lib/model.ts, checked before posting so a value the
+// network would refuse costs no request.
+const LIT = {
+  label: (v) => /^[^`<>\[\]|\n]{1,300}$/.test(v) && ![...v].some((ch) => ch.codePointAt(0) < 0x20 || ch.codePointAt(0) === 0x7f),
+  "located-at": (v) => /^[0-9XY]{1,2}[pq][0-9.]+$/.test(v),
+  length: (v) => /^[1-9][0-9]*$/.test(v),
+  "same-as": (v) => /^ENSG[0-9]{11}$/.test(v),
+};
+
+async function getJson(url, headers = {}, tries = 4) {
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await fetch(url, { headers: { Accept: "application/json", ...UA, ...headers }, redirect: "manual" });
+      if (r.status === 200) return await r.json();
+      if (r.status === 404 || r.status === 400) return null;
+    } catch {}
+    await sleep(1000 * 2 ** i);
+  }
+  return null;
+}
+
+// ---- lanes: async generators of page ids ------------------------------------------------
+// Lane cursors live in the branch, not the working tree (fast-import never checks out).
+const state = await run("git", ["show", "HEAD:type1/state.json"], { cwd: ROOT })
+  .then((r) => JSON.parse(r.stdout))
+  .catch(() => (existsSync(STATE) ? JSON.parse(readFileSync(STATE, "utf8")) : {}));
+
+async function* pmidLane() {
+  let cursor = state.pmidCursor ?? "*";
+  const q = encodeURIComponent("SRC:MED AND PUB_YEAR:[2000 TO 2026] AND HAS_ABSTRACT:Y");
+  for (;;) {
+    const d = await getJson(
+      `https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${q}&format=json&resultType=idlist&pageSize=1000&cursorMark=${encodeURIComponent(cursor)}`,
+    );
+    const rows = d?.resultList?.result ?? [];
+    if (!rows.length) return;
+    for (const r of rows) if (r.pmid) yield "pmid:" + r.pmid;
+    cursor = d.nextCursorMark;
+    state.pmidCursor = cursor;
+  }
+}
+async function* pdbLane() {
+  const ids = (await getJson("https://data.rcsb.org/rest/v1/holdings/current/entry_ids")) ?? [];
+  for (const id of ids.slice(state.pdbAt ?? 0)) {
+    state.pdbAt = (state.pdbAt ?? 0) + 1;
+    yield "pdb:" + id;
+  }
+}
+async function* uniprotLane() {
+  const r = await fetch(
+    "https://rest.uniprot.org/uniprotkb/stream?format=list&query=" + encodeURIComponent("reviewed:true"),
+    { headers: UA },
+  );
+  const ids = (await r.text()).split("\n").filter(Boolean);
+  for (const id of ids.slice(state.uniprotAt ?? 0)) {
+    state.uniprotAt = (state.uniprotAt ?? 0) + 1;
+    yield "uniprot:" + id;
+  }
+}
+async function* hgncLane() {
+  const d = await getJson("https://rest.genenames.org/search/status:Approved");
+  const ids = (d?.response?.docs ?? []).map((x) => x.hgnc_id.replace(/^HGNC:/, ""));
+  for (const id of ids.slice(state.hgncAt ?? 0)) {
+    state.hgncAt = (state.hgncAt ?? 0) + 1;
+    yield "hgnc:" + id;
+  }
+}
+async function* chebiLane() {
+  for (let n = (state.chebiAt ?? 0) + 1; n <= 300000; n++) {
+    state.chebiAt = n;
+    yield "chebi:" + n;
+  }
+}
+const LANE_FNS = { pmid: pmidLane, pdb: pdbLane, uniprot: uniprotLane, hgnc: hgncLane, chebi: chebiLane };
+
+// The verifier asks OpenAlex about every paper (the retraction gate), so the paper lane is paced.
+let pmidNext = 0;
+async function pace(id) {
+  if (!id.startsWith("pmid:")) return;
+  const now = Date.now();
+  pmidNext = Math.max(pmidNext + 1000 / PMID_RATE, now);
+  if (pmidNext > now) await sleep(pmidNext - now);
+}
+
+// Round-robin over the lanes, so every authority shares the load.
+async function* ids() {
+  const gens = LANES.map((l) => LANE_FNS[l]());
+  while (gens.length) {
+    for (let i = 0; i < gens.length; i++) {
+      const { value, done } = await gens[i].next();
+      if (done) gens.splice(i--, 1);
+      else yield value;
+    }
+  }
+}
+
+// ---- one page ---------------------------------------------------------------------------
+const RETRY = new Set(["stale_parent", "replay", "expired", "unavailable"]);
+const stats = { sealed: 0, claims: 0, tautology: 0, refused: {}, errors: 0, started: Date.now() };
+
+async function claimsFor(id) {
+  const [ns, ref] = id.split(/:(.*)/s);
+  const docs = new Map();
+  const claims = [];
+  for (const predicate of PREDICATES[ns]) {
+    const [tpl, field] = PIN[ns + ":" + predicate];
+    const url = tpl.replace("{ref}", ref);
+    if (!docs.has(url)) docs.set(url, await getJson(url));
+    const value = pointer(docs.get(url), field);
+    if ((typeof value !== "string" && typeof value !== "number") || !LIT[predicate](String(value))) {
+      if (predicate === "label") return null;
+      continue;
+    }
+    const object = predicate === "same-as" ? { id: "ensembl:" + value } : { lit: String(value) };
+    claims.push({
+      subject: id,
+      predicate,
+      object,
+      strand: "template",
+      pin: { source: ns, release: "current", url, field, digest: "sha256:" + sha(jcs(value)).toString("hex") },
+      read: READ,
+    });
+  }
+  return claims;
+}
+
+async function seal(id) {
+  const page = await fetch(`${BASE}/wiki/${id}`, { headers: { Accept: "application/json", ...UA } });
+  if (page.status === 200) return { code: "tautology" };
+  let claims = await claimsFor(id);
+  if (!claims || !claims.length) return { code: "no_authority_value" };
+  for (let attempt = 1; attempt <= 5; attempt++) {
+    try {
+      const first = await fetch(`${BASE}/wiki/${id}`, { method: "POST", headers: UA });
+      if (first.status !== 402) {
+        if (first.status >= 500 || first.status === 429) throw new Error("offer " + first.status);
+        return { code: "offer_" + first.status };
+      }
+      const offer = JSON.parse(Buffer.from(first.headers.get("PAYMENT-REQUIRED"), "base64").toString("utf8"));
+      const info = offer.extensions["helix-page"].info;
+      const rna = { id: info.id, editor, parent: info.parent, append: claims, key: randomUUID().replace(/-/g, ""), nonce: info.nonce, expires: info.expires };
+      const payload = {
+        x402Version: 2,
+        resource: offer.resource,
+        accepted: offer.accepts[0],
+        payload: { rna, sig: signObj(rna) },
+        extensions: { "helix-page": { info: { ...info, key: rna.key } }, "payment-identifier": { info: { required: true, id: rna.key } } },
+      };
+      const res = await fetch(`${BASE}/wiki/${id}`, {
+        method: "POST",
+        headers: { ...UA, "PAYMENT-SIGNATURE": Buffer.from(JSON.stringify(payload)).toString("base64") },
+      });
+      const body = await res.text();
+      if (res.status === 200) {
+        const pr = res.headers.get("PAYMENT-RESPONSE");
+        return { code: "sealed", rna, root: res.headers.get("Helix-Root"), receipt: pr ? JSON.parse(Buffer.from(pr, "base64").toString("utf8")) : null };
+      }
+      let code = null;
+      try { code = JSON.parse(body).code; } catch {}
+      if (code === "duplicate") return { code: "tautology" };
+      if (!RETRY.has(code) && res.status < 500 && res.status !== 429) return { code: code ?? "http_" + res.status };
+    } catch (e) {
+      if (attempt === 5) return { code: "network" };
+    }
+    await sleep(1500 * attempt + Math.random() * 1500);
+  }
+  return { code: "gave_up" };
+}
+
+// ---- commits: one per sealed page, through one fast-import stream ----------------------
+const git = (...a) => run("git", a, { cwd: ROOT, maxBuffer: 1 << 26 });
+const who = async (k) => (await git("config", k)).stdout.trim();
+const ident = `${await who("user.name")} <${await who("user.email")}>`;
+let tip = (await git("rev-parse", "HEAD")).stdout.trim();
+const BRANCH = (await git("rev-parse", "--abbrev-ref", "HEAD")).stdout.trim();
+const fi = spawn("git", ["fast-import", "--quiet", "--done"], { cwd: ROOT, stdio: ["pipe", "inherit", "inherit"] });
+const data = (s) => `data ${Buffer.byteLength(s)}\n${s}\n`;
+let first = true;
+function emit(message, path, content) {
+  fi.stdin.write(
+    `commit refs/heads/${BRANCH}\ncommitter ${ident} ${Math.floor(Date.now() / 1000)} +0000\n` +
+      data(message) + (first ? `from ${tip}\n` : "") + `M 100644 inline ${path}\n` + data(content) + "\n",
+  );
+  first = false;
+}
+function commit(id, out) {
+  const [ns, ref] = id.split(/:(.*)/s);
+  const shard = createHash("sha256").update(id).digest("hex").slice(0, 2);
+  const rel = ["type1", ns, shard, ref.replace(/[^A-Za-z0-9._-]/g, "_") + ".json"].join("/");
+  const preds = [...new Set(out.rna.append.map((c) => c.predicate))].sort().join(", ");
+  const n = out.rna.append.length;
+  emit(
+    `seal ${id}: ${n} claim${n === 1 ? "" : "s"} (${preds}) [type1]\n\nroot ${out.root}\n`,
+    rel,
+    JSON.stringify({ page: id, root: out.root, receipt: out.receipt, rna: out.rna }, null, 2) + "\n",
+  );
+}
+let pushing = false;
+async function push(final = false) {
+  if (pushing) return;
+  pushing = true;
+  try {
+    mkdirSync(dirname(STATE), { recursive: true });
+    emit(`type1: lane cursors, ${stats.sealed} sealed\n`, "type1/state.json", JSON.stringify(state, null, 2) + "\n");
+    fi.stdin.write(final ? "done\n" : "checkpoint\n\n");
+    if (final) {
+      fi.stdin.end();
+      await new Promise((r) => fi.on("close", r));
+    } else await sleep(3000);
+    if (PUSH) await git("push", "-q", PUSH, `${BRANCH}:main`);
+  } catch (e) {
+    appendFileSync(join(ROOT, "..", "type1-errors.log"), "push: " + String(e).slice(0, 400) + "\n");
+  }
+  pushing = false;
+}
+
+function report() {
+  const mins = (Date.now() - stats.started) / 60e3;
+  console.log(JSON.stringify({ t: new Date().toISOString(), ...stats, perMin: +(stats.sealed / mins).toFixed(1) }));
+}
+
+// ---- main -------------------------------------------------------------------------------
+const source = ids();
+let stop = null;
+async function worker() {
+  for (;;) {
+    if (stats.sealed >= TARGET) stop ??= "target";
+    if (Date.now() > DEADLINE) stop ??= "hours";
+    if (stop) return;
+    const { value: id, done } = await source.next();
+    if (done) { stop ??= "exhausted"; return; }
+    await pace(id);
+    const out = await seal(id);
+    if (out.code === "sealed") {
+      stats.sealed++;
+      stats.claims += out.rna.append.length;
+      commit(id, out);
+    } else if (out.code === "tautology") stats.tautology++;
+    else {
+      const k = id.split(":")[0] + ":" + out.code;
+      stats.refused[k] = (stats.refused[k] ?? 0) + 1;
+    }
+  }
+}
+const timers = [setInterval(report, 30e3), setInterval(() => push(), 120e3)];
+await Promise.all(Array.from({ length: CONC }, worker));
+timers.forEach(clearInterval);
+while (pushing) await sleep(500);
+await push(true);
+report();
+console.log(JSON.stringify({ stop }));
