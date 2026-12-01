@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:19123",
+  "root": "5fa657e96daf1bc3423511fcda5596ac22e784bf3192101c1a79cacba493c09b",
+  "step": "0aac5dc0e5d4baaa7fa9cf2fc08ca6955d48f908605499c325944f2a91eb5a40",
+  "receipt": {
+    "success": true,
+    "transaction": "5fa657e96daf1bc3423511fcda5596ac22e784bf3192101c1a79cacba493c09b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "277f37bbc2a7befcc54ed9e16cd65165920e475e8b02d14df9068b8303a589e3",
+            "id": "hgnc:19123",
+            "root": "5fa657e96daf1bc3423511fcda5596ac22e784bf3192101c1a79cacba493c09b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:40:21.876Z"
+          },
+          "sig": "1It47gkWokBwmoJ0Bnhl60scZR0TWkHouQ2axHFHJUO3UQpB4iosqOuRHhvb91XRuoDEMGKnLf-tMYYWEqxMDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:19123",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:19123",
+        "predicate": "label",
+        "object": {
+          "lit": "DnaJ heat shock protein family (Hsp40) member C9"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19123",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:dfead41759efea63a424d83a64696eaca660eb8780c9e875d51859140c1aa2bb"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19123",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19123",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6cfb5a50b0a331df799e317073037293ee9852cf635cfff778746bb820a5dd08"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19123",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000213551"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19123",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:6fee5e939830b3525d059b631ac3040dd5a609aa3a3f313160e40ece53df3ba3"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6476cae95d4647539552e914a42617e1",
+    "nonce": "95af94abe54b18f5c7dc45a4b5caf8a23f1a7f5690ce4678b60a30ace103daf8",
+    "expires": "2026-12-01T15:45:21.472Z"
+  }
+}
