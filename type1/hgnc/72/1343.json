@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1343",
+  "root": "4d583a4965c596a180c72144d01387d56337dc7dbe6839376ebd44c50142fee7",
+  "step": "cd124b7661cd86b6b031a8e4f4b1e0d1fa4a45b245d2fe45efb9077f88423c6c",
+  "receipt": {
+    "success": true,
+    "transaction": "4d583a4965c596a180c72144d01387d56337dc7dbe6839376ebd44c50142fee7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "de7266b47b981622414c757d5500e9cad85b86b98493f66e88a173b4b7173b1d",
+            "id": "hgnc:1343",
+            "root": "4d583a4965c596a180c72144d01387d56337dc7dbe6839376ebd44c50142fee7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:17:24.809Z"
+          },
+          "sig": "7j3RQvQd38WwliU4-oOvOH6pE9E-qx1BBzLQekMeRX1FnCBjfHRDMqCx0D2V6Fx1dasMXKl2E2slmVE4bkUXAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1343",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1343",
+        "predicate": "label",
+        "object": {
+          "lit": "TRAF3 interacting protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1343",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:72b22c062fe359e3c5af6159b4e50576ce897d6c40ba83b904ed0f272221174b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1343",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6q21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1343",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:458d4d4bdb6610a106aacd6a55243c2910e921c7192f7335d113b978735a66f5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1343",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000056972"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1343",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:463533694cd97f063d0a21843a8bc92cd585e2230b66923d7447656c2973565e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0732534a48c04d1f8a70fd45ba0d98c4",
+    "nonce": "b248ad824cc11c48288cbf5b892d45845918ac546b9aa89b318526b439632966",
+    "expires": "2026-12-01T15:22:24.240Z"
+  }
+}
