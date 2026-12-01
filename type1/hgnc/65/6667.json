@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:6667",
+  "root": "7c7c8525717acd0a1f016e3f9346760d312cf37554f8a606d89840b777e17230",
+  "step": "7013ec69b6aee91543a260d58e2861ed728c109bb87eef38a5bd86dbbb68fdd9",
+  "receipt": {
+    "success": true,
+    "transaction": "7c7c8525717acd0a1f016e3f9346760d312cf37554f8a606d89840b777e17230",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4961357a2f917201f5d2f3f7d63af61d9c16cc8e7c50cba966ee0ba02f7654fc",
+            "id": "hgnc:6667",
+            "root": "7c7c8525717acd0a1f016e3f9346760d312cf37554f8a606d89840b777e17230",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:56:29.231Z"
+          },
+          "sig": "Ujg2v3PkGDyqehQpRVj8-bkDpaZtXmZpNYuUi7toGRanzSWQ2LzDxaM-PQMZcMoSmE1X6iAIzz3nUW7kpqW8Bw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6667",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6667",
+        "predicate": "label",
+        "object": {
+          "lit": "lipoprotein(a)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6667",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:112652fdf868802b7a93a9996849537e5b331a9077da37a2c5c81e6e50e5eacd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6667",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000198670"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6667",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:88325bef1e46213873b79ca5e92524ec0c343141ee7b5abcf85501fd924764fa"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "134b6377be63424aa6efab665592c959",
+    "nonce": "5b024a7ecf00fabdfc366e3e4bf8cb3db05a0dda9fdc1d95932ccd2389bed9f3",
+    "expires": "2026-12-01T14:01:28.870Z"
+  }
+}
