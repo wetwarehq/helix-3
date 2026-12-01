@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:317",
+  "root": "f78df63406a4a77cbb0fd62b1f62ec46f82fa403ad71ac6adcdc9fd708bff501",
+  "receipt": {
+    "success": true,
+    "transaction": "f78df63406a4a77cbb0fd62b1f62ec46f82fa403ad71ac6adcdc9fd708bff501",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "447e4fef8ce8de3d1b6d1d54d3910f99af76f05315c3e6346728291d50a10436",
+            "id": "hgnc:317",
+            "root": "f78df63406a4a77cbb0fd62b1f62ec46f82fa403ad71ac6adcdc9fd708bff501",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:12.641Z"
+          },
+          "sig": "QGPkI_W2afGz6aqBBgzh4wQ1682BWvoOuj8FAYkziEzOuhbNkkFnM8lzy6al7hY6g7xfdLIi_Ny28ZcLGk2iAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:317",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:317",
+        "predicate": "label",
+        "object": {
+          "lit": "alpha fetoprotein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/317",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:16948f00713de0955c5aa34cab53ed0e03cc9e20d8c16639384db47bceb70664"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:317",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4q13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/317",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:95539f8d910fdfe3d66e5150e778d976c0a0ad69719b5b53e01525e9885b8c93"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:317",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000081051"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/317",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:45fe724303876670674b6f37c56597f805afa2878b84e1e9044df61e17ea8436"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c9dd8e74892f4ecda6a619ac5f723c25",
+    "nonce": "3f007d518c42423fc4ad0b3dac7825c4f6da3c68f94bc5fc68b099788395b177",
+    "expires": "2026-12-01T12:31:12.241Z"
+  }
+}
