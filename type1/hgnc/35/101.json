@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:101",
+  "root": "375fbbdb25e421235b45d483de5c746039117f6584bbce95e7fa8a77bd13981e",
+  "step": "06a2fee64756cabee231fc53d784f5aa6b622494d763bb47bc2bca20f5b8e58c",
+  "receipt": {
+    "success": true,
+    "transaction": "375fbbdb25e421235b45d483de5c746039117f6584bbce95e7fa8a77bd13981e",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3afada38e5b202bca679929a2d66753cdfa9e8a9bc74c36cf4e378f1fc82e606",
+            "id": "hgnc:101",
+            "root": "375fbbdb25e421235b45d483de5c746039117f6584bbce95e7fa8a77bd13981e",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:01:44.516Z"
+          },
+          "sig": "N_Af9r5dMEWngBaQ62QWTeesYZ1Aw5CoPs7jPz_bzU-fUeuH8nTZWu3F6ymLu9UVO72WPp6N-0MHhFeRGoa5Ag"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:101",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:101",
+        "predicate": "label",
+        "object": {
+          "lit": "acid sensing ion channel subunit 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/101",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:768bca12c04790b5a6bcfe5ff33f1eef7a01627108317381d29efaef8a35400d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:101",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q36.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/101",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1f37f04202c66b68e32aed42cedc19ba45097089d82f0680b8a6679e68f33f6d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:101",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000213199"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/101",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4301e8df65738d3c617fdd115fb9430e71624c531a972c4f7d8309266dfe9602"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a46a3016c35149aa90318238f7acb43f",
+    "nonce": "c90a61215fef9aff3e596f308fda032bbeb92c58c25277b75be2f0d2d21739d3",
+    "expires": "2026-12-01T14:06:44.092Z"
+  }
+}
