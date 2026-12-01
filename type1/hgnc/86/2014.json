@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2014",
+  "root": "f61cfdb0495ec7e61ea39ce0c4001d6c787a3d7a47ca297e07979d256feaec3b",
+  "step": "fef5937773dbc43332ec94e5e138cf46ef6e175e6beb9d092cff46a5af855250",
+  "receipt": {
+    "success": true,
+    "transaction": "f61cfdb0495ec7e61ea39ce0c4001d6c787a3d7a47ca297e07979d256feaec3b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "97eee6cd89e45ddb962de45deac697d7a59a7f92fbb2e02de0fa00c0f05173d2",
+            "id": "hgnc:2014",
+            "root": "f61cfdb0495ec7e61ea39ce0c4001d6c787a3d7a47ca297e07979d256feaec3b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:44.360Z"
+          },
+          "sig": "bFlKrVU9GgDo1JYbNm7ReiX2onRJu9q69ukPxlBjrCXqz2sZ4Njy8o0GAYBMXh3imt_TD6hdl8QP0jOhPpssDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2014",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2014",
+        "predicate": "label",
+        "object": {
+          "lit": "Charcot-Leyden crystal galectin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2014",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5542781f3af25ab044d1806a5d58de3484e902ef4f5248f854a1bed5bcf1d18d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2014",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2014",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:dd2d13c54de19917b418cc102221746a3caf2b913cae0a9c86cf1282a60cf9af"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2014",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000105205"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2014",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:54c09b02518ce08e29936bd6b87fc9a842c86560155e0c63b2b2004ef1df0ed6"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "de81f91264af4371addf62b27d110908",
+    "nonce": "2bc4a9c1e554995baf94466648823eea9252736adf3796303aa8e71fefd78850",
+    "expires": "2026-12-01T15:38:43.839Z"
+  }
+}
