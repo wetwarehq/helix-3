@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:33611",
+  "root": "97353fcc510a5ad494a619e87af647fd7ef74df4297336959ab2ae8ae9236daa",
+  "step": "1ebd055a93b8589cf6b405871dead8bfab737e5b3aeb47b4f91d4a77b849d2c3",
+  "receipt": {
+    "success": true,
+    "transaction": "97353fcc510a5ad494a619e87af647fd7ef74df4297336959ab2ae8ae9236daa",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dd4babdb87ba219343176d9269bda1639ce7557076481614cc5d09631a6e9803",
+            "id": "hgnc:33611",
+            "root": "97353fcc510a5ad494a619e87af647fd7ef74df4297336959ab2ae8ae9236daa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:32:53.282Z"
+          },
+          "sig": "HFKQ5cr8e6HrKuE3p1tTIXoQVBD9SJ8MiSlIiMM44GQskohqKlt4TkS_SImBKN8PxU6dSFuNkXSmtLuhTV_aBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33611",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33611",
+        "predicate": "label",
+        "object": {
+          "lit": "ATP synthase membrane subunit f pseudogene 5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33611",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c574f7fd722af3a0a785203b8149d565ea78f8e1218537ea276fb349fd138dce"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33611",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12p13.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33611",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:38b3bff8c9359ea60228f40430fed326cccf09967ede81de4c0d14ab85f2f211"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33611",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000256103"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33611",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:370cbc29ce3c27e8d999ec371a7c3010e60d62586b587454ecfc6036887a4035"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "71eb9063eaed43cbb0cf96ab28d6ea0d",
+    "nonce": "3d4096f27ed7ea67cb8fa65b3cb2a6a9af757498da13e9a58c3340d99c22ea8e",
+    "expires": "2026-12-01T14:37:52.877Z"
+  }
+}
