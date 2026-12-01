@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2230",
+  "root": "ae9b244fff17baa9826893a06ed0bad09793ca0609f35b1bfdc498241cb0f8ea",
+  "step": "4fc183f7408b0848d71d4da826eeeb92d0d476428a4d11371b011a8f88c97289",
+  "receipt": {
+    "success": true,
+    "transaction": "ae9b244fff17baa9826893a06ed0bad09793ca0609f35b1bfdc498241cb0f8ea",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3ffd4b2a35d828f941f3453c058061e106c159cb150645f2b167e79ff5c3c1cb",
+            "id": "hgnc:2230",
+            "root": "ae9b244fff17baa9826893a06ed0bad09793ca0609f35b1bfdc498241cb0f8ea",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:35:09.548Z"
+          },
+          "sig": "2QPVe9PENTT4HnWPEkH-VyefQep1jojSR5vXenlatd8qvzs2aibjMKLWYaxBWXEbN7veiJFwXVPWVge40cexAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2230",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2230",
+        "predicate": "label",
+        "object": {
+          "lit": "coat protein complex I subunit alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2230",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:61312e2a124493f319d4a4a3a08a923c32ad8849388a266ee4231ab77171b85b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2230",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q23.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2230",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ccb817ac430a44a736aa9ff5f5d162e1391b6764c152eed47948adeb53f41738"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2230",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000122218"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2230",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a3f622e2ddc9cee616961dd4bdaf662d384c3cb5188345d5d6a638b2b2176902"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "bb3b2abf23924e9092867ce808148b79",
+    "nonce": "b6d0d1634537a220fc7e513c76bc9132d80f4f5d833762c384afb33203046592",
+    "expires": "2026-12-01T15:40:09.081Z"
+  }
+}
