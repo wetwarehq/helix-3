@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:51828",
+  "root": "e5e84f498222323c09b6cd929dde267541ff39fc8c2c02f88db890b04182faba",
+  "step": "458dd98f0ea792ebdd8fee49552aa8bfe4e9d7a13997f6e568da20ed2765959b",
+  "receipt": {
+    "success": true,
+    "transaction": "e5e84f498222323c09b6cd929dde267541ff39fc8c2c02f88db890b04182faba",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b64c102325e84e206345d9f9c7d0872cfda69bca35393f47c05b18c6d299c62",
+            "id": "hgnc:51828",
+            "root": "e5e84f498222323c09b6cd929dde267541ff39fc8c2c02f88db890b04182faba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:36:12.064Z"
+          },
+          "sig": "5Ge9QpvpRcV-Fkbn-GTh4-k6WUdhwrgQBPUCJSmrr55IhyEvxnSFZ7qpN2jqp-riwHyEqld0xOMz3fl5L5ByCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:51828",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:51828",
+        "predicate": "label",
+        "object": {
+          "lit": "PRSS3 pseudogene 5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/51828",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ad80fd82908601f82a2ee28fa1a20079421a8e4dd28cc3d80b573c9b65d138f3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:51828",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000282565"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/51828",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:785785281062d70ada79d74b7d1c33d830415fb06fa374bfd7c2f4888d476a66"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "62e0844075e542c880299cbfe9148956",
+    "nonce": "470f6593f65dbc2d26f2db20f1dba6d4aeb1f302e24ac26508094b3e1f74fea2",
+    "expires": "2026-12-01T14:41:11.598Z"
+  }
+}
