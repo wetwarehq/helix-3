@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6862",
+  "root": "93342d6981a5901d97947bd8e3da72735c6f05f46b02ec066ec231d6fa58901c",
+  "step": "321eb6370c169fc694d3815062ff17321593cfd31df4e86ae2916bd1856517a5",
+  "receipt": {
+    "success": true,
+    "transaction": "93342d6981a5901d97947bd8e3da72735c6f05f46b02ec066ec231d6fa58901c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7dc08230ccaefd087387826f41f9d5a2b52221c5ed743067dd611a3a5c6a2094",
+            "id": "hgnc:6862",
+            "root": "93342d6981a5901d97947bd8e3da72735c6f05f46b02ec066ec231d6fa58901c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:04:41.262Z"
+          },
+          "sig": "AsGM-CBfrHwAG8XFDSmT979IGC15MxzwVJnIOvhnSMT3mI8YHOySmdWs_NKCR3GTcYxZV142eqFGsiz5UYozCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6862",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6862",
+        "predicate": "label",
+        "object": {
+          "lit": "microtubule associated protein 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6862",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9e03fd01858dc0924e7469a7c1c0bd0d421a1c3112a7ef3bf330dad03b0d7e28"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6862",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3p21.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6862",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:034f6953c230853380dfa24da94cb1bb7d6dd6c096ffb95d4b2f21aed16abeb0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6862",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000047849"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6862",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a1a62856faebc52e531612a186f208f07e70d95d74ea1f9c928132e47ed5fc65"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "57f0815d78a747e199740eed2f4ae7b9",
+    "nonce": "cbf36a0881d5acfe86dbe633b7d383a486dc340bacd48233003a04131408eb59",
+    "expires": "2026-12-01T14:09:40.856Z"
+  }
+}
