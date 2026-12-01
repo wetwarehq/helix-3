@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:29001",
+  "root": "891abcd3c9821ca746c42ef140111dec2db73a7022b6374d39418fa451c07425",
+  "step": "a8c21e10b3cb4e7480a786eec25077da274740df4c53367fc9f7d175b8f2e982",
+  "receipt": {
+    "success": true,
+    "transaction": "891abcd3c9821ca746c42ef140111dec2db73a7022b6374d39418fa451c07425",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a3e923a68cb03c82ac886680c0277008835dad91d9186bfa2158539ff6834cc9",
+            "id": "hgnc:29001",
+            "root": "891abcd3c9821ca746c42ef140111dec2db73a7022b6374d39418fa451c07425",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:19:32.372Z"
+          },
+          "sig": "fxXjknMWtWjxpcroP5DBMAonCPGz0xL76vIHpCSIUpcfTnxqDsuwiaTqvmX-mqVTvzT7ldbj-UlNgMPpAPU_DQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:29001",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:29001",
+        "predicate": "label",
+        "object": {
+          "lit": "nuclear envelope integral membrane protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29001",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0ac8c0781b05527bc4e068dea0fe48b4b399ed87a077f1e254659ad379da9ed0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29001",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29001",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:7001fc52b802302fbafdde6ca8ee7f9c1e0134cd6bc455a5f59a3f53cdfb85ee"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29001",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000166881"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29001",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1aabb36e7a532ac4397a9b7d0ad42a926b2ad4fa4d95f98c7905fc019b093d03"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1713dfa1945647c7a1ea8926be39ce41",
+    "nonce": "d0d192aaf15b8e8e620bb464aca75059a0602912bc95343467a2b16f1e96579b",
+    "expires": "2026-12-01T14:24:31.836Z"
+  }
+}
