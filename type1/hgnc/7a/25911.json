@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:25911",
+  "root": "f5355680e05188bffedfe41e0f07e77859086efcf266d3896945f96ba01f2409",
+  "step": "d02f134a337f1d9b52bcb731b4952ff5315cd13c87d02631fd4cbbb33ad9393d",
+  "receipt": {
+    "success": true,
+    "transaction": "f5355680e05188bffedfe41e0f07e77859086efcf266d3896945f96ba01f2409",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "779d4b4509d210c02c504f8fe0790766c04f9368e080b1673d033f8261326bfc",
+            "id": "hgnc:25911",
+            "root": "f5355680e05188bffedfe41e0f07e77859086efcf266d3896945f96ba01f2409",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:14:43.501Z"
+          },
+          "sig": "DA7iisAwL7N1lpH09lk7ola4xm7GOBKQNGBI2RlqdIKtw2ttSayaIg9RUc-mohlFl9vKMkzdGm1XMftM7493AA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:25911",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:25911",
+        "predicate": "label",
+        "object": {
+          "lit": "TIM double twin CX3C motif chaperone"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/25911",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:eefd826bd6ef7f6479e0546326c1ed7a12c9eeb90134c22621bc7354ec94151b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:25911",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2p13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/25911",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d561f59c2ea7111412b8cb6339bd6afbc9a594577b658491858f41e20ad619b4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:25911",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000035141"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/25911",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9d54b434cf2806a33a90fda6374ac1e62a2fdc24e24624c6b18c1db942a6584a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5857b526f6604a759cdc9a1bb23db86f",
+    "nonce": "ff9efe5de30620aea4b87ab32cb34c1b02894e377d6a480d5f4b87f89e6acb7a",
+    "expires": "2026-12-01T15:19:43.094Z"
+  }
+}
