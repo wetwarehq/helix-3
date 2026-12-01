@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6931",
+  "root": "0202e797eed9eb679bb4626a16fae78f031e13755243a0e0af6c8123b060346f",
+  "step": "472431158e7cef24a8687d885eda35087232c045b3fd814c666205a58b347608",
+  "receipt": {
+    "success": true,
+    "transaction": "0202e797eed9eb679bb4626a16fae78f031e13755243a0e0af6c8123b060346f",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4b1b27fd7b8c2e34917fa93c9459ce583f0d79da4871b49d6ffc36effa35f586",
+            "id": "hgnc:6931",
+            "root": "0202e797eed9eb679bb4626a16fae78f031e13755243a0e0af6c8123b060346f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:05:36.021Z"
+          },
+          "sig": "paLStX_5TemO1bhgF8JNx_75U0L1RLL9wFfFf4mx-BxxYq5qFHLEY8YX8SU6zSGH94Ek2hxkHWae1gLzcUxaCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6931",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6931",
+        "predicate": "label",
+        "object": {
+          "lit": "melanocortin 3 receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6931",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:365e8145996269c6345f4f227f3216d1135dc4781be1613cbec0fa51b82a544a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6931",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6931",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:76c8f8c10473e53125b948300731815c56676d9cf8fd7f03f8578d29449f79f0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6931",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000124089"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6931",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:35ae6e85d781f477b83761c4314e375243eac0d95a7f01d9eccb23962450521e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9c180ea18faf4354bfeef7f64fe2d2f7",
+    "nonce": "e09c3d1bfab22df8f88ab4bd116f548ccfec34fd540682dacd98094aa8bcb8da",
+    "expires": "2026-12-01T14:10:35.603Z"
+  }
+}
