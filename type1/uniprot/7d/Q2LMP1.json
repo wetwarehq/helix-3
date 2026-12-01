@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q2LMP1",
+  "root": "2c7734a710a788f38649e67ca3edd3612d01e814c371baa920631decdf978528",
+  "step": "f9e86a1264e1244a0b0a4d99506b97635714d50d70c7ee93843287a31cff3abc",
+  "receipt": {
+    "success": true,
+    "transaction": "2c7734a710a788f38649e67ca3edd3612d01e814c371baa920631decdf978528",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3ee4183f299dc876bc10b9528f822d64fcf446242047e32f1d58914ea1777fc7",
+            "id": "uniprot:Q2LMP1",
+            "root": "2c7734a710a788f38649e67ca3edd3612d01e814c371baa920631decdf978528",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T18:16:54.883Z"
+          },
+          "sig": "Qut8jfGhgSuwoXmMWeRZkHVYC3tfCnn6EMnDZFblF_UnPyB9abhtuxAm98gfhrJiHtTCdylKza5krVvehD2kBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q2LMP1",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q2LMP1",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein Wnt-3a"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q2LMP1.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:77691154c003f5498dfd443e55dfe3b6ccb0a164cd0d5e7a1e82feada036d82f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q2LMP1",
+        "predicate": "length",
+        "object": {
+          "lit": "352"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q2LMP1.json",
+          "field": "/sequence/length",
+          "digest": "sha256:9a72c24f2fd76561729110d804c69f38a7088f2ec41fdf8fbfea20d07e8bcff8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "57d62dc240cc4e5885b211dc8019afe4",
+    "nonce": "1a27f79a9c415eee449de359b071148ec5dbf918413d087ca5f8eccad7a09e40",
+    "expires": "2026-12-01T18:21:54.095Z"
+  }
+}
