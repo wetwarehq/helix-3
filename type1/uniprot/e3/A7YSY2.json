@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:A7YSY2",
+  "root": "894a17b7129fe46f67093052751653c61969423ddbc184ce18a6cb4f905284fc",
+  "step": "8a29ba98d0d81622cae9525fdeaacc79a5eaf6857ddb115355933e56006262b0",
+  "receipt": {
+    "success": true,
+    "transaction": "894a17b7129fe46f67093052751653c61969423ddbc184ce18a6cb4f905284fc",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "23f64c7c55cc1e21a07bbeca655ae60f7d05ff9b43d8ea37ed28808461eab553",
+            "id": "uniprot:A7YSY2",
+            "root": "894a17b7129fe46f67093052751653c61969423ddbc184ce18a6cb4f905284fc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:31:19.981Z"
+          },
+          "sig": "JL7zHxFkFcWeN_llRC3HVjpy3Wtc8x8XrD--bDdR4waiTTM5-kfKYlr4e4SZVvXGFqs8n0zPxzh0bDv1NZ-MAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:A7YSY2",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:A7YSY2",
+        "predicate": "label",
+        "object": {
+          "lit": "ATPase family gene 2 protein homolog B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A7YSY2.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:27e62d745382e5a83163ba14fd73a8b17a5e00689fa80edaeb3640b0219c4459"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:A7YSY2",
+        "predicate": "length",
+        "object": {
+          "lit": "767"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A7YSY2.json",
+          "field": "/sequence/length",
+          "digest": "sha256:12132cd6767ee325d35883d25c0b7f5e1d142d60d33c563c39cea29984dcea57"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "222a0ad79b79447ba0e3aedea31ae4ed",
+    "nonce": "5dd36ff39b41c037f5cef233ff923f3c80e3f79937728bbf7224556062034d70",
+    "expires": "2026-12-01T13:36:19.588Z"
+  }
+}
