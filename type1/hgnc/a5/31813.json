@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:31813",
+  "root": "5dd90e8015082404d616d5ac5c54028fbd283625e02bbb71448b819ed4c736c9",
+  "step": "bb64a7eb6bb26f74da038c4ca352569b243d0b319ed7d796af744ef94dd671ac",
+  "receipt": {
+    "success": true,
+    "transaction": "5dd90e8015082404d616d5ac5c54028fbd283625e02bbb71448b819ed4c736c9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ca787a0e032987c9a2f8d21e259f99d81de7ac9e37067f42ac369dbce6e946a8",
+            "id": "hgnc:31813",
+            "root": "5dd90e8015082404d616d5ac5c54028fbd283625e02bbb71448b819ed4c736c9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:26.827Z"
+          },
+          "sig": "R0AbMvalEvtC26NSqcnMlsxySZoXmtu6e2zETZeIFn7iNJMkF5tpkotMwEPHbSCboV2tYRk-bQneqqkUJ5pvBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:31813",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:31813",
+        "predicate": "label",
+        "object": {
+          "lit": "Rho GTPase activating protein 27"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31813",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2b0f0d28ccbfc67968722b0a186c9a13c564757cbe7d2e70635cd348603337d4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31813",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q21.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31813",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:984483cb980d20c2644de9b474d4306556f982e6a383601cbbd9618e267bf661"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31813",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000159314"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31813",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5550264bc8a778625ae95e10c6dad00b71055514023764f12ba86de733f517dd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fc496c1225c746abba34f6ab70636bbb",
+    "nonce": "a11b5a319e45f8855c9b5b213d18f96a593ac91fe195e6271c07efbae3c9d1eb",
+    "expires": "2026-12-01T14:05:26.361Z"
+  }
+}
