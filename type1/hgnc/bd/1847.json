@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1847",
+  "root": "e325c20cb01c2b007ab4e80c0d97c280caf79d3a60833f24232675708440dbc6",
+  "step": "a853443843df80de068f962335c302e880cbab778c1318374bfceb7fd0d7a643",
+  "receipt": {
+    "success": true,
+    "transaction": "e325c20cb01c2b007ab4e80c0d97c280caf79d3a60833f24232675708440dbc6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c956ad260198215d4322efe8200ba1555fa0a869fa1c82d53c1387ad9162ca8b",
+            "id": "hgnc:1847",
+            "root": "e325c20cb01c2b007ab4e80c0d97c280caf79d3a60833f24232675708440dbc6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:32:08.222Z"
+          },
+          "sig": "7Yu_M9Vt4HzWT_9we_B7TUUt1-2Rdr4XaqnJ5SI0855e4hI30tzq1WtkT8ZqGL_w9GiGMjxNrgtaIlsHMvi4BA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1847",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1847",
+        "predicate": "label",
+        "object": {
+          "lit": "cat eye syndrome chromosome region, candidate 9"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1847",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d84e852f4560708fb9edb6acb0ae4d9f49eb79e931815457befada806ab07f2d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1847",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1847",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:28fb92c5df86cd6e9f14f3dc34cb2ceedd6b5e23ac04bb5146e01cfc88812607"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1847",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000231004"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1847",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a30ca6f0bbba24c3ed1c50fb26874da0b7d2b88330e9b78ecb5ed26cad34c928"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "773cb2881c78491880b9539de0da4261",
+    "nonce": "cba26edd6b5334a9c693b15837e84b417b21b797dca5e5d39521437c0cb6bb2a",
+    "expires": "2026-12-01T15:37:07.842Z"
+  }
+}
