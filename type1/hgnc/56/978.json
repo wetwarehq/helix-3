@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:978",
+  "root": "e8802e78c47ee91f1679acfd61877069951df8f4bbd9543f27ce11093db4ada7",
+  "step": "f75210315b606058cd2a0f63fce013cc91f51130678e6425e0b039eef5150d11",
+  "receipt": {
+    "success": true,
+    "transaction": "e8802e78c47ee91f1679acfd61877069951df8f4bbd9543f27ce11093db4ada7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0b56acd2da9665e8c74126c70d86a51502b414aecb5a387463c3f9ab1955b993",
+            "id": "hgnc:978",
+            "root": "e8802e78c47ee91f1679acfd61877069951df8f4bbd9543f27ce11093db4ada7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:34:17.435Z"
+          },
+          "sig": "VqcFA2_Ft_4GaMetZqNu5TuFCeuAqiyMMh-wMndCJF-aQXGP5KubiuP7DAt9xsfCO9Sfi3gu95BZuqOp7Z_eBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:978",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:978",
+        "predicate": "label",
+        "object": {
+          "lit": "BRCA2 and CDKN1A interacting protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/978",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ada7022ebf4cac203808566e7da0d91080bce8108d2628949ef2cc32060bb245"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:978",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q26.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/978",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:97379006431272e623cdc1d89101bfddb268b40a455319f336d29689cc0d3550"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:978",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000107949"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/978",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3df93905df1ec45794bbc5a553abc3f5c4a7564d068dbc09690364f2f2da40c7"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "63d87b40e562446a9f6ee5c60be3e5be",
+    "nonce": "76ffaf8f0c9865a0642a204998ad25ba5b53835731c67e8ca74850b13a132565",
+    "expires": "2026-12-01T14:39:16.975Z"
+  }
+}
