@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q2PAY3",
+  "root": "b1273830384bc60dc0a700a230bdd25211d5f17cd515bd179fee3bc98227b3c2",
+  "step": "5b64a902de201b108a1a69ee4268800c57a965eb293eb55b84fb50c0cb301641",
+  "receipt": {
+    "success": true,
+    "transaction": "b1273830384bc60dc0a700a230bdd25211d5f17cd515bd179fee3bc98227b3c2",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e2710019e9f79a769187535b173b9cca2280a717a2f89744d9d80b1f5d46fecf",
+            "id": "uniprot:Q2PAY3",
+            "root": "b1273830384bc60dc0a700a230bdd25211d5f17cd515bd179fee3bc98227b3c2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T18:17:21.318Z"
+          },
+          "sig": "QCdjELVjhmaqaHib46kYpgEQxuzCTg7WWlLYDW0w60zLob-BZHm38gC4ZMU5iush0_1s9WRtFZyVCNGJHlybBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q2PAY3",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q2PAY3",
+        "predicate": "label",
+        "object": {
+          "lit": "Serine/threonine-protein kinase ROP17"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q2PAY3.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:3eee9a519cf6f2320f03084f55289b8d91deace6eb207258b21f24df041d0f77"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q2PAY3",
+        "predicate": "length",
+        "object": {
+          "lit": "608"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q2PAY3.json",
+          "field": "/sequence/length",
+          "digest": "sha256:1de4d95a81eb1780d5c21a880a8be6595306670af426e40872b2a03c5cfb9996"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fe650fabad7d46978600b0510393c5c6",
+    "nonce": "dea4f0b813a706851cefd225e568ad6a116e58b4caac2c1dda9eb29c016dba6b",
+    "expires": "2026-12-01T18:22:20.580Z"
+  }
+}
