@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6605",
+  "root": "1aebad8f373854468871428ff358b9f85cfeda9cecbd39c7797b6be184a29a91",
+  "step": "ed420fee95cf54d5ab4093fd7397104f41db38ee2d46f3a485afc423e07b7ec3",
+  "receipt": {
+    "success": true,
+    "transaction": "1aebad8f373854468871428ff358b9f85cfeda9cecbd39c7797b6be184a29a91",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cf363a42b920b96d077f44f8ec4cd0397976bee657ba90086b73bdc3f24dd8f4",
+            "id": "hgnc:6605",
+            "root": "1aebad8f373854468871428ff358b9f85cfeda9cecbd39c7797b6be184a29a91",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:45:30.501Z"
+          },
+          "sig": "3Agbi6w9RJPEi-6FPfOeg_fSR_kc8Z1VdhKcUuuI55FXe5Mv8SDmc34jJracP3EPnvwUnqTvTQZX4J3tT0JgCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6605",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6605",
+        "predicate": "label",
+        "object": {
+          "lit": "leukocyte immunoglobulin like receptor B1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6605",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:97b67c4a8f82df68556731de12a4e00a8879e8adb0ba72be6f5fabf66de0e560"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6605",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.42"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6605",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2ff61a99d6b571525c41d34316501b69cbf2073ac13b314fa1d0dfaaac03e661"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6605",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000104972"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6605",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:fb5794b9aadaffd92c03eebd9bae77293f833785f787b9c23eee494f10d132eb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c35f9564e3da44d083cebfe0f71578b8",
+    "nonce": "09aa5da3074211fc62c54f4ffe8a240cb651d9c624905a146c64abb103c59a5a",
+    "expires": "2026-12-01T13:50:30.133Z"
+  }
+}
