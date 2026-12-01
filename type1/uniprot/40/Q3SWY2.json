@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q3SWY2",
+  "root": "cc2ef92cc371b5a13a037f0ab0faad0fd8e282e1ad44f5eb04363382efca0902",
+  "step": "5bcc307114f49228ce01c83db453fd41dd45241f9d9a54fd6a60b47619678be7",
+  "receipt": {
+    "success": true,
+    "transaction": "cc2ef92cc371b5a13a037f0ab0faad0fd8e282e1ad44f5eb04363382efca0902",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7bf1ff36f0d614f513c82eaae6d9acb183f4597abf4b86bb8381c9042d5b9164",
+            "id": "uniprot:Q3SWY2",
+            "root": "cc2ef92cc371b5a13a037f0ab0faad0fd8e282e1ad44f5eb04363382efca0902",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T18:23:37.339Z"
+          },
+          "sig": "5qxNTLJooVJ4p7T4dxL8bCrXWtNUOlheG7hpk0Ut6H7OMjMFLQRjgYg2ow6ODh5765HPE7PUVwVKcTYCAv1_BA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q3SWY2",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q3SWY2",
+        "predicate": "label",
+        "object": {
+          "lit": "Scaffold protein ILK"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q3SWY2.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:2da83885e7c418e30b2cb84bc85df21562a6ff21641718731ca115347cb37a19"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q3SWY2",
+        "predicate": "length",
+        "object": {
+          "lit": "452"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q3SWY2.json",
+          "field": "/sequence/length",
+          "digest": "sha256:549a2fac47d713cc00f2db498ad6b5574fb03c9293aef6c7ad50a11b394c197d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0b367f6ef0d4409b9ee21ec2c4fa3960",
+    "nonce": "3810f136b0f20eeba762064c7685aae0113dcda7df87166044b44c3041778df2",
+    "expires": "2026-12-01T18:28:36.598Z"
+  }
+}
