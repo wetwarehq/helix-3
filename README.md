@@ -36,3 +36,26 @@ every object is an identifier or an authority value.
 
 Layout per campaign: `campaigns/<id>/campaign.json`, `lanes/<lane>/trace.jsonl`,
 `rna/<key>.json`, `receipts/<key>.json`, `pages/<id>.json`, `pace.json`, `dah.jsonl`.
+
+## Type I lanes
+
+`runner/type1.mjs` is the fast system: no model, no reader, no gate. Each lane streams page ids
+from one authority and posts the values the helix pin table already names, so the verifier
+re-reads the same pin and either agrees or refuses:
+
+| lane | ids from | claims |
+| --- | --- | --- |
+| `uniprot` | every reviewed UniProtKB entry | `label`, `length` |
+| `pdb` | RCSB current holdings | `label` |
+| `pmid` | Europe PMC, 2000-2026 with abstract | `label` (paced by `--pmid-rate`: the verifier asks OpenAlex about every paper) |
+| `chebi` | ChEBI ids in order | `label` |
+| `hgnc` | every approved HGNC gene | `label`, `located-at`, `same-as` |
+
+Values the network's literal grammar would refuse are dropped before posting, a page already on
+the wiki is a tautology and skipped, and conflicting or failed writes get a fresh offer and a
+retry. Every sealed page is one commit under `type1/<ns>/<shard>/`, written through a single
+`git fast-import` stream, so run it in a dedicated clone. Lane cursors are committed to
+`type1/state.json` at every push, so a rerun resumes.
+
+    HELIX_EDITOR_SEED=... node runner/type1.mjs --lanes uniprot,pdb,pmid,chebi,hgnc \
+      --concurrency 256 --target 1000000 --hours 12 --push origin
