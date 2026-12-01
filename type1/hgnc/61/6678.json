@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6678",
+  "root": "b757b29412ffeb3dfdb9d76547d660c9995ea9e45cb962086ce570fdf07a5254",
+  "step": "78bd0a32fc375418b138bc1fce6801f8b38bcb05bca7c194a36f3ca768f36957",
+  "receipt": {
+    "success": true,
+    "transaction": "b757b29412ffeb3dfdb9d76547d660c9995ea9e45cb962086ce570fdf07a5254",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "41ea09bcf6664dc384f7a75ef9974dc7f234db820fd1c0aab941ee6435f3615d",
+            "id": "hgnc:6678",
+            "root": "b757b29412ffeb3dfdb9d76547d660c9995ea9e45cb962086ce570fdf07a5254",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:02:22.257Z"
+          },
+          "sig": "BQwloDPkd2oZeqHW9TRNAz0DVKxbZA33-gBskzWRvpep1O4Adun7UQoOIHAxURDKgiEwWJjwyjyfQ9nAXrUSAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6678",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6678",
+        "predicate": "label",
+        "object": {
+          "lit": "lactoperoxidase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6678",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9e5cb73e7c9ba9cad5cc4ad37ba78901078a490bc72b172569258c67e6c322c8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6678",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6678",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9fb759fc24f94a52dd65c8b1da179c4740c6b1a0b4a186730ca3ce29c945c0a3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6678",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000167419"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6678",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:75654d8b1398b67d2a2125cecf8c747d2f3bc1a748887db807f76289dc654d50"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "050ac20ee45a4fd498843d2162eadfae",
+    "nonce": "fe5bd3e03eb7bdf326ef997575c4b4859c57bb1d3e0ec80d62bc34a82b8f2c4d",
+    "expires": "2026-12-01T14:07:21.857Z"
+  }
+}
