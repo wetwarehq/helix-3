@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:750",
+  "root": "debda9cdc2029890906f6144f03275f025dfe33291c6bef25d40d53131f86f09",
+  "step": "60fbf3513396ea5580b2a5efc47b7e754159a89d515c2608a3a616554de73244",
+  "receipt": {
+    "success": true,
+    "transaction": "debda9cdc2029890906f6144f03275f025dfe33291c6bef25d40d53131f86f09",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7ea676e42ced1c5cda0d3c6998ea82b0c0f3bdc288c4db9879bbcfa5a274e8b6",
+            "id": "hgnc:750",
+            "root": "debda9cdc2029890906f6144f03275f025dfe33291c6bef25d40d53131f86f09",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:01:46.164Z"
+          },
+          "sig": "qcr0Z1dnL5nTs0P7JfT-tMh806lAm5VWll57fy_jSdWR-SRkpBYZx4_rs2JgiR6Y6khDkmDFIQjmNcuXAOS-AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:750",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:750",
+        "predicate": "label",
+        "object": {
+          "lit": "acetylserotonin O-methyltransferase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/750",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:38d8a34c2a1d83e7339e5c944ec31467a899a8d6e9507b448f17372414ec06ff"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:750",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000196433"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/750",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1abb6d897eaf6ad54117834a86e8d2c24fcf7b0d115b347188d6cf7b127899bf"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d366011864654a608e8d70064ae76a00",
+    "nonce": "8097ec2a8bf8c6d29cb0a64f766e72f62033e59b380766b744ac6ec9e67f3e3b",
+    "expires": "2026-12-01T14:06:45.722Z"
+  }
+}
