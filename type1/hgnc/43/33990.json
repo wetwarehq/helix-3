@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:33990",
+  "root": "dc1a52fbb390352d82fc5f3ec31e714e6cdcd0620f660bde614c6682efb54813",
+  "receipt": {
+    "success": true,
+    "transaction": "dc1a52fbb390352d82fc5f3ec31e714e6cdcd0620f660bde614c6682efb54813",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "394e37509e5ceb5fdf1aa4e90e439e11433e4a0b9a1990cfd93873a0420c14ef",
+            "id": "hgnc:33990",
+            "root": "dc1a52fbb390352d82fc5f3ec31e714e6cdcd0620f660bde614c6682efb54813",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:27:18.945Z"
+          },
+          "sig": "hbs7r--6UtuTZEtZVCGxdm1bcPMkI81WfGE_LX9zytX-cBFI6GrK6UUJLR0CYy1w096r8ABy1DvDoVseCSnoCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33990",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33990",
+        "predicate": "label",
+        "object": {
+          "lit": "exosome component 3 pseudogene 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33990",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0441380f718d22a03ad8603962e7399e5743698b2bb2bc05ea0354241cd6b3d4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33990",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33990",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:cad5f35f5111ba7ef9379ef0026e5cc709992d28b63bf1d0940d05fb9e5836a3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33990",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000269763"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33990",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f84f6ad44804b605fddc66af3cf7d244d1aa38901bf129ca959c2aaba1149507"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "78e12c075f784753adfdadb0ab8b1291",
+    "nonce": "eab51bf17d434d27861cffb64b0163d52fc5fd1cb4bd80ac1a6a8435ce3ddbd3",
+    "expires": "2026-12-01T12:32:18.547Z"
+  }
+}
