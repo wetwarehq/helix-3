@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7471",
+  "root": "2fbda1af236289cc6ccfa9db7ce4439eecb78c6e8fb8d6d1516fade383a787b6",
+  "step": "2d52ade4b8e3fd1c7e9fa57f9817e48fd2b10bdf7b9d8e0bb6037da538a4ddf8",
+  "receipt": {
+    "success": true,
+    "transaction": "2fbda1af236289cc6ccfa9db7ce4439eecb78c6e8fb8d6d1516fade383a787b6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4f5c8cc15113f8a848fc5594d678b160302b3374c06da9f5368a6eed9e61f7ea",
+            "id": "hgnc:7471",
+            "root": "2fbda1af236289cc6ccfa9db7ce4439eecb78c6e8fb8d6d1516fade383a787b6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:26.318Z"
+          },
+          "sig": "JfXs0kPUe9VsmJfPJB6DozVDO8hRJQjrAWTOjt9outO9tZAt2F7IPPfJt1VUoFPpMj1ObhovFo5tF1C57idLCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7471",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7471",
+        "predicate": "label",
+        "object": {
+          "lit": "mitochondrially encoded 16S rRNA"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7471",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0c1c13ec234a834ed2a280cad13dc1027f32cfe151bffaeb178f45db4e2a1cb2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7471",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000210082"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7471",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5fa5b9fe33d05e60e73b53813bcc7868da50a13dcd2e6c6ea9685e1e88430de2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8d77ce5260d64eaba5b105ef062b6c70",
+    "nonce": "31daef45a0e9b2c2c23306b2c03437a7282ccf9604f27cd00114730a736b00dd",
+    "expires": "2026-12-01T14:20:25.878Z"
+  }
+}
