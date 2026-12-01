@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:5913",
+  "root": "ed77cb4ca40fa8ae0355ac7d0e322495aab73511a66fa7322be409ce1384229b",
+  "step": "5c73275237f2a292a81196822972188363aedbfb5f9fd368715c80c4523a92f8",
+  "receipt": {
+    "success": true,
+    "transaction": "ed77cb4ca40fa8ae0355ac7d0e322495aab73511a66fa7322be409ce1384229b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9b8acf1dbcc629518685c2f3a2be389c286e3fc923fa510a07c30399d17b24ad",
+            "id": "hgnc:5913",
+            "root": "ed77cb4ca40fa8ae0355ac7d0e322495aab73511a66fa7322be409ce1384229b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:32:54.889Z"
+          },
+          "sig": "a6yZUjljciX-GFeVqRH-KL2fEXqKxXoJj1VcgbaRZb_w_fKEmducI74OHHrE-UJE9CPM3qdz9lhZ7BzawytlAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:5913",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:5913",
+        "predicate": "label",
+        "object": {
+          "lit": "immunoglobulin lambda variable 3-31 (pseudogene)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5913",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9acb6b772eba13b47dd16a9dee9e8bbbe942fa6dad40fca1789f04af8317dcb3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5913",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q11.22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5913",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:031c4b845b7e8fd0eb223d7105575a4204e5a2cce0acc03a5c8d1625849df9ba"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5913",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000253920"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5913",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1170590045975029e2573c4c2724f8a82c07cd4862ae6503386b6ec30975ca25"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3b7fc7b042c942c88c1a3971ebcbb771",
+    "nonce": "23c6664fccf7e98394fc09152068e4f402105c91a93b1184256b45e5e8d67829",
+    "expires": "2026-12-01T13:37:54.508Z"
+  }
+}
