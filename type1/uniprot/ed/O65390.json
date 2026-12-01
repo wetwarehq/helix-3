@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:O65390",
+  "root": "e2efc90ac2a35244ebc2ef07a679ba8122b8525be87285ded41ae492df981885",
+  "step": "fee9f810788c7d52c82ca9565243d72eb34e1b9d83fc140d7f41854abed3d815",
+  "receipt": {
+    "success": true,
+    "transaction": "e2efc90ac2a35244ebc2ef07a679ba8122b8525be87285ded41ae492df981885",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "080c7c69f513d8328a06a66bb1c407699565865cbfe4c06a610c7587cf8560a4",
+            "id": "uniprot:O65390",
+            "root": "e2efc90ac2a35244ebc2ef07a679ba8122b8525be87285ded41ae492df981885",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:22:23.943Z"
+          },
+          "sig": "qq9NgJDyYMuuND-RLYpg_tPdFquP87GgWdfFUXAEciVoj6hDv0BDhsW9w0ACOyyWIlbxPq-BbOmBavmnHxlFBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:O65390",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:O65390",
+        "predicate": "label",
+        "object": {
+          "lit": "Aspartic proteinase A1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O65390.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:a612bccc895cf897ac9a904ce6a62faa3db07b47abbfbb42c7c618cf911f7591"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:O65390",
+        "predicate": "length",
+        "object": {
+          "lit": "506"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O65390.json",
+          "field": "/sequence/length",
+          "digest": "sha256:a2075145d3cc47b2b56aeec5e9c78fe7e0055169961b6823629772c96f1f0319"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fd72b837a68f4afbbee24deadfd935c6",
+    "nonce": "cb0a6dd103e3d99192e99f9ce0f886b93d443329b4a28738d7939cce9365e1cf",
+    "expires": "2026-12-01T14:27:22.857Z"
+  }
+}
