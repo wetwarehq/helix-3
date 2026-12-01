@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:17160",
+  "root": "7ef33ceaafca16783a06149bd047af85637637fe058eb96b3c415c6b142fd4dd",
+  "step": "f78edca317ce8a5463fcdf13c93e0bda664cce43b5728b3f36fad63ef694e22e",
+  "receipt": {
+    "success": true,
+    "transaction": "7ef33ceaafca16783a06149bd047af85637637fe058eb96b3c415c6b142fd4dd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "04f9509ae234d8a5a8c0c27affb1e6a6bf73674ae5c11988e2ad9446af727723",
+            "id": "hgnc:17160",
+            "root": "7ef33ceaafca16783a06149bd047af85637637fe058eb96b3c415c6b142fd4dd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:20.181Z"
+          },
+          "sig": "GPGaU0A7Kes90GSxSSQsxFytXtkAibT75iTM0JJVJeCgUY24L87sPdjShf-O9WOAZ8dWbecf5p3sDL5QT2WKDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:17160",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:17160",
+        "predicate": "label",
+        "object": {
+          "lit": "ARF interacting protein 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17160",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:71c97ecd57c5108c5eb3f7fea13e41e65fdaf5126c78835d29e42c3fd42690a8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17160",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p15.4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17160",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:314c6b95e836a54d980260cb2c428cfd83ddb2f2b33f1b2d885cb6865ed22e36"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17160",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000132254"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17160",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2d7e809ecb288a67727f27b7f9a0760366a825d2708f4025bde0dc68fa94f8c2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "883b6f9283504c1caabbc457f73852e9",
+    "nonce": "e02ad2c7f3227095ef67d8bc8d214108a66de99e51b3657aa3f1794cb47341fc",
+    "expires": "2026-12-01T14:05:19.736Z"
+  }
+}
