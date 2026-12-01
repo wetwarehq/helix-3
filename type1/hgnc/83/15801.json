@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:15801",
+  "root": "8cc8214c2fe51c9b28fe27e0abd309045b1b518e2fb4f2c9158270ec49deaf50",
+  "receipt": {
+    "success": true,
+    "transaction": "8cc8214c2fe51c9b28fe27e0abd309045b1b518e2fb4f2c9158270ec49deaf50",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b987ccc894967e2789f7bf14877acfb107fc226ab934f9cb1008a737c2e11598",
+            "id": "hgnc:15801",
+            "root": "8cc8214c2fe51c9b28fe27e0abd309045b1b518e2fb4f2c9158270ec49deaf50",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:31:38.825Z"
+          },
+          "sig": "FXs23m-ZBrPC7NTLDM5JSV6-bnKYQg8LPdW17AUnvEROHEyqgbp0YfBarlBqmHaiv5uA_lpmzdwW1gAdhPnrBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:15801",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:15801",
+        "predicate": "label",
+        "object": {
+          "lit": "fer-1 like family member 4 (pseudogene)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15801",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4e90aad5afd83c862ea194d482998c9af1a941a6bd12b45aba48acabad96698a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:15801",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20q11.22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15801",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f86b3182691fc6e6ed3942739a759ccdbdb3bf787252ba9558c034b3b516ad7b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:15801",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000088340"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/15801",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3691a2455852e9a15db30907e059a8fb5ddf69cc042aaf5a3a9401ad55b2cf20"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2f13c058af414f808e57ddc84b4bac1c",
+    "nonce": "e2247f158d0db06d2d08aef4d90e9ef141d8b9eea62786d9b25e8e9533ecdd97",
+    "expires": "2026-12-01T12:36:37.871Z"
+  }
+}
