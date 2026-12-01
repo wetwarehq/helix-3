@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:19182",
+  "root": "c29b146fcb31cdc29d7ce433f0a8d78384513927765272bb3ab39b9ad3c55853",
+  "step": "76dabeae0cadb4b1aebf1c8aa46b6bfd6762313d0b07806431a6845534d9b8db",
+  "receipt": {
+    "success": true,
+    "transaction": "c29b146fcb31cdc29d7ce433f0a8d78384513927765272bb3ab39b9ad3c55853",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "60ba8371334481f5fb814145c2cc27d38c4cc35fc9e62b6853783e17733b92e3",
+            "id": "hgnc:19182",
+            "root": "c29b146fcb31cdc29d7ce433f0a8d78384513927765272bb3ab39b9ad3c55853",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:59:23.024Z"
+          },
+          "sig": "WCbZImqa6qAAps3yWrgWfauZnEvamFyRlfxoidBHH4RnZaaeKZolN3QWwKDlHKtIIRlNajzEwYMpc3EmWcJOBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:19182",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:19182",
+        "predicate": "label",
+        "object": {
+          "lit": "SAM and SH3 domain containing 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19182",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:63ecbcb3047f47befb46059c47bb076df0e95fe4662a537ed40c274bd8b94703"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19182",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000111961"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19182",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:09f617c309fda62677f5d1c819341c3bc4b83043ed9dac103ebe6b24467fa074"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "89249b276b384f4e816ff54c43b6d875",
+    "nonce": "21d5bed87b1f355f624f362df8d540774755564cb8e0b46b7b581b063671b39d",
+    "expires": "2026-12-01T15:04:22.605Z"
+  }
+}
