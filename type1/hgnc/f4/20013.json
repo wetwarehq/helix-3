@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:20013",
+  "root": "9627a48d3444dc8d9ab748a1b5e496ec32f23424992f39bae1d976a45a815871",
+  "receipt": {
+    "success": true,
+    "transaction": "9627a48d3444dc8d9ab748a1b5e496ec32f23424992f39bae1d976a45a815871",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6bb07ef5a5eb4d947cf88557276e68ca6709f60f5120d289170f4373740aa3b5",
+            "id": "hgnc:20013",
+            "root": "9627a48d3444dc8d9ab748a1b5e496ec32f23424992f39bae1d976a45a815871",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:35:50.332Z"
+          },
+          "sig": "m3eUEGEoZCCef8fSHxWoK7QizyLnuNfofy2W_joJh62WQ2uPIyy2yQwAv3GAN9NaxoZOHPLUL_oersER1qzyCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20013",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20013",
+        "predicate": "label",
+        "object": {
+          "lit": "glycine C-acetyltransferase pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20013",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:96b913a1876befe160f1c268a4b6c56319d7dc653c5a7443cb5861ff43e4d9c0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20013",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q23.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20013",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3e1820715212956c67e72da8491f162a95bd811875fa7ecdf4dc94885308ebe0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20013",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000270878"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20013",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ca5e8ba239887742c4e59852f39b8082cf2b5fd89f93bf72a71d697daa74924a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a31a13f2f3ca4240a49b537773945fba",
+    "nonce": "05313bcb7160b52f1c13bd61210a3cea320b94d1ba13f1af7c9d1e371055fcac",
+    "expires": "2026-12-01T12:40:49.869Z"
+  }
+}
