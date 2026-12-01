@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:27120",
+  "root": "42da25abddf6376956cc84901fec3dccf4fecc786ea74e43fa650934d49899ba",
+  "step": "0ce8a2e3a74d33f0245ba43c1dad9bdd09046b3d1bff927d61a817f127a91086",
+  "receipt": {
+    "success": true,
+    "transaction": "42da25abddf6376956cc84901fec3dccf4fecc786ea74e43fa650934d49899ba",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8046c8bbd52c75e3a542c3f1315717dca357266b81d66570a9830d10ff921cf7",
+            "id": "hgnc:27120",
+            "root": "42da25abddf6376956cc84901fec3dccf4fecc786ea74e43fa650934d49899ba",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:41:04.609Z"
+          },
+          "sig": "_yu9Ge547conqPBbKeKN_DN9OphvOm-jK1gTlH3vF2C-K8hmezh6QUuO65yCQXXZ3gZ4jJtI01znpfs38p17Dw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:27120",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:27120",
+        "predicate": "label",
+        "object": {
+          "lit": "dpy-19 like C-mannosyltransferase 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/27120",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:273f8a2d527dff7247b09928fbfce3584d01b52187231137969b877eecad2754"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:27120",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/27120",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:431f726d93937368e7c8bcdf7365f8f0387f9047c0dde0cf89bc22b9b09eb00c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:27120",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000178904"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/27120",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:808d6871aae86e751dddb21efb7f4a029932ba3efd3cf8e26506a42e4f8c656c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6216769159264fd6ac8674ffbba401da",
+    "nonce": "e55558fb4f0d71917c13e67e23a80d5fefbf87a45806cb02529137a4a6f49d1a",
+    "expires": "2026-12-01T15:46:04.204Z"
+  }
+}
