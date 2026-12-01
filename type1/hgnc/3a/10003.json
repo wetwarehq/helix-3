@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10003",
+  "root": "f23433e96aa398e4673c280e6fc9d42e5c3ad2970b37f2bd88d584cd6d97c055",
+  "step": "6031d1c0ef9d4147d7cbd7d4194c5cc3e32701ec32cad4c06f3075229a92a480",
+  "receipt": {
+    "success": true,
+    "transaction": "f23433e96aa398e4673c280e6fc9d42e5c3ad2970b37f2bd88d584cd6d97c055",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "40dfe02a23d4066cba6a38c8db49373b448a5977938f237459b90a00f20200d2",
+            "id": "hgnc:10003",
+            "root": "f23433e96aa398e4673c280e6fc9d42e5c3ad2970b37f2bd88d584cd6d97c055",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:40:00.677Z"
+          },
+          "sig": "pZknAvRdcgqvtLTEQOkWs0yAmf1CSgd0oI-qDgK5jD0hHNIcZx5seGOH2xPuMy-_NhAQWmhVW378jeoSEhy3AA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10003",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10003",
+        "predicate": "label",
+        "object": {
+          "lit": "regulator of G protein signaling 7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10003",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:b4e58927eb9dafdeaed8f99328ec1b2c8586941cec178f90b55cc8000a31a9b6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10003",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q43"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10003",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3859f20f5a5223ab34093ce00705fdee05a45eb57ad3351a509d9ec7e8da994c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10003",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000182901"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10003",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:6a1538361939d34d4d3738503e14059c618ef2940c0bab3d95de1c8a58412b91"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "13970bb8285043aa8eea10b4427a6532",
+    "nonce": "9689dfc5c46ab2193bce13604461f47f74d50b8a271d943a71d6d64eb7296893",
+    "expires": "2026-12-01T14:45:00.228Z"
+  }
+}
