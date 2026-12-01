@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9282",
+  "root": "df2e862fe720bff701f587728ce8ebce67986a5abd1538dad53efa85c7ef26ef",
+  "step": "e0ed330ca25724e9ff32b2d8bb3d3eda3237ba277299400ae9d52ee1fdc81bd1",
+  "receipt": {
+    "success": true,
+    "transaction": "df2e862fe720bff701f587728ce8ebce67986a5abd1538dad53efa85c7ef26ef",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "732a299483a7664c31ce7879bc44571705d4539d4f7738095c6cdc14eb49518d",
+            "id": "hgnc:9282",
+            "root": "df2e862fe720bff701f587728ce8ebce67986a5abd1538dad53efa85c7ef26ef",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:31:38.873Z"
+          },
+          "sig": "ntyvrwlZ1eh5jVxpOMrrxRsWkWUQHx1OPMxO8HgyyHjBHV-kCjd-RdOyPRFNDn3ty6BczZVsjlgb9GOyBiejCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9282",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9282",
+        "predicate": "label",
+        "object": {
+          "lit": "protein phosphatase 1 catalytic subunit beta"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9282",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:48ef0fe73f7b8f479c96ef4a32a2d05920f74e39a2b93f0ec4ac41448bdd3f7f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9282",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2p23.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9282",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:066cd4259d6a81737b3c751986c2348187e9e0c2667bf057dd912f530c1d2398"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9282",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000213639"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9282",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0decb5a91b85cd15f821e8db60e36869f8bfb774d671fb115edd00aa7a0414d8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "da94e0e4a9d4491c9ae0c876ee692b69",
+    "nonce": "4f96d736d8759feeaa7b3dfe6e7a2590a92435148d93175c7303ca7cecabcf6a",
+    "expires": "2026-12-01T14:36:38.466Z"
+  }
+}
