@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4331",
+  "root": "1ce0a2f7465e040bd540a8ee1ef1861a50ed7ebb6dd3d795580a68f2fdfa53f1",
+  "receipt": {
+    "success": true,
+    "transaction": "1ce0a2f7465e040bd540a8ee1ef1861a50ed7ebb6dd3d795580a68f2fdfa53f1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cfeb97baecb6ff5201e55b43d10e94127b8460c7bf387b74dfe8e6e1d445efd2",
+            "id": "hgnc:4331",
+            "root": "1ce0a2f7465e040bd540a8ee1ef1861a50ed7ebb6dd3d795580a68f2fdfa53f1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:36:23.699Z"
+          },
+          "sig": "VTjpauqWjZewBbrEWfzvDKy4eosGrEoj2xMcVLT8RSMRhzgeh-gNxh5mT14TLUYGgufybc47qUA6iR0OyqwvAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4331",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4331",
+        "predicate": "label",
+        "object": {
+          "lit": "glutaminase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4331",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d036abf2bbd8bf2d4b01e39e5ee85de59da55ec56291cc0c3949ea0b1350ff6e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4331",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q32.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4331",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b0fe42acffa5de30e9bdc59bcf858f2c7c3d931dd899ddc6a421c2823c14239f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4331",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000115419"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4331",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c52cc296c62beffd158424b2e81020fd670859435c48c08a2215ec401600bbc1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c769b9d439304a5a906519b4ab9c7352",
+    "nonce": "715393fd8c450d2d8c07d345b9e7a08354f348a3ecd14f02326a8f520229e1ee",
+    "expires": "2026-12-01T12:41:23.343Z"
+  }
+}
