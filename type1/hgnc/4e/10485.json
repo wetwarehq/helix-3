@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:10485",
+  "root": "a2b1f600770baa7afffb2e1b522fcbdef3088467d9605948b39403be7c8aeea9",
+  "step": "af315c6f155620d3cc8350bd56d1b8a013f2971b25b35faeac2c5c1530b9443a",
+  "receipt": {
+    "success": true,
+    "transaction": "a2b1f600770baa7afffb2e1b522fcbdef3088467d9605948b39403be7c8aeea9",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "db8418f1a1d2f74ac81e27008ce410f6bd27e66e29ca82fb37f0f7f7d9812ee4",
+            "id": "hgnc:10485",
+            "root": "a2b1f600770baa7afffb2e1b522fcbdef3088467d9605948b39403be7c8aeea9",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:58:51.348Z"
+          },
+          "sig": "Mxq9zpl1YcaXE5nwf3zuyOBEdYSHa11ab1EnV8zQVQ8cVN5mkUcpXq2IESgwwgQB88K-MhmriEQ8AWHRkk33Bw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10485",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10485",
+        "predicate": "label",
+        "object": {
+          "lit": "ryanodine receptor 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10485",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:330575d87a51396177c12926fe4e0984be22b60387db8f7295a806147566ea2b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10485",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000198838"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10485",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4fc4e2104b4cbaaf010e996be6108bfe2eeac5e015ef2dc9893d550cfb474f04"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c8d23e9ff13f4192b004ddca91c3b0d3",
+    "nonce": "ac20e9ced229fd78f49fa3666b1a65d7d44231a2a665f67c9deb68519ff0da7c",
+    "expires": "2026-12-01T15:03:50.958Z"
+  }
+}
