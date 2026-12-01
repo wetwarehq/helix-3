@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:291",
+  "root": "2a003fdbfb7dfb0a98de0455a3dfab9002b6ad70bce3b31624bd6cac8897f2e4",
+  "receipt": {
+    "success": true,
+    "transaction": "2a003fdbfb7dfb0a98de0455a3dfab9002b6ad70bce3b31624bd6cac8897f2e4",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0dba5c7bcceea3a5f08da48df48e1fb23a9a6362862636a1dd713935639d1975",
+            "id": "hgnc:291",
+            "root": "2a003fdbfb7dfb0a98de0455a3dfab9002b6ad70bce3b31624bd6cac8897f2e4",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:10.001Z"
+          },
+          "sig": "QV5e7DhfTFF5Fx9o8FDaOBgG2VZ2m_Xv3zNX7UBlaUGJB8wKHrInfU2_C2pgbReYxdq-cGjwnm8pDXFbgpI6BQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:291",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:291",
+        "predicate": "label",
+        "object": {
+          "lit": "adenylosuccinate lyase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/291",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:88c50d225d252781c6091e2dbf4845fe4b31d3f14075adf2470004dbf4f5c907"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:291",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q13.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/291",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:753ea24986b311202b1a13c79dd128758ef09fe5e20e141f0b895153e1eaadb1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:291",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000239900"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/291",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:969a00a9273534aad27a9eb1dea04973c69cc4291bccd612e8d3394fefd896bd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a9ad3797f26c45f7b8e6574aff59138e",
+    "nonce": "28c64b25fc55887a299591398c57385689bc285b06d25374b51a4a45f3fe8f42",
+    "expires": "2026-12-01T12:31:09.294Z"
+  }
+}
