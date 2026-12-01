@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:12333",
+  "root": "2aeca4112c3167b38d0ef68f78b32594c7a93502f8ead169debef17d5d0e6d81",
+  "step": "f2865dd6d78f9e8583668b263be463d3df13ca74d406536648f378f882a81d14",
+  "receipt": {
+    "success": true,
+    "transaction": "2aeca4112c3167b38d0ef68f78b32594c7a93502f8ead169debef17d5d0e6d81",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "580bc3acd9177b34dc28da34e7a7f739d8173f593625b77a0380a1e8e228f9b3",
+            "id": "hgnc:12333",
+            "root": "2aeca4112c3167b38d0ef68f78b32594c7a93502f8ead169debef17d5d0e6d81",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:20:10.806Z"
+          },
+          "sig": "VBdr5Iolscbr4wD7QznGvykG3og4kkplp6RF9eDsIX-Ebo8oWDdPskZp-TEMqTLM_ePikx17DKI1nT89bTJRCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12333",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12333",
+        "predicate": "label",
+        "object": {
+          "lit": "transient receptor potential cation channel subfamily C member 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12333",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4205d2b400a92d086d72b00ce52db4eac061c11394594902927ab1c43e67d44f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12333",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12333",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:a184019ca9641722bc87fafa1193724b5dfe4c58d2742c2305805b5afc84ed43"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12333",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000144935"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12333",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:915fa83cc6258bd9e1493c5fb3e36814f017fa10515f28bb6f469142b9c02826"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "af0d5859ec5e44c09beb4547878661e4",
+    "nonce": "4e60ae7db6bff70fc802960d50b2faa0a62bc11e01f2341dcacb00e6315e4a3a",
+    "expires": "2026-12-01T15:25:10.218Z"
+  }
+}
