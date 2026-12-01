@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8803",
+  "root": "c409330d063fe2492977781ddf5f5e0338dc56c3579477409a16456e02107303",
+  "step": "69ff7565df8cfb36d0e8360b7e178952315b121ce0ed89c9602f4815a9094612",
+  "receipt": {
+    "success": true,
+    "transaction": "c409330d063fe2492977781ddf5f5e0338dc56c3579477409a16456e02107303",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "66ef9ada24cb5f91939f4b768eb89da48c214dcc02f08775416f64979b2106fa",
+            "id": "hgnc:8803",
+            "root": "c409330d063fe2492977781ddf5f5e0338dc56c3579477409a16456e02107303",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:27:30.491Z"
+          },
+          "sig": "MK15QG64Z2IChKHkuAnpBnJyqn1-y-YCkDVsTwV2K7_rN311eLjN_2m-DwveFzefa0iO1HZO78wAo2e7T2SSAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8803",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8803",
+        "predicate": "label",
+        "object": {
+          "lit": "platelet derived growth factor receptor alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8803",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:566cd0b2090c15d45d2d17740d50dbded7e420757960cbef06e38b07664fe66a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8803",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4q12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8803",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:39eafd63c1d09e3bf362680ca84db2efdcbf2a26525ab0d9130c8771f557d891"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8803",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000134853"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8803",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5189632ebe72159556bb22d3c39870686a1bd2c8e76c8eba5319de815856ad61"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "422f4c4ddfa046f580e3e93444f46469",
+    "nonce": "606c52277ccf7c314e7e8e12294f57e1e070006c3f76f67fda2da9c7235b6149",
+    "expires": "2026-12-01T14:32:30.107Z"
+  }
+}
