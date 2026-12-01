@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:4862",
+  "root": "55b9367b50a7e72e4fcacea8a8dd23791ec288390278c3d376c7ad34ae06ff34",
+  "step": "dd51237cfe37780e7690c1c27c5481d39562f32feedc085b0e3cfd0714eca180",
+  "receipt": {
+    "success": true,
+    "transaction": "55b9367b50a7e72e4fcacea8a8dd23791ec288390278c3d376c7ad34ae06ff34",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6a8312038376513913541b91b14adef5df6feae4644c736b5ef75c94316a400d",
+            "id": "hgnc:4862",
+            "root": "55b9367b50a7e72e4fcacea8a8dd23791ec288390278c3d376c7ad34ae06ff34",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:18:45.760Z"
+          },
+          "sig": "R6xLX1C0R7_DWXZiUmHlHO74V_Hgn8FRfZDKAUGV-ysRtBx3FYLLA76EJ5owB3WF9aSCZP-nAMDTxRK9wS1eDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4862",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4862",
+        "predicate": "label",
+        "object": {
+          "lit": "NCK associated protein 1 like"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4862",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7d0c3b83f09cd9ee167aef26305cc54b97fe2630e758875ec2a19338ade2803f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4862",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000123338"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4862",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:06e230141b242e5ffdbe34971a1b164d0b64550d42271e3d0196c9d448ad7ba5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "0002f9bd57c34cdf942c59c3f272be6b",
+    "nonce": "319c7de2551b9f17ee17563b0936793a7fbbc9595939f6616b0a0cd3a542edb7",
+    "expires": "2026-12-01T14:23:45.349Z"
+  }
+}
