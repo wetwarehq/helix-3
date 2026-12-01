@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:6878",
+  "root": "782223a20207923e429374288546e6132ea61dea6080b3289b7d0c3c9a3ce85d",
+  "step": "d6b80360ac520836b227ce1d78509918ec9f882dafa67942ffeb321371ebc220",
+  "receipt": {
+    "success": true,
+    "transaction": "782223a20207923e429374288546e6132ea61dea6080b3289b7d0c3c9a3ce85d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "99903646056b66c576f7ebf9fd868a5d5ea66b97a41f5b94ebbe70269fac586a",
+            "id": "hgnc:6878",
+            "root": "782223a20207923e429374288546e6132ea61dea6080b3289b7d0c3c9a3ce85d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:04:45.212Z"
+          },
+          "sig": "yHHzvkO3BjOj7NE58f8-wLNs1T5IfKuaX2ISvCfbBdx68OOgnZ0MrIzqsVZhkXE96i5alZiYL8BkXWdOqoMgBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6878",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6878",
+        "predicate": "label",
+        "object": {
+          "lit": "mitogen-activated protein kinase 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6878",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:18eab5afa7801c25ee44d24d09a46fa3472fa1b82fd1357c644ee8dc2b1748a1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6878",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000141639"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6878",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3035a6c4acab4ac361b32b9823495e7ea1983c7a53f2384e41ba4a53ce42fdf3"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cb7a53cfc0ed4c6bb8107e69243a2112",
+    "nonce": "b732c259425be003528053467999d8ee964d777508e22874054161dda0173917",
+    "expires": "2026-12-01T14:09:44.836Z"
+  }
+}
