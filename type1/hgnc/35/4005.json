@@ -1,0 +1,68 @@
+{
+  "page": "hgnc:4005",
+  "root": "97add5d23daeac2692aa79d6c1000e75efa6486375af690e6dd9a16ec73df1f3",
+  "receipt": {
+    "success": true,
+    "transaction": "97add5d23daeac2692aa79d6c1000e75efa6486375af690e6dd9a16ec73df1f3",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "27efbe4c089fabb49ac1d0d89702efd978bed73ff349e16ddd5e02d9dae2e795",
+            "id": "hgnc:4005",
+            "root": "97add5d23daeac2692aa79d6c1000e75efa6486375af690e6dd9a16ec73df1f3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:30.593Z"
+          },
+          "sig": "s5Q6H4dyuD05-SkcXg10I0GDzTlPjtW8cx6p0-yVqrz81FUPVpbSoq_eIHYGCkrTU0sMtDacnCBdd8IaU9ZIBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4005",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4005",
+        "predicate": "label",
+        "object": {
+          "lit": "far upstream element binding protein 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4005",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c0704c28835ae4e5b2843349b55c1346a3e2b6944969289d389bddb71a4abcb9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4005",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000107164"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4005",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a081d835f661d8cd87ce8f09804c4e5100f18ffc4facd020c9abdc19fb67f661"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4329983776e14a518c0b004494b555ab",
+    "nonce": "e23ca5e00b4be707355d7c181c99a94b37729fa526fd82f584ea1a868e98973b",
+    "expires": "2026-12-01T12:37:30.217Z"
+  }
+}
