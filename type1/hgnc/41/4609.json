@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:4609",
+  "root": "07ab2a66649f2c9687384173093902646e1253b58564837397a7bf37018ad367",
+  "step": "2be2a0514943940e39e5379085afbc3522adc2e03f81a843c5c431c79f389b06",
+  "receipt": {
+    "success": true,
+    "transaction": "07ab2a66649f2c9687384173093902646e1253b58564837397a7bf37018ad367",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b5974091c505e48bba2f3a63f36f6d376dd21b7d9dc571bb21a898cd7a2656f9",
+            "id": "hgnc:4609",
+            "root": "07ab2a66649f2c9687384173093902646e1253b58564837397a7bf37018ad367",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:04:21.231Z"
+          },
+          "sig": "oTaCuOnobbt3bbVn9RAFr2H1I2OUXXav4PfsiEoV0tre8qFMuAA4L43XlwcvOcgLsYm9r7fMYAcUFtYVwOXECw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4609",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4609",
+        "predicate": "label",
+        "object": {
+          "lit": "gastrin releasing peptide receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4609",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:66e42c525b2830e906cf230f74101498cd34876bc80e23f5cbe0913966aaf37d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4609",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xp22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4609",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1181d00e5537fb943a806154216c366ed51f82d4932603adffe46a49edee1fa9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4609",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000126010"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4609",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5d4063f31f7be29d4f8ba79b57785f3cabaff256ebe944f8c365fdc991e8ed60"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6ea91a4d0c914bb48bc2ef146bf8d8a2",
+    "nonce": "8a11e0139b2b4aef86e2cc0972a035981f82ffe0dbbdc07947431ffd79cda60e",
+    "expires": "2026-12-01T14:09:20.830Z"
+  }
+}
