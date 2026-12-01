@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:32009",
+  "root": "5ae8f96932cb751cab6049fbc93adca7404d7a4247af7edb160ce36f7702465a",
+  "step": "8ac5968e8c407e25cdb2a795b4e8824950018cdc3042f658273cac619fc6a8cc",
+  "receipt": {
+    "success": true,
+    "transaction": "5ae8f96932cb751cab6049fbc93adca7404d7a4247af7edb160ce36f7702465a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "56015a425c61ec770bc8eee1afe54f6ac8a90785be174d401c91f4a8884897bf",
+            "id": "hgnc:32009",
+            "root": "5ae8f96932cb751cab6049fbc93adca7404d7a4247af7edb160ce36f7702465a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:31:17.950Z"
+          },
+          "sig": "5Q5J_dcaeytAgB7uDzwC5C02lwXsi7G-80eUiY5F08Wm2hz1Pu9R-fn2BXK0ocDm9huiBi2aR1MeJ_sk9smPDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:32009",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:32009",
+        "predicate": "label",
+        "object": {
+          "lit": "interferon nu, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/32009",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ac55fa8d4dfb3f065fdf97b3cfe8c2e8c7ce39245e443aa434a346f9eb8f1e03"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:32009",
+        "predicate": "located-at",
+        "object": {
+          "lit": "9p21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/32009",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2ec848210de1f8779dcb8b44dc5f5f9a769e5a9a6b4ad87e685ef85a0a17a95d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:32009",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000230208"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/32009",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:46015935d72ef086a6402f6b318223436c32936240305d759a03b82de03c3b32"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "841b501ab2704e56bd12c762f372e648",
+    "nonce": "4929be7a5593be47863577b53f7644bef3ebd7ebacac3bb32559b3506b67c9c0",
+    "expires": "2026-12-01T13:36:17.314Z"
+  }
+}
