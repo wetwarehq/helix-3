@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:O48802",
+  "root": "61fd868071f103df88008fdcab99e944f2edf148cb7e35e71bd1805d44a5d21a",
+  "step": "e6ecbd6a47dd12a1b8a44521f2abfdab01567c00c2eec168dbcb9bba32a871ed",
+  "receipt": {
+    "success": true,
+    "transaction": "61fd868071f103df88008fdcab99e944f2edf148cb7e35e71bd1805d44a5d21a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cc91140bae346211820709b0e9bdabae1435c27af5c7c569e2204801e0a1b412",
+            "id": "uniprot:O48802",
+            "root": "61fd868071f103df88008fdcab99e944f2edf148cb7e35e71bd1805d44a5d21a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:29.344Z"
+          },
+          "sig": "E5TMB12QVt9oNp8gR57rOB9piasSdpgsSeWsVmHFzftJNCtsyf5hO1GSa4KtvTc2V593dtOx1GmsO3iXzqpUDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:O48802",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:O48802",
+        "predicate": "label",
+        "object": {
+          "lit": "Protein CLMP1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O48802.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:8ebc68f7cdf1f0cffcbe425b9e8cd03703f58eb388a54ddc7dcea01cbf585a42"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:O48802",
+        "predicate": "length",
+        "object": {
+          "lit": "751"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O48802.json",
+          "field": "/sequence/length",
+          "digest": "sha256:d3b913cdf3e8a79786216cc7bbd15fc27f86a7be516f3e14c909b86b7f9eb241"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "f7f76f04774c4a5fa96fb69881229d1a",
+    "nonce": "5cf208b5fa959a8c36182481c1c1efa83d81997fbb770c2a28f1c1deda3b37ac",
+    "expires": "2026-12-01T14:20:28.572Z"
+  }
+}
