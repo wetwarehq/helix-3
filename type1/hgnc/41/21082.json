@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:21082",
+  "root": "e8bb328e74fa78aa24bf5cc76c1a78d71732b4175ecbeddb841adc09975368b6",
+  "step": "a98f200b42fe257dc1a2a92dc999f77269d6981e32e8087f9e21216935b7426d",
+  "receipt": {
+    "success": true,
+    "transaction": "e8bb328e74fa78aa24bf5cc76c1a78d71732b4175ecbeddb841adc09975368b6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fbf94ebbbda0ceb5f48d3cf0e3502735fc037c95360a372cf1a56d0fd73bc1dd",
+            "id": "hgnc:21082",
+            "root": "e8bb328e74fa78aa24bf5cc76c1a78d71732b4175ecbeddb841adc09975368b6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:00:05.033Z"
+          },
+          "sig": "ddBCSbObpDAY5sjEeKeSFeyEHg34tJh-CMJJaMeJjJ_G6abvVkO9P9hGHFwai4S1CC1jQiqB0qz9tUFeZgllCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:21082",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:21082",
+        "predicate": "label",
+        "object": {
+          "lit": "SEC63 protein translocation regulator"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21082",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9635d10e578bf995f063e6d76adc329f03ed313a4a5c42e950dbd22aa5619c15"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21082",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6q21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21082",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:458d4d4bdb6610a106aacd6a55243c2910e921c7192f7335d113b978735a66f5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21082",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000025796"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21082",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:459bfff97f34e13aed8d3406dc0a7746f814b2f9d15ae3a48f171f0bc6c86b9f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d6be87b7aa4949ae84d87068dbeeb445",
+    "nonce": "a831f79a5f2a6812b7e31d331c8e74727d589d9101c0e188e44896acf2cb018b",
+    "expires": "2026-12-01T15:05:04.247Z"
+  }
+}
