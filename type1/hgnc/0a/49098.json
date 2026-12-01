@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:49098",
+  "root": "c3043f58b13745d50ca866f942b28a906d2a1284b639dc965eebdec7109fd308",
+  "step": "c45bdb27649ed3852017af748378a2bba8e20159bd6122afd8f1f019dedb52f6",
+  "receipt": {
+    "success": true,
+    "transaction": "c3043f58b13745d50ca866f942b28a906d2a1284b639dc965eebdec7109fd308",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "380fd97af02e00c2a033607f9d61e92e2f009346fcf8105c20d9d8bb266a8ef6",
+            "id": "hgnc:49098",
+            "root": "c3043f58b13745d50ca866f942b28a906d2a1284b639dc965eebdec7109fd308",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:33:31.799Z"
+          },
+          "sig": "5731cbZzDlXp7VtETlMWzCTykotYyreiYep9OBOEDY3laRHeLklT9oB0pi6sDSiq4ZppaK-UgGXfZeE9sohnDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:49098",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:49098",
+        "predicate": "label",
+        "object": {
+          "lit": "azurocidin 1 pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/49098",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:259d39c41ab6b8b8318d8ccbc32f5e5dfbc3fd2090e16cf20ad2bcb5d29883e0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:49098",
+        "predicate": "located-at",
+        "object": {
+          "lit": "13q14.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/49098",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f52ced1d46b79c9a359231f0cfd4c1f45e05abcb2daa8385ad4672b365125c5c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:49098",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000270444"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/49098",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:af7563fd39a1822969176dc60e88614e6514cbe8353db7e41374b28881f91649"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ec98f8918aa446b0a1be30cc78e99427",
+    "nonce": "a852bd655177863a24ca2695c0f628b95ef56d422d435123dc3e01d479d6bdec",
+    "expires": "2026-12-01T14:38:31.353Z"
+  }
+}
