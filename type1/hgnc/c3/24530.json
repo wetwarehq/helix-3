@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:24530",
+  "root": "08a9dad5391d02f4158fab1a992139aaa45ec7e013acd4c62ca62fd72625f408",
+  "step": "f689044102982155cb176c292267daabb49b79f68fe038251a3d3af195945719",
+  "receipt": {
+    "success": true,
+    "transaction": "08a9dad5391d02f4158fab1a992139aaa45ec7e013acd4c62ca62fd72625f408",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dbf39a8b9701cb3ea45ed40a758fd4f26331a4eebf59dad28874c2499022fa66",
+            "id": "hgnc:24530",
+            "root": "08a9dad5391d02f4158fab1a992139aaa45ec7e013acd4c62ca62fd72625f408",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:15:56.354Z"
+          },
+          "sig": "173Xh4Bz4Y_1gRS0D0sxO6LI8zdQjMc9ZF0DHOd4sxGhkll8R-TCcmA84vs0EWmcbPmCrYCPHEHSirDsLuquDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:24530",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:24530",
+        "predicate": "label",
+        "object": {
+          "lit": "transmembrane protein 186"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/24530",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:bae57cebe17c5fa5deb541e5719d8563f7558542c921f8387110cda128246018"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:24530",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/24530",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:71fe8d2ef2b2b85c29ffa80ad7b0f16cb4e6c159fed83f55a1dac2c21c5d42f3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:24530",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000184857"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/24530",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b27b3d863949efcfd8891b8a4e1921e519c673d3dade1f20311f72fe82593ffe"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "be909b1490a84231b683c4aefb579a73",
+    "nonce": "1d5624dad5020f6e32fe8809ca8ec8aee9fd25d35824c1880896d07d92469216",
+    "expires": "2026-12-01T15:20:55.850Z"
+  }
+}
