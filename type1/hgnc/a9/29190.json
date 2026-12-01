@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:29190",
+  "root": "7c6fb09387049ce7728da9ce41354ea4039bb823b14fc4a71fe43c21227e2661",
+  "step": "4c47d9cc088e5b794d16717ee416a85825616580d97e577484b9d4fee23a8464",
+  "receipt": {
+    "success": true,
+    "transaction": "7c6fb09387049ce7728da9ce41354ea4039bb823b14fc4a71fe43c21227e2661",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bf6ca116dafc870d220d1a3b62c8a279633d5f4bbb160c061a564a8ab1dd15c3",
+            "id": "hgnc:29190",
+            "root": "7c6fb09387049ce7728da9ce41354ea4039bb823b14fc4a71fe43c21227e2661",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:16:55.036Z"
+          },
+          "sig": "MBIIQdOzACxHiVHxPt6jksaqERWrjJ6zjmxgjctMJnHvtCzoHKPdNbwwsgBiUhi0NGTjk2iP5aud7x03yaBgAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:29190",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:29190",
+        "predicate": "label",
+        "object": {
+          "lit": "trinucleotide repeat containing adaptor 6B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29190",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8eab725e1a525d30900ee522cc8d160674d35406a6e5c79cc63b365443461fd2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29190",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q13.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29190",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:753ea24986b311202b1a13c79dd128758ef09fe5e20e141f0b895153e1eaadb1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:29190",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000100354"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/29190",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:bca73bda98210c6aaae119821b3212c6c911093a811bdde2d11710230be013d5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4d6875c52de14f26859d058446d56ea8",
+    "nonce": "7fc9efba28e5d4f5f7172557427a20f8ab94966904d330778cfb1fbbadcd8ca7",
+    "expires": "2026-12-01T15:21:54.598Z"
+  }
+}
