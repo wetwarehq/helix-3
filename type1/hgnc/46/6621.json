@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6621",
+  "root": "3891731362781dfc668eb1efdb8325f77369e90fa650de04aab5177350294128",
+  "step": "7bf542e6bb35a453b27bc6b783485d125cd0b42f8ac1e78d26ddcbf230e59fa8",
+  "receipt": {
+    "success": true,
+    "transaction": "3891731362781dfc668eb1efdb8325f77369e90fa650de04aab5177350294128",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1c871e2ae02be6decdefeae46601d31bf12b394b9f076828b27e470d93f2a0b8",
+            "id": "hgnc:6621",
+            "root": "3891731362781dfc668eb1efdb8325f77369e90fa650de04aab5177350294128",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:55:50.677Z"
+          },
+          "sig": "ClPD9EYNyCnKHSylrWgn_odkhI9wXNNWcL5XkLI_8zJ2sXhKC_aKr-Kn9K5A306ZXqxi85gAif6siNfLK0zGAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6621",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6621",
+        "predicate": "label",
+        "object": {
+          "lit": "lipase E, hormone sensitive type"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6621",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ecca2f5d52eca33f25774a9c9bf169293deed5e9595c0f229dcdddf0e9aad35c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6621",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6621",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:dd2d13c54de19917b418cc102221746a3caf2b913cae0a9c86cf1282a60cf9af"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6621",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000079435"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6621",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7220b83b26da0734d8b5bdedacde9f9c16bec72e010b609d7bcfefb4c6a272ae"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1df24284eb904ff0b36edda07115dbb4",
+    "nonce": "1a3082a96599f3ccfa111b3bfc1b6385dedc03c274b6a3e41e2a444cd058a603",
+    "expires": "2026-12-01T14:00:50.246Z"
+  }
+}
