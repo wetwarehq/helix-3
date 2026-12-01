@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:33789",
+  "root": "6b3128ee63028cc739c64bc296402a45b6a4c0bb64e196a3dc8b706ff150cab1",
+  "step": "a0f6e562d82b0ca124887822f3440964a64c048f95d9babaa30768dfc841b728",
+  "receipt": {
+    "success": true,
+    "transaction": "6b3128ee63028cc739c64bc296402a45b6a4c0bb64e196a3dc8b706ff150cab1",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3b4eb675f050a9088e450b8fee5f43c57b92437f284e06e61a14bcd6a9f544ce",
+            "id": "hgnc:33789",
+            "root": "6b3128ee63028cc739c64bc296402a45b6a4c0bb64e196a3dc8b706ff150cab1",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:35:05.434Z"
+          },
+          "sig": "I8_-6VMHvP3Eg0izbXMFNpjDQXI4iFU1cwEhRo7REmUfW_7qsDIZNm7IoWbxfes1dATXhjdkiSFBbOGeMomzCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33789",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33789",
+        "predicate": "label",
+        "object": {
+          "lit": "colorectal cancer associated 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33789",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:cf21955dd95a48b7367475d94ab6d131c962bb354f32421242b1617deb8e9c53"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33789",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q23.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33789",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:611146b38f40c15caffe11f33ec127c74a27c3b3472fe62e257dfc64b5d31896"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33789",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000196167"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33789",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4ededea1b0345dc3a7da06d47eb8c8f7fe82043bc3188ad8c8be833ca043f8a2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "77da4370d41249c2b7ad9928cd7a9349",
+    "nonce": "5d37523ffb570df647bafeef19f99317735996b3aa90baf31acb8ffc4d8d20ea",
+    "expires": "2026-12-01T15:40:04.966Z"
+  }
+}
