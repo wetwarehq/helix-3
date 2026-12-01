@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4182",
+  "root": "07755fba14984c0d078d89d01a6e248bf5fbb9ea0b35ecbf8cfbbe5f53f7ee8b",
+  "receipt": {
+    "success": true,
+    "transaction": "07755fba14984c0d078d89d01a6e248bf5fbb9ea0b35ecbf8cfbbe5f53f7ee8b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "60d529b75d6e60dd9e150c69561c6a6b1e6c454a58a0f6e121b513f9812886f0",
+            "id": "hgnc:4182",
+            "root": "07755fba14984c0d078d89d01a6e248bf5fbb9ea0b35ecbf8cfbbe5f53f7ee8b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:35:46.138Z"
+          },
+          "sig": "--8huMmBM2AP-hqdEOWfMxnrFwtw07V5ggCLHPctk5NDntC_LtHRPyhdibdh3h-MSurYnM5oEnttU6wHpHkFCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4182",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4182",
+        "predicate": "label",
+        "object": {
+          "lit": "guanylate binding protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4182",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:b650bb38cbc4f35bd4b62db8750696f3c66f7465594dd16a472da2a2037b2a90"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4182",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4182",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:a22fdf1e5e56c3f87f558d04b03816641bc20650b5ef9d36ec8406fa09e54506"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4182",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000117228"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4182",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:73ddd4b21730c565241814699ac904ed5b3100773a95d287048169c1efe19722"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5d50f5b29706478ca9a9d89bcd8e623a",
+    "nonce": "24c02d6c2e3083f012a83887575af692b21a66ad207a6e1026c4eca0259de242",
+    "expires": "2026-12-01T12:40:45.727Z"
+  }
+}
