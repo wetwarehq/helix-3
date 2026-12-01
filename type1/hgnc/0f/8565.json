@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8565",
+  "root": "318cf02ff4cdfaba5d9b48009706900d97ffa2586d6463616f23bd8e735ba7bd",
+  "step": "16f927969d3d0402011af1c875c762c0cf405100052a736f61e7339c8eb23f09",
+  "receipt": {
+    "success": true,
+    "transaction": "318cf02ff4cdfaba5d9b48009706900d97ffa2586d6463616f23bd8e735ba7bd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0e83a589ea42e1dc7e8eaa033cb1199d70711abae07e3ede80bf19217bf9883b",
+            "id": "hgnc:8565",
+            "root": "318cf02ff4cdfaba5d9b48009706900d97ffa2586d6463616f23bd8e735ba7bd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:25:50.723Z"
+          },
+          "sig": "1CqnRF9N13H1iZxm4OntFtx9AYWNCIJ2Q5_unD3By-gX9XLtY3X2S2Sle-FH1IMkGjM8Ee1hvaDk00YO1jM7Ag"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8565",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8565",
+        "predicate": "label",
+        "object": {
+          "lit": "poly(A) binding protein nuclear 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8565",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:57fe08479ae0213c46177c1e51717fda992cb9b04913748175444e9a27be8f60"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8565",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8565",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:59d3b7d7f37395d54dccf29132a7db70b31c87d2b915500608d81eb22737ef7f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8565",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000100836"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8565",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2ed3c9c13452904cd19d201004e475353d463ae1a3be958293503153eb15f342"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b8e6bb0e808f422cb2f0291a19d0269f",
+    "nonce": "2e173bb880479d11e0072e910902a69f0ce4bb98753a5c875b7f66d7bf2b7f4c",
+    "expires": "2026-12-01T14:30:50.356Z"
+  }
+}
