@@ -1,0 +1,68 @@
+{
+  "page": "hgnc:427",
+  "root": "94ccb1f01d824e8c46341bb1118293fa4ec89b0408e03f76931e44f8186645fe",
+  "receipt": {
+    "success": true,
+    "transaction": "94ccb1f01d824e8c46341bb1118293fa4ec89b0408e03f76931e44f8186645fe",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b79614a5b9a56dc7086afe4c1b0fe3dd152c9731de7aa16999dfb16f31c2525d",
+            "id": "hgnc:427",
+            "root": "94ccb1f01d824e8c46341bb1118293fa4ec89b0408e03f76931e44f8186645fe",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:40.581Z"
+          },
+          "sig": "-gdBrEGWh9iKPV8OPOV2PB81IMCJj1S41zqFZ3S4PKqpbc4Z8W17Bd0TcdDeZSX48ZhrYzMBrutFKlwQXceCDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:427",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:427",
+        "predicate": "label",
+        "object": {
+          "lit": "ALK receptor tyrosine kinase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/427",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:20c5e83c45aa4cb59a5c3431d7831fff287b2a00f2cc69d91afce75d9c34d70f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:427",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000171094"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/427",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ede655ad3efd8942d49bb528ce168b7dbf0b690b63faa35dd8719c9b391d7706"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "01c4880184df49e49f932de33d9ed3e9",
+    "nonce": "9b5f02486660932de8363aa1b758c568860cf5d2cf1c42bbf87c7d9e5a047fb7",
+    "expires": "2026-12-01T12:31:40.177Z"
+  }
+}
