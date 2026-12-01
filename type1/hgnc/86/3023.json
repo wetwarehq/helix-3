@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:3023",
+  "root": "79577b69c6bfe2f7caa6ef064898c0a85be849887df0de59350384c2725d54f0",
+  "step": "ffc620578f6f8d3855c2ccb79acfc85d962f4dec212ac4df9fad6ee4f25526fa",
+  "receipt": {
+    "success": true,
+    "transaction": "79577b69c6bfe2f7caa6ef064898c0a85be849887df0de59350384c2725d54f0",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9c0b147aff3d22646408756d6da7d6217a76330cdf067940b6e4757625cc75b4",
+            "id": "hgnc:3023",
+            "root": "79577b69c6bfe2f7caa6ef064898c0a85be849887df0de59350384c2725d54f0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:41:09.230Z"
+          },
+          "sig": "m6NapKDsBVNiszRQ5yI4L8LNb1HLPkTLaNSxy457ZJES2ptle0m1P6aRJeoSFxrnCF5FFWAvSqGEfdgAWyu8DQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3023",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3023",
+        "predicate": "label",
+        "object": {
+          "lit": "dopamine receptor D2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3023",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:829a2066656cdadb6416e842528111ddacd86b15967d3df9f55ea9702467a82e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3023",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q23.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3023",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8fb983854b1bee0b69777c46783ff87d495721f1fc2b3f25ffefc83abb775a06"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3023",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000149295"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3023",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a1986263717537199597dc401fcaa3cdb06635c7aef7007deabea6cba1c3920c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2ffb5d8c782d41c5a5ad3fd6fb1d69a9",
+    "nonce": "9512eb581b5d96e2a65238bd45f8f255a2e3d920067c24528e04e8977ff5b7c3",
+    "expires": "2026-12-01T15:46:08.831Z"
+  }
+}
