@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9202",
+  "root": "9185c211068826bab8f7940f7e01bc9512b6da65ca58ddeff17e8ddb3009667d",
+  "step": "f7de2f6ab6a9267edff7a3e6ed09c97907644c5e4835d2f532a92e5d018df225",
+  "receipt": {
+    "success": true,
+    "transaction": "9185c211068826bab8f7940f7e01bc9512b6da65ca58ddeff17e8ddb3009667d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ff146833c4c73205fade0f887d1743069eb85d7e0e899883e173eb31dbeee210",
+            "id": "hgnc:9202",
+            "root": "9185c211068826bab8f7940f7e01bc9512b6da65ca58ddeff17e8ddb3009667d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:31:02.361Z"
+          },
+          "sig": "l50eIdM8ch4cgJY4w7i_7pti8Bt6htSijxC8WeGS8JryQSIWjj26Ki03la1Vvj3MrAKC8mi9o0YloxxpN3GACg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9202",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9202",
+        "predicate": "label",
+        "object": {
+          "lit": "protein O-mannosyltransferase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9202",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:17d816de88d6ea9fa93cf0e5fee3d2c08d7b473fcef168e839c31bd723792f72"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9202",
+        "predicate": "located-at",
+        "object": {
+          "lit": "9q34.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9202",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9037a1b25e4637277decfb30e7a76862c5ddbb1b44cd4cc6b2ae43b81ee5e042"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9202",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000130714"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9202",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:929675185f42ddd3010f907cf9e72c631fbe8632c0616f744f68b612a342e6b0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2dd06d0792dc4c2ab54c0b71cea74dc5",
+    "nonce": "7b9478963c739d02907b6b7d34c50e71c90b938783990beae478114d596c76d8",
+    "expires": "2026-12-01T14:36:01.959Z"
+  }
+}
