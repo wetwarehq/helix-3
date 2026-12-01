@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:23788",
+  "root": "b226dad9755675728e03af640d44ebd202c9f620cf0f12d0379e78bc2771a2bf",
+  "step": "cc31afcd2d48ec8cdac9f05931ec8c815c5f2ef80cb55ea1ac08e4bec064ca22",
+  "receipt": {
+    "success": true,
+    "transaction": "b226dad9755675728e03af640d44ebd202c9f620cf0f12d0379e78bc2771a2bf",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "236995ac00ad943ba4df9085091fe7b9ab7d629863198d60e9905843f065205b",
+            "id": "hgnc:23788",
+            "root": "b226dad9755675728e03af640d44ebd202c9f620cf0f12d0379e78bc2771a2bf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:32:18.789Z"
+          },
+          "sig": "y2q599Mcfj8ROalH07gqf3roCiuEA_h_AJOo8AISxMm99LVy7jGSrSH6Bl0QV_IEUjBAjf126s8tFOQMsDpnBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23788",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23788",
+        "predicate": "label",
+        "object": {
+          "lit": "protein phosphatase 4 regulatory subunit 4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23788",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:aaf7a9f2317ac5e50246f72f4777c872539095431bbab0cd9f0f5b606d959746"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23788",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q32.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23788",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:27bfdf5d17525601c4e522bb8eca221beaef7d5cace38bcb06d2a4c34054615c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23788",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000119698"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23788",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:85270053acbe0f02455de29561643f27f6e2512d0776c6b3fc43738e001c81ec"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "22730788b5824b7c916449671cf9f999",
+    "nonce": "7d50dfa9076051c4af6c4f33b96a1493a8a54c65ee36d54be29eab10d8820ff2",
+    "expires": "2026-12-01T14:37:18.359Z"
+  }
+}
