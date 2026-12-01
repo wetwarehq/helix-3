@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9305",
+  "root": "bac5b6281f529dd1103ac20f5e2628d43bc363d9dfa1827423c5952840401191",
+  "step": "afc21e5362563298f5d1c21d362061bb2911ba8c2b97fcddbde6dd4fa103dfbb",
+  "receipt": {
+    "success": true,
+    "transaction": "bac5b6281f529dd1103ac20f5e2628d43bc363d9dfa1827423c5952840401191",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cacd10fc143f1ba03d40daffda75f3fe95137516a1119571e540c0991c7b1693",
+            "id": "hgnc:9305",
+            "root": "bac5b6281f529dd1103ac20f5e2628d43bc363d9dfa1827423c5952840401191",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:31:50.053Z"
+          },
+          "sig": "uPR-mMhWfwNVzhpekk4IEhp67ND5ulh7ka2ih_Ng6F70pU_APo9xPEG9zf0NqeZKi_Yyzn9JbdxJ8Mo5CDbHAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9305",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9305",
+        "predicate": "label",
+        "object": {
+          "lit": "protein phosphatase 2 regulatory subunit Bbeta"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9305",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:74381f18c3e9504ff0288791ff23bd0c933c36899d79be25fb99572514ee5390"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9305",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q32"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9305",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0388616fcec48a7119f300fe4dadffcacf005d9cf3ef19395be415bf9e5428b8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9305",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000156475"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9305",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:fbcf6027410539818818a7acce0e40144ae9e75e348e8dafb333612d55831132"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c5353f9de28e46009cf0d7c0f97b58ae",
+    "nonce": "743aabeab121b706879a82a23497b6d4194da0a2c6daa020e8943998032ad600",
+    "expires": "2026-12-01T14:36:49.589Z"
+  }
+}
