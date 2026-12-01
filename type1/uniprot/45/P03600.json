@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:P03600",
+  "root": "cd5a9efa4dba112ab02381318cd0cab1d4508d4c820492646f20ae9cc2fb3785",
+  "step": "f691162b083c5a9cf6bceeb35d19444c68c67d6a116810c082624e75e493fa5e",
+  "receipt": {
+    "success": true,
+    "transaction": "cd5a9efa4dba112ab02381318cd0cab1d4508d4c820492646f20ae9cc2fb3785",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "81aeb7fa1840cc73b579c3cb5d38c0f7a5d837b1e30f760945300f180874dab5",
+            "id": "uniprot:P03600",
+            "root": "cd5a9efa4dba112ab02381318cd0cab1d4508d4c820492646f20ae9cc2fb3785",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:47:43.039Z"
+          },
+          "sig": "JwrrFxLQqOnIGXrkTx1r50fbE0yUVBxL1XQePByLqLlso5kt0RGmA3pMJ5YXlVj7hT6cW7OPulGws8uwE_zuCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:P03600",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:P03600",
+        "predicate": "label",
+        "object": {
+          "lit": "RNA1 polyprotein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P03600.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:5088e06128c385b75ac4f55fd6606eac52fe00f5d8ca54fe78ea09ef90f7528b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:P03600",
+        "predicate": "length",
+        "object": {
+          "lit": "1866"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P03600.json",
+          "field": "/sequence/length",
+          "digest": "sha256:bd54ada8575526cdb3df5a6357270fdf7a4bfd6f8ed8ece88cba7e9342e6b02f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8c26c48872154fe1bf02033ab8ebbc09",
+    "nonce": "2e99e0f83c1cbc043958b50a8893c4a8d928cd1e9e4cef292a0c2bdb325d0072",
+    "expires": "2026-12-01T14:52:42.088Z"
+  }
+}
