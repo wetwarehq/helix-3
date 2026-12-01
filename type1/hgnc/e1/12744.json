@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:12744",
+  "root": "8bfe64979e299a1b2fd8e446b12261a2613236149170a36f2949a7c66a20a902",
+  "step": "8d7712b7fb1777df212f3586cb844c54d344803ab3242c5c23dd8ae3a8336816",
+  "receipt": {
+    "success": true,
+    "transaction": "8bfe64979e299a1b2fd8e446b12261a2613236149170a36f2949a7c66a20a902",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "08a58b592961f5f7d612a26fb8fffcd384f8772cad2042c4ae0a48dc2940699e",
+            "id": "hgnc:12744",
+            "root": "8bfe64979e299a1b2fd8e446b12261a2613236149170a36f2949a7c66a20a902",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:13:48.392Z"
+          },
+          "sig": "B5PAuf3A_ecBKACnkvC4Hd77r8Yl7irYjqW8tacDM9gnouwFxkawNHlAZk7NbccXbwxMJ4BA0s9YsxiYyFqACQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12744",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12744",
+        "predicate": "label",
+        "object": {
+          "lit": "MLX interacting protein like"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12744",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:349dc53d71b963145992ea291d5fef38c029a09b02b5e6c991b4a2c63fb0eb41"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12744",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q11.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12744",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2be49bf7719b94c1487841aa0debe25ae99b24219c72c34ce4961c456f661e2c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12744",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000009950"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12744",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:124061ea99fbec5c3ba009957f4a128054e4c8ed3796957457d274dbfa72c1a5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4a5271076b9a42ed9371a345691680e9",
+    "nonce": "1cc57fe32dc7ec58eac31f29f3aa819b1241dcbc83eec2717064aac57d87679e",
+    "expires": "2026-12-01T14:18:47.974Z"
+  }
+}
