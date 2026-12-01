@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9700",
+  "root": "bb34fa0fc9227ca6726b80a503eb9e70f464dfa91d8d8fab616d1983652fe88b",
+  "step": "63b6624ea0ebc67201904e2e860d965fdbbe44b2d6aa18dbd329b24e42b70445",
+  "receipt": {
+    "success": true,
+    "transaction": "bb34fa0fc9227ca6726b80a503eb9e70f464dfa91d8d8fab616d1983652fe88b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7978b3537012c8851441be9e9711c6d34f34b1847b490f10954a32af307274c9",
+            "id": "hgnc:9700",
+            "root": "bb34fa0fc9227ca6726b80a503eb9e70f464dfa91d8d8fab616d1983652fe88b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:31:23.716Z"
+          },
+          "sig": "To7Wxigfd_d8mUCu5lsf2f389JT8XaWNOoXHz461YgmMcBdeuVGB_MNYE4txGuwFOHrOyRcmcyQENMquLChfAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9700",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9700",
+        "predicate": "label",
+        "object": {
+          "lit": "immunoglobulin superfamily DCC subclass member 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9700",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:84ac7b684f68afe02a83fa0803a416ab71f73e7d90f176f016267e48fd32e383"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9700",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q22.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9700",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:032ded1d9231e30b6aa31247343454aa27687706089d6d2d005b5d79c7d35adb"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9700",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000174498"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9700",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:759c5322c09f24b23ab93bf347632801bb5d5c5e62dde64b716d619c7f5f01f8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "aa7e747e39db4d15981c5b872ef024f2",
+    "nonce": "ca6a9257237133ddc9ef16890143e0dcdc509fbfae61e156b04e1e7c6be59733",
+    "expires": "2026-12-01T13:36:23.311Z"
+  }
+}
