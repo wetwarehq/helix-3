@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7002",
+  "root": "937ae23af2bb5673106cc0f1a1a8727f4216106a0531a65abf115dc1c7fb7350",
+  "step": "b3dc5a992e5fef25eb68ab201fbc5abbcbd6c1fb7728c04d1e8d8357a3f3edf6",
+  "receipt": {
+    "success": true,
+    "transaction": "937ae23af2bb5673106cc0f1a1a8727f4216106a0531a65abf115dc1c7fb7350",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "036a188f874c596df1cd6488c45cc4f1301a7db1628a3b668deb1c5b19565bf2",
+            "id": "hgnc:7002",
+            "root": "937ae23af2bb5673106cc0f1a1a8727f4216106a0531a65abf115dc1c7fb7350",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:06:20.730Z"
+          },
+          "sig": "xPk2TNUyho411qeeysAAxYxWhqaPS3sHEEDLT6EnFwy8pMlbTWILow1sfusGPZp3h9qbsi9lETAviEQuvCAXDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7002",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7002",
+        "predicate": "label",
+        "object": {
+          "lit": "Meis homeobox 3 pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7002",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:56d46de935e389fa862e1935a1e0a64f49c6fb1b6ea3d10079e205cd9b636700"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7002",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17p12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7002",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0d5f0bbf5b05944712255994f9b8cc82aece05349fc024573210abae1e8e937c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7002",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000179277"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7002",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:095b64bfe29e0bc49147ee74857639440426edf05c72458b923efba32a1dabe8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "367adf4dcb2240ca8e1d466e39172bc9",
+    "nonce": "09b7d82b8ef3f0cd2185d3336f88b87f911283b6bcc16598b7d7d0fbb096ded8",
+    "expires": "2026-12-01T14:11:20.350Z"
+  }
+}
