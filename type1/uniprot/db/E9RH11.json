@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:E9RH11",
+  "root": "66bb624a9ce57a94b623026a0fe8f2ad808e2305f1d547fc835070129133aa3a",
+  "step": "1eb72d8b3956ed57449e526b2439e3d8adf72a62ec3775914863660caf59d59a",
+  "receipt": {
+    "success": true,
+    "transaction": "66bb624a9ce57a94b623026a0fe8f2ad808e2305f1d547fc835070129133aa3a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1c8677257fa40334246f54218a672e21edaf6fb7f3ff10600d66698a2026eb55",
+            "id": "uniprot:E9RH11",
+            "root": "66bb624a9ce57a94b623026a0fe8f2ad808e2305f1d547fc835070129133aa3a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:40:59.464Z"
+          },
+          "sig": "LWKRNK-rexCaLssuimmXYlnt_xiXkyA1hUItsRTTsPybhHFQdfnEbDfljRpy1BGkrvyOfdWWlxzCU26cEwpIDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:E9RH11",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:E9RH11",
+        "predicate": "label",
+        "object": {
+          "lit": "Laccase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/E9RH11.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:e6e5d9e97c3d477cc11a1c51606f00c0510693b9aaeff71c878e3d16cc6d225e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:E9RH11",
+        "predicate": "length",
+        "object": {
+          "lit": "729"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/E9RH11.json",
+          "field": "/sequence/length",
+          "digest": "sha256:509694b0a010c6431900e71b8210521af57d39ce8e64deb365f0a5c6c9a2ef6d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5c588355d52446eeaff9cea8d8fd2449",
+    "nonce": "e90165e4b7de0694fc9e1c27c9edb9b54ec5025ba28f171ac140b3bd848b54c6",
+    "expires": "2026-12-01T13:45:57.423Z"
+  }
+}
