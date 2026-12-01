@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:5203",
+  "root": "09c59b829f8d438ed9d020c1b8781ce5958dedc910b399b55732ca8623495a22",
+  "step": "b8ba4d4dd1913b2123905846677db832dfd79213a6a1b905e870e8776eb39160",
+  "receipt": {
+    "success": true,
+    "transaction": "09c59b829f8d438ed9d020c1b8781ce5958dedc910b399b55732ca8623495a22",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a4d7ed288bf1998859be7a61d7bc53ec399538a1c36bf97ab377fd2c2963020f",
+            "id": "hgnc:5203",
+            "root": "09c59b829f8d438ed9d020c1b8781ce5958dedc910b399b55732ca8623495a22",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:30:21.123Z"
+          },
+          "sig": "IjFucmH9FOuyqJwMXLVmrZX1Mkux8CL58N0owoEZcvlC6JP6aEiFgSkn2Zx71AZF_FxAtEuFnRmFfMkQ3-NgCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:5203",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:5203",
+        "predicate": "label",
+        "object": {
+          "lit": "heat shock factor binding protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5203",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:b36b63c5aba5ea81e090f731da13ae41d99567ef21829415d9f67704bc6803ca"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5203",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16q23.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5203",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3d9b11f5cd20c6a9bc6fc7a58ac5a7a85160dcf3de035bcc2e18d162c862d867"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5203",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000230989"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5203",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:aed771f01238237aca8f44bfb32ec96368e3f56d74242f22c931fb22998b33ce"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cb881910648d41eaa44c942204683bed",
+    "nonce": "176c505fca403b268d28c58e70ff6ab47eae7c48c6441f18ffca04a90d41f004",
+    "expires": "2026-12-01T13:35:20.749Z"
+  }
+}
