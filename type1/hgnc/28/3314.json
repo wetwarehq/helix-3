@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:3314",
+  "root": "b40413a6fe893835c3415937ee33d0793efa501109c4280b5131949a083902b2",
+  "step": "2a7f2aa701572965ee65f734327e9c7c7d6ed24812b4adf5b478a75a766f0358",
+  "receipt": {
+    "success": true,
+    "transaction": "b40413a6fe893835c3415937ee33d0793efa501109c4280b5131949a083902b2",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "76c3c2bb684e3d897170a61ebf44e52741f24bd77104d7cb3c99ced0c36291ec",
+            "id": "hgnc:3314",
+            "root": "b40413a6fe893835c3415937ee33d0793efa501109c4280b5131949a083902b2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:43:13.931Z"
+          },
+          "sig": "6ssdRqp0d38v6cnuWQ_lnIbIxK2UHoMKsvh78mtyk5xUuJGD6y29lTB-CyWK6xm5FLi5fjUdNUjsp16q4FMqAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3314",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3314",
+        "predicate": "label",
+        "object": {
+          "lit": "ELAV like RNA binding protein 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3314",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2f4a35372da165ac9280fb2897b77414da0c99361072925767e793d6ad6e8876"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3314",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3314",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:cad5f35f5111ba7ef9379ef0026e5cc709992d28b63bf1d0940d05fb9e5836a3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3314",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000196361"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3314",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a25685237b398de96b9c2cb8816087357961c279344f11e77e66f71571ea4d23"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "06fbbf2bfbc84559b46d0efb1d28bd9e",
+    "nonce": "e6965b8cd8135b735e0b039287854e4b8e95f6458ee95728aacc0b9a2df15f8a",
+    "expires": "2026-12-01T15:48:13.467Z"
+  }
+}
