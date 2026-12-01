@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10499",
+  "root": "2d3aa3fbdeffd5ec6917b6a90bb0177192eb1edaac033b268ebab1190a9345f0",
+  "step": "ca8636fdf6df2a1c13f83d71e26da08016dca31e9ab7298405e46134e084dc71",
+  "receipt": {
+    "success": true,
+    "transaction": "2d3aa3fbdeffd5ec6917b6a90bb0177192eb1edaac033b268ebab1190a9345f0",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2747f6d006017dba2d9195c18f91350128650fffaf26ff71800f4b335b5202a3",
+            "id": "hgnc:10499",
+            "root": "2d3aa3fbdeffd5ec6917b6a90bb0177192eb1edaac033b268ebab1190a9345f0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:59:17.569Z"
+          },
+          "sig": "hu-ZbJvSnanOMXSIVDXisQ212Sw1wpcm07JtPMUevIGaLhafiWdGeBqFFBEZXAxjhG1ne42Uk7hhJ7qq1ze3AA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10499",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10499",
+        "predicate": "label",
+        "object": {
+          "lit": "S100 calcium binding protein A9"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10499",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d3f893031f9c3d3b54e40607068af64542a1d78ebfb4ca8837cdcc50feae513f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10499",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q21.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10499",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:47c6c951481ee57fb125669685320d529b4aafdf9be1f6f919812d6a49e8cd3e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10499",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000163220"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10499",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:69ccca20e8bd598d2db21f59cd88addf70eb40b383f3e2d8f78aa0671f08e4ed"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cdf43e0954384243bc4810be8dee7c0b",
+    "nonce": "d38ec629709db1c61ba84ad5b71ba48d5f049682e73dacad915956be77b6fbe9",
+    "expires": "2026-12-01T15:04:17.099Z"
+  }
+}
