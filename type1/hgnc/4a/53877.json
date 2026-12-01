@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:53877",
+  "root": "26d5184de21da37912cb46d0b54216de4952700eef4ec31a181db4fe114d6306",
+  "step": "19bbff63d424756c0e38353a9b1529ff05cde94749a61b0782ae615f74fe5b20",
+  "receipt": {
+    "success": true,
+    "transaction": "26d5184de21da37912cb46d0b54216de4952700eef4ec31a181db4fe114d6306",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "62fbfe2a00ddbe61e2ff4638c7346708e97efa0d66f80d913389a63528ea3642",
+            "id": "hgnc:53877",
+            "root": "26d5184de21da37912cb46d0b54216de4952700eef4ec31a181db4fe114d6306",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:24.879Z"
+          },
+          "sig": "4ZASHQC0yQLZUTGO9ntn8_OI0RSc-lK7LZqvJBVH6scY3ZHGqeKL_78DR_v5_D-LwosjGU9gVPVdQeFdt6ZzAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:53877",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:53877",
+        "predicate": "label",
+        "object": {
+          "lit": "membrane spanning 4-domains A19, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/53877",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:15f750527fa49f5c1795b21b60f7b4311d09b9e88a38aea7ed997e53dcb6fdc2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:53877",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q12.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/53877",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:43f92656c25a1ec2b0c50a35413e346d53fa87c488774c09a38aaaa86b5bfe89"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:53877",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000283601"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/53877",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9851eccee1ee3567823f14c4d4d13ae2e35b483ec760a3304434b5b201c90594"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3283e9839feb4b26b105dc988240e13c",
+    "nonce": "1de3d3c264258668442121b09f3ddd0aa746a08026f80371e72bd2428b20c34b",
+    "expires": "2026-12-01T14:20:24.469Z"
+  }
+}
