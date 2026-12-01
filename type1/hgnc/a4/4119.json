@@ -1,0 +1,68 @@
+{
+  "page": "hgnc:4119",
+  "root": "11aaaad364f160711daa49e9f62dbeebbf7ede74f9922cc69726bceacc38cfdf",
+  "receipt": {
+    "success": true,
+    "transaction": "11aaaad364f160711daa49e9f62dbeebbf7ede74f9922cc69726bceacc38cfdf",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2a60bb9f74a270958ea19ee0b4e8922c12b0aeaab63b7db45e4c71a7dab263d8",
+            "id": "hgnc:4119",
+            "root": "11aaaad364f160711daa49e9f62dbeebbf7ede74f9922cc69726bceacc38cfdf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:32:44.216Z"
+          },
+          "sig": "DF_dJ4vmMnMdx84BXRiGWpsmNilnNJfxz1dXJhehPeiGBSB7PpnJyPvi_-jc0f6bcRr1zrOVq3vHbYuEcxoeBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4119",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4119",
+        "predicate": "label",
+        "object": {
+          "lit": "galactokinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4119",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:800026a1a5f846703add2b5b1eefc25838fbc75218e570cb70e45fd08a155781"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4119",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000156958"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4119",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:139413bfc8f196212b334f41b36b482df5f0243162aba0a77f71bf8b4e8c1e12"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c2598ee3b42d4dbea16a939f1d2f9cff",
+    "nonce": "6c11ab0fe915f0b6a949eae0ca327a5c18cc0771d9fcd93fe66f343c2d88face",
+    "expires": "2026-12-01T12:37:43.800Z"
+  }
+}
