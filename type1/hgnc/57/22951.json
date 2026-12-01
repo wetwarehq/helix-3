@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:22951",
+  "root": "615fd6fd473c0293b3dea599af5b5f288a4210536c81d6e2769158243a418eae",
+  "step": "357298e9c5b65985647d071515fe7efacecb8ecc634177d4523f3cc4aa7af09e",
+  "receipt": {
+    "success": true,
+    "transaction": "615fd6fd473c0293b3dea599af5b5f288a4210536c81d6e2769158243a418eae",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fda62d11ece3ed017544f4cddb965adcdcb5901a0a9a3a668d271c9d09e6cb48",
+            "id": "hgnc:22951",
+            "root": "615fd6fd473c0293b3dea599af5b5f288a4210536c81d6e2769158243a418eae",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:02:15.758Z"
+          },
+          "sig": "vvFCmYztVjJCowSdpRopfLrxLL1a6xsne7ejYM6ApQLWRbCVsOEWBunBaAkGVeQlFq5IJLvNIMknifSPeoBBAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:22951",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:22951",
+        "predicate": "label",
+        "object": {
+          "lit": "G protein-coupled receptor 155"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22951",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d2abb4d1de33b6358deadf21ab23ccdf1da314046ae08ea63ed3f1effc851529"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:22951",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q31.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22951",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9f3284067409e93498dbe7d7e0fd557a652b1876f2515a57ac2b06794b39feed"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:22951",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000163328"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/22951",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1b4529abeca344fd23c3f05ab7534f034d056d47130858c160027e836759b9ad"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "acd1d5f9d18740db9412f10a4e7b4e18",
+    "nonce": "394082d7fa36633b566e805f6b69bcb86ac9bd139da725fbfc7e6822bb166837",
+    "expires": "2026-12-01T14:07:15.335Z"
+  }
+}
