@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:19002",
+  "root": "99c4b6de61c4ef22f5f1a9ad97dcf1a67770a0ea04c947510f630c5a777ca200",
+  "step": "93a12d838c4861cce1d82571d7357917d0046422b9cc9cc832324b5d752a35df",
+  "receipt": {
+    "success": true,
+    "transaction": "99c4b6de61c4ef22f5f1a9ad97dcf1a67770a0ea04c947510f630c5a777ca200",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a782c75ae9da6f6acb50c8944f82b537709f402633e5e71ce1c2f8684d3c7e16",
+            "id": "hgnc:19002",
+            "root": "99c4b6de61c4ef22f5f1a9ad97dcf1a67770a0ea04c947510f630c5a777ca200",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:38:21.422Z"
+          },
+          "sig": "quxufzTfG71S1k9olVPrC6nUkK37iZj9Ws4_ci00OLCZ_Z66Z2f2g3KlwadHw8KPq2E-jvYnu765zAihbG5pDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:19002",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:19002",
+        "predicate": "label",
+        "object": {
+          "lit": "doublecortin like kinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19002",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:83b23b47078ed6a9753c35c6440d350bd599a65b0f061282bf4e4bcb92ce1c7b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19002",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000170390"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19002",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d26d439c0cfe6b7fb93db2df584dc4d047147e3ab656a084084178d8c9b2edf3"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4ed1cf679b2e4e5db8fec347e04087c8",
+    "nonce": "e3e94ef9a0c985d4b31a5f6026777c8a4675b519e2bb8138e10f100bd55242e6",
+    "expires": "2026-12-01T15:43:20.973Z"
+  }
+}
