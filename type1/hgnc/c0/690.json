@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:690",
+  "root": "f93d2854ec639b7e6852ba3e314fb2dd212f7f267b154dc12732695bb8cf7043",
+  "step": "12c6301deabe26932b15551b9c6ac3bb1332f8f1d4133bcd31c312a366ce2d13",
+  "receipt": {
+    "success": true,
+    "transaction": "f93d2854ec639b7e6852ba3e314fb2dd212f7f267b154dc12732695bb8cf7043",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1340514953a360f4f232971cd4eb6f2ddd3618cff6ff49db30e1bf14600c351e",
+            "id": "hgnc:690",
+            "root": "f93d2854ec639b7e6852ba3e314fb2dd212f7f267b154dc12732695bb8cf7043",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:41.804Z"
+          },
+          "sig": "ADklXwwrocrJkG0_bypb25c7zzvwBVIr9-6Kz4VCTZe_srSyKu3t1vmiSc_XsCMGxRb7JPGAZr2euzeyJovaCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:690",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:690",
+        "predicate": "label",
+        "object": {
+          "lit": "ariadne RBR E3 ubiquitin protein ligase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/690",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8133d151f2bc693ca7c1e24092e764b12d6ba85dcae5613bb385822141a92903"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:690",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3p21.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/690",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:034f6953c230853380dfa24da94cb1bb7d6dd6c096ffb95d4b2f21aed16abeb0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:690",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000177479"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/690",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d22202b2192bbba7e37b473672cc98e455e87bb8e99d6cb9df03dfea7eb474d0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "726a2973925b4abea6a9b5acc9ebf1b2",
+    "nonce": "47721ea9a9137f7d3b4109f70d76a91a251132b313294fd8b6d03632e5e484da",
+    "expires": "2026-12-01T14:05:41.337Z"
+  }
+}
