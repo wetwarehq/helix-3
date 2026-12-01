@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:O75061",
+  "root": "aea4450e9be1594b488a865286f2ff3977b9e9936e9c777c0e1e2f8c57f47564",
+  "step": "cecff88721a2d3b07ca02d92d0ef1b7c93b6af34ed9e20b30e3ba3c88bf4c74b",
+  "receipt": {
+    "success": true,
+    "transaction": "aea4450e9be1594b488a865286f2ff3977b9e9936e9c777c0e1e2f8c57f47564",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f99f1622ace7c93ea57d4dd90d9f2e187157813d9e17468f4424c03b886db35e",
+            "id": "uniprot:O75061",
+            "root": "aea4450e9be1594b488a865286f2ff3977b9e9936e9c777c0e1e2f8c57f47564",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:25:40.968Z"
+          },
+          "sig": "OxHdrew2hrJxXSaITEze_4A0La5PZXdbRJpl8ZiBKgdoC43wZ4WysXpiq7hcf7OoBbSRoj_7QtV60w_TWhcoCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:O75061",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:O75061",
+        "predicate": "label",
+        "object": {
+          "lit": "Auxilin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O75061.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:c878518aafd2e361cc18e8df42038f0a46345ba21f179f00cb1d0dce9056effe"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:O75061",
+        "predicate": "length",
+        "object": {
+          "lit": "913"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O75061.json",
+          "field": "/sequence/length",
+          "digest": "sha256:1bee34b6262a7777362f96e3dd5635764e820f97bab9772f492397774a38d74a"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e8da346ff8d64811a181181fefb424a2",
+    "nonce": "331348c4d42444cec9c8818fe429b16edf2ace026447ed4b2abcfb192c11d509",
+    "expires": "2026-12-01T14:30:40.048Z"
+  }
+}
