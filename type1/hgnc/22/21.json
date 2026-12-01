@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:21",
+  "root": "f10d5a77cd0beacad5224bb1ce063ee1d657d83c71d6835e30ffb3b1a8023e80",
+  "step": "e3eb3916b6a46232a20b83a8d1acdb3de07f04d7b0f16440fa09977b34fe21dd",
+  "receipt": {
+    "success": true,
+    "transaction": "f10d5a77cd0beacad5224bb1ce063ee1d657d83c71d6835e30ffb3b1a8023e80",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f6f260df663213c32a695ca709497759297c8382bfaa8aa76ec14422e7b8e055",
+            "id": "hgnc:21",
+            "root": "f10d5a77cd0beacad5224bb1ce063ee1d657d83c71d6835e30ffb3b1a8023e80",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:56:22.518Z"
+          },
+          "sig": "f-I5lEs3OmXQFHIYPfIhv2wNOR0WC3FWXm3cooDCFBgj5donHYzN0PTvMdgGaGUZgdtNV3Gw8tVNl0Mk58euBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:21",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:21",
+        "predicate": "label",
+        "object": {
+          "lit": "lemur tail kinase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f9702df3b8963484c67d1d1d748962d09236189d500e025955efbbd3ee0ba9d7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q25.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:38b05a4e92ea398624649dd5be831171f260f54a52a8b9b892f118034c51c0be"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:21",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000181409"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/21",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:539360b75783c3a5e07aa7ab94a7874cc631ebe63a9da1d4054121585b821d89"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1ddec19f981245f4a7664f351a42e382",
+    "nonce": "543f68554c786aef3ab24665f06a7a61d214c3f5783e0c7865a71bcdd5777c5a",
+    "expires": "2026-12-01T14:01:22.122Z"
+  }
+}
