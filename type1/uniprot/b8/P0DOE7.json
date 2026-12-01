@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:P0DOE7",
+  "root": "752f211f8a7da39feb529ab171f59cdde99adf8748de16452823658b1182c12c",
+  "step": "2ea77966ff93d37f510cac17677064754c8b6a282f26eba316ca86b2137f0643",
+  "receipt": {
+    "success": true,
+    "transaction": "752f211f8a7da39feb529ab171f59cdde99adf8748de16452823658b1182c12c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cfec469223d4c682b7f166aa087ee3fff8a0b6e52384aa64cf2d0e7f56a9142b",
+            "id": "uniprot:P0DOE7",
+            "root": "752f211f8a7da39feb529ab171f59cdde99adf8748de16452823658b1182c12c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:16:26.243Z"
+          },
+          "sig": "yPQWAyZzQUI6TeEI_oLed5MGJr4-alBL8fydFbYZ3Ez6qZ7QGVq6j2kBEi9pvP_YYwTRcTm6oB0YQz_AxkhjDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:P0DOE7",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:P0DOE7",
+        "predicate": "label",
+        "object": {
+          "lit": "Matrix protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P0DOE7.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:209c78dee9d0d4615a8b6718cb7fd4699db74c39b90a5692dcc6ba85b77c65ba"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:P0DOE7",
+        "predicate": "length",
+        "object": {
+          "lit": "256"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P0DOE7.json",
+          "field": "/sequence/length",
+          "digest": "sha256:51e8ea280b44e16934d4d611901f3d3afc41789840acdff81942c2f65009cd52"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "055ab4a5f90942b2ad8758a9ba425642",
+    "nonce": "dbba09827625ddcb8314c76726f230c601531e76c0931f840a9b8f89d9eaeeaf",
+    "expires": "2026-12-01T15:21:24.226Z"
+  }
+}
