@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:O75570",
+  "root": "a89bde082ef7fa7dfa5f49448c73c960940bc877b1b83423fdaa2c7729bab67a",
+  "step": "ffbfadb10e50ee021f8b39e9758b41fa545edf434a823702a887b9ab9449f7fb",
+  "receipt": {
+    "success": true,
+    "transaction": "a89bde082ef7fa7dfa5f49448c73c960940bc877b1b83423fdaa2c7729bab67a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3de9bed9c5758830b88676248026c75506524a5998d12ffc8ac1555cb5a8d466",
+            "id": "uniprot:O75570",
+            "root": "a89bde082ef7fa7dfa5f49448c73c960940bc877b1b83423fdaa2c7729bab67a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:28:54.898Z"
+          },
+          "sig": "jvfBqZH7VXHPMPx6rdCggfHXp8SWd0tPRjAbI7GPFZnNsOK-mkczcQSz8PS4_Qs1ZklZjvR_9GfieZyaDvN7AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:O75570",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:O75570",
+        "predicate": "label",
+        "object": {
+          "lit": "Peptide chain release factor 1, mitochondrial"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O75570.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:c730acb31849832decf5a54f9af08930bef4d2f8b56aa67ca2b8314ef277d1d9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:O75570",
+        "predicate": "length",
+        "object": {
+          "lit": "445"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O75570.json",
+          "field": "/sequence/length",
+          "digest": "sha256:0e12831a7047f759733b21f028525039607350b1b1b4fe904595427e72ea0d9b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6e6393f201414c6fb0147cc51210f1bd",
+    "nonce": "bd6ea193c87fa43fd4a405f71d40b150874f56a17b66b948c3d0939c6dc8b4ee",
+    "expires": "2026-12-01T14:33:54.059Z"
+  }
+}
