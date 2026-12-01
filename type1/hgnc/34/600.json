@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:600",
+  "root": "606bc72c7ae4df387e3894e662399fae42d92a5396bb9f1099c96278a4b3f06c",
+  "step": "004cf34bef40f79f3a2a7b3c5f609dc98e5a11463cd922147861c943f958bfc8",
+  "receipt": {
+    "success": true,
+    "transaction": "606bc72c7ae4df387e3894e662399fae42d92a5396bb9f1099c96278a4b3f06c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1d7c85008989d12f3af86c935489f2c1e2fdffa911f6eadbe511c8fdac9fd745",
+            "id": "hgnc:600",
+            "root": "606bc72c7ae4df387e3894e662399fae42d92a5396bb9f1099c96278a4b3f06c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:01.127Z"
+          },
+          "sig": "PycqAqXVX8WfehUM7X9a0Mch7c3_KZsAlXZLyEorj-eTNC_oJ640UGGfnEW8_RBZzzHPOZWR0JzVXYFI6bzGAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:600",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:600",
+        "predicate": "label",
+        "object": {
+          "lit": "apolipoprotein A1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/600",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f3fd28f485b0ba17e159abf300b46475b68f1d32d0d18c6d243507c90aa428ee"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:600",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q23.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/600",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b8bb79fa7f69bba30d73eb061e81517f1499379968521a1306e1d1bb2d61d820"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:600",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000118137"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/600",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f40b373767aa221f9c9d36f9b527ffde8be8906b8e58796c4d17577fe01f8d90"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "57be024ded0f47b3af0eb4b3cf10844b",
+    "nonce": "adfb27c577a4204e77c2049f5e7257c26227fd82628bd3e4fed9344bceac9c93",
+    "expires": "2026-12-01T14:05:00.596Z"
+  }
+}
