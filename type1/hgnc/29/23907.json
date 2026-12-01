@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:23907",
+  "root": "c918091c003ebaca3620b5d9dd820a64bd7c6625fed59e06c69fbadf2465fe10",
+  "step": "1a97989d8abc1790fbae08a66d930068dab672e01a9040720e4bc3e2ca40de04",
+  "receipt": {
+    "success": true,
+    "transaction": "c918091c003ebaca3620b5d9dd820a64bd7c6625fed59e06c69fbadf2465fe10",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6899d31d5cb580e4e9547699ddf030c716cac036852f0e9d5bc2280d13dd807c",
+            "id": "hgnc:23907",
+            "root": "c918091c003ebaca3620b5d9dd820a64bd7c6625fed59e06c69fbadf2465fe10",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:21:15.012Z"
+          },
+          "sig": "hMOUnel3URiVSiaZW89j968hdggK4xocqfMP6poxa1GCWv-ygqx7EJecxwGlxMioxjyXiISDlrIwCTA1amk4DA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23907",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23907",
+        "predicate": "label",
+        "object": {
+          "lit": "testis specific protein Y-linked 5, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23907",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ae8d226e2aae320da16c739be7d530c90116e729d028584e7237ed88993ad310"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23907",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Yp11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23907",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:cbccc208191c1266cda6aad98b3c3c9b4d67d2c192e425851dd7a81aa478ab97"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23907",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000225685"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23907",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:73e368e55db5e82a9af1484eb5bb4ef87c337a3fde51e074a4b4de092a888513"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "48f4a5fd2c624927b7ab63c4d1ad593f",
+    "nonce": "5e840ebe790ebacec34b216b24957cea6032da23a80861cec48bffa57c7dea17",
+    "expires": "2026-12-01T15:26:14.481Z"
+  }
+}
