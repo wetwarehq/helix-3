@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:13931",
+  "root": "1cc4a24b4220650db5828a0b93dffd055cf721ae6a03443e26002033378ce12a",
+  "step": "ba4c07f1efc530b3af6dc235aea064e5f3407ff260d19a1b0a437fe445b26620",
+  "receipt": {
+    "success": true,
+    "transaction": "1cc4a24b4220650db5828a0b93dffd055cf721ae6a03443e26002033378ce12a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "90655f18a650541dfe19b342c865c906fe0f00f239ca75144ed94cebc8b1f56a",
+            "id": "hgnc:13931",
+            "root": "1cc4a24b4220650db5828a0b93dffd055cf721ae6a03443e26002033378ce12a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:03:20.742Z"
+          },
+          "sig": "NWApuJ400RTU1tfT9cjH2z4GmNjY9CJH1qCKa4ZB3lEbaempwRHqfpdQMsrMZPsUhXqe1mjqgzx3WYKzAzMDBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:13931",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:13931",
+        "predicate": "label",
+        "object": {
+          "lit": "lymphocyte antigen 6 family member G5B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13931",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:bbe3c54e996bf94ca38cf40dc9d3405a122828efc774481ed6d8dc1e7a38745f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13931",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p21.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13931",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:991d24274ec9274c8ff5e0cb6a963fbf4d0a36ec2fa8b8af52011fc7319507e9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13931",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000240053"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13931",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:30697c11e8456bd3ff9c79cb2f69310c14ad9fe3b1f6ca889ba8be1bce0137ad"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fc37e96a67344ef38beaae051c9e9222",
+    "nonce": "7ba67dee85010ed26209745ef13883c3538f0d885a9e804b7a660388a157d087",
+    "expires": "2026-12-01T14:08:20.341Z"
+  }
+}
