@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7486",
+  "root": "d052e220154786d7b8fa337e4dc91b074fdb4ecbf84900ef6da4d7effae6d600",
+  "step": "912c5ad127789ead8edc78dd87e769704f0796dceae3f0180704325aafaa0695",
+  "receipt": {
+    "success": true,
+    "transaction": "d052e220154786d7b8fa337e4dc91b074fdb4ecbf84900ef6da4d7effae6d600",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "b5baa5086c0048173e67c9ca3216c140df1b12460e0958114a8f7d6cb8046f7b",
+            "id": "hgnc:7486",
+            "root": "d052e220154786d7b8fa337e4dc91b074fdb4ecbf84900ef6da4d7effae6d600",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:29.287Z"
+          },
+          "sig": "ogCrAExgUWoZVlC38aVcCYTILx_8FFQktGvUcwX3dQmTGmw_nPQOND2RtWO5_aRbT9LCy3j-NFnQpZK4oY5TBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7486",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7486",
+        "predicate": "label",
+        "object": {
+          "lit": "mitochondrially encoded tRNA-Gly (GGN)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7486",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:cc40c203c6f36cbf0db6d5474e9c99828068c1e17d3d9b64a3d130a1c69ebb21"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7486",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000210164"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7486",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e6897da36b5f8b92c7d71c5e79488a3b486a2f9d59eb2f2a3265b32a3cf5d0dc"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cdc920c56dcc4f4dbd5b207bf3fe011c",
+    "nonce": "3a9d4bd45914a91f2106b39a748d55621f3423c8824096ffc84de379f0e7146e",
+    "expires": "2026-12-01T14:20:28.573Z"
+  }
+}
