@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:42392",
+  "root": "c9da990b9337886d38621d57aa846b2bd6c53667990b99ad7a0371acd6620027",
+  "receipt": {
+    "success": true,
+    "transaction": "c9da990b9337886d38621d57aa846b2bd6c53667990b99ad7a0371acd6620027",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "834aafaaa4ce7d08e300900c79e2bb85e17bae9799d63d43ec63404cb0f57705",
+            "id": "hgnc:42392",
+            "root": "c9da990b9337886d38621d57aa846b2bd6c53667990b99ad7a0371acd6620027",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:27:51.313Z"
+          },
+          "sig": "geIN5pIUF48RkJeO7iihovV417BAo78cm6IQdeaYHKzmYpXUxr_UlYslY0Yac8nBsJGQI6K_d4Jvi5OPtSHeCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:42392",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:42392",
+        "predicate": "label",
+        "object": {
+          "lit": "family with sequence similarity 86 member C2, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42392",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4a4a7213f7426d1b5a7f5b07404ccfd9c63680fa2353fe038ccaf2f473455898"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42392",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42392",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5ee88c62e4ba05bfe1939aca4a5e616bf2467be506e7b3c94d2902043c3b3c0a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42392",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000160172"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42392",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:2ecc2d7b374ccecadde4b33cfc1d57d24f012e88190d3b940fa07110ed2dc165"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b1295d485485476881bbdbd7f45d49a0",
+    "nonce": "a8549eeb74e355b96648fb8bf08938853b291b045eaca40be5facd5f5ef32b7e",
+    "expires": "2026-12-01T12:32:50.946Z"
+  }
+}
