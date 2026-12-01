@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:3345",
+  "root": "2ddcc0d7910735850285c35598e6b28363dd00a732b755386fc19e2cf4eea427",
+  "step": "4496c474956e3f66b2f2cb4f2ee9be41817cb5dec94449c1969af89c89512031",
+  "receipt": {
+    "success": true,
+    "transaction": "2ddcc0d7910735850285c35598e6b28363dd00a732b755386fc19e2cf4eea427",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "abdfe4a901fced06905be17ac4c26f4fb73b77393bcb42c58efb0cefec5913ed",
+            "id": "hgnc:3345",
+            "root": "2ddcc0d7910735850285c35598e6b28363dd00a732b755386fc19e2cf4eea427",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:43:57.484Z"
+          },
+          "sig": "e9zx1dKewKmNKfqYMretpyM-uOk7o-7HyMGyHNKeIc7g1bwVFXMIawQiEWoRJmIdSaKn5q_mnHWn4wP82j7aDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3345",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3345",
+        "predicate": "label",
+        "object": {
+          "lit": "ectodermal-neural cortex 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3345",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f6a71b694d57695738c0547ddd27b3d298aeeb52406cf541b04725a435e1eefe"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3345",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q13.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3345",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:9595ae4d829e7dfaab49c8f77ca433de14a5aa33907b5e1050b5fd829ca6e10d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3345",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000171617"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3345",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:28b53ff9e3cd131bc29830db74191ead3d3ee13fc6774fa9809480560679f330"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "79506a45f54a4691a4594cb17daba457",
+    "nonce": "12cdba06a0c84928f5155031dee7fc5406d86baaac38647b5b41e138c00e4454",
+    "expires": "2026-12-01T15:48:57.091Z"
+  }
+}
