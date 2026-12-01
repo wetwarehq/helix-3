@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:33340",
+  "root": "0c24bfa60aa36742d045da3989fb9a9ac6d41c78384b31614204eb81a7c7d8c3",
+  "receipt": {
+    "success": true,
+    "transaction": "0c24bfa60aa36742d045da3989fb9a9ac6d41c78384b31614204eb81a7c7d8c3",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "868e46681aa9078de67da28673417d9946f3b66f472fcb7ee72620fd79b5fc12",
+            "id": "hgnc:33340",
+            "root": "0c24bfa60aa36742d045da3989fb9a9ac6d41c78384b31614204eb81a7c7d8c3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:28:02.531Z"
+          },
+          "sig": "BK6xvoFGTfk0xit69FI6bGovNYoZ0LoQONStPjUc_ZPYSDcQgG8ZTgDRAkjt3ByW1Woqlq6W9328ziOd7YM2Dg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33340",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33340",
+        "predicate": "label",
+        "object": {
+          "lit": "family with sequence similarity 110 member C"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33340",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:050246cfd45286caf0347ae3753b0e517c3ff15fee7d671284bd8b92d13d4fb6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33340",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2p25.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33340",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:37a30c7cbe44de2f8844f30b08ab712c6e6062d9a6d632dfb0ab3834c667fe85"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33340",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000184731"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33340",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9641d6ddd21694452882c228140909f0b5be6c4084961d872226678662288d58"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "49bd459a1a9b4aa88bb13a454a3d808c",
+    "nonce": "de5933673bea99e364b0e0730aac883b45f50a69d6e71a3600b83e83518cf477",
+    "expires": "2026-12-01T12:33:02.115Z"
+  }
+}
