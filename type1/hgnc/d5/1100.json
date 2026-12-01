@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1100",
+  "root": "30ae1249a45c42a426f5e2ee6e973b296bc700e772a91078df15761ccf340fbb",
+  "step": "a17afae0375ea16767fe2d7d2b19170c4baf2db05b4fb3329d675796db9c6ffb",
+  "receipt": {
+    "success": true,
+    "transaction": "30ae1249a45c42a426f5e2ee6e973b296bc700e772a91078df15761ccf340fbb",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c19ec049408d7d5af8279e096e23034ee816a20cce9932fa486ad5d884962919",
+            "id": "hgnc:1100",
+            "root": "30ae1249a45c42a426f5e2ee6e973b296bc700e772a91078df15761ccf340fbb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:35:24.149Z"
+          },
+          "sig": "qkL1KqF7DzKQnXPOCgmKzwNYPcivbLbnmcGe2jG_Du33ytgF8gqGjR7lTo9PevnM3UVuz9E6ifPBxi8_HFvJBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1100",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1100",
+        "predicate": "label",
+        "object": {
+          "lit": "BRCA1 DNA repair associated"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1100",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:08da64dbc1e3523e49f093b5a93c7197113ee723c935fedc661dd65c9a7e0ee7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1100",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q21.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1100",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:984483cb980d20c2644de9b474d4306556f982e6a383601cbbd9618e267bf661"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1100",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000012048"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1100",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:e455058a26cfc8f297c89247c275663030bdd69171acee45c2d9ae310884145f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "7e0facde5fa44c97a885ac43c251fdea",
+    "nonce": "9d83f7ff42311c373667afe23dea24d4573ab54b3ee08b4509c9d264c3d6cd28",
+    "expires": "2026-12-01T14:40:23.704Z"
+  }
+}
