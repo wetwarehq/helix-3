@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9018",
+  "root": "eac192c19ab467868d99542394f0407dc76db882270433f72fca38ec37345741",
+  "step": "3c7c62f9b0c3eb1b18db08846eb0f30a2f5ca3157ccf57f6fdb5459380c35771",
+  "receipt": {
+    "success": true,
+    "transaction": "eac192c19ab467868d99542394f0407dc76db882270433f72fca38ec37345741",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f7a5f3364dcf7be06567d4891452f79b6a008c81582ff050ffcc2f420739dd87",
+            "id": "hgnc:9018",
+            "root": "eac192c19ab467868d99542394f0407dc76db882270433f72fca38ec37345741",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:29:40.891Z"
+          },
+          "sig": "cyvNUF6W2Lgjd-HmbGDW9f8Am1PjY0DdavRZ87l2WqLuUUP4Om7IZLSwI3qNknzF1QnZSQlDnjpxLeJNKPQsAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9018",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9018",
+        "predicate": "label",
+        "object": {
+          "lit": "cAMP-dependent protein kinase inhibitor beta"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9018",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:47589de73182d0ddaf78949e7b56c987d7db00c70f59f742180ce14223c55dc0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9018",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6q22.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9018",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:a9cd06e5c6f320e4af6301d285776710122ff776c717cffffcebcd7eb17488d2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9018",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000135549"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9018",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:67b528bb970982b188f9b35b41d7f0af4e49c981ebbb41b5b9d1156a7685f900"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "92a66eb0ee63490489f0815593462f78",
+    "nonce": "d1f5cbdfa3e8b6746d32b8bb2ff1ae6a91af7dfc7fd900b1f52c8e072d7565f6",
+    "expires": "2026-12-01T14:34:40.462Z"
+  }
+}
