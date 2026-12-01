@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:42010",
+  "root": "9ebb9485d113442e49817a8af43b91176a9deaa7da757fd426651bb334de6087",
+  "step": "ceba2d6fd2dff993d5cca0ecb4433f56e8fc68fbce56b7ecf333313a2f879745",
+  "receipt": {
+    "success": true,
+    "transaction": "9ebb9485d113442e49817a8af43b91176a9deaa7da757fd426651bb334de6087",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3a36768d9dcbc6cfb559c323736f4daa565e74fd3390e417eb076069cdc1baee",
+            "id": "hgnc:42010",
+            "root": "9ebb9485d113442e49817a8af43b91176a9deaa7da757fd426651bb334de6087",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:19:17.643Z"
+          },
+          "sig": "DZaqfPvi3xJSM4hsqHkM1q9Lc6e8IXcc0Zc8bXNTsIxzLmck5yN-kVVvND2yGfa5BJ9RE3yDN8oB37DW8PLGBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:42010",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:42010",
+        "predicate": "label",
+        "object": {
+          "lit": "tripartite motif containing 60 pseudogene 19"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42010",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:a11e4190be9b074695afcf5abe9a22406d922a606716ce0c6751c86cb46a6926"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42010",
+        "predicate": "located-at",
+        "object": {
+          "lit": "13q21.32"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42010",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2a26e0bb0f48f7e2523e6f9f6306954cd72455e2164743085025e1dd268f644f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:42010",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000235737"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/42010",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:25a2509a951bd21362858bce0b2db5edd7ca459fa97818c90a4fd37a100d1cbb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4528f0babcb146cfa03b07cd5f199b0a",
+    "nonce": "a146884a9ed0d9fccbc39c15c41350f4664e006fe1ab90fabcea927fc7a6d675",
+    "expires": "2026-12-01T15:24:17.096Z"
+  }
+}
