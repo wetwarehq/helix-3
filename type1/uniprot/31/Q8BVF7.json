@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:Q8BVF7",
+  "root": "bd4cea216405b8ae1950876990a8a39c7df52bea5683170006072dfb07ff2216",
+  "step": "ded588b87c43089d3281e950fcba38c0cb1832b46058d1845718b4bec6b856cf",
+  "receipt": {
+    "success": true,
+    "transaction": "bd4cea216405b8ae1950876990a8a39c7df52bea5683170006072dfb07ff2216",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d511fb1242cac5fe00180e0dada812ffc7491afb7d69662d05bed2c26019ba64",
+            "id": "uniprot:Q8BVF7",
+            "root": "bd4cea216405b8ae1950876990a8a39c7df52bea5683170006072dfb07ff2216",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T20:00:02.990Z"
+          },
+          "sig": "ozUDbCqAY9cW1skc9LpMSiRhMlMAfbEMCWW0XVIv29ibJgdvrmbaamJYr-0fHYMSKOoJnW1hqyc_NjwBEbt8DQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:Q8BVF7",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:Q8BVF7",
+        "predicate": "label",
+        "object": {
+          "lit": "Gamma-secretase subunit APH-1A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8BVF7.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:d344385e6611fc9187a8f11aad404c0506939494e46b2e8d731240d9856cb027"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:Q8BVF7",
+        "predicate": "length",
+        "object": {
+          "lit": "265"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/Q8BVF7.json",
+          "field": "/sequence/length",
+          "digest": "sha256:768b84ef05f655d57fe22d488451f075365f6cd18a13073466aa826cc0ebdbfb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "aa451608cc4b40309c8edf4fcc08beeb",
+    "nonce": "d726d262b62b34ddef7a84d21c8cb4ae2939e1dc176cc5e52e0d39db92e41e24",
+    "expires": "2026-12-01T20:05:01.925Z"
+  }
+}
