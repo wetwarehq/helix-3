@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:38101",
+  "root": "09dc402596fbc6e00961fd144f2c7252574b4e06c587de74a14ed90be59798bd",
+  "step": "09476ff7786b2db74ed946277e17d01909455c6a4b698dd1da5ef51d41408e2f",
+  "receipt": {
+    "success": true,
+    "transaction": "09dc402596fbc6e00961fd144f2c7252574b4e06c587de74a14ed90be59798bd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "72efdd78e23e14ed158cadb8a9cd84d8e9d95066968887ebde8dfd944da85056",
+            "id": "hgnc:38101",
+            "root": "09dc402596fbc6e00961fd144f2c7252574b4e06c587de74a14ed90be59798bd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:21:17.143Z"
+          },
+          "sig": "FRIr3ejThdInP649EK-uL9ZkspDuoX_NuzxnpTC7jFBj7r7yltWNU19mwEdPSpSoDf9vu767k0kycjMoXXUPDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:38101",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:38101",
+        "predicate": "label",
+        "object": {
+          "lit": "testis specific protein Y-linked 21, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/38101",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:54567b17f30306239a0adf4ffac639e18315e8f6406201509cbad519c0e7cda7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:38101",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Yq11.223"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/38101",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:637cfccb5c9dc425e9ba6c92d34775546fe4ac84eb0a4d506dc3fa9305c8ef5c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:38101",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000237902"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/38101",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:388c35f4f1348f6a9fc26ce02bbfadc751a5ffa19443c2be6f299e1b18f4304c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3cda2776d5c24b9c8431af8b79bbc0ae",
+    "nonce": "d6db16c049125dd53fd4e98d5d68ac4c94e1c2d8bf21de5e3f842828d7ca5b93",
+    "expires": "2026-12-01T15:26:16.493Z"
+  }
+}
