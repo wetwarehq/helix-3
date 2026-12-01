@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9606",
+  "root": "bc5f9d5093627e253467e31199cd7c18b756e266d2ef2922c10e140aed13fd2a",
+  "step": "b9be99c916823706f22ca225c661d5220a823adcff961966ae5e8415fb8e9cae",
+  "receipt": {
+    "success": true,
+    "transaction": "bc5f9d5093627e253467e31199cd7c18b756e266d2ef2922c10e140aed13fd2a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "51c02307be5f0e08e2c8f815ed223b21614686c7197ec81a5965356a7836c90d",
+            "id": "hgnc:9606",
+            "root": "bc5f9d5093627e253467e31199cd7c18b756e266d2ef2922c10e140aed13fd2a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:19.968Z"
+          },
+          "sig": "79Gwhz21sPPfrxGrEZlBUf0vFOyrV4oUzq6K6wHF3paLb78c1RrIT1a3_PF-fWtBQc5xMZPIe7F1rzr_kMmcDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9606",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9606",
+        "predicate": "label",
+        "object": {
+          "lit": "parathyroid hormone"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9606",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5688663cc0906831bddf6e3ebf063dbc3297e433fa7950566ad446c50a77deae"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9606",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11p15.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9606",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:db6a5482116e2387ff9821d3d4b90db2bb930210781779672144de7b3dcc5606"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9606",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000152266"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9606",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:baf968f1fffd111e33d2c4458626603f80f8c51e6bae55bbf882ae2849b6e21c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c6d232b88c7f465f901429db688ff317",
+    "nonce": "cda6f9b0af7bb24bf24316960bc2bfc716998063a0de62b178d01d5b52b076b9",
+    "expires": "2026-12-01T14:42:19.518Z"
+  }
+}
