@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:8001",
+  "root": "3a76bc6902542c8885ade030f3d54aad68ba370f99c316d42e1874ce2d2c6f73",
+  "step": "30f1168d2049aa86da57921456b4d882c7fdf03c4573d44ad6fe93dc0ebb80f5",
+  "receipt": {
+    "success": true,
+    "transaction": "3a76bc6902542c8885ade030f3d54aad68ba370f99c316d42e1874ce2d2c6f73",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7d8ad23a1f47de86d7f79d0cc466d8dd0e67d9477420f736296b1bfe917931c3",
+            "id": "hgnc:8001",
+            "root": "3a76bc6902542c8885ade030f3d54aad68ba370f99c316d42e1874ce2d2c6f73",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:21:28.800Z"
+          },
+          "sig": "UZWQhT-zjZuxWANsWbfZWr5i3Q0AnWIyGzg9wwsW4Owbc_GKbtqRr6KXsqsr7UI0P4tzs8-yHPIcvC3UtTexDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8001",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8001",
+        "predicate": "label",
+        "object": {
+          "lit": "nuclear receptor interacting protein 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8001",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4abe488a47b58254f625211c2422acc6f6cea57082f81a259da5061fa9e00b24"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8001",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000180530"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8001",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0ba0eafeb3d3a3cc39b4ffed0af92f64d759c59871959b278ea3c11f46de09a4"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1aee70af80d94ee29f04aab68d2669be",
+    "nonce": "810f347c71a8c829f8423d6345601bd5998a7665a2830fc78d44bac641551b50",
+    "expires": "2026-12-01T14:26:28.359Z"
+  }
+}
