@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:20565",
+  "root": "c85d7dc2fd4634ef0834112d43087ce275ae3216ee14a01a7fedc08d3da0e097",
+  "step": "54a6cd812739917e67bc8d4f75724b8ea6fa87b665faccc8401548d898c4320c",
+  "receipt": {
+    "success": true,
+    "transaction": "c85d7dc2fd4634ef0834112d43087ce275ae3216ee14a01a7fedc08d3da0e097",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "c2e683701a363621b0c0abdd98ad894b2b4fa264cdf4919252252727cf1cec13",
+            "id": "hgnc:20565",
+            "root": "c85d7dc2fd4634ef0834112d43087ce275ae3216ee14a01a7fedc08d3da0e097",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:56:33.145Z"
+          },
+          "sig": "6rHCAheb68kzTyTIUCSdKD4qBMnIBAyqLt1pEGDPjqqbv-AYcc0W-YHT_vRDDx3FUs0rbtPv9hJctx_VLTz6CA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20565",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20565",
+        "predicate": "label",
+        "object": {
+          "lit": "alpha kinase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20565",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4519b4020dca0a152af89e5cb5c22aa134882692b50fb40fe84ce7b524661a65"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20565",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000198796"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20565",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:db84093006570b17e90f80ee2cf3b8b3cffe3580b943bb88c98b715c35aa8f71"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3ad45cc8197b467b9ac40ae4dd8f7eb4",
+    "nonce": "06f56336dcd54c4b0fc0230909cccf088a470c93224b0493414db213c4b7b768",
+    "expires": "2026-12-01T14:01:32.714Z"
+  }
+}
