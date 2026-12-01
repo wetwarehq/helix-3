@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8039",
+  "root": "210a8debf975e8fec17359566019ace0c02c026412f6f575cc69cb904d1782aa",
+  "step": "13dbf2320c570843d2397def2701ed4475a3ca94836ef9a1639e956375c74194",
+  "receipt": {
+    "success": true,
+    "transaction": "210a8debf975e8fec17359566019ace0c02c026412f6f575cc69cb904d1782aa",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a8263106c0c56daf918ab233fc87b8b7cfa9b787c60be93449f1bef1b5866488",
+            "id": "hgnc:8039",
+            "root": "210a8debf975e8fec17359566019ace0c02c026412f6f575cc69cb904d1782aa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:21:43.528Z"
+          },
+          "sig": "O6AL-9mwBvPj7UR2UaQUwUAFRPcGYVVeJA1dKSVaohC1JWbWrKNCZtG6dElEdOtmF1BRYn1zNR10rCNB4FKqAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8039",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8039",
+        "predicate": "label",
+        "object": {
+          "lit": "neurotensin receptor 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8039",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c3400ba81907c9e98daddb3ba8fd208252c4226af7e9d082cb202e8fdc8fd112"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8039",
+        "predicate": "located-at",
+        "object": {
+          "lit": "20q13.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8039",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5f0757fa0330cde49152481f5c552d90db9a7c364b93ccbd8441875318c5bb01"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8039",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000101188"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8039",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b5743a9cecead7892b6f3345e1d260851b9cad14ca392a68bbdb9b4926dca968"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c4c38c3bbd0b48fc88bfc89f01c579c1",
+    "nonce": "dab5a7de2167e99498cddd801156a807171814bb2c4c87bd5e4fd077ccf69bbc",
+    "expires": "2026-12-01T14:26:43.093Z"
+  }
+}
