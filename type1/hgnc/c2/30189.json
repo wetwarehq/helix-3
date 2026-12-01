@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:30189",
+  "root": "b089054cd5360a3c2ebb5757081477c6fa7496805659f4cf183be75c61df3a8b",
+  "step": "a708941d7aa8b781726a2fcfa78eea674972bd47265c061891674209b0d078a7",
+  "receipt": {
+    "success": true,
+    "transaction": "b089054cd5360a3c2ebb5757081477c6fa7496805659f4cf183be75c61df3a8b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f993ef0ebbd0af3f7c9717038aca9180fd69ece1c4bfe92a6a2aafe5949bcef4",
+            "id": "hgnc:30189",
+            "root": "b089054cd5360a3c2ebb5757081477c6fa7496805659f4cf183be75c61df3a8b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:06:13.703Z"
+          },
+          "sig": "UWhMQ35utwV2rwXhX4SuCIbdO331WkBVBl7A9qagJovdhUjKfZ6_f0CjPzzL2AiVsdnsYaXYPgBD96ZhxEs0AA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30189",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30189",
+        "predicate": "label",
+        "object": {
+          "lit": "GTP binding protein 6"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30189",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f925200bb51ebe2289870fc7b29af7a9df3ef8dfb3b184ee2e3ff4b4d99ba191"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30189",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000178605"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30189",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1ffafd5a7b78ffe738b09ddcaf36629a48750b7db0404f2dcd5873e48a740a88"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "62cef1e3bbf74f57947c60ce380c46d1",
+    "nonce": "e087620c8236c45d551ec2ac077c9f55651aad530863b2d935521a73ed4cc46b",
+    "expires": "2026-12-01T14:11:13.340Z"
+  }
+}
