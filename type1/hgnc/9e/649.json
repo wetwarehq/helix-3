@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:649",
+  "root": "b87b75a958eec18930cf8523f228d4f6e0f91343956df3b059cceac78c0077db",
+  "step": "1c67bbf9e91fe03451f55538313d7d0e000e28d56330af60ee1f2ffd0661f140",
+  "receipt": {
+    "success": true,
+    "transaction": "b87b75a958eec18930cf8523f228d4f6e0f91343956df3b059cceac78c0077db",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f91d5abeddcbe2088abcee1c310fa2d9f0dc8c5b048b45323c17464f6bae70ea",
+            "id": "hgnc:649",
+            "root": "b87b75a958eec18930cf8523f228d4f6e0f91343956df3b059cceac78c0077db",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:16.070Z"
+          },
+          "sig": "EXPVQFd1pjxHowH12VSu3ixiiVF6Bwgt11S5bQG36_ATRaQ_T2edhB7J2-CwWKEjluI2UvacS1fK03XF_hfQDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:649",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:649",
+        "predicate": "label",
+        "object": {
+          "lit": "archain 1 coat protein complex I subunit delta"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/649",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:1b86a008037bf431cdaedb617afdef193bcae0a8c7e9dccd07c96da02cb594d7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:649",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q23.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/649",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b8bb79fa7f69bba30d73eb061e81517f1499379968521a1306e1d1bb2d61d820"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:649",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000095139"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/649",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:8ae882decd03a6fa9cd6d644069e49b642c03b21120076ba20087845787c6fbe"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "77c7d279dc7a4f91ae7cdf28f57d84a4",
+    "nonce": "8f4274ff7de9f5c74c7b19e4af6ed58ca4f815633565083ec53bed1b5f950a98",
+    "expires": "2026-12-01T14:05:15.353Z"
+  }
+}
