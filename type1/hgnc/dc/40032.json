@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:40032",
+  "root": "00e2cd3c6e5aca8c1a599ec949722d00c73df947fdbc52e11e7f3d21af680085",
+  "receipt": {
+    "success": true,
+    "transaction": "00e2cd3c6e5aca8c1a599ec949722d00c73df947fdbc52e11e7f3d21af680085",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bb9a2f1a83414b382e072bbf0e38bdd0ccaeb6d045a8916c542b490e8163dbfa",
+            "id": "hgnc:40032",
+            "root": "00e2cd3c6e5aca8c1a599ec949722d00c73df947fdbc52e11e7f3d21af680085",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:44.145Z"
+          },
+          "sig": "KgFTAXmyZmoir6cT-TWqP0_Q_q8rtUBqbD7bayH-0NMueLucpdNtb8hjscVNvneBj4RWED3Gn3PUOOYYqZzeAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:40032",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:40032",
+        "predicate": "label",
+        "object": {
+          "lit": "endoregulin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40032",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9d047455b4e2f142e1635750694d4da66edc9a69bc1a96c0de7ef729297d8b2f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:40032",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q25.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40032",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3ea7d80ff1d2d0ba4357b4ae9f3ff40eb3ce0b2cb0e5b84537fb8d7954bfa6c4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:40032",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000259120"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40032",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f8cac6adf9af9be31c3dcab67543e3e5d1b0200c7fc9bde8180574ce6926831c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "94156f474f894f75b8d9a4d6f6828e1d",
+    "nonce": "2fd5fb986f81aeee754d753a942211b73e59b15ff37b992da83fe8db6c8c5ce2",
+    "expires": "2026-12-01T12:31:43.769Z"
+  }
+}
