@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:11653",
+  "root": "24b4dc29327012617d2dcdb1ed2ba471ab98329fa79bbd4df27ac007aa97c9da",
+  "step": "e119a5a338242d074c550418fe83b39c2f27236a8971a01f4749839f8889d374",
+  "receipt": {
+    "success": true,
+    "transaction": "24b4dc29327012617d2dcdb1ed2ba471ab98329fa79bbd4df27ac007aa97c9da",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "3c333869eb99b003100b4348190a74175939dbcb0e08f66e78f59d056c4b60f1",
+            "id": "hgnc:11653",
+            "root": "24b4dc29327012617d2dcdb1ed2ba471ab98329fa79bbd4df27ac007aa97c9da",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:13:55.969Z"
+          },
+          "sig": "eoJP1VAdA5Va0BsAaxuk2i8poUfUr2cDolDZfCwwDfHfbp5U2hu4bGa7qXNdxrIpA5VmioXAx4Gl3SlcK30SBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:11653",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:11653",
+        "predicate": "label",
+        "object": {
+          "lit": "transcobalamin 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11653",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:09ce5495b07ae98be9d3510857320970ebe4c8327be2b3405b3089ad1c41e8a9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11653",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q12.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11653",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:85a6f6e321f55fe2eaebb8157df10acbf147d36bd6b981c59117715f077dd7af"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11653",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000185339"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11653",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:06ce6ebc836f4979a81f81b7cc6b765cb8d1755dc56605776571859763547a1e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "f93fa0b18d124523a6a40c85f88dc972",
+    "nonce": "d7217f10d1c2086d7dafd27d17c5bf5c2ac6c2790ecff810aae4998697662f4e",
+    "expires": "2026-12-01T15:18:55.488Z"
+  }
+}
