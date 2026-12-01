@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:11764",
+  "root": "2ec891bba79f281785522420ca829e82db61118b79ac6b63ec674f53ed4a9806",
+  "step": "baa79bf51ba86a93f1674cd8dc03ae68e984a3a8b45b7bfe4928687793f94cfb",
+  "receipt": {
+    "success": true,
+    "transaction": "2ec891bba79f281785522420ca829e82db61118b79ac6b63ec674f53ed4a9806",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fe5914a792b0a07f68a22e3c2e29ed69149df9107779df7ff0cc683b1a336d8c",
+            "id": "hgnc:11764",
+            "root": "2ec891bba79f281785522420ca829e82db61118b79ac6b63ec674f53ed4a9806",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:14:21.555Z"
+          },
+          "sig": "ltmm_BtSq0y0evtRq0QOCMJGqQoi24QlpgrPtPWmLzzyuTmLVHK_YU0heRSssrIxJ3onw0Y1zTHiDPXIf2pMBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:11764",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:11764",
+        "predicate": "label",
+        "object": {
+          "lit": "thyroglobulin"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11764",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:974f5645448011cd04cd687a54b527f74a6eafcf3d721295fe8b9f19249c18db"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11764",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q24.22"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11764",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ed1cf7d608d81412431068b3cd42d8121581ffb589c16442378c621401135c2b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:11764",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000042832"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/11764",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c241d2cdfe71fc3c2abd4b39208db4016d9a16d7a96276248a59e92c662487d7"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d303416a18904089a6ebfed071fe04cf",
+    "nonce": "23ba4fa4e7d3970b32a84008e4221bb9a449319b1f7d7d53cfa77730759f05ab",
+    "expires": "2026-12-01T15:19:21.113Z"
+  }
+}
