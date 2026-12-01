@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7900",
+  "root": "435edc866c10d970048b15a17d203f6ce876e63d1695000d214991b3840788b5",
+  "step": "0ddc670b9e47448c7bbc31ea308ffc95ed52f8015b30c7df5b69123879179de6",
+  "receipt": {
+    "success": true,
+    "transaction": "435edc866c10d970048b15a17d203f6ce876e63d1695000d214991b3840788b5",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7a22586320897d8f07d3f18ca0b2c8189796c42d4e68faaa72728066e79b35b3",
+            "id": "hgnc:7900",
+            "root": "435edc866c10d970048b15a17d203f6ce876e63d1695000d214991b3840788b5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:20:49.784Z"
+          },
+          "sig": "VNPVgbAFVcjHVbKy6r2Zx8zVxLD9ih4T_bAaOg4HkGC3GdBgn2ZKbwngucm4eAxvCBDk5vkLY9rAAHa2ObX3Cw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7900",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7900",
+        "predicate": "label",
+        "object": {
+          "lit": "aminopeptidase puromycin sensitive"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7900",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:3c94a6c985e85eb28814cd6ebe5dd1d6540b68ab17ff66c58bcc42e2c45a3fb0"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7900",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q21.32"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7900",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ab8b47af985941f25e1f50434962e4fc72f246ba793f60d6f07a412ddaa199e3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7900",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000141279"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7900",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:23324f9c41eddef83cb3954bddfb372c598d040073d674cd7a0882c1d1204a02"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d4d1a77f0e0c4da09e2ffca701ed82e9",
+    "nonce": "14406f8459d252d9adf367327456b10ee3ba84acd3ae71ef14212f119dd3e6df",
+    "expires": "2026-12-01T14:25:49.352Z"
+  }
+}
