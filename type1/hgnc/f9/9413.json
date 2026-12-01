@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9413",
+  "root": "fbe178f0497146394dadf0b1b80ce25a3782d31660351599be7e0913fafcd06f",
+  "step": "bfab9b528ee399fd9a0d0b248cb308015badca9bb121d5f83fe598982c123c30",
+  "receipt": {
+    "success": true,
+    "transaction": "fbe178f0497146394dadf0b1b80ce25a3782d31660351599be7e0913fafcd06f",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d7a86a58b8e023feb00b69f0eb16da7d6f2d9cc1a402f00d6809722154553ef4",
+            "id": "hgnc:9413",
+            "root": "fbe178f0497146394dadf0b1b80ce25a3782d31660351599be7e0913fafcd06f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:35:43.468Z"
+          },
+          "sig": "evMd71EMj7BHGa1-IZSpSCA3NFcZQWkK7QINIhyEC2xwQKg3gn88MizKC-grprAJ6ef7oluLEYZNqkSX_lUaAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9413",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9413",
+        "predicate": "label",
+        "object": {
+          "lit": "protein kinase, DNA-activated, catalytic subunit"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9413",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7757cbff0e4e7a6e18c4a6aaaea813312eb16040a8cae9cd94985bee70473022"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9413",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q11.21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9413",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4c2a7431ef4d33c24d356950ce664eb61490219a1a9c99d73177f34d02cd0e7d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9413",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000253729"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9413",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0a90d68518ef250729e2f6ed9523bae4fac40a1e87792690e5303918495853a9"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "faae5f7d70424d31b29adc4d1bbd3714",
+    "nonce": "698b5e2ddff4aec8fe89acc042c82ab8a6e77fb5a3966c851cd0db08737baf4e",
+    "expires": "2026-12-01T14:40:42.964Z"
+  }
+}
