@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:8101",
+  "root": "4eb6e0e60bd6494ce6cfa44ae3f4e4c269a4b817f5da751f56892c554a24250a",
+  "step": "c9f6b627fb2f06200aa4e7a61dec311642c09bbcb5fae85f3d2663170b436a81",
+  "receipt": {
+    "success": true,
+    "transaction": "4eb6e0e60bd6494ce6cfa44ae3f4e4c269a4b817f5da751f56892c554a24250a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "231508df4d63c0a9b311413e70e62478bafd995527972452e1c698a2a97e9e9a",
+            "id": "hgnc:8101",
+            "root": "4eb6e0e60bd6494ce6cfa44ae3f4e4c269a4b817f5da751f56892c554a24250a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:22:29.276Z"
+          },
+          "sig": "On3pnXhkD_I1mIeZOnMdB0E6H19kcanxfPWJLngCOMDaaHrUAL11---3CDQK9KsC1eB6l4DbTextBVIFy2PqBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8101",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8101",
+        "predicate": "label",
+        "object": {
+          "lit": "OCA2 melanosomal transmembrane protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8101",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:db65acc78ba5969b6b13b543a3e7232e31648dee660cebfac93bfb570d5e2def"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8101",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000104044"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8101",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1bde24236b630d6ad2156ed0974928a8387a2db127046fdc5d017027da3043d1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "723646b1250f4d64bb2119fbc4475826",
+    "nonce": "d0dfc99c00c2db9c11c10f9dddf04cebd67725a8803efa541fb1c17a7650e574",
+    "expires": "2026-12-01T14:27:28.830Z"
+  }
+}
