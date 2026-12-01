@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:40000",
+  "root": "27fa66600f1ff726f63c05a9de472d3fb792259c6b8cc740f85eec0c450fc1eb",
+  "step": "9c425249fbd3f5a7c7ce23cb33f9d37cc92b27ad12bcd901beecb1b22cfb1e05",
+  "receipt": {
+    "success": true,
+    "transaction": "27fa66600f1ff726f63c05a9de472d3fb792259c6b8cc740f85eec0c450fc1eb",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "698f1a41713cbcde686b9883ea2590b3e961acdec986f61adaec88a76ecbce45",
+            "id": "hgnc:40000",
+            "root": "27fa66600f1ff726f63c05a9de472d3fb792259c6b8cc740f85eec0c450fc1eb",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:33:14.242Z"
+          },
+          "sig": "OfUwXzszG9F0AKlhXutDvBDGyjq2aMUw0_aiaDb0O8nvuw4jXSApswWDCgOhjuWvKjz9xMErQgLI_Hxu4TIDBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:40000",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:40000",
+        "predicate": "label",
+        "object": {
+          "lit": "ATPase H+ transporting V0 subunit c pseudogene 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40000",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d3fd6d9e496f603b9cc98a37c284d1b5a162998c42f83e6947f1dff27f62ae19"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:40000",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3q13.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40000",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f29778578683d03fc0c2fe46a7b91c3350f37ac875fff3bb6fe318775be8ba1f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:40000",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000244142"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40000",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1c748f43f901e39bab5f84470dd51d0f6f2c9f705e8a7e63df0aa3c3b2a775c1"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "aff875e4b6e144888f8208d3fb52d517",
+    "nonce": "73c64cca3c2eab72a7d02407434af1eb12d0b6010f28b85f35ebca1d5ec8b21d",
+    "expires": "2026-12-01T14:38:13.725Z"
+  }
+}
