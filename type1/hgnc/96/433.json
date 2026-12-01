@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:433",
+  "root": "7eb160bf2524a22eeea3f4f658c73782e78b4daf1ab21a3525ffeae89be9aa79",
+  "step": "df0cbf804074eb9f278f9f0069358ef1482561cc4a694161f0845583007a0af1",
+  "receipt": {
+    "success": true,
+    "transaction": "7eb160bf2524a22eeea3f4f658c73782e78b4daf1ab21a3525ffeae89be9aa79",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eb404dfbfbd13c8e23804034db8742d711df20b92c961f7b1c7a1af477c6dd07",
+            "id": "hgnc:433",
+            "root": "7eb160bf2524a22eeea3f4f658c73782e78b4daf1ab21a3525ffeae89be9aa79",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:56:32.125Z"
+          },
+          "sig": "p0VlXn_5sy_EWlUFs05UzmIWQy_0d395IQRyh0vnrLZutapz2OVRukrov6JiOySIZwXno6E38_2LgadIHdr1CA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:433",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:433",
+        "predicate": "label",
+        "object": {
+          "lit": "arachidonate 15-lipoxygenase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/433",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e28540e396b2a8b96aa2d225bf29fdd2360de020acab49636c6e8a6ec90a3d25"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:433",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/433",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1e106fce721c5513c2782b6f29212efbbea938fb1fb85122ae526482572c80bd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:433",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000161905"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/433",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:caf56624fd267d41ad55f310a91d2b1cec82d00e92346321e071ca6e971834fc"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "5e0a50325ad64165ae617ed48d78eb12",
+    "nonce": "ec7c09e0d3554f862bb988b412699fc009b2229f17dbd919cb02d990b8de1b08",
+    "expires": "2026-12-01T14:01:31.646Z"
+  }
+}
