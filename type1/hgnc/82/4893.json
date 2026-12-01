@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:4893",
+  "root": "47c7d501640723cd3cd1bca362bf92dc014bd2b54a0220df72e48f4d6dfb456a",
+  "step": "06034f0b087de8073fef9a89bd0d078be5556e38e66fe1cfd27a1068091272b0",
+  "receipt": {
+    "success": true,
+    "transaction": "47c7d501640723cd3cd1bca362bf92dc014bd2b54a0220df72e48f4d6dfb456a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "484a127fcb192f5da82df357a94fc5f7cd9437e0e8921ce555cf8617df284655",
+            "id": "hgnc:4893",
+            "root": "47c7d501640723cd3cd1bca362bf92dc014bd2b54a0220df72e48f4d6dfb456a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:26:10.305Z"
+          },
+          "sig": "sxMxrh-IODJqZD_zcjdxvwtIAwjP_01zArQfRg_gb0_sUEkek91RdD5V4EMJuN1HCsg-QdLTSckcgAESytiYAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4893",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4893",
+        "predicate": "label",
+        "object": {
+          "lit": "hepatocyte growth factor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4893",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:db39bec4d362b94683c68785e8f231cdcea50f25c606d757ed18524702d569b2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4893",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q21.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4893",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:939574cf33ab9319967cc2491cf6e610503a306480195f7b0516f580ca2fac3d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4893",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000019991"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4893",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:043166150de8015774f6897f8f64f9945fb066a5475de75d515f9a0c357b6bb9"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3b02e5e8d965464292472a54cb178cf4",
+    "nonce": "c4f615d66c38cc5b63d9133455d8d744ccbefc8046c0f35ce1c2003383d25c9e",
+    "expires": "2026-12-01T13:31:09.914Z"
+  }
+}
