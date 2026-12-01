@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30012",
+  "root": "6a3854dc5f05f93451b6d3f293828943bcda1dcb6edad26f3a14a9c309f50927",
+  "step": "c1d686619bb2295fa8d9fd1a03ce0c1fcdc56b8c12de95806df0c72fd04a1974",
+  "receipt": {
+    "success": true,
+    "transaction": "6a3854dc5f05f93451b6d3f293828943bcda1dcb6edad26f3a14a9c309f50927",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eb4e085b9dc976e86e212dc169dd04e64003e3a0a0f4eb4816e739315999b5b3",
+            "id": "hgnc:30012",
+            "root": "6a3854dc5f05f93451b6d3f293828943bcda1dcb6edad26f3a14a9c309f50927",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:27:29.757Z"
+          },
+          "sig": "b63zzxh-SfVaH9_Pkuyl99GFCbQtk7ByZex-OJmC0aSg5ueIwpjWbHst9Wkw8kxd3jUKyWcImtS-RlOjAd_KCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30012",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30012",
+        "predicate": "label",
+        "object": {
+          "lit": "peptide deformylase, mitochondrial"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30012",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5ef58794f923e6d357f44150d97f40f2c34d14f3529a55a1b9a11a10cf36675d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30012",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16q22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30012",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:ba5cae3dffc122a4abe05aab8edad22ebabc0151642431fb450d4e173e973750"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30012",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000258429"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30012",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:019587e2a9022556e0a192d0de0fe44423476b595dcb077a249d0adc489e31f7"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "64c6378f0679416887fc3a5f8f9274d2",
+    "nonce": "3793a774f43a5aea75b2720270bc7ed131cb531bc3372bf29141ca4b00e82903",
+    "expires": "2026-12-01T14:32:29.229Z"
+  }
+}
