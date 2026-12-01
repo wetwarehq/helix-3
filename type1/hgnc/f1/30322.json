@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30322",
+  "root": "5959c6a35b7748dcdb2ee94338863904be1cfdb383d4fed2583854494d62ee8c",
+  "step": "950c0cdc93d8fe81cbb62a7636c6ad11209fdd5379ed34794362501408cfff16",
+  "receipt": {
+    "success": true,
+    "transaction": "5959c6a35b7748dcdb2ee94338863904be1cfdb383d4fed2583854494d62ee8c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4344bf58902a1327ac35aaae5e9b2fa14928f0a3b8970080e74523fd6da5481c",
+            "id": "hgnc:30322",
+            "root": "5959c6a35b7748dcdb2ee94338863904be1cfdb383d4fed2583854494d62ee8c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:00:37.174Z"
+          },
+          "sig": "S3pr7yDCV1KuJg3Tk-Fjj-gIlKqsELUzsBcZ7LygZQBbSrhCE-KBCTdJmakdjBX8v_MUoThhHkalayIO6OmIBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30322",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30322",
+        "predicate": "label",
+        "object": {
+          "lit": "Rho guanine nucleotide exchange factor 28"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30322",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:387a0ff78fb079a8f673625984eb52415fcc193d5215dc6633821fb897cd1ba3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30322",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30322",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:c366e6972f362cdc34b403e8ef87801fdd259036abccbb2a17a18df64d3dfa5b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30322",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000214944"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30322",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9be02da3fcbee4bd06e5fd074f2b5bb11291047f140927054d0a49b2299928ba"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "534a072e6a404bafb8ff810dfccc17b3",
+    "nonce": "cd4584e2e23127feaddffb01fe38c1ab661b37d1937bd17de77b46265fa25ee2",
+    "expires": "2026-12-01T14:05:36.731Z"
+  }
+}
