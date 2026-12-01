@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:44100",
+  "root": "35a848a0d43277ce2ca4150f1d926e842112c8a16378cf6021a16c9dfa723307",
+  "receipt": {
+    "success": true,
+    "transaction": "35a848a0d43277ce2ca4150f1d926e842112c8a16378cf6021a16c9dfa723307",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a33a044c4cac600a68ef3f91f3aac227bedcb3780761c37f6904b3665578af6d",
+            "id": "hgnc:44100",
+            "root": "35a848a0d43277ce2ca4150f1d926e842112c8a16378cf6021a16c9dfa723307",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:27:52.660Z"
+          },
+          "sig": "KKPgFeYKtfKwuqq0mk2SAP7Ga7WtMO8EVtQfofuzYYRv9gRreK9XV-zsQdWYZU6tATAqHkhWGEKWrf8il6IEAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:44100",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:44100",
+        "predicate": "label",
+        "object": {
+          "lit": "family with sequence similarity 86 member M, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44100",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:81969a5f3c254c62d21b6d8d886a5211e54a2fa82640acc9afefe9623f56c118"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:44100",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4p16.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44100",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:05ab40ca01c72dad60242c27fe002dbdbf96ced2e7ba07f9f7c277c471ead772"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:44100",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000186234"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/44100",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:922b87b5ca53a91fd0b794000fa5511c406004369e50f34182e4edfb595ab432"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1dbe74cb2f6d41a6a7eea5a2c9bbdc41",
+    "nonce": "313e841a001a9d8ea222c49a8faad3ede0f3e9076924c68be832bc01d8b13b79",
+    "expires": "2026-12-01T12:32:52.234Z"
+  }
+}
