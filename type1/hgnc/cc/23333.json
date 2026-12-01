@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:23333",
+  "root": "5fee3763e860a2a0f2afc5a53ea29963b14e6008ad828ade69b840656754b36b",
+  "step": "20472fbc600f011c46b66d34a693b6789110fa80f3f3d431bf8036390a14d507",
+  "receipt": {
+    "success": true,
+    "transaction": "5fee3763e860a2a0f2afc5a53ea29963b14e6008ad828ade69b840656754b36b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7c21d5bba57bb48833b60e95b24cb8de32af7f4538f496f0facd02de17b53469",
+            "id": "hgnc:23333",
+            "root": "5fee3763e860a2a0f2afc5a53ea29963b14e6008ad828ade69b840656754b36b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:36:23.725Z"
+          },
+          "sig": "WEnUE-Zw_W6hAk7r5ni-J7zsIxUugkI6Q1gNy2S6lTEfKEJRQas2lY9f-3CIfrsQQyElw1XpuxOBcq6m3QKdDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23333",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23333",
+        "predicate": "label",
+        "object": {
+          "lit": "phosphoribosyl transferase domain containing 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23333",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:0d4cdcc346fdb77c91dc39980d15c895e8a86e695fb2b8733eb9ecdcf6242d63"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23333",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10p12.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23333",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f8618a1bc68b67351011c0ea16f3a5032364e37d0c5101b90e1efe10d535efb2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23333",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000099256"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23333",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:6cf23d13acfc5846f25ec797086d82dfce68534cd045ef0d04e2be3b98797710"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a1455e68bfe649b5b85d702092ea5ae2",
+    "nonce": "d4edda86d750ac2a93e5878c059880974c90c49647c3011629622a6c0802eb07",
+    "expires": "2026-12-01T14:41:23.338Z"
+  }
+}
