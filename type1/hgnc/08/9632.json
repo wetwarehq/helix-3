@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9632",
+  "root": "f28731704062c52b2c264e71a70518c25d70ed891d073279d2564ff4abe38525",
+  "step": "928db741280dc6a7dff57d5fd86648fdf110eed84faa1bd174856ec9133fcf12",
+  "receipt": {
+    "success": true,
+    "transaction": "f28731704062c52b2c264e71a70518c25d70ed891d073279d2564ff4abe38525",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fe41d30833c16550d6d643c4a4cba4b3acd6fc4b7952151a77af993863f872ca",
+            "id": "hgnc:9632",
+            "root": "f28731704062c52b2c264e71a70518c25d70ed891d073279d2564ff4abe38525",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:23.497Z"
+          },
+          "sig": "RwM0oAuCHDYTTAn5ksHsi03jqylq_7mfAr4t2XYmdAjdscHtO3QHoI1pecVVjNeah6k5bbi4gnkuBHP84QX1Ag"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9632",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9632",
+        "predicate": "label",
+        "object": {
+          "lit": "PTOV1 extended AT-hook containing adaptor protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9632",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8ded21f71f18f620e4913ecb85e72a2d213bd711c8116f69e481255f97f96a2b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9632",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9632",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0128527d5cdff2ea6600be06dce6f31b9bf5e228ea94c0419ea795bf4cb749f9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9632",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000104960"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9632",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:32524be3544bf7227200b7d41965b8d238149e2f9af721a48c150bd2c34e1b7b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fee41538493a43a994fb2f44b199d4be",
+    "nonce": "bbe9ea5c03694a94d780c0192672d539122f94aa598c5fdd7292e30259ed8a19",
+    "expires": "2026-12-01T14:42:22.992Z"
+  }
+}
