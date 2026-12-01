@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:2000",
+  "root": "3d56b1c9487bca2cd57cdfcdd6f586f675623fc773b628a1a18fab3eef9a0036",
+  "step": "12fc4805be4d9d88d7020e657dd22b3143fa24cafb704b3f46c6c051c026f5f7",
+  "receipt": {
+    "success": true,
+    "transaction": "3d56b1c9487bca2cd57cdfcdd6f586f675623fc773b628a1a18fab3eef9a0036",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ee17a601a4c9e8ce4885011573893290d972fb633077d056dcf09aa0342413ce",
+            "id": "hgnc:2000",
+            "root": "3d56b1c9487bca2cd57cdfcdd6f586f675623fc773b628a1a18fab3eef9a0036",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:53.521Z"
+          },
+          "sig": "gPI45yLT_8qdJhwZF-Jiq-RWmdGtJe5nqBm65OCKbwk6oDpnvbLG8GOWab7khfD1NrfwJwJ1aNeh3MxPwD6BCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:2000",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:2000",
+        "predicate": "label",
+        "object": {
+          "lit": "CDC28 protein kinase regulatory subunit 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2000",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f573c9f77dd2507c584903e29c42d4492a86e320dbf012d5a75a27354d829287"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2000",
+        "predicate": "located-at",
+        "object": {
+          "lit": "9q22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2000",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:7d2cb594c26abf7b2a9a1af9aad3487239dab715a11d3d6caf980d95a09e6bce"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:2000",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000123975"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/2000",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:cb42c543e99a335cb9cc6effd788c9e20baace1d93354b73035ffb77519dc8a9"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b81e5b8ea750408d9fe26ac314fb66c8",
+    "nonce": "d1f4229e33c030657df34b99d3cb7f956bb387a390fb4376748d6df6827c0580",
+    "expires": "2026-12-01T15:38:53.095Z"
+  }
+}
