@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20691",
+  "root": "e35515f00955bc72335422688cc63a79a5520c3f36f9e2556f22a85311191573",
+  "step": "77f0488a8287e3d4e247e91497783ce0139c8c52282a08fc64ddc1608a7a7013",
+  "receipt": {
+    "success": true,
+    "transaction": "e35515f00955bc72335422688cc63a79a5520c3f36f9e2556f22a85311191573",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dff93288147dfa1db31fae65d4f4549091936171b57bf153886faf8e3fde7ff9",
+            "id": "hgnc:20691",
+            "root": "e35515f00955bc72335422688cc63a79a5520c3f36f9e2556f22a85311191573",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:18:41.122Z"
+          },
+          "sig": "EKTy02V31uGWRvpUuA_N4ABSfJdqzak1YVGBfjjyEbmLh03YWJ6UiCmO8Ka7bXzJ2zqNQ6_TjRDWHutdYKguAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20691",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20691",
+        "predicate": "label",
+        "object": {
+          "lit": "neighbor of BRCA1 lncRNA 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20691",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:27f948a56a7dc67c98956ee7be280b30746586b2363043eaa4fb92cdbb0fb4ba"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20691",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q21.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20691",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:984483cb980d20c2644de9b474d4306556f982e6a383601cbbd9618e267bf661"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20691",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000198496"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20691",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:0815962e168225d444ef1f7d7d2d2d57dfece477a74cd29221854361df6d2a4f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "46795718a53f46ff9c2866ad03fe6122",
+    "nonce": "19fe51a4dc3120665bfd1b69a1b733ef948622952428eb066d348d2d96691fe3",
+    "expires": "2026-12-01T14:23:40.711Z"
+  }
+}
