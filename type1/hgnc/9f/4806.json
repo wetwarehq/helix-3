@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:4806",
+  "root": "72e7c7da428ebe54c497418165ad1e37888613ea77015cd74d1ca1f42b7c8755",
+  "step": "30ea5661b862afe147c8629fc951917cd76efdfab328377821be456a167d87de",
+  "receipt": {
+    "success": true,
+    "transaction": "72e7c7da428ebe54c497418165ad1e37888613ea77015cd74d1ca1f42b7c8755",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2ac836471d60b11fa556340c8cabcc155bfb43f93cc8bce2262c0e316f62b2a1",
+            "id": "hgnc:4806",
+            "root": "72e7c7da428ebe54c497418165ad1e37888613ea77015cd74d1ca1f42b7c8755",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:25:40.180Z"
+          },
+          "sig": "IebFX_0lgL3rlMlZDbw92_uUXDu06Ckb5ATRlemsQ9HsNtYbH7wMs_-g7XMO1lvfoeDShBpjBt6kIPpHitGkAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4806",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4806",
+        "predicate": "label",
+        "object": {
+          "lit": "histidine ammonia-lyase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4806",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4e3ac13ee50fc84e5e018f8354a5085be949a1f5bc4d334bcc414f66009ce2de"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4806",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q23.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4806",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2ed36c86618fb809d16e398b88792e9a78073af7cc2434ab0ce54caaa56d661f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4806",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000084110"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4806",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4b7d21182e61319ec6104daa116c806c8c4f527fd2ca640a14f38f8970cea8f7"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "027596b8828c4745ab61621bd42430fe",
+    "nonce": "58f23cfc5771a9ddb3c98d9642d4cc34a5a5d3165e94886592679ed07d9e3eef",
+    "expires": "2026-12-01T13:30:39.738Z"
+  }
+}
