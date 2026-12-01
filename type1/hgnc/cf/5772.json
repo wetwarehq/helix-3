@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:5772",
+  "root": "cfa47290d0ca78c795d7a269304b542a4a85651aa944709695464aadc8368098",
+  "step": "bd225a62e110eca715d347f4176b55c952186098bc3c8dc2027d8fd591d68804",
+  "receipt": {
+    "success": true,
+    "transaction": "cfa47290d0ca78c795d7a269304b542a4a85651aa944709695464aadc8368098",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "15385fdd84f7f28ce5c6ec3a694c5172193faa68ff979d64bdf50a8a73548662",
+            "id": "hgnc:5772",
+            "root": "cfa47290d0ca78c795d7a269304b542a4a85651aa944709695464aadc8368098",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:32:39.470Z"
+          },
+          "sig": "z_UpYgYYsASlMnJ76bwBPeaixZcDQY8Q3z_rEr45mMqsEmY_eKmaja-g-kWIjsTGzxcwRdqRBbz2GBXSmayWCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:5772",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:5772",
+        "predicate": "label",
+        "object": {
+          "lit": "immunoglobulin kappa variable 1/OR22-1 (pseudogene)"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5772",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8f0884485c43b7e5713704de5e3fabe150d1847ec163ee266c714ed9a25f9d5d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5772",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q11.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5772",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8ff1422319f9de9d7ff89371ec67a6b4294852e03d2dbf84fa40c01131fe9858"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5772",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000253481"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5772",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:50ca5bfda591a513be8da0073b73134a80c62eb1559d19b37ac1f2cb9b93205e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "1d8e28e6eb924f26a765505d891f2fe4",
+    "nonce": "ff2123c7e2d2bdd4381e0ab008ab92b3c0d2660a6a4e47ac0cd797f6e0772168",
+    "expires": "2026-12-01T13:37:39.012Z"
+  }
+}
