@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:5993",
+  "root": "ee99c8e4de4fe692fe2807564dc040956dfdd81c869e61c5f22abf33b5dddafa",
+  "step": "f5964cfdd86cfb60749dd517eca195f0050446f81e331283c7597c9e0cbe1d2e",
+  "receipt": {
+    "success": true,
+    "transaction": "ee99c8e4de4fe692fe2807564dc040956dfdd81c869e61c5f22abf33b5dddafa",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "71d08dd6bd9bd9d170c92380f012ce9dcda05554773b2e168931397db30c0344",
+            "id": "hgnc:5993",
+            "root": "ee99c8e4de4fe692fe2807564dc040956dfdd81c869e61c5f22abf33b5dddafa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:35:22.572Z"
+          },
+          "sig": "PZXT3RZ4eYzAwMDJQ_TUObKZ8r2wMVA4dI8MFec9p7pimbgo8kcrpwQsyIy5wlZXNlK8DigXyRxD-xKjZvdqBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:5993",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:5993",
+        "predicate": "label",
+        "object": {
+          "lit": "interleukin 1 receptor type 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5993",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ed44c023e9c5977b1c779b5e1d85e80b033c3d41635c5be68e7679402a09c998"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5993",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000115594"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5993",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b481bc77712f08fe7e34742be9692c8983991e1596bf0272ec012b342a358e30"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d7495caf5ff94ee9b73fcbf36bee7889",
+    "nonce": "0108f41735eb1d07d103dd1afad04868829f7caa7ef6210c0128e22931300182",
+    "expires": "2026-12-01T13:40:22.158Z"
+  }
+}
