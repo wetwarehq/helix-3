@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:443",
+  "root": "559d088d3b13a1b8d8634b625c6b799cd08e62b406b83c084830ea09333b483f",
+  "step": "e4ff7776229a8bfa7a88f3744f056d5f05413f66d9fd778af42b4703b371c4b8",
+  "receipt": {
+    "success": true,
+    "transaction": "559d088d3b13a1b8d8634b625c6b799cd08e62b406b83c084830ea09333b483f",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7da44da27d2661473023917e98a30acc850b883d09ca2a886e20c33f2a482cf8",
+            "id": "hgnc:443",
+            "root": "559d088d3b13a1b8d8634b625c6b799cd08e62b406b83c084830ea09333b483f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:56:35.435Z"
+          },
+          "sig": "VZh3G4bhvBzc-GsCpmh0FUWjDrPoIpdAWqLUNsmXo3IX3bDvms0HsPFYDVZZwlE43l2NqiEYX5f4iGYE8QVRCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:443",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:443",
+        "predicate": "label",
+        "object": {
+          "lit": "alsin Rho guanine nucleotide exchange factor ALS2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/443",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:95497926047767fc7d6df68bd99ae24f69ca579e0b9f36552bfd07012376e07b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:443",
+        "predicate": "located-at",
+        "object": {
+          "lit": "2q33.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/443",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:5a6d1f7036438ff3ae20f65c3ac042316a4e3a2734e74bdbf36de46fd1718f79"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:443",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000003393"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/443",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f6ba941ea16957f9e41cf12160fd74205bf26cf4cee1017b0a70c1622c6c95b8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ea7c706bda124b21a96a8847318ffda7",
+    "nonce": "2a990607abd4213c3a37e85d1413cf0cb8bb1d681804dd93d5482e1cfcee64b5",
+    "expires": "2026-12-01T14:01:33.371Z"
+  }
+}
