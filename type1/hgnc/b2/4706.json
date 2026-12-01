@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:4706",
+  "root": "3248dc7af91d00cd32f928628e9fc072fe50018c72f83939aabc043f5275bc66",
+  "step": "53a9db4c1c57f63abcbd9d81fedce50498a330c9cebb6b7c231fd9233c2054df",
+  "receipt": {
+    "success": true,
+    "transaction": "3248dc7af91d00cd32f928628e9fc072fe50018c72f83939aabc043f5275bc66",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1af3e3ee8f387c40b5d02ec9cce0cd06124e201fe6d2c36a9d8ad4606d2cd411",
+            "id": "hgnc:4706",
+            "root": "3248dc7af91d00cd32f928628e9fc072fe50018c72f83939aabc043f5275bc66",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:06:48.373Z"
+          },
+          "sig": "yXpvRb60imLmBhT2c1zwJgZGy5Tvs6yJ4Li00xjmOgfxaXUVhvbwlLwe_iP1VCh-t1rvZRTGpAJrL_tA1_1SDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4706",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4706",
+        "predicate": "label",
+        "object": {
+          "lit": "glycogen synthase 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4706",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6c8130cdf520243c22f9a430171247ef7f378cc730dd4bd2dec75fa7e7258489"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4706",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4706",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0128527d5cdff2ea6600be06dce6f31b9bf5e228ea94c0419ea795bf4cb749f9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4706",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000104812"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4706",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ee4025930237639c117bee2217e0012ffd58e82d9b239e129581bbab998ab795"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3db1f9d6bdba4c61a16a4d90cc9e9e3c",
+    "nonce": "7e50c8e7766b888061779febe9034646ef73d75676a5232e4dd78203f4471064",
+    "expires": "2026-12-01T14:11:47.971Z"
+  }
+}
