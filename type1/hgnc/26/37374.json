@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:37374",
+  "root": "0613efeb092781d032006d3218b4c7ff2163a626490013aee2cd79edc24d31aa",
+  "step": "3d76102d37f88fbdd9ee5b0234753007fe42635b0f93c247fce5af3832754692",
+  "receipt": {
+    "success": true,
+    "transaction": "0613efeb092781d032006d3218b4c7ff2163a626490013aee2cd79edc24d31aa",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7a5cdafc527a132c870f90d81ea772ff7281553d60d2b00b462fdaad98bed540",
+            "id": "hgnc:37374",
+            "root": "0613efeb092781d032006d3218b4c7ff2163a626490013aee2cd79edc24d31aa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:24:23.750Z"
+          },
+          "sig": "vyPoexaUVJVlB1QZXfU86uIqNFDZcuRE0YNssiaKsZQNnK4so5hX-5nMO288Zc9uBOWLi9UELHwHos0YioHFDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:37374",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:37374",
+        "predicate": "label",
+        "object": {
+          "lit": "vomeronasal 1 receptor 54 pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/37374",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:87f4b45fc112fce307fea68a29d5dd78260dfc1674993d97c092039534c709a3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:37374",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q11.21"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/37374",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1256aa8fabbfa8f4489dccf95cef50311662802d00bb337595f51b675d616fc7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:37374",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000232109"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/37374",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:491c29e1dfedc315fac7641b68531b9d694409e5975e28a1133298b3c10518a7"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b75b8798ec154d53baf678c2fd8e446f",
+    "nonce": "012a47509c0ba7f056524990e0f0fcc02471acd3e33d4c68048c6555351ed8a1",
+    "expires": "2026-12-01T15:29:23.350Z"
+  }
+}
