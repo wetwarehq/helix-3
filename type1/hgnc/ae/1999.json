@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:1999",
+  "root": "45bb4c6c6660e66a9f157846106ff0d4d5432272b695070287e3d393df09deb8",
+  "step": "56053785d51434949fcf599734e0e1b5f2dbbe260a87323d3e2f5d32a8699ddf",
+  "receipt": {
+    "success": true,
+    "transaction": "45bb4c6c6660e66a9f157846106ff0d4d5432272b695070287e3d393df09deb8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "eba733d3aa687517f666c506b160d0507782a357a1610e6298bda4a290fb0ebd",
+            "id": "hgnc:1999",
+            "root": "45bb4c6c6660e66a9f157846106ff0d4d5432272b695070287e3d393df09deb8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:33:42.034Z"
+          },
+          "sig": "QGHEnrx2PAIPnUfD3U-2dZZ8Uy88xVxQi_uKtOjRW2VFhOYYNSCuBhu-SCzW-iSlNbYdLVcd8dcJ6LVZwoM-Bg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:1999",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:1999",
+        "predicate": "label",
+        "object": {
+          "lit": "CDC28 protein kinase regulatory subunit 1B pseudogene 7"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1999",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:77cde4fc13de79a18fff7fbdce0c9d0cb21cce2b69ccaec08423069f3089fdc2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1999",
+        "predicate": "located-at",
+        "object": {
+          "lit": "8q21.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1999",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8c82b0f8af612edf58a1c75b67f7bc118b0c42baf35fe65f4f6e66297cc96ed6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:1999",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000254331"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/1999",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3c2cb37ab581226c3a169f8af6b53dfd0e4125ac7e2f1715a7661d17f64ce2fc"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "986319130a1a41938064657c5efc508a",
+    "nonce": "6d8fe8be89d40328f4cc1a7acc8a8ddb7364c199d47100dd62035d3cf306479f",
+    "expires": "2026-12-01T15:38:41.591Z"
+  }
+}
