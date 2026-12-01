@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:17650",
+  "root": "edc7d8f1dd6e383e8cb45c571425f91f0710d9c90a3a8270b32c412a68a1dcab",
+  "step": "73b4e944859bde75c80b7649e76bc86b09d766813c538408a3173982f2d78ee5",
+  "receipt": {
+    "success": true,
+    "transaction": "edc7d8f1dd6e383e8cb45c571425f91f0710d9c90a3a8270b32c412a68a1dcab",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "62a86a2a87ce18971760ac8fdc22bc20ef2f15ebea46ba234317dca43a47199c",
+            "id": "hgnc:17650",
+            "root": "edc7d8f1dd6e383e8cb45c571425f91f0710d9c90a3a8270b32c412a68a1dcab",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:01:16.510Z"
+          },
+          "sig": "1rdRyk9p0pShz8sKfXyEaKOJ1qH-zcYNq24Zm9yoeH11yBgleY_CrboVn4FtxV0g5PWagvQnCVArqnVyT89-CQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:17650",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:17650",
+        "predicate": "label",
+        "object": {
+          "lit": "SH3 domain containing ring finger 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17650",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:fcac604e591cba3cd5bfee5322dada0d0b05aeb74bc1cd1ae36624b4f16036e2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17650",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000154447"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17650",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f0770f24b92890eed2a3ca1327f95212a43107186ebfbac85a964aed26e5e3f2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "887ee4d8efb34806984581dc208dbadc",
+    "nonce": "6230b987bbaf1f5441fa997a9ea202e5271e6e21c9486c518be10fe98b1dc9be",
+    "expires": "2026-12-01T15:06:15.873Z"
+  }
+}
