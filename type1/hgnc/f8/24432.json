@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:24432",
+  "root": "479f089c68fd562422dc79196fa2f0f98ae66f36aade3ff20ff05328735a9f01",
+  "step": "ab9784230a01ee644890e258d38dbbba4b8b8c691399a1618be33630de55d868",
+  "receipt": {
+    "success": true,
+    "transaction": "479f089c68fd562422dc79196fa2f0f98ae66f36aade3ff20ff05328735a9f01",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "28056a920f6123b8881335bb2192be511162845325a3d225a693b61df03085b9",
+            "id": "hgnc:24432",
+            "root": "479f089c68fd562422dc79196fa2f0f98ae66f36aade3ff20ff05328735a9f01",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:59:21.182Z"
+          },
+          "sig": "w86c-laq32bI8h3nizWbHB5yEdCfIqH4vJoO9d2HR9dg6aKnEt5EBBWdVfdi9n0ULRvAf05v-WsdioNPtVY5DA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:24432",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:24432",
+        "predicate": "label",
+        "object": {
+          "lit": "SAP domain containing ribonucleoprotein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/24432",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:fd0ae479623b554871067cecbb71e91cea92b49b68411e5a189df736321ff69a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:24432",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/24432",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:32b9111d3fd97c0ade73b641fd295b84210d233eb3e99e9219932d94255b332e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:24432",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000205323"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/24432",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1ee77b191ce27bae1c102a00c2979e8c9964e1f71300bdcaaf78815ad103d4d8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "f559de6f2a2d412c8d2375e6701e00e8",
+    "nonce": "27fcb9a5096bf3f6d2fdf7b393e23a4e2f03d187d4921211c3e5b62d5a908e2a",
+    "expires": "2026-12-01T15:04:20.735Z"
+  }
+}
