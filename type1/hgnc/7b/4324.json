@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:4324",
+  "root": "62f9efe6835727fdecd3f391000fc39d407864f7bfc75d960b48713ce89dd7fa",
+  "receipt": {
+    "success": true,
+    "transaction": "62f9efe6835727fdecd3f391000fc39d407864f7bfc75d960b48713ce89dd7fa",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "35e6f3dfbc3c07bc8e76a2cfdea73e492056c6ccbcafb42c5731a5f14739c758",
+            "id": "hgnc:4324",
+            "root": "62f9efe6835727fdecd3f391000fc39d407864f7bfc75d960b48713ce89dd7fa",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:36:21.271Z"
+          },
+          "sig": "hsbv3B4rRUj9T1zrKYoRnQ9OKuvmvRzH1tyIGD2sfeA0mOakJ5hEkz_nEYEbT9UQK0FGHXXyUE_cwsCULB3PBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4324",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4324",
+        "predicate": "label",
+        "object": {
+          "lit": "glucagon like peptide 1 receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4324",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c90fc96d2981895d6dc700b0aa54edb3e78e818b4984a95e7dc637b2dc5c6e60"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4324",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4324",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b7359de0f3ea9e04e94132d52ba4237b414949595212d192379096a7da43ecd4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4324",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000112164"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4324",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3d71ba216e5e3c78089e2d1cc3432ac153b2ab845410d6794b74b2fce60b0606"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fb203bcad7a840a1b302588bdf672734",
+    "nonce": "08b6832d9f90ae311d3bdd05e222fb75600169da2c0803c2aa2a49e2a6b2d0b4",
+    "expires": "2026-12-01T12:41:20.874Z"
+  }
+}
