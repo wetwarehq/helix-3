@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:7461",
+  "root": "45589db759b62cb7e2afcccfada9f591f491a793d3fa58cd6fe1ae4430744112",
+  "step": "8733ae167b098d18adcebce01541bd562818aaf15e74e0584c97ad36569fbca4",
+  "receipt": {
+    "success": true,
+    "transaction": "45589db759b62cb7e2afcccfada9f591f491a793d3fa58cd6fe1ae4430744112",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "92bcc2c8b0917df07c3761602d446197878fe6d166ccb7c4f0eb2f5274b0469b",
+            "id": "hgnc:7461",
+            "root": "45589db759b62cb7e2afcccfada9f591f491a793d3fa58cd6fe1ae4430744112",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:15:25.575Z"
+          },
+          "sig": "j4hzMUmixXQv7uLuCzbhf_FY_lG1zGOkGQRU848Tr7j1XVdZznDtam0cMbsMCmSiAisSnwbowUJzijjbiFXOCQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7461",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7461",
+        "predicate": "label",
+        "object": {
+          "lit": "mitochondrially encoded NADH:ubiquinone oxidoreductase core subunit 5"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7461",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2406c03823271418b870e5ed2f5916135c93f655bdd46bc687f9bfc6e47bd2d8"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7461",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000198786"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7461",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:3ed11d6abe8f15625df06ad79a884d074b104f5ab01538401f6c68adb42403ce"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "f442dfbbbefa4f79869639a59a3b272d",
+    "nonce": "c009997f5aa416577e2fbd589441b6caeb8341234b68fd61b5842738f9922a95",
+    "expires": "2026-12-01T14:20:25.134Z"
+  }
+}
