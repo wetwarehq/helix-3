@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:23210",
+  "root": "fd32d259999fb50eb2e9253b53bc6ca090c827999e450dbc15400e073cba58f7",
+  "step": "1e6175dd5db542043c4cd961274ea7c0a13953b570f52dd20ac4078838244d52",
+  "receipt": {
+    "success": true,
+    "transaction": "fd32d259999fb50eb2e9253b53bc6ca090c827999e450dbc15400e073cba58f7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0e9d66730e835000ca3327f39a6e62bf5431029414a25c6387f223f32350ef16",
+            "id": "hgnc:23210",
+            "root": "fd32d259999fb50eb2e9253b53bc6ca090c827999e450dbc15400e073cba58f7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:28:35.102Z"
+          },
+          "sig": "CpS0RC3whk_i02swPSt_SP5KtQCBSVHqe9ErtY7MmQJK7OhFR8G_78CrszVqJBBm9f6QLwq_tzGFl3lMywnyBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23210",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23210",
+        "predicate": "label",
+        "object": {
+          "lit": "PHD finger protein 10 pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23210",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:fb403dbd3549828cba02ff3d6b90160487677dc22dc3c196363da84d0598652a"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23210",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xq28"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23210",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:781eaa445dba4e1b1ec26f642e697622b0506575a107108d6adce4d62a4de19f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23210",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000228986"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23210",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9e1e65639797ff1a5122ead7d77a608cf00a686309fc6ef83c6b01d9440808bd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "282703477ff9498b898ef68980c83542",
+    "nonce": "557cb1479085ad52534a8bd78a0ee359d8ce4582a518ecd697dae1ed861216b2",
+    "expires": "2026-12-01T14:33:34.630Z"
+  }
+}
