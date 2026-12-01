@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:A5A616",
+  "root": "3266b421fc6e0839317e52fd22868b7145a9ee4526eb461348f66db0292a86bf",
+  "step": "2fca4a78d79ff779df9c7a0d9e34d6f50736dd0adab6acfdeb3e243d89602140",
+  "receipt": {
+    "success": true,
+    "transaction": "3266b421fc6e0839317e52fd22868b7145a9ee4526eb461348f66db0292a86bf",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "4547e466f46fbd49da5c61faffc862e4997f7b87f7579bbcab705a358289785c",
+            "id": "uniprot:A5A616",
+            "root": "3266b421fc6e0839317e52fd22868b7145a9ee4526eb461348f66db0292a86bf",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:28:35.484Z"
+          },
+          "sig": "D1Po4wvZ95Wtk8fk_PMd2WGhEmI_S_vV9bM4vqSKGQn7Rf0-hzqD3MalylwyYSwP0gLPEn0SocsQ6VJBJtvZBQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:A5A616",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:A5A616",
+        "predicate": "label",
+        "object": {
+          "lit": "Small protein MgtS"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A5A616.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:9ab1fe29949b13436a0a840a2a3cbd33ad43b25c085907e32286fd3e5261f6ec"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:A5A616",
+        "predicate": "length",
+        "object": {
+          "lit": "31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/A5A616.json",
+          "field": "/sequence/length",
+          "digest": "sha256:eb1e33e8a81b697b75855af6bfcdbcbf7cbbde9f94962ceaec1ed8af21f5a50f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "8643ed9339954a188e9b821b3aaa6edb",
+    "nonce": "5d6dac44f1cf295c9c490f0320da21e699adba3d6dee88e2a9ac660cacca115d",
+    "expires": "2026-12-01T13:33:32.056Z"
+  }
+}
