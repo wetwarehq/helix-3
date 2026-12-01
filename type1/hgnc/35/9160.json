@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9160",
+  "root": "b47c46334a283ee21d5e05952ba78898fed805e26d9b32193f5936f8bd4029dd",
+  "step": "a6a80c130c492624e298a1f24e2f61467995e661be6238cfb04b56fd86f71a63",
+  "receipt": {
+    "success": true,
+    "transaction": "b47c46334a283ee21d5e05952ba78898fed805e26d9b32193f5936f8bd4029dd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "54f1bb53192ffc3a91789358013be0403de0cbdec8cc672e5555af541727b40a",
+            "id": "hgnc:9160",
+            "root": "b47c46334a283ee21d5e05952ba78898fed805e26d9b32193f5936f8bd4029dd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:30:34.022Z"
+          },
+          "sig": "QNnVM9ZB5oVNuH6sse2rUpqY6nwvGLPIMabZJbXoLqbNkTtA7jgvPwEB1nZIfIP5lWp-zwu74rFMDbElbCY3CA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9160",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9160",
+        "predicate": "label",
+        "object": {
+          "lit": "phenylethanolamine N-methyltransferase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9160",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:7a662ffd430a3a4d49a3a10446b18719a43e4ebc4697b68cc6f051fd49792f39"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9160",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9160",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f4a0741d42eceb52a010710fa0cf62b244f3b1d314cb88cccae139db95c4f678"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9160",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000141744"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9160",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f763a13c3485b4ca8a44adafb36544970c70e4b97368411a139267680d09e94f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ce7066e3196e42ef972c577ebf339215",
+    "nonce": "9a71e8e459ce0410215f3d637cdaa986e0a2801318a8459d851f8ee54fe42ab1",
+    "expires": "2026-12-01T14:35:33.623Z"
+  }
+}
