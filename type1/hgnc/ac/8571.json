@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8571",
+  "root": "966fc838e3a4b7a0268de20f3511851b747cc5cc39e430ddb8647817e275433b",
+  "step": "7cdf5a55be777efe4929fe2286353fe0598a7028c718a865a04754171fa2e9a3",
+  "receipt": {
+    "success": true,
+    "transaction": "966fc838e3a4b7a0268de20f3511851b747cc5cc39e430ddb8647817e275433b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "cb54d216372baeffe5e92ca00e234cb4ed28dba742244cf191b9fb27c471bd32",
+            "id": "hgnc:8571",
+            "root": "966fc838e3a4b7a0268de20f3511851b747cc5cc39e430ddb8647817e275433b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:25:52.753Z"
+          },
+          "sig": "VTv7f-P35x7zNYu9h_viysofQiyxoMU7B25o15MF648TwODIuzjpDzmhstnZNFZ4G5C1nSWu2tRJhpsmkaHnDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8571",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8571",
+        "predicate": "label",
+        "object": {
+          "lit": "protein kinase C and casein kinase substrate in neurons 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8571",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:111d2cb9464c5f8bc44d8d22723989070215567943d04d6105cacf214c0e4676"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8571",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8571",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:33e5628b82adf5f57f71055e6d41d36fce60efbe19c1ebfc7eaf2299aea6894e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8571",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000100266"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8571",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:62c13f4cb061dd4033892cb250730131225f8c05f4632263f82d23dd15669dc4"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6f3ce099b0af43e984937621b3741b34",
+    "nonce": "bbc8fd81df57f3f78ec8964a2822db1b031cb7d3c366416bcb11c7088c44b2a0",
+    "expires": "2026-12-01T14:30:52.357Z"
+  }
+}
