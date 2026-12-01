@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:55900",
+  "root": "7d8b34ba873204f65828796a36da23f703fb5c297ed0946f90662c66555837b3",
+  "step": "3cdf720acbbb5c72c41f0229fcdeedae3164ab4ea1a779376ad22612749c190f",
+  "receipt": {
+    "success": true,
+    "transaction": "7d8b34ba873204f65828796a36da23f703fb5c297ed0946f90662c66555837b3",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9e653395d8b0f7b06504508b00e171b126b959e261d0d0781b584e2c5e85b9b0",
+            "id": "hgnc:55900",
+            "root": "7d8b34ba873204f65828796a36da23f703fb5c297ed0946f90662c66555837b3",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:52:15.278Z"
+          },
+          "sig": "rJVjwbUZt75TelQFCiy2U-V6kfXfa0y--OES7_kmfUPmLMhrs4uOamESLTEkwNlppzh_C5Kjezop9aFX89_XDw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:55900",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:55900",
+        "predicate": "label",
+        "object": {
+          "lit": "ribosomal protein L7a pseudogene 77"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55900",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:c23ac59fe99f2baab67c50ba410eccfa47ae60c49346243f34981fb6160b89e1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:55900",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q11.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55900",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:2be49bf7719b94c1487841aa0debe25ae99b24219c72c34ce4961c456f661e2c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:55900",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000225005"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/55900",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:51bad8f45e55711cf355323aead569b1023eb62fe7aa67ebd27f990b4f0daf64"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fb64b37c9418466a8b1f6a7b6a14257c",
+    "nonce": "75b162a09c18c0027ab10b5d4117fd1b5b1502c32f6b3c6ba10eed1f2cd58e7c",
+    "expires": "2026-12-01T14:57:14.847Z"
+  }
+}
