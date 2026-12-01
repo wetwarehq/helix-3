@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10681",
+  "root": "dd2c75ec15a962542af513b2b85cd57c26044442b250800ffa4588e2e344a287",
+  "step": "fcd17637f72fc628bafbabc84f40e6b25865abb5f3fa37ba342c7605530fbe78",
+  "receipt": {
+    "success": true,
+    "transaction": "dd2c75ec15a962542af513b2b85cd57c26044442b250800ffa4588e2e344a287",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "069ebfa762027fa195b0151eccf04e2232c713da9bc43578fb77c465fa78b813",
+            "id": "hgnc:10681",
+            "root": "dd2c75ec15a962542af513b2b85cd57c26044442b250800ffa4588e2e344a287",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:59:55.242Z"
+          },
+          "sig": "NXKubLpKCR68irVu4CBzMG1CjVJL0RUh1-zgY-emcdHp9L8R2jw-NA_gn2yu7PLk4JsA5XD5GDy3GPzUzHOvBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10681",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10681",
+        "predicate": "label",
+        "object": {
+          "lit": "succinate dehydrogenase complex iron sulfur subunit B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10681",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9a1a51db4212a6d95d818c6105457a3bb68e824e74370ba1b627063494716da9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10681",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p36.13"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10681",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6c806ba83b1452bbc81e154a674c72579018388ffb96feed5a797cfc07470ec7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10681",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000117118"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10681",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:65a77021bf8e89f277dbd100d410c7a0520218f3adfa3a4b4f5b93c3142b6276"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "73039cac57c641b4a69fc2994aea0703",
+    "nonce": "61417dff0d5adafeb5f12442894b097a951ef5861f7537a52abd81333307c5ce",
+    "expires": "2026-12-01T15:04:54.839Z"
+  }
+}
