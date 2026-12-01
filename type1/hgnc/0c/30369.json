@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30369",
+  "root": "93b149e592faeffffde64425f73fad6a65063ace29cfc63f3037da8c3faaa0e8",
+  "step": "83c9fbce407349f62669e58acb35f1aa9624c8237ed9e600ef438515017089af",
+  "receipt": {
+    "success": true,
+    "transaction": "93b149e592faeffffde64425f73fad6a65063ace29cfc63f3037da8c3faaa0e8",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "7e79dd44c5449249f91e50e54af7846652bcfc92192d386688115e6eb571e1a4",
+            "id": "hgnc:30369",
+            "root": "93b149e592faeffffde64425f73fad6a65063ace29cfc63f3037da8c3faaa0e8",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:59:00.264Z"
+          },
+          "sig": "FmCUTA94EU2QUVvNIYJOU7b0_aXBwZE8UoB08YDWymxgLa37M2aFjiuL0mNxtD3tAosFgyrWgu2ojeHTXNbrDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30369",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30369",
+        "predicate": "label",
+        "object": {
+          "lit": "sarcoma antigen 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30369",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:8426ed4dbc1a5aa752b31850da028123a55e1edbf580ac9180c6f3e31ca60fb5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30369",
+        "predicate": "located-at",
+        "object": {
+          "lit": "Xq26.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30369",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:e28fecd89361bb956963d0892b02a29f760a29174e9ce2c740da206e78876a88"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30369",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000181433"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30369",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:92079b2810851ad1a93c4f8e1350634672da72320d08972f0cbdcc0be6144941"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "77c7ba1282324bbc948056ba95e6c031",
+    "nonce": "bc6925b2cf8944c5afdb0d1af97f488c2e314916da8d3033a601e44007a0991a",
+    "expires": "2026-12-01T15:03:59.827Z"
+  }
+}
