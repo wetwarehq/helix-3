@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:40047",
+  "root": "f4ba620a83160b8ee28ef4d1d1267df883759c035e9319af44366ceccea47c9d",
+  "step": "dc0ede46884fd87f43848773611c7c310869babaa2b852db61ec189d708f719a",
+  "receipt": {
+    "success": true,
+    "transaction": "f4ba620a83160b8ee28ef4d1d1267df883759c035e9319af44366ceccea47c9d",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "26f4b40c2d450db3c40c8b01e5434baa3bcb889f1601cc3ee84a8d759610088e",
+            "id": "hgnc:40047",
+            "root": "f4ba620a83160b8ee28ef4d1d1267df883759c035e9319af44366ceccea47c9d",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:00:01.237Z"
+          },
+          "sig": "TuZWQnHeAiZLIzyiIRynwSEYIfY_YNeLtSZ8uiHGRTJXXoumMyJzRu21eWrvhMM-KI4RTMDbyAoiDWdPlBfxBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:40047",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:40047",
+        "predicate": "label",
+        "object": {
+          "lit": "SEC14 like lipid binding 6"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40047",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:30fb678522d00550580eac2b88f81a75d66ce3378711091c55db9108dd004560"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:40047",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q12.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40047",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:85a6f6e321f55fe2eaebb8157df10acbf147d36bd6b981c59117715f077dd7af"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:40047",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000214491"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/40047",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f3a08d7961312671d8dac447acc9f9e30a97b0413aa03627f616970a417ee461"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ec6e24a6e9304d7283c7ed709993cd9a",
+    "nonce": "a48d0a499e6af83bf1ee5ee6ce0a2b402ec211e774559177ceaab0ed89ca1aef",
+    "expires": "2026-12-01T15:05:00.629Z"
+  }
+}
