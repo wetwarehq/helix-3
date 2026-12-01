@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:31001",
+  "root": "ae5588a281e9f2ce64ec6effc4be22921bc07d417cf6514f8867b01a8f572b50",
+  "step": "2e4ffce3b2deb166a80896a4cb333c1492b35aa0191e5edc61dad98fcfb2a05a",
+  "receipt": {
+    "success": true,
+    "transaction": "ae5588a281e9f2ce64ec6effc4be22921bc07d417cf6514f8867b01a8f572b50",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a5efc2fb4205df44e8f1f103d5f68df6af7407666858018d85676b964c2546e0",
+            "id": "hgnc:31001",
+            "root": "ae5588a281e9f2ce64ec6effc4be22921bc07d417cf6514f8867b01a8f572b50",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:23.891Z"
+          },
+          "sig": "If5gAuIl91AO4kuhKACuEoqG2dFXtktfSrpqlih4bhGj6a_d69C-6HsSgS44oHKFMtUNANsxYX2M_vXRd7CaAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:31001",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:31001",
+        "predicate": "label",
+        "object": {
+          "lit": "Rac family small GTPase 1 pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31001",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:e691dc3a196bce8ceb224de07b91303d64bd29108290a24a0e16574dfabddbaf"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31001",
+        "predicate": "located-at",
+        "object": {
+          "lit": "18q11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31001",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b7beee1b3821b3d28af7353cb8e2c2649fd8d985f601ff4d3aea45afed6f8c24"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:31001",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000266520"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/31001",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:6ac1d5b9de0126c96a7f56111eefec0e36b50c1f673126b6f1e6b3337e1a0e67"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6d752e37b55444b6ae69135c457b3eb2",
+    "nonce": "a3ee4d8186c860f1e30e76cd83ed33aaba7b28927ec65a359e74666f98d69613",
+    "expires": "2026-12-01T14:43:23.335Z"
+  }
+}
