@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:33442",
+  "root": "735bf6136f484ce362044720cfad70bb814ad971b6214a5d15fb4cfc5d2a9889",
+  "step": "0cee3cf53ecdb3a860d52d488d45920577a9c627056d8037a3e8ffd18c02a7a8",
+  "receipt": {
+    "success": true,
+    "transaction": "735bf6136f484ce362044720cfad70bb814ad971b6214a5d15fb4cfc5d2a9889",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fb4e7bfded3b05878742cc6f38465d4f4b4a0b01ad25b519946db76aa81ab213",
+            "id": "hgnc:33442",
+            "root": "735bf6136f484ce362044720cfad70bb814ad971b6214a5d15fb4cfc5d2a9889",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:18:22.478Z"
+          },
+          "sig": "vXiRAf_yUKckRSBWH_BhlnljS0hlbCEgQDPW7lsKN43c9pi5DrW6W5htZRacF4xt3aQqfu7uzEQ_ZZ8cvQHbBA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:33442",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:33442",
+        "predicate": "label",
+        "object": {
+          "lit": "NACA family member 3, pseudogene"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33442",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:25750dd92cd7389a301dddc14166ee2810dcad66eebfe1aaa2da0a47da8d51be"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33442",
+        "predicate": "located-at",
+        "object": {
+          "lit": "4q32.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33442",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:be542604164a0a086bdc030b61c6ff93819e7ea8444f5bf6c46d2d6322c0a7dc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:33442",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000121089"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/33442",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f0bde53f2ae9d210bd66a85d8355ccaf6f6b73cd7404415f5b2f8100c1cd70c5"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "26c4500da6ff4db1a390cb4b2ef26ed7",
+    "nonce": "3ef6dd578bca8bc7756bb4ebcf832189a3b590e09883492ce85a18505467ee6f",
+    "expires": "2026-12-01T14:23:22.080Z"
+  }
+}
