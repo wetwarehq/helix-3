@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6377",
+  "root": "1e1225733f829f6553ba0887478c03479c426e8ff2408d209606b389d9c3d526",
+  "step": "94296c45aca162ac809279ca74e0ea86f98b333f0e3ea8c2075757e9c64110f6",
+  "receipt": {
+    "success": true,
+    "transaction": "1e1225733f829f6553ba0887478c03479c426e8ff2408d209606b389d9c3d526",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0b0eb6d871821f857ecf034a44ee40a0b9c3d0ffab487550377ecbfd6aa6023b",
+            "id": "hgnc:6377",
+            "root": "1e1225733f829f6553ba0887478c03479c426e8ff2408d209606b389d9c3d526",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:42:51.822Z"
+          },
+          "sig": "PEpN4lHnmvA_nsFiMC3TR_miFix1DV-wEmfQJMSlIivrvl6dGzAtvr7JiSvjJ_8lbscdla-5bxlxsg_-zJekBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6377",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6377",
+        "predicate": "label",
+        "object": {
+          "lit": "killer cell lectin like receptor C4"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6377",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:766f1b72eb223dd7fe5e32fcb8530cb8570bf93d4995327e85152ebf84620ab6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6377",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6377",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3a92b63acf8ca0450cffc429a069657a991dc45bd88befc7e4492d263bedf6ac"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6377",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000183542"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6377",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:50096f65fe6551528a10839af634c679024992b39c454dae49f647f1b02fcfca"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ffed8e2e39c846cd9e276115758fd190",
+    "nonce": "e1fd17458e196d90f1fed96272fff9ff512eeabb13d8fd1b0e3195f0d46cca31",
+    "expires": "2026-12-01T13:47:51.353Z"
+  }
+}
