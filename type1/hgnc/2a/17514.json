@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:17514",
+  "root": "0281ccddc7fb6459e25fb77dce23b011d13a279dcdebcd5bc46f98db8fffbbe6",
+  "step": "3f07ee7282fa6f78730a324410338e255c7d54b1f259e6921636693274a3fe8b",
+  "receipt": {
+    "success": true,
+    "transaction": "0281ccddc7fb6459e25fb77dce23b011d13a279dcdebcd5bc46f98db8fffbbe6",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "06c416669ad9e0723e559e157fcee61831200f84e41cbc121505205e30b3cc34",
+            "id": "hgnc:17514",
+            "root": "0281ccddc7fb6459e25fb77dce23b011d13a279dcdebcd5bc46f98db8fffbbe6",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:27:42.752Z"
+          },
+          "sig": "1nkIJHW8rVYbkT5kuHca9ZSBmDFYrv5m4bedqjc4GMxoPdhx84N8QBOTeD9b9dPk8CQ9BGNS9jd2FPfy120gCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:17514",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:17514",
+        "predicate": "label",
+        "object": {
+          "lit": "homer scaffold protein 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17514",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:3d4585dffd36fc55a94f54f198b669a7acb3d286a8a3bbbb85c7208b8d7fb3ed"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17514",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19p13.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17514",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:247bbf898f51686b9bee83adbd0fe3c16a0402ccdf6d11396b366ce579c165df"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:17514",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000051128"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/17514",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ba28eb5b0eb65dba76f2ad7902b536352f96b108b7648c217e600e2d504657d2"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "417658ef241d42ad8f85935bf72f9ef5",
+    "nonce": "44cc23a42b256f4b8ec8b82447f5958776d6eff11defdd380cbd6c9731554a8e",
+    "expires": "2026-12-01T13:32:42.362Z"
+  }
+}
