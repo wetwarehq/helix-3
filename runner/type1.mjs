@@ -12,7 +12,7 @@
 //     --concurrency 256 --target 1000000 --hours 12 --pmid-rate 8 [--push origin]
 import { createHash, createPrivateKey, createPublicKey, randomUUID, sign } from "node:crypto";
 import { execFile, spawn } from "node:child_process";
-import { mkdirSync, existsSync, readFileSync, appendFileSync } from "node:fs";
+import { mkdirSync, existsSync, readFileSync, appendFileSync, renameSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
@@ -172,7 +172,16 @@ async function* chebiLane() {
     yield "chebi:" + n;
   }
 }
-const LANE_FNS = { pmid: pmidLane, pdb: pdbLane, uniprot: uniprotLane, hgnc: hgncLane, chebi: chebiLane };
+// Ids a previous run could not reach; taken over at start so new failures append afresh.
+async function* retryLane() {
+  if (!existsSync(RETRY_FILE)) return;
+  const taken = RETRY_FILE + "." + Date.now();
+  renameSync(RETRY_FILE, taken);
+  yield* new Set(readFileSync(taken, "utf8").split("\n").filter(Boolean));
+}
+
+const LANE_FNS = {
+  retry: retryLane, pmid: pmidLane, pdb: pdbLane, uniprot: uniprotLane, hgnc: hgncLane, chebi: chebiLane };
 
 // The verifier asks OpenAlex about every paper (the retraction gate), so the paper lane is paced.
 let pmidNext = 0;
