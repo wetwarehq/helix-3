@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20001",
+  "root": "0bc1b25b2f4fb8135850306bde875b49ec75178666ca27c74c45949b64e17f81",
+  "step": "b3f9442aaf866aaebc9642de2f536979e46a7c4eb4dec55e037fc5316ddf3eb5",
+  "receipt": {
+    "success": true,
+    "transaction": "0bc1b25b2f4fb8135850306bde875b49ec75178666ca27c74c45949b64e17f81",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "6519278e21e19434713e6938683ed95c7f7fdf83bf08836ddd522768cdadc046",
+            "id": "hgnc:20001",
+            "root": "0bc1b25b2f4fb8135850306bde875b49ec75178666ca27c74c45949b64e17f81",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:27:20.762Z"
+          },
+          "sig": "_qsZAzBvYLrtEikBmU33CgztFw-qsRZMIkHb7zbc0q48fDggrHRRiM_C3umcRyOey6-0UffOQq7AQE-GIHlPBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20001",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20001",
+        "predicate": "label",
+        "object": {
+          "lit": "proprotein convertase subtilisin/kexin type 9"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20001",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:56ca2c34376dc468ccdf56c3ac81af43b30f0ce6bfd60a5ec97998718fb3d35d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20001",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p32.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20001",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:b6c650fba64ac579445cc84d7b5ea787906685e2f4d0c35e6a7d0ca4cc33aacf"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20001",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000169174"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20001",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7f64e6345b5b3120b9d7daa1d2f898a75ab56bdab6588aa8b22d6321f0ba0d16"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "e5ef0fa78e464e5fb2a970d87f6e253a",
+    "nonce": "1c483529f7f017dfc02e019a50020d0d84970f03aafd873fa15900689e8558d6",
+    "expires": "2026-12-01T14:32:20.220Z"
+  }
+}
