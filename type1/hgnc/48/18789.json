@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:18789",
+  "root": "b002c36eb352a857fe4fad1520c90ead5d65ffe5ac3458800cd9fc7ed9e0bad2",
+  "receipt": {
+    "success": true,
+    "transaction": "b002c36eb352a857fe4fad1520c90ead5d65ffe5ac3458800cd9fc7ed9e0bad2",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2a3139ed766650926d5cc27d1800ac9483b1425e71dfa369298805b2daa3e732",
+            "id": "hgnc:18789",
+            "root": "b002c36eb352a857fe4fad1520c90ead5d65ffe5ac3458800cd9fc7ed9e0bad2",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:27:46.662Z"
+          },
+          "sig": "V0z0mC0d_iAIkh-8NNOg7IwuEsKn7waQPRvyCEI-5-FwOX9Q50OK5HyIkpb2rG-2vJam6w8aSvJZiPKzhZWsBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:18789",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:18789",
+        "predicate": "label",
+        "object": {
+          "lit": "family with sequence similarity 50 member B"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18789",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2fea0e9adf656e6c02b16f37fae967d68b876cbf1b36837bd877fcc838310d05"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:18789",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p25.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18789",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:fd161fa1039824c1a39244a034bdb3cc90c9d78258d5f1e9d6275f8fd12772f4"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:18789",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000145945"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/18789",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:a66acf9babe0ea9becd8ffab1bb8b297507db3d78a8cccadfbe13e3a076ca843"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6ca8f4e8ad5e429395f0c2d59cdcc2f2",
+    "nonce": "80fa58d7106caa601ee23cb2204e0899f2510b9ae8023db9780a45e41a5a63fe",
+    "expires": "2026-12-01T12:32:46.242Z"
+  }
+}
