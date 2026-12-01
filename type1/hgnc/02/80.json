@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:80",
+  "root": "c8b545ae06eb0fb6b1efe8be2463be9f1563c60f4bae410ec71558e92db11d61",
+  "step": "575a0630f6b1a636e68f70505f1ddec292e8b745110ab2d2d5e27f0f7d71ae1f",
+  "receipt": {
+    "success": true,
+    "transaction": "c8b545ae06eb0fb6b1efe8be2463be9f1563c60f4bae410ec71558e92db11d61",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "e4db2c50bececee6da43199957639f0fd4bfc2e51afdc7127d5b5020c98e5da2",
+            "id": "hgnc:80",
+            "root": "c8b545ae06eb0fb6b1efe8be2463be9f1563c60f4bae410ec71558e92db11d61",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:59:49.427Z"
+          },
+          "sig": "ytn7R6KSqUUWFdlvmWgNgf6497_WMRT8VMISRGOVdQoYG5b783Zwf0vUtuQleulV2UfUXjL1TXarF0ZLTUHtDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:80",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:80",
+        "predicate": "label",
+        "object": {
+          "lit": "amine oxidase copper containing 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/80",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9a47b34a8d8ed79fb3620781281546b616c4f7bd21436aa469f47386f14796d7"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:80",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q36.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/80",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:1f37f04202c66b68e32aed42cedc19ba45097089d82f0680b8a6679e68f33f6d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:80",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000002726"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/80",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:75673a656b9c96b2315c5fcf2d2877b6f5c8bb1bf3fdef4023fcb91f1ab6f40d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "f96e8edb834a4941b0eb273d84d14ccf",
+    "nonce": "3f824ff5e667936de2559b7cf67bdba2848d82c5d4664e4a8fa870d5697c3794",
+    "expires": "2026-12-01T14:04:48.964Z"
+  }
+}
