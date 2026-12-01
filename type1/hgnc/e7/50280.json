@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:50280",
+  "root": "140643e4878da888335e1083c4037d12431e906c6618fec915e50f3189828305",
+  "step": "b8ffc977704efec4af896f066f4563161c43641d0925ee96a7a775743016389f",
+  "receipt": {
+    "success": true,
+    "transaction": "140643e4878da888335e1083c4037d12431e906c6618fec915e50f3189828305",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1bab247e0c4a21c22ec8227803da9af5e73b4bca75bcffb9eef07777b4ce0f8d",
+            "id": "hgnc:50280",
+            "root": "140643e4878da888335e1083c4037d12431e906c6618fec915e50f3189828305",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:30:02.720Z"
+          },
+          "sig": "CI_LtAqJTZY73iGpB9l7UQKFQ2h5L97KPdPojjGvr-DWElpie2MxheqmCAGyDN64TfYI7zO36Ke4gvFU9h5SBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:50280",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:50280",
+        "predicate": "label",
+        "object": {
+          "lit": "coiled-coil domain containing 150 pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/50280",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:6755354c7a172098f67f0b99294b1248e38f2e9fe958335f3f37797cd2f4ba63"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:50280",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q24.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/50280",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:790bb5ba634973d69ff32318f24658804e26cb52e996885e04975f9ad8101048"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:50280",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000256304"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/50280",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:7614a19455d050ed97747f81eaf78e0fb469fb34010c3c136c94d16c18820faf"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "c46cba2a4f24464d995349ef0cd73b22",
+    "nonce": "4c13c223b8173e8f53a869e16de46a7d2ad538216c0fe2154364e80b1e8d1aee",
+    "expires": "2026-12-01T15:35:01.966Z"
+  }
+}
