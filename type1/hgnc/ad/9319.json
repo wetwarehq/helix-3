@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9319",
+  "root": "4e34f2a1cd237a744252b5bcc7bbb58ae13384ae179dd323405071e962e92ebc",
+  "step": "f873e5ea80749951e073bf670aea445ba690a5bcdccdd3d01d70141f0ce54116",
+  "receipt": {
+    "success": true,
+    "transaction": "4e34f2a1cd237a744252b5bcc7bbb58ae13384ae179dd323405071e962e92ebc",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9703dae9d63416a4898fec73a03d312f878663a9ae46adbc9ad2060f96304f01",
+            "id": "hgnc:9319",
+            "root": "4e34f2a1cd237a744252b5bcc7bbb58ae13384ae179dd323405071e962e92ebc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:32:17.015Z"
+          },
+          "sig": "hdaXfFn3HzeVUoZ0s4iZKFxSBhIAoxXubp1yfAPNVBrpVyV4hNvCIz05PSb1scTorhFaSLUOd6WigxnMQGgwDQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9319",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9319",
+        "predicate": "label",
+        "object": {
+          "lit": "protein phosphatase 4 catalytic subunit"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9319",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ad651a60d0bb794fb82bf2a7ac023a1544499627304365966d6588e82f52d938"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9319",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16p11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9319",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:be9db06763ede578ad2f017b6eaa73566c8a3e0d83fcfd913c8964776ae2c4cd"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9319",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000149923"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9319",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:fcbc82c2ea37ec88f5a7d1f292102589fcb2404f093247d1484d659a8a7455aa"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "37acf87290ec4981bb91bbb52e0f501a",
+    "nonce": "7a07f41cdc5d83fd267006c4423e5aeb6f24dae0e6b67bcb57dc70a9f0437bc0",
+    "expires": "2026-12-01T14:37:16.600Z"
+  }
+}
