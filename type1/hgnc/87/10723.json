@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:10723",
+  "root": "b2fa0260c4c9456cb68279d40ad419afc59dd47ef73f95baf8cf82eae009228c",
+  "step": "6f2f7577ac80bf58a169751c6783bb3144273731c796ac98ae096e4db06a9d01",
+  "receipt": {
+    "success": true,
+    "transaction": "b2fa0260c4c9456cb68279d40ad419afc59dd47ef73f95baf8cf82eae009228c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d387302b326f0224632d77fb135a77f5e03d847cfef2f7dfba0a68e2d36ca5d7",
+            "id": "hgnc:10723",
+            "root": "b2fa0260c4c9456cb68279d40ad419afc59dd47ef73f95baf8cf82eae009228c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:00:09.725Z"
+          },
+          "sig": "9fidZ7mZQbnLvEMRW3acdqvpPToF90At593CQ7-Q8Ub07atUHtElE0Q-mtdejVCqjY9MFJax-VEqViJoGfBrAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:10723",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:10723",
+        "predicate": "label",
+        "object": {
+          "lit": "semaphorin 3A"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10723",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9930b139ea51c64d2e9e5929528093a3e97324684a2ae8b7d12f33ad3dc1df30"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10723",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7q21.11"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10723",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:939574cf33ab9319967cc2491cf6e610503a306480195f7b0516f580ca2fac3d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:10723",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000075213"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/10723",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:9722f92366fbd58aafbf808037cb06ea014810521fdb7875251153b8fd4e3e0f"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "07154ef4115842ffa2dc5be54dda35b2",
+    "nonce": "fa9292d6d6f2d687b62acaa5d32238c026fd6e731418cb5902f6c650ffa11ae7",
+    "expires": "2026-12-01T15:05:09.107Z"
+  }
+}
