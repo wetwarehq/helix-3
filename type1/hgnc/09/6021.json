@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6021",
+  "root": "1272f15efe74457e79fbcb5dd018be83e3aaac2853828d3d31abcdf32532a4de",
+  "step": "3db3102829c8166c540d284a5a01fafb3597869bb2edae3bf53246415d6202ff",
+  "receipt": {
+    "success": true,
+    "transaction": "1272f15efe74457e79fbcb5dd018be83e3aaac2853828d3d31abcdf32532a4de",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a789de16e77d8842d886324a9577a5648983ca529c837a3a7d021c34e310f860",
+            "id": "hgnc:6021",
+            "root": "1272f15efe74457e79fbcb5dd018be83e3aaac2853828d3d31abcdf32532a4de",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:35:25.973Z"
+          },
+          "sig": "2aqP2KlVoetLy-e1yTf42EmLdvy5bCkENjUd5inBH-nHFd5MWiXUJzS93SVok6bNpHx_BDOG8u-4-wFu75QcBg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6021",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6021",
+        "predicate": "label",
+        "object": {
+          "lit": "interleukin 6 cytokine family signal transducer"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6021",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4ed28ad7eb469ab865f804ca560841766f753299134453d16420260b4ebe8ea5"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6021",
+        "predicate": "located-at",
+        "object": {
+          "lit": "5q11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6021",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:4221d23b3fd8dbb8acc28fc8f677593452f64059019d954fde96864b59f95278"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6021",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000134352"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6021",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:34e34530877a797c860cc635ec674d11311089a1bd4d40b37221d87275a6b081"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "de17c526ceb64ee9b37396bf4f471355",
+    "nonce": "e68514f71b49e145cf822f45e76092fe44d5b734804d7af0279fcd9b17f7dc65",
+    "expires": "2026-12-01T13:40:25.547Z"
+  }
+}
