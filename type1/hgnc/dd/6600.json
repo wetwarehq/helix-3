@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6600",
+  "root": "10860e02fb7f8b6afd2f312e25bda0eb49d64a15fa88afaeee359b16a7a69a44",
+  "step": "c0cc5a38fe0e7260e1a6aaa805eeda5cd82069c61a8ddf6e66ef5fb8d66fb0c2",
+  "receipt": {
+    "success": true,
+    "transaction": "10860e02fb7f8b6afd2f312e25bda0eb49d64a15fa88afaeee359b16a7a69a44",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "a148489a7dcf77421f034ce6f5ec658424db6494b2bfea5ef1298e994e497488",
+            "id": "hgnc:6600",
+            "root": "10860e02fb7f8b6afd2f312e25bda0eb49d64a15fa88afaeee359b16a7a69a44",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:45:29.304Z"
+          },
+          "sig": "pdki8t6cnMR58uYrow1RNU1Tf2i41c5fgAE6jnNI2NL4AFYrsBkUesJWNmRiM_J1lkNzI39zQmU6hFAKi7lpAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6600",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6600",
+        "predicate": "label",
+        "object": {
+          "lit": "DNA ligase 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6600",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:68efa052d2b6c72a150cddbebc96258666cd8de3a27dae57220ab943e4a923bf"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6600",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6600",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f4a0741d42eceb52a010710fa0cf62b244f3b1d314cb88cccae139db95c4f678"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6600",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000005156"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6600",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:45aa9c939e8b3d435e2a15b8b3502a8e24a65a0c13d307e54cbd9d48ca245b71"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "32952a1f41af41f281a7cf3334293689",
+    "nonce": "f5718cba3a6541bc5e9e39af28c76980bb5e2ff95bf33380598415fcfbe4421b",
+    "expires": "2026-12-01T13:50:28.905Z"
+  }
+}
