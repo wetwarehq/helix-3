@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:3700",
+  "root": "43ea0f6ec8dc4abd9fdfb5f99a03f866d487997fd161492b60ba4f6377a20705",
+  "receipt": {
+    "success": true,
+    "transaction": "43ea0f6ec8dc4abd9fdfb5f99a03f866d487997fd161492b60ba4f6377a20705",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ef8249f97bf7cc04821b89e037d22871db17c4a761d7c59bc4f219333f532c5e",
+            "id": "hgnc:3700",
+            "root": "43ea0f6ec8dc4abd9fdfb5f99a03f866d487997fd161492b60ba4f6377a20705",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:31:41.274Z"
+          },
+          "sig": "3TzSQE5w48vmtTw87L5En4VFiqF-17W1wlXQsvtD9HJH0XubxRVrD3IP8zpNNKLF70p4t6DLteRo6RuYEddKCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:3700",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:3700",
+        "predicate": "label",
+        "object": {
+          "lit": "fumarate hydratase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3700",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:eac47855117d2bc91a2292a9f4d9c743124d8d4bed39d11e682afd1a1bd1a0db"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3700",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q43"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3700",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3859f20f5a5223ab34093ce00705fdee05a45eb57ad3351a509d9ec7e8da994c"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:3700",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000091483"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/3700",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:19693090650ea71123afbe976f1a4b825ac1111ee278bd160cbf8517c01ebe98"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d39a5c68ecd942b78b7743d1ef38ce01",
+    "nonce": "fada2e48672d2431d3a23d1c5ce0d889cb205d9d3b9d100201a7f2223b705b27",
+    "expires": "2026-12-01T12:36:40.398Z"
+  }
+}
