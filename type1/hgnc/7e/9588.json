@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9588",
+  "root": "c6284a1de477a2aa2e78cc7bd3ed52d22942e802723eb1da42ee25fd03b7f5dd",
+  "step": "cd86c9f0179a024e916573bd7891386e7e018ac14ed576a279a21eeb4243caeb",
+  "receipt": {
+    "success": true,
+    "transaction": "c6284a1de477a2aa2e78cc7bd3ed52d22942e802723eb1da42ee25fd03b7f5dd",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "be34bf4e48fafa7c8d08a6ce41b1a0627ad00f79d2052e2cd3d2ca1387788593",
+            "id": "hgnc:9588",
+            "root": "c6284a1de477a2aa2e78cc7bd3ed52d22942e802723eb1da42ee25fd03b7f5dd",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:36:51.688Z"
+          },
+          "sig": "0CFvrd2zJiqguYiV9WhCd1L1Cppb5MFdQegPjLZ56tmwEIarzg5GpqhdSka9DyHObiEQnXfNcNIkMIzD_77xCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9588",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9588",
+        "predicate": "label",
+        "object": {
+          "lit": "phosphatase and tensin homolog"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9588",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:dd24fd00dd76a98a5fdfb5f29e42a2dc53891a00013e98109ecc71b0282233b1"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9588",
+        "predicate": "located-at",
+        "object": {
+          "lit": "10q23.31"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9588",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:91ace79faf3941cd4b5fee6be61f088c570a974b668043b7e6e93934ae49b0ba"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9588",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000171862"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9588",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5782c63a933a0cc12309e676a64558539344ce36e5fc2d21b7f973e83f49a1fb"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ea99841f76f94a9c96be2436141e5a6e",
+    "nonce": "eaf84615aaf9f6782f64adb9c3680b6126716e809612ec28521eb2ef35be379c",
+    "expires": "2026-12-01T14:41:51.230Z"
+  }
+}
