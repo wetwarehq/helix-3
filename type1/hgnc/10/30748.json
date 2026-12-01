@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:30748",
+  "root": "47972b756171f38cd079b3fa2498c66e674d9223c1ed7e8f598fdc7c10be4a20",
+  "step": "eb5763d48910128fb3fa77de826520a00777eac29603c7407b6756b489010a85",
+  "receipt": {
+    "success": true,
+    "transaction": "47972b756171f38cd079b3fa2498c66e674d9223c1ed7e8f598fdc7c10be4a20",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ffb36a5c610f400f82e8ea47106e5778a01375afab769ecfac4af0bc05395266",
+            "id": "hgnc:30748",
+            "root": "47972b756171f38cd079b3fa2498c66e674d9223c1ed7e8f598fdc7c10be4a20",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:19:02.950Z"
+          },
+          "sig": "V5Ot200AnDgjsoo3z1rQ9A-ng3YnWcrNb2VRaW59oUPmAS98FECveWPNKeYSoGyOo7GWrq62DwJYvSb_DantDg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:30748",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:30748",
+        "predicate": "label",
+        "object": {
+          "lit": "thyrotropin releasing hormone degrading enzyme"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30748",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ff30ea4ce55401fa0fef773ad3879a76589c63a206943cfe43c8bc4d2bb63d65"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30748",
+        "predicate": "located-at",
+        "object": {
+          "lit": "12q21.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30748",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:3b42230268b1256546c139fd0e46260ee7c093590190cb7f9513f47a566a7921"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:30748",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000072657"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/30748",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:06d92aeeda313a61e81d60b64ef9c66591abacaca5e6e57fdb060ce7ae4ec824"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a813f16a759f4eff9726f23d24c57577",
+    "nonce": "f995eb28ebf40a86385acd58356a458f299d6b408ca3524136dcc27584d9d667",
+    "expires": "2026-12-01T15:24:02.478Z"
+  }
+}
