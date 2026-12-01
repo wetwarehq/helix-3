@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:14010",
+  "root": "b86e87b6865d31f4fd874683319b24c90e064758da928d5355e3bd4ad448d364",
+  "step": "a2f5f9345ae70fbade24cf58ae574a3e919329f02e59311b08d8745f787b9934",
+  "receipt": {
+    "success": true,
+    "transaction": "b86e87b6865d31f4fd874683319b24c90e064758da928d5355e3bd4ad448d364",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "31f74d0ae331f6e35fc393e7c1566d6e08d06f8f52b3a1d1f35a2b9ce28270b4",
+            "id": "hgnc:14010",
+            "root": "b86e87b6865d31f4fd874683319b24c90e064758da928d5355e3bd4ad448d364",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:06:38.121Z"
+          },
+          "sig": "jkOUMs-9_miP1cK1kkwChWohAzzzxmUMTjD2t6A84SoIxqEMkZQEzgRxfqnxKWE8qZcmiKE-yerHimaeqcv8Cw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:14010",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:14010",
+        "predicate": "label",
+        "object": {
+          "lit": "MAX dimerization protein MGA"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/14010",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:68672ffe694805a448b254f5c961885d06cb97b236ccf2a89f96069fef216efb"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:14010",
+        "predicate": "located-at",
+        "object": {
+          "lit": "15q15"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/14010",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:30419202658dffb0a708847ffafaf69eeebce46c67a6091d79de94c91bb07e72"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:14010",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000174197"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/14010",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b1843e417d237089b4e142057609d5725a521960ebad3273022e7b9d496437ff"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "09a0261c436b44119228daba9e2dc408",
+    "nonce": "ab58da0ff98d702c1ae6fa2c180383cdd649e300fc818512a2863a76132dfed0",
+    "expires": "2026-12-01T14:11:37.725Z"
+  }
+}
