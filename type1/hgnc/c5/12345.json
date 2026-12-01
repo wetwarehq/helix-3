@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:12345",
+  "root": "a7a98a3aa1ca6bbcb78a85a22b38b1e81216ebd0216a6dcccd4ccb89cb57e500",
+  "step": "dd5e2157b09fdf87d8892580df2a6b78a8658c9f73992a551e2bc0879d2cb2b4",
+  "receipt": {
+    "success": true,
+    "transaction": "a7a98a3aa1ca6bbcb78a85a22b38b1e81216ebd0216a6dcccd4ccb89cb57e500",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "1b4ef283352882b182eae2a52fdf513c3f7d95dc2db30b08ff2a618871a240de",
+            "id": "hgnc:12345",
+            "root": "a7a98a3aa1ca6bbcb78a85a22b38b1e81216ebd0216a6dcccd4ccb89cb57e500",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:20:23.688Z"
+          },
+          "sig": "kKnz9kmMnwH37_RNl_jrGKTyiW7q2tZIpKjaToDTeRrfYD239FI_YfzYV0Lzr2Xge2WKHUFpIfvccTRJPlG4AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:12345",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:12345",
+        "predicate": "label",
+        "object": {
+          "lit": "tRNA-Arg (anticodon TCG) 4-1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12345",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:ffe514b432e807b2c1297deee32479dfb47ebab5ccf902f4ce23823cce1715ee"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:12345",
+        "predicate": "located-at",
+        "object": {
+          "lit": "6p22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/12345",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6223955961a22ef7aaa6eb6f51fc4ff5feba51b16db80f1a4ae9e2b595f92909"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "3652b39ec61649a9841a0b2a508ac284",
+    "nonce": "be99b185699fc405542aec7984d67d1edcf506828bf9cd8427e49d511046d58a",
+    "expires": "2026-12-01T15:25:23.222Z"
+  }
+}
