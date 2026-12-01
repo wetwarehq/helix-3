@@ -312,7 +312,7 @@ async function worker() {
     const { value: id, done } = await source.next();
     if (done) { stop ??= "exhausted"; return; }
     await pace(id);
-    const out = await seal(id);
+    const out = await seal(id).catch(() => ({ code: "network" }));
     if (out.code === "sealed") {
       stats.sealed++;
       stats.claims += out.rna.append.length;
