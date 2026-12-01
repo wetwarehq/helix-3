@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:9864",
+  "root": "f26ff25bbf96f6e66585879764588c621648b34c0e715e37104a8656037c3d94",
+  "step": "0a6432e00fa627c6c5eebdb1e898f1fa60490de8f44399349676f2db232f710d",
+  "receipt": {
+    "success": true,
+    "transaction": "f26ff25bbf96f6e66585879764588c621648b34c0e715e37104a8656037c3d94",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "5d563c72c454933bc819a4d038220a1e0dfa13f15848dac8ade214a191e2e3c5",
+            "id": "hgnc:9864",
+            "root": "f26ff25bbf96f6e66585879764588c621648b34c0e715e37104a8656037c3d94",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:43.554Z"
+          },
+          "sig": "HxSnq2zwNAeshw6X2coYLlcfmv3pjLajip371g7AMr5FnIntyCtvWx0DgxdAOJlwBjNcGOjNV06_uAbjbbDCAg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:9864",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:9864",
+        "predicate": "label",
+        "object": {
+          "lit": "retinoic acid receptor alpha"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9864",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:18e6b118995fd7f42c992b33464b6753c2344c0e4e184d93854a0e3da1dc9800"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9864",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9864",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:d50722574f7d7eac86164d36d74f0713e3aacff55b6ef876b7c95b8f2f9280f6"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:9864",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000131759"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/9864",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:f18d6a2279877ea56e79f147cec8fdb5d6537007d0251b2498b231e188a7e068"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "4836875b4983431498a054373880f76e",
+    "nonce": "e732b828f29f012b1a80ddd031ce56bf6444b13959fd91bd02f01ae74f9f169a",
+    "expires": "2026-12-01T14:43:43.108Z"
+  }
+}
