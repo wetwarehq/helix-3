@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:333",
+  "root": "f0c7280132acd88cbcee85476e0ba5ccc4549d49613e4325119a60a4608c6a16",
+  "receipt": {
+    "success": true,
+    "transaction": "f0c7280132acd88cbcee85476e0ba5ccc4549d49613e4325119a60a4608c6a16",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "fa143a4fb3ecb73467936d140341a4ea87c38b41cf246b0a3bcc6ecd3b745ec8",
+            "id": "hgnc:333",
+            "root": "f0c7280132acd88cbcee85476e0ba5ccc4549d49613e4325119a60a4608c6a16",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:19.536Z"
+          },
+          "sig": "RWoetCkDDnZXzAVs3l9iFTjRbpjaERKyTcaJdYQQT43repGvIoFPBWPvoR69XmsfQ4LUOgfZanQHKihqgcWHAA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:333",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:333",
+        "predicate": "label",
+        "object": {
+          "lit": "angiotensinogen"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/333",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:67fc310f17ac1c0d017a29964d94738313c738909fefc93f3231bb32b1dbf840"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:333",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1q42.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/333",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:772d6f3f75d56de831ef17c3760bb7f33cd4fc2c9ab4c9602bece1f189ea0a4e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:333",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000135744"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/333",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5da54c407a18f1aa73cdd699229fb776c4815c278c616b94cbf7fe9513095da8"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "04fab3c813e64edd8d199726cd86b7ed",
+    "nonce": "bea7f2925c533b0a53104d62f9445893578dfde4e0e5b039107f3b233fb18788",
+    "expires": "2026-12-01T12:31:19.005Z"
+  }
+}
