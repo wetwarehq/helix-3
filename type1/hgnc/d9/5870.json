@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:5870",
+  "root": "2108e20f4da2e0cca0659ebff594266fbe5fb442ad8d0508a776764c4d120652",
+  "step": "4cdfa955694c9f3a03780a8f9137d7032f95017c43631678d71382cfb66d6e1f",
+  "receipt": {
+    "success": true,
+    "transaction": "2108e20f4da2e0cca0659ebff594266fbe5fb442ad8d0508a776764c4d120652",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8b6a23129e8f434213e8965a68c70b7107e20bd883d79d55e21203e691450b95",
+            "id": "hgnc:5870",
+            "root": "2108e20f4da2e0cca0659ebff594266fbe5fb442ad8d0508a776764c4d120652",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:32:49.430Z"
+          },
+          "sig": "f2XZLvjlyJeUew6TlWh-VyRN9paQHrWcbZXCCawevobeWkHTkZoELyGyNsRQ0sbwiaHn9X7354WMp5YVtmqUCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:5870",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:5870",
+        "predicate": "label",
+        "object": {
+          "lit": "immunoglobulin lambda like polypeptide 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5870",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:de4622e9ae5d6f0baf8a6b8541e835ca385ccf5747d746007226c3acd80bab8b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5870",
+        "predicate": "located-at",
+        "object": {
+          "lit": "22q11.23"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5870",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6f0ae72d3ef7d6f10f980e0ce2c062eb5ce8b19be364839dbde424b721607e5d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:5870",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000128322"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/5870",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:5a5ed2578023506bb3e14307a7d8089ef6fec46c0199424962aa99539b28790e"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2522788be080434e88880b351b7aa689",
+    "nonce": "ca2edc99eee2683c2ae06029fdbe871cd135846b4d35b52def3e5d0618a38a6e",
+    "expires": "2026-12-01T13:37:49.010Z"
+  }
+}
