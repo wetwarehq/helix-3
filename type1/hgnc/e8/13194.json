@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:13194",
+  "root": "ee048191218de5cd979c3904a8a36737def443b0b027fc261abe600c96c65bc5",
+  "step": "07547512dde0a52676639449f4aa132c5cd6a5af4c2d2c93c0076ea06518ef75",
+  "receipt": {
+    "success": true,
+    "transaction": "ee048191218de5cd979c3904a8a36737def443b0b027fc261abe600c96c65bc5",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8bebe937794efcb140a756170cdf4c7f2a6c1e80e61845470e51d002ae4286e5",
+            "id": "hgnc:13194",
+            "root": "ee048191218de5cd979c3904a8a36737def443b0b027fc261abe600c96c65bc5",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:29:54.085Z"
+          },
+          "sig": "jtVIOACXF2OgX8NtQBeDvFnZYGqHY5Vll0khdaBXLjKfiYpMZxmaAgvazOqnn3TpLXFpuOwtFyXfKipYjYwvCw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:13194",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:13194",
+        "predicate": "label",
+        "object": {
+          "lit": "zw10 kinetochore protein"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13194",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9de76978d620035e3d481743e463e32e90675f01006d74b9f51e4731963e7488"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13194",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q23.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13194",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:8fb983854b1bee0b69777c46783ff87d495721f1fc2b3f25ffefc83abb775a06"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:13194",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000086827"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/13194",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:464201db6783ce6534ec4a77ee189ceb762bf633dc0f149068d98dfc0ab4019c"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "7221e5b196c743c5be1f20d35559f03b",
+    "nonce": "ae0a1d71d74abd55bef01bb63989c9a1b20c87c3707157cd4338adbc53f95f3c",
+    "expires": "2026-12-01T15:34:53.711Z"
+  }
+}
