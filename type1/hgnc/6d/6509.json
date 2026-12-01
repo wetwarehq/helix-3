@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6509",
+  "root": "584fb3f050c331671460073d47e1e8e293e51eef63ab841d21c01cf7de53ff93",
+  "step": "1136108a3f57be22079c364da71e4cc2d30878988d404963282a65154e155f92",
+  "receipt": {
+    "success": true,
+    "transaction": "584fb3f050c331671460073d47e1e8e293e51eef63ab841d21c01cf7de53ff93",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "dba7fe131dc53d24bc89673e800fec878655d7a87e9c395f967f040d1822cbd1",
+            "id": "hgnc:6509",
+            "root": "584fb3f050c331671460073d47e1e8e293e51eef63ab841d21c01cf7de53ff93",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:44:16.068Z"
+          },
+          "sig": "d7jyzhVzA2je38_MfsGmty6bIOEoom1keLvv5HXGQtUdRDegy4EFSEPiYrQmG-0pZfHnam4EzSPtBIRWAUfBAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6509",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6509",
+        "predicate": "label",
+        "object": {
+          "lit": "LanC like glutathione S-transferase 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6509",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:69e999931a4141b5a315b0d99b57e5291600ed90f26ae540906b59a842f30f37"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6509",
+        "predicate": "located-at",
+        "object": {
+          "lit": "7p11.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6509",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:69d2173cfcf9430dd24de1fad73ec4b5f17f3b7d4f25784d26249d57ae449864"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6509",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000132434"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6509",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:b834c494b030ef7717378875d4fbba51e03482a2b7c691190c602e22772ffc0b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "39123eb93e774965ab1331f0e91d0f6a",
+    "nonce": "7df815b96f98868c0675b54f2c7bbf8720cc8c2f88de3a75d54aa348d906f9ed",
+    "expires": "2026-12-01T13:49:15.658Z"
+  }
+}
