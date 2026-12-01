@@ -1,0 +1,106 @@
+{
+  "page": "uniprot:Q9NQS5",
+  "root": "f451a422251393b6cbde8037115dd02e34a53b953330f07e3a34a3485cf0bfc0",
+  "receipt": {
+    "success": true,
+    "transaction": "f451a422251393b6cbde8037115dd02e34a53b953330f07e3a34a3485cf0bfc0",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "037bedb04f0421dcd00b5241d091d73d1d093b27053a7b40c23e632ce42d3436",
+            "id": "uniprot:Q9NQS5",
+            "root": "f451a422251393b6cbde8037115dd02e34a53b953330f07e3a34a3485cf0bfc0",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:07:17.435Z"
+          },
+          "sig": "xy7OBNKF4-0gqD8FaNVHCYuGclBgztBK0frXHFTCY7UcB70hNLXInqb8rWho0EmnQJ_jbi2Cz8EyhQqu85hDAQ"
+        }
+      }
+    }
+  },
+  "append": [
+    {
+      "predicate": "label",
+      "object": {
+        "lit": "G protein-coupled receptor 84"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NQS5.json",
+        "field": "/proteinDescription/recommendedName/fullName/value",
+        "digest": "sha256:e7bbd8a36139527b22d4dd1e29c81d616ebac2a2a8b20117f60d8a29f1def27d"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NQS5"
+    },
+    {
+      "predicate": "length",
+      "object": {
+        "lit": "396"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "uniprot",
+        "release": "current",
+        "url": "https://rest.uniprot.org/uniprotkb/Q9NQS5.json",
+        "field": "/sequence/length",
+        "digest": "sha256:3c1b7053f0edd447b778edbc0ad8359b0fa892d69857d9bd5e6b19007bb3f01e"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NQS5"
+    },
+    {
+      "predicate": "binds",
+      "object": {
+        "id": "uniprot:P63096"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42722702%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2981f6ab4844783a118fc0861439c46570ae60f645144c3b62b64c7ddda3dd55"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NQS5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "atV2pl0q5FxIBLga7YLZoZR3DjUhPfKRx8Jz3dur08UOX02zzLcL2CIgfk03008hSbRnnHUmS-gKWq-jsgftAw"
+        }
+      ]
+    },
+    {
+      "predicate": "cites",
+      "object": {
+        "id": "pmid:42722702"
+      },
+      "strand": "template",
+      "pin": {
+        "source": "pmid",
+        "release": "current",
+        "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42722702%20AND%20SRC:MED&format=json&resultType=core",
+        "field": "/resultList/result/0/pmid",
+        "digest": "sha256:2981f6ab4844783a118fc0861439c46570ae60f645144c3b62b64c7ddda3dd55"
+      },
+      "read": "fulltext-claim-checked",
+      "subject": "uniprot:Q9NQS5",
+      "attest": [
+        {
+          "reader": "_vBQEz48_iHIEIhEUlSSQkyz-qYmWmvIrr10byOlDW4",
+          "read": "fulltext-claim-checked",
+          "sig": "fRMKNu7lwvccm_GuqrUesrKDVJobaWisyW0mYvRnqK2_20lp685guZg7_m33fDVccvch5hFflZEOz46e8g_VBg"
+        }
+      ]
+    }
+  ]
+}
