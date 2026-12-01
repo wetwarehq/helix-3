@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:23",
+  "root": "1bed307cbadc9664700d5527cf7dda0186e5209fa31728b0bcd08358a46b58db",
+  "receipt": {
+    "success": true,
+    "transaction": "1bed307cbadc9664700d5527cf7dda0186e5209fa31728b0bcd08358a46b58db",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "46e2b9ebab860bf5022a47bb7d543268fdc5356cd0a132b6e344b55f0f90bb81",
+            "id": "hgnc:23",
+            "root": "1bed307cbadc9664700d5527cf7dda0186e5209fa31728b0bcd08358a46b58db",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:19:06.801Z"
+          },
+          "sig": "HUhZ3IOmH3lFr4kQbnFsm4NZrdFvyhDCAb4TBH-z1Up7pXYbwCvdShqwAcF-10U4LzxfxTBoQep0ypPN4AbPCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:23",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:23",
+        "predicate": "label",
+        "object": {
+          "lit": "4-aminobutyrate aminotransferase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:000742329e061e488b478d94e0dc2d002e0761fcd7ddc92413b4e8334f95f221"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23",
+        "predicate": "located-at",
+        "object": {
+          "lit": "16p13.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:71fe8d2ef2b2b85c29ffa80ad7b0f16cb4e6c159fed83f55a1dac2c21c5d42f3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:23",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000183044"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/23",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:d5ce88902e13c781cc38e22acbc0fa4d63c11658670b77e37203105a26d50dcf"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a1d7106165c649349a28fc91c15df0be",
+    "nonce": "ed433ce75d51bb6c504888d7bde8fe5209d1e9d76465173e4220556fc2ff6f20",
+    "expires": "2026-12-01T12:24:06.148Z"
+  }
+}
