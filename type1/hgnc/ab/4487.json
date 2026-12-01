@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:4487",
+  "root": "5292225baebc00406640275ef37d7b7a149600f6437cfe38e7bc5300edc36978",
+  "step": "cf0b4d2e043c93d49e3cdb4b6e510b5830c282e93fda899975ce269fc0558af7",
+  "receipt": {
+    "success": true,
+    "transaction": "5292225baebc00406640275ef37d7b7a149600f6437cfe38e7bc5300edc36978",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f805a69f92388e712bdf9daa290d897378e02c3fac855e4ce84a55774e2d190c",
+            "id": "hgnc:4487",
+            "root": "5292225baebc00406640275ef37d7b7a149600f6437cfe38e7bc5300edc36978",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:01:38.276Z"
+          },
+          "sig": "X_HJ-Zl5A9AXwu6Bmqa33fncbNKTly6wzOH9JctzwHc9urXm8yp008d17b5g5jkHa3pAnEsPX3gqbyDi4r2RAQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:4487",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:4487",
+        "predicate": "label",
+        "object": {
+          "lit": "G protein-coupled receptor 32"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4487",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:87d734b560f2bdc56e7ddc16daa0525acf8bd2057b1fa87d30eb5d8a490ac846"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4487",
+        "predicate": "located-at",
+        "object": {
+          "lit": "19q13.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4487",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:0128527d5cdff2ea6600be06dce6f31b9bf5e228ea94c0419ea795bf4cb749f9"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:4487",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000142511"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/4487",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:4bfd37e0516a4e02fffbef9e84e7a9b18832ea0a807d5a7893912f29cfddb913"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "7ec9185b96cc4f93a6920e7e8f0c5bdf",
+    "nonce": "2d6727a04da5ba745d2c05c92d48785a3bc6236ae1c18f827305d3708f03a145",
+    "expires": "2026-12-01T14:06:37.863Z"
+  }
+}
