@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:P12345",
+  "root": "10a32f6043263a5566fb5ca213968ac2079b1b956549214c525c201429ef32f7",
+  "step": "399c5175d511de94868131228b19449030d71456eefbeaf8e66ee54107ec2ecb",
+  "receipt": {
+    "success": true,
+    "transaction": "10a32f6043263a5566fb5ca213968ac2079b1b956549214c525c201429ef32f7",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2c536aede3f13e0dd223ff21cc9222659e726ede8a4f2127607904debff8ab22",
+            "id": "uniprot:P12345",
+            "root": "10a32f6043263a5566fb5ca213968ac2079b1b956549214c525c201429ef32f7",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:25:22.772Z"
+          },
+          "sig": "6vrupNPRMRhhg2IiM1TTP8B2UvMvj7Lou2fjCUjRFka6qv1HeW-qVGDL21cnSFu2DWEYxxeg-ZvWZGRaTpAwCA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:P12345",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:P12345",
+        "predicate": "label",
+        "object": {
+          "lit": "Aspartate aminotransferase, mitochondrial"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P12345.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:19f9b7f7cec9ed5ee2643654a74fa27c085972905a665afbd67179e55cc5ff37"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:P12345",
+        "predicate": "length",
+        "object": {
+          "lit": "430"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/P12345.json",
+          "field": "/sequence/length",
+          "digest": "sha256:fed88b40aba63cac05eadd5db0088c036005ec235c7be6fd87d656946b733332"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "cd20846c8efa4e959fecb9e04a5b2161",
+    "nonce": "148f1fe3c46aa986a2451aa9ce5344476c4b105c3aeab84e8cf439bfcb0207ca",
+    "expires": "2026-12-01T15:30:22.364Z"
+  }
+}
