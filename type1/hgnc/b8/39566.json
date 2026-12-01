@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:39566",
+  "root": "be6f80ac97fd3665b3641b6a79f80959fc1c68897aa6737e331728cdd0d74a55",
+  "step": "5d04882f88dfdc3ad50179bf57ac407940f17891320e37badb6c9db8f370a731",
+  "receipt": {
+    "success": true,
+    "transaction": "be6f80ac97fd3665b3641b6a79f80959fc1c68897aa6737e331728cdd0d74a55",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "bfa7a15a56b891f2a0fc064d7a4ed3ccb022187c8aa0c40d7ce9779789680758",
+            "id": "hgnc:39566",
+            "root": "be6f80ac97fd3665b3641b6a79f80959fc1c68897aa6737e331728cdd0d74a55",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T15:14:28.888Z"
+          },
+          "sig": "9nvZLoy3cNsqd324JL3DthyEHJFnIL_hUM44wzn64kxEQ-SkuuqMkegQji2spBOPseNUzil0vlnieapY3DsFAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:39566",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:39566",
+        "predicate": "label",
+        "object": {
+          "lit": "THAP domain containing 12 pseudogene 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/39566",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:560a66600a714ed0ff4fc4f338fc048531d22551380d131f8d41f1862ec91767"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:39566",
+        "predicate": "located-at",
+        "object": {
+          "lit": "3p12.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/39566",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:aac242ef6a8a6487bbf525afa38d3338e5afc6eb647c9cbbec5213ffb494c056"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:39566",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000243915"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/39566",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:ded083a1070dfdf51f76ce7b9201ce0c1b333300d4fb7739c9f071f5b080f510"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "6bd9a10e4dc5431299802237d780359e",
+    "nonce": "5bbea41226e16b7cd29abd396a84e5c330a903848226e6e054738ddb821ef76e",
+    "expires": "2026-12-01T15:19:28.479Z"
+  }
+}
