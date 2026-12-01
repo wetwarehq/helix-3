@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:20331",
+  "root": "7e8061fbd702c2283e3d4aa18af573bb36c0275cf108625315526b53bc46b593",
+  "step": "2a34415df2e6eb309911f3797b76a3bc1946e8127bf7e21b242d685c2a299612",
+  "receipt": {
+    "success": true,
+    "transaction": "7e8061fbd702c2283e3d4aa18af573bb36c0275cf108625315526b53bc46b593",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "8063403eec90cfdd1988f29271126d07536b8e81ec5987f34cb441b242c16cba",
+            "id": "hgnc:20331",
+            "root": "7e8061fbd702c2283e3d4aa18af573bb36c0275cf108625315526b53bc46b593",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:38:46.431Z"
+          },
+          "sig": "AsTdGtFpRAxZPGDXoA3oUU3BbbQp5GuBgjJq49IhY2JHkLR1fKbNYiU4iydHmBiqxtxu7hsnU8_uprdZrrgqCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20331",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20331",
+        "predicate": "label",
+        "object": {
+          "lit": "RAS p21 protein activator 3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20331",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:01e4ef43bad6752b5bba41b64a7e7c66c8be43fd3e2696c54230b2727ec91cea"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20331",
+        "predicate": "located-at",
+        "object": {
+          "lit": "13q34"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20331",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:97a23eb3cbeb2866fd669a2e442a66e6ff9dbae5607a556653e5dcc288a5e8c2"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20331",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000185989"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20331",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:1d452ab5a2919f6c050910198063ff7f6a92a6e18f7c217a430b56599463bbed"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ca3731175a874270a580878da4236194",
+    "nonce": "5a376ee3088872b2548ad0c63661580c0fa6adee50379d8438e94e5b27f25d0c",
+    "expires": "2026-12-01T14:43:46.022Z"
+  }
+}
