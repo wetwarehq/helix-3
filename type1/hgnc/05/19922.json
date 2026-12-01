@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:19922",
+  "root": "9bd7d764a6332ed86bcca07ed55a4207710ab7cddda536cceff10520aafb762a",
+  "step": "799fbfb8596f1da13163a2e6a7d80dd000f4d3b69acffe886ad8bdb6084761eb",
+  "receipt": {
+    "success": true,
+    "transaction": "9bd7d764a6332ed86bcca07ed55a4207710ab7cddda536cceff10520aafb762a",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "f76e277e56cb6b7052a2bcacfe196d33b0d8e24a66b7e374b467fa500c1703c1",
+            "id": "hgnc:19922",
+            "root": "9bd7d764a6332ed86bcca07ed55a4207710ab7cddda536cceff10520aafb762a",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:34:46.183Z"
+          },
+          "sig": "25GZHKlAmAfbxnSErFnAgzgnI9ycPPUGi7NC8Be1UDaaS9jRQLPekXK-3tUChuq06Zwdy18OQic2tMdvr0gEBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:19922",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:19922",
+        "predicate": "label",
+        "object": {
+          "lit": "BCL2 interacting protein 3 pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19922",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:f9fea76b149b0227f092cfb520b5abdac48b9a3f0fb77e97099c465aed3fe23f"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19922",
+        "predicate": "located-at",
+        "object": {
+          "lit": "14q12"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19922",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:022e7abd66c56aa293f489f5e32772278af21ad4a6eb2b4aa1450bd5a49d22e3"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19922",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000197358"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19922",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c9e0bc124a36f7045718213c3ed8d9270e97a0eb49754e530e9835cd80eb53df"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "2ad7b10f424a4b2e85846ed057f1cc41",
+    "nonce": "059a242e236a462050b6ae18946704946fedd760ed385e969c7852715071df5b",
+    "expires": "2026-12-01T14:39:45.723Z"
+  }
+}
