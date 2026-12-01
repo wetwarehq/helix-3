@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:7809",
+  "root": "f7db7456f0102d69c76847d34cf9f281fc8b7b40a2321a9397963883576393fc",
+  "step": "97327d7168f1f8c34b79f13ad08e9f1633466062ed685cce146a71e37d3f888e",
+  "receipt": {
+    "success": true,
+    "transaction": "f7db7456f0102d69c76847d34cf9f281fc8b7b40a2321a9397963883576393fc",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "0ba4d1a7cff0e8f8c94f689207c17cdd73c735c55832c69441bd0eef3a52d874",
+            "id": "hgnc:7809",
+            "root": "f7db7456f0102d69c76847d34cf9f281fc8b7b40a2321a9397963883576393fc",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:19:46.228Z"
+          },
+          "sig": "nYK91lAq02lg3voyki97f7_hGvaf4spY8SzUM4Kc9cyYTJi4s6S5fQpwo93HZBgykAv4d0T2a--n51f3QfnjBw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:7809",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:7809",
+        "predicate": "label",
+        "object": {
+          "lit": "nerve growth factor receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7809",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:5df0e5e44d9bc6d873a39d10c3da2171cc232c36a79e057dcf2f7c2355b8e5ae"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7809",
+        "predicate": "located-at",
+        "object": {
+          "lit": "17q21.33"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7809",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:6dfbb6563677785b241b7bc1b3f6e7256d410509277e8ed32bb693b603dd7100"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:7809",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000064300"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/7809",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:6a96de2edcdabca2b56446f83efe82e168a5530f4af511a12c1b9e59d2893220"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "a04973d09ca147c6982edcac3b092237",
+    "nonce": "83deab60f21d974ace723040850480a83417042642cd54ad6d48810ae9ffafbe",
+    "expires": "2026-12-01T14:24:45.840Z"
+  }
+}
