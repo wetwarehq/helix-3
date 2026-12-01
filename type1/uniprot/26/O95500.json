@@ -1,0 +1,69 @@
+{
+  "page": "uniprot:O95500",
+  "root": "f3103f0e983c5a6481543fa33b1540252a486c5c664c674fa0dd2d69d749bc44",
+  "step": "d9c7dd42cb5494f361569838fb4d4a4900445814ba9d9adee51cf43bb1c91648",
+  "receipt": {
+    "success": true,
+    "transaction": "f3103f0e983c5a6481543fa33b1540252a486c5c664c674fa0dd2d69d749bc44",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "9c8f23535b6d67d9f0febf73d91179bcf4e75a130f995f5b2f668acf320b9897",
+            "id": "uniprot:O95500",
+            "root": "f3103f0e983c5a6481543fa33b1540252a486c5c664c674fa0dd2d69d749bc44",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:37:43.466Z"
+          },
+          "sig": "qTkzB0uMA9csoSPUqEM1CbYaZ8yF_vgkdGR4t6CTfLhOyj3kHpLWZYE53d5SWhB8QnfLxdp3poBnCX2sJsk7AQ"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "uniprot:O95500",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "uniprot:O95500",
+        "predicate": "label",
+        "object": {
+          "lit": "Claudin-14"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O95500.json",
+          "field": "/proteinDescription/recommendedName/fullName/value",
+          "digest": "sha256:b1c649ddaba95a139ce1871fbed631f8229770ecd0fcb69ea84d261a6acdc2fc"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "uniprot:O95500",
+        "predicate": "length",
+        "object": {
+          "lit": "239"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "uniprot",
+          "release": "current",
+          "url": "https://rest.uniprot.org/uniprotkb/O95500.json",
+          "field": "/sequence/length",
+          "digest": "sha256:79bf08685d3138f9b109c3546780f056bc954fd69377b84a2cf23622e464897b"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "d731ea1ada5b44deaab172a46d1447de",
+    "nonce": "22b7dfdd55708d1de203b9f35991f27ee726c674316feb55ec4dd4101b752d97",
+    "expires": "2026-12-01T14:42:43.015Z"
+  }
+}
