@@ -1,0 +1,84 @@
+{
+  "page": "hgnc:321",
+  "root": "b241b7d68e165f7e9cb4ae4d7188e9d06674500eb34d209d217d40b487f58b97",
+  "receipt": {
+    "success": true,
+    "transaction": "b241b7d68e165f7e9cb4ae4d7188e9d06674500eb34d209d217d40b487f58b97",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "ffaf11f47cd33c73c8ed174945c3fe569e95f7ad8e1efabd205e3aa272006220",
+            "id": "hgnc:321",
+            "root": "b241b7d68e165f7e9cb4ae4d7188e9d06674500eb34d209d217d40b487f58b97",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T12:26:17.754Z"
+          },
+          "sig": "AcQh88dUY9Q_1uvD51NGvfzwMOr2Qz4hbzFZazgsNAwuwcjdGS_G3gZQIbQV4LMVGh0zzLGc4ZavtnIgzi39Bw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:321",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:321",
+        "predicate": "label",
+        "object": {
+          "lit": "amylo-alpha-1,6-glucosidase and 4-alpha-glucanotransferase"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/321",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:4b39f562a8bdee66eb60bd115f8d778fe16299982adf3fcc1ab48220cdfd7b8e"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:321",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p21.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/321",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:f692a5eeb9513d7431c5bbb6b04de7d4be026444c6ab5663d2a437f0736d3c20"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:321",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000162688"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/321",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:af6bd20a0564672a375154c4b9c8cd3cab05234ba3808b08eb1c8d3e05507de6"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "9834dca5bbe042e5be9093d55bbd6914",
+    "nonce": "8a77152062198c0704fab2aade27c81da596a35718ed0a8df6d833a3be91093d",
+    "expires": "2026-12-01T12:31:17.214Z"
+  }
+}
