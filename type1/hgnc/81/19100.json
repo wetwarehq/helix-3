@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:19100",
+  "root": "1ebd9e7501d55d4c47faaeeb3609bcf70b58433ab6d927bbe10d523c12976932",
+  "step": "9de162a9e091be43076fe8b59863b0271794cc0f612cec043e24104d37483a70",
+  "receipt": {
+    "success": true,
+    "transaction": "1ebd9e7501d55d4c47faaeeb3609bcf70b58433ab6d927bbe10d523c12976932",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "d3eb581c6ab6a61cbc5234fb0aa00332bf8513460033890213c1473f17ef24d7",
+            "id": "hgnc:19100",
+            "root": "1ebd9e7501d55d4c47faaeeb3609bcf70b58433ab6d927bbe10d523c12976932",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:35:34.274Z"
+          },
+          "sig": "Hw_PY7VA8Niy4zhfyiJSJMER-mKKxOI0P6pLM9vLNW98JozfbmHruRg7aWZfauOU0QnCAgTPFSZvaB0TQd54Bw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:19100",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:19100",
+        "predicate": "label",
+        "object": {
+          "lit": "interleukin 23 receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19100",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:2cb3290d6caa065e3daa917fe3302bc0ee7ae3583a5141fa173db72d58dc1877"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19100",
+        "predicate": "located-at",
+        "object": {
+          "lit": "1p31.3"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19100",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:7fed5cbcfb162ebf9704350ac1ab820585d6b73ae7f045dd31774ee6aebf8f88"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:19100",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000162594"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/19100",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:84e31e3617abaefed9d14fa3aaae57f79a451ec7d6c682271f77bbcdef94b0fd"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "b69595c9cc2d46bfb2a74d3f860ad70d",
+    "nonce": "bf99bb12d0a999105a55048711740ac8e3e6a501f86bee3985b017f030bcfa53",
+    "expires": "2026-12-01T13:40:33.779Z"
+  }
+}
