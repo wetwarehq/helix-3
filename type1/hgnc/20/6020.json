@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:6020",
+  "root": "53471cc874cf589f0530bdf632ba1f84dbb2a2fe1cf762c6862eca5249d6258c",
+  "step": "3824452882cf485fdc5f4629bc43c3dc3ba6190b194ad31c43eaee44facbe684",
+  "receipt": {
+    "success": true,
+    "transaction": "53471cc874cf589f0530bdf632ba1f84dbb2a2fe1cf762c6862eca5249d6258c",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "932f56662294790765bbb183803c532a8bb2575f529631582e54ae3549ce6559",
+            "id": "hgnc:6020",
+            "root": "53471cc874cf589f0530bdf632ba1f84dbb2a2fe1cf762c6862eca5249d6258c",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:35:25.845Z"
+          },
+          "sig": "oIBuBtaoef-o0Tbtwq_35-u7XFkqAy7naG8lHRk-KBSAOlk4vUvzyRLs2brBqMptC8x_75iLsa6POYW5cvhHCg"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:6020",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:6020",
+        "predicate": "label",
+        "object": {
+          "lit": "interleukin 6 receptor pseudogene 1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6020",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:9ccc10e061cca062748d4ed841a7979ee6574711b563ae65aafa8be20eb47c8d"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6020",
+        "predicate": "located-at",
+        "object": {
+          "lit": "9q22.2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6020",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:7d2cb594c26abf7b2a9a1af9aad3487239dab715a11d3d6caf980d95a09e6bce"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:6020",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000234910"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/6020",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:82d9f2b7eb19a03c4c88a94c4eff7da06cc220c1672a7c7e3a748183b83bffb0"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "ec28321979ad45dd84766c22023f14fb",
+    "nonce": "7127cf245c53ea455987218ff3edbd9593327c0e7c438ee7db56e0bf3448b58b",
+    "expires": "2026-12-01T13:40:25.375Z"
+  }
+}
