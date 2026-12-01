@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:20452",
+  "root": "bb58f1aaadbaf5824c6a47f87ec2400d2692944737e026f7d361222adc09597b",
+  "step": "c20a0bc98e7baee5e5dac1a570bc1c2304032fb27887ba3abf1db44b79e340b6",
+  "receipt": {
+    "success": true,
+    "transaction": "bb58f1aaadbaf5824c6a47f87ec2400d2692944737e026f7d361222adc09597b",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "064bd3ab3e9ab3c2defb117f9d9872fd2941a90962e8bea98ecafc395d579fd0",
+            "id": "hgnc:20452",
+            "root": "bb58f1aaadbaf5824c6a47f87ec2400d2692944737e026f7d361222adc09597b",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T13:36:13.912Z"
+          },
+          "sig": "EcYPESETU99xCkgaFrYU9R8BgcgTNbd6FtK74KnrHr31vrpiydDzpx00bb1Fu7pQEOGSIRMOFi0Dywy6OHjKAw"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:20452",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:20452",
+        "predicate": "label",
+        "object": {
+          "lit": "insulin induced gene 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20452",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:bceb4680f7c40148f1d619035291edde8d6e97683b6327ef7fc57d5cccb5a17b"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:20452",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000125629"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/20452",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:c866eca2e61cc1514c0690d2adbadf50f7c9bd6b27a532954c26146eb4f2dfa9"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "fd2010e1067447a6b8264dcf27d85cbe",
+    "nonce": "ef3ccdd83b57d5c0dbb6c6bcfcbd0a63a3d9b70b610d21683fb5357f6b3bf9fa",
+    "expires": "2026-12-01T13:41:13.417Z"
+  }
+}
