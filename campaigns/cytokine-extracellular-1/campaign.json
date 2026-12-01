@@ -1,0 +1,54 @@
+{
+  "campaign": 1,
+  "id": "cytokine-extracellular-1",
+  "steward": "mc",
+  "frontier": {
+    "function": "cytokine",
+    "compartment": "extracellular",
+    "exemplar": "pmid:37022613",
+    "locationTerm": "secreted",
+    "subjectIs": "a secreted cytokine",
+    "keyword": "Cytokine"
+  },
+  "scribe": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+  "endpoint": "https://getwetware.xyz",
+  "maxChars": 400,
+  "gate": {
+    "deltaMin": 0.5,
+    "replicates": 3,
+    "read": "fulltext-claim-checked",
+    "refutations": "counted"
+  },
+  "pins": {
+    "wetwareorg/bell": "2543b9dee1e387f459cae849307fc4aae910a38a",
+    "wetwareorg/popper": "32c0a9ff49b71031a9dd1a991e349d18b5689b1c",
+    "wetwareorg/agora": "f3c87977b5065fe1c7b909ee0537e10b655dd7cc",
+    "wetwareorg/web": "7dabb1a76ae05c37ccdf8bd4d6231789cba60f89",
+    "wetwareorg/tesseract": "94616c82cdc5889429f16ffa3677dd6a02e65b04",
+    "wetwareorg/bases": "5b1b512198fb216c331c5a65d903e6b0b1d7b1b6",
+    "wetwareorg/helix": "d8efb885c03b9125918663f04e0bf8b3cf001468",
+    "wetwareorg/catalog": "67a7078d1b7387fb452bd22fa3546828f4f4c344"
+  },
+  "lanes": [
+    {
+      "name": "sense",
+      "case": "case-cytokine-extracellular-1-1",
+      "disciplines": [
+        "molecular-biology",
+        "statistics"
+      ],
+      "turns": 40,
+      "sandboxSeconds": 600
+    },
+    {
+      "name": "refute",
+      "case": "case-cytokine-extracellular-1-2",
+      "disciplines": [
+        "molecular-biology",
+        "statistics"
+      ],
+      "turns": 40,
+      "sandboxSeconds": 600
+    }
+  ]
+}
