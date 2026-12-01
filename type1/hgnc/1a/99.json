@@ -1,0 +1,69 @@
+{
+  "page": "hgnc:99",
+  "root": "7e7f15cbc4e85c8b860ae3bc9d8198375178193d280f450f9907f53e3414d14f",
+  "step": "ef163f1ce3bdcd7d618267523c2e488e930574718ffb3c13a8c70effb053130a",
+  "receipt": {
+    "success": true,
+    "transaction": "7e7f15cbc4e85c8b860ae3bc9d8198375178193d280f450f9907f53e3414d14f",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "99fb7c020ffe0c788d1575ea879a710628ce26eef420bb3e1b2b1438629c8563",
+            "id": "hgnc:99",
+            "root": "7e7f15cbc4e85c8b860ae3bc9d8198375178193d280f450f9907f53e3414d14f",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:01:44.016Z"
+          },
+          "sig": "wdtqQPNHCHLkJ25xj7Gimyusod6XVG7KHuE8MWpeGis5ilLRtqMAEwP2TDzxiN0caF7H0dFD5Q1JB_4XbIGiDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:99",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:99",
+        "predicate": "label",
+        "object": {
+          "lit": "acid sensing ion channel subunit 2"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/99",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:abf87d97b110d7a0f4cf02fa24387bb51b5cf2aceecfc819b975ebd092d000ce"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:99",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000108684"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/99",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:01faa198a1a2c3d00674f0c5690b9ff9ad056ff3335fee09fdaca1786fbefaff"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "276e98409b414596b9744630122ce6a9",
+    "nonce": "ba43df35f9e02eb61d0e4a2c1c8b8ac4ebdfc6dc17bb18b1dbcfefb724542388",
+    "expires": "2026-12-01T14:06:43.597Z"
+  }
+}
