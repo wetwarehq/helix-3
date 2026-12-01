@@ -1,0 +1,85 @@
+{
+  "page": "hgnc:8910",
+  "root": "e986ee1e422779a79634683fc333d16d0ff5d6ca140594be704f231db9551e19",
+  "step": "81d1169279e6d597beb2d426d2fe72a30afff46c26f1afd67fc4567bdfc65388",
+  "receipt": {
+    "success": true,
+    "transaction": "e986ee1e422779a79634683fc333d16d0ff5d6ca140594be704f231db9551e19",
+    "network": "helix:2",
+    "payer": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "extensions": {
+      "helix-receipt": {
+        "info": {
+          "receipt": {
+            "rna": "2920ed697d92f5a38e7b1f8b12ec808c6a145b339a0f06209cca0e25735d0854",
+            "id": "hgnc:8910",
+            "root": "e986ee1e422779a79634683fc333d16d0ff5d6ca140594be704f231db9551e19",
+            "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+            "verifier": "V4TamcyoAkL2jLqgvvQu0J5SfZnpCFkag-aUV6q5KS4",
+            "sealer": "fAabsOwPzE37fz8pYqTY-WRyGzHZt8P3HfbUcDD1Mlk",
+            "at": "2026-12-01T14:28:25.492Z"
+          },
+          "sig": "3Q7JD-hwCjJ2laD7X9X1Ki2JafrIZysRxUbMTEchNu-IR3OMI8QR7BbOuCIFJL677icHoa4HL8OSK_Hk1udMDA"
+        }
+      }
+    }
+  },
+  "rna": {
+    "id": "hgnc:8910",
+    "editor": "KvzoSVXQeFL8OIqhw6L98WoFsaeyUzG2k28-231-ThU",
+    "parent": "9e870b27ebdb0df84bcb5d4391a72e17b5eccfb75af047d179523fd285672799",
+    "append": [
+      {
+        "subject": "hgnc:8910",
+        "predicate": "label",
+        "object": {
+          "lit": "progesterone receptor"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8910",
+          "field": "/response/docs/0/name",
+          "digest": "sha256:d66540346ffbcc419ad5f9ded8b997e04eb5fc76f2f2c0482945fd9ea455d934"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8910",
+        "predicate": "located-at",
+        "object": {
+          "lit": "11q22.1"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8910",
+          "field": "/response/docs/0/location",
+          "digest": "sha256:fcba9cd69e645c26403a65d58be558140e0262d580233fd391fbdd9cef4ffc72"
+        },
+        "read": "fulltext-claim-checked"
+      },
+      {
+        "subject": "hgnc:8910",
+        "predicate": "same-as",
+        "object": {
+          "id": "ensembl:ENSG00000082175"
+        },
+        "strand": "template",
+        "pin": {
+          "source": "hgnc",
+          "release": "current",
+          "url": "https://rest.genenames.org/fetch/hgnc_id/8910",
+          "field": "/response/docs/0/ensembl_gene_id",
+          "digest": "sha256:930a36f0828d30b40d39c2a930cbf9909c56c249c7becf0536a25fe2b6c4281d"
+        },
+        "read": "fulltext-claim-checked"
+      }
+    ],
+    "key": "7d595b5b791a4287a745a64fe6b32a4b",
+    "nonce": "9cd860ab1d731ad98501580181ca487ef0ac67f57c0abfb1b5b4df06e677abf7",
+    "expires": "2026-12-01T14:33:25.078Z"
+  }
+}
