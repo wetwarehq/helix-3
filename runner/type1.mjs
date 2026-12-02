@@ -10,7 +10,7 @@
 //
 //   HELIX_EDITOR_SEED=... node runner/type1.mjs --lanes uniprot,pdb,pmid,chebi,hgnc \
 //     --concurrency 256 --target 1000000 --hours 12 --pmid-rate 8 [--push origin]
-import { createHash, createPrivateKey, createPublicKey, sign } from "node:crypto";
+import { createHash, createPrivateKey, createPublicKey, hkdfSync, sign } from "node:crypto";
 import { execFile, spawn } from "node:child_process";
 import { mkdirSync, existsSync, readFileSync, appendFileSync, renameSync, readdirSync, rmSync } from "node:fs";
 import { basename, dirname, join, resolve } from "node:path";
@@ -48,8 +48,10 @@ export function jcs(v) {
   return "{" + keys.map((k) => JSON.stringify(k) + ":" + jcs(v[k])).join(",") + "}";
 }
 const sha = (s) => createHash("sha256").update(s).digest();
-const seed = Buffer.from(process.env.HELIX_EDITOR_SEED ?? "", "base64url");
-if (seed.length !== 32) throw new Error("HELIX_EDITOR_SEED must be a 32-byte base64url seed");
+const master = Buffer.from(process.env.HELIX_EDITOR_SEED ?? "", "base64url");
+if (master.length !== 32) throw new Error("HELIX_EDITOR_SEED must be a 32-byte base64url seed");
+// Type I is its own scribe, derived like a campaign's (runner/transcribe.mjs HELIX_SCRIBE_ID)
+const seed = Buffer.from(hkdfSync("sha256", master, "helix-3/scribe/1", process.env.TYPE1_SCRIBE_ID ?? "type1", 32));
 const sk = createPrivateKey({
   key: Buffer.concat([Buffer.from("302e020100300506032b657004220420", "hex"), seed]),
   format: "der",

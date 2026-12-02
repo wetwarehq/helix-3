@@ -18,6 +18,7 @@ import json
 import os
 import random
 import re
+import shutil
 import subprocess
 import sys
 import threading
@@ -34,6 +35,10 @@ DISTIL_MODEL = "google/gemini-3.5-flash"
 # temperature-0 answer repeated. The manifest's gate.readers overrides this.
 READERS = ["anthropic/claude-sonnet-5.5", "openai/gpt-5.1"]
 HERE = Path(__file__).resolve().parent
+# Shared by every campaign on this machine, so parallel frontiers never distil a paper twice.
+CACHE = Path(os.environ.get("HELIX_CACHE", HERE.parent.parent / "swarm-cache"))
+DISTIL_PAIRS = 12
+SCRIBE_SALT = b"helix-3/scribe/1"
 # baseline partners: a decoy claim must be judged unstated for the candidate to count
 MAX_APPEND = 32
 DECOYS = ["insulin", "glucagon", "cholesterol", "ATP", "dopamine", "histamine", "leptin", "serotonin", "thrombin", "glucose"]
@@ -104,6 +109,47 @@ def retraction(pmid):
     return "clear"
 
 
+def scribe(master_b64, campaign_id):
+    """pace-frontier.md §Fleet: the campaign's Ed25519 scribe, HKDF-SHA256(master seed, campaign id),
+    as runner/transcribe.mjs derives it from HELIX_SCRIBE_ID. Returns the base64url public key."""
+    from cryptography.hazmat.primitives import hashes, serialization
+    from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+    from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    import base64
+    master = base64.urlsafe_b64decode(master_b64 + "=" * (-len(master_b64) % 4))
+    seed = HKDF(algorithm=hashes.SHA256(), length=32, salt=SCRIBE_SALT, info=campaign_id.encode()).derive(master)
+    pub = Ed25519PrivateKey.from_private_bytes(seed).public_key().public_bytes(
+        serialization.Encoding.Raw, serialization.PublicFormat.Raw)
+    return base64.urlsafe_b64encode(pub).decode().rstrip("=")
+
+
+def pinned(repo, sha):
+    """Whether `repo` was read at `sha`: a local checkout under HELIX_PINS_DIR must be at it,
+    otherwise GitHub must know the commit. Anything unconfirmed is a reason, never a pass."""
+    if not re.fullmatch(r"[0-9a-f]{40}", sha or ""):
+        return f"{sha!r} is not a commit"
+    pins_dir = os.environ.get("HELIX_PINS_DIR")
+    local = Path(pins_dir) / repo.split("/")[-1] if pins_dir else None
+    if local and (local / ".git").exists():
+        head = subprocess.run(["git", "-C", str(local), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        return None if head == sha else f"checkout {local} is at {head[:12]}, not {sha[:12]}"
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if not token:
+        r = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True) if shutil.which("gh") else None
+        token = r.stdout.strip() if r and r.returncode == 0 else None
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "helix-3-campaign/1"}
+    if token:
+        headers["Authorization"] = "Bearer " + token
+    try:
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}/commits/{sha}", headers=headers)
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return None if json.loads(r.read()).get("sha") == sha else "commit mismatch"
+    except urllib.error.HTTPError as e:
+        return f"GitHub answered {e.code} for {sha[:12]}"
+    except Exception as e:
+        return f"unverifiable ({type(e).__name__})"
+
+
 def cid(claim):
     """helix model.ts cid(): sha256 over the JCS of the claim without its attestations."""
     core = {k: v for k, v in claim.items() if k != "attest"}
@@ -126,8 +172,18 @@ class Run:
             raise SystemExit("ungated: gate.readers must name at least two model families")
 
     def preflight(self, post):
-        """pace-frontier.md: the exemplar passes the retraction gate and its page is created or
-        read before any lane starts."""
+        """pace-frontier.md: every pin is the commit it names (C5, stale_pin), the scribe is this
+        campaign's own key, and the exemplar passes the retraction gate and its page is created
+        or read before any lane starts."""
+        for repo, sha in sorted(self.m.get("pins", {}).items()):
+            why = pinned(repo, sha)
+            if why:
+                self.log("crawl", "refuse", code="stale_pin", repo=repo, pin=sha, why=why)
+                raise SystemExit(f"stale_pin: {repo} {why}")
+        if os.environ.get("HELIX_EDITOR_SEED"):
+            want = scribe(os.environ["HELIX_EDITOR_SEED"], self.m["id"])
+            if self.m.get("scribe") != want:
+                raise SystemExit(f"bad_scribe: campaign.json scribe is not {want}, this campaign's key")
         ex = self.m["frontier"]["exemplar"]
         pm = ex.split(":", 1)[1]
         verdict = retraction(pm)
@@ -246,9 +302,8 @@ class Run:
         return re.sub(r"\s+", " ", text).strip()
 
     DISTIL = (
-        "You read one open-access paper for a campaign on the frontier: function={function}, "
-        "compartment={compartment}. List direct physical binding interactions that the paper itself states "
-        "(not hypotheses, not cited background), where one partner is a human protein that is {subjectIs}, "
+        "You read one open-access paper. List direct physical binding interactions that the paper itself states "
+        "(not hypotheses, not cited background), where one partner is a human protein, "
         "and pairs the paper itself tested and found not to bind. "
         "Return JSON {{\"pairs\": [{{\"receptor_gene\": HGNC symbol, \"partner_kind\": \"protein\"|\"chemical\", "
         "\"partner\": HGNC symbol for proteins or the exact chemical name, \"stance\": \"binds\"|\"no-binding\", "
@@ -264,23 +319,52 @@ class Run:
                       r"did not bind|does not bind|no binding|failed to bind)\b", re.I)
 
     def distil(self, paper, text, n):
-        cache = self.dir / "lanes" / "sense" / "distil" / f"{paper['pmid']}.json"
-        if cache.exists():
-            return json.loads(cache.read_text())
-        if not self.CUES.search(text):
-            cache.parent.mkdir(parents=True, exist_ok=True)
-            cache.write_text("[]")
-            self.log("sense", "skip", pmid=paper["pmid"], why="no binding sentence")
-            return []
-        f = self.m["frontier"]
-        sys_ = self.DISTIL.format(n=n, function=f["function"], compartment=f["compartment"],
-                                  subjectIs=f.get("subjectIs", "a cell-membrane receptor"))
-        out = self.think(DISTIL_MODEL, sys_, text[:60000], max_tokens=12000)
-        cache.parent.mkdir(parents=True, exist_ok=True)
-        cache.write_text(json.dumps((out.get("pairs") or [])[:n], indent=2))
-        pairs = out.get("pairs") or []
-        self.log("sense", "distil", pmid=paper["pmid"], n=len(pairs), model=DISTIL_MODEL)
+        """The pairs a paper states, frontier-blind: the frontier is applied after, by the
+        authority records, so one read serves every campaign. The campaign keeps its own copy."""
+        local = self.dir / "lanes" / "sense" / "distil" / f"{paper['pmid']}.json"
+        if local.exists():
+            return json.loads(local.read_text())[:n]
+        pairs = self.shared_distil(paper, text)
+        local.parent.mkdir(parents=True, exist_ok=True)
+        local.write_text(json.dumps(pairs, indent=2))
         return pairs[:n]
+
+    def shared_distil(self, paper, text):
+        pmid = paper["pmid"]
+        path = CACHE / "distil" / pmid[-2:] / f"{pmid}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        lock = path.with_suffix(".lock")
+        while True:
+            if path.exists():
+                self.log("sense", "cached", pmid=pmid)
+                return json.loads(path.read_text())
+            try:
+                fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            except FileExistsError:
+                try:
+                    if time.time() - lock.stat().st_mtime > 900:
+                        lock.unlink(missing_ok=True)
+                except FileNotFoundError:
+                    pass
+                time.sleep(2)
+                continue
+            try:
+                if path.exists():
+                    continue
+                if not self.CUES.search(text):
+                    pairs = []
+                    self.log("sense", "skip", pmid=pmid, why="no binding sentence")
+                else:
+                    out = self.think(DISTIL_MODEL, self.DISTIL.format(n=DISTIL_PAIRS), text[:60000], max_tokens=12000)
+                    pairs = (out.get("pairs") or [])[:DISTIL_PAIRS]
+                    self.log("sense", "distil", pmid=pmid, n=len(pairs), model=DISTIL_MODEL)
+                tmp = path.with_suffix(f".{os.getpid()}.tmp")
+                tmp.write_text(json.dumps(pairs, indent=2))
+                os.replace(tmp, path)
+                return pairs
+            finally:
+                os.close(fd)
+                lock.unlink(missing_ok=True)
 
     # ---- resolve (deterministic) --------------------------------------------------
     def uniprot(self, gene):
@@ -362,7 +446,7 @@ class Run:
         cpath = self.dir / "rna" / f"{key}.claims.json"
         cpath.write_text(json.dumps(claims, indent=2))
         out = self.dir / "rna" / f"{key}.json"
-        env = {**os.environ, "HELIX_OUT": str(out), "HELIX_KEY": key}
+        env = {**os.environ, "HELIX_OUT": str(out), "HELIX_KEY": key, "HELIX_SCRIBE_ID": self.m["id"]}
         r = subprocess.run(
             ["node", str(HERE / "transcribe.mjs"), self.m["endpoint"], pid, str(cpath)],
             env=env, capture_output=True, text=True, timeout=300,
@@ -397,8 +481,11 @@ def main():
     print(f"crawl: {len(papers)} open papers", flush=True)
 
     def sense(p):
-        text = run.fulltext(p["pmcid"])
+        missing = CACHE / "nofulltext" / p["pmcid"]
+        text = None if missing.exists() else run.fulltext(p["pmcid"])
         if not text:
+            missing.parent.mkdir(parents=True, exist_ok=True)
+            missing.touch()
             run.log("crawl", "skip", pmid=p["pmid"], why="no fulltext")
             return p, None, []
         try:
