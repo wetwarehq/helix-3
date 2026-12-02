@@ -18,6 +18,7 @@ import json
 import os
 import random
 import re
+import shutil
 import subprocess
 import sys
 import threading
@@ -30,9 +31,16 @@ from pathlib import Path
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 RANK = ["unread", "metadata-only", "abstract-read", "fulltext-claim-checked", "second-read", "human-oracle"]
 DISTIL_MODEL = "google/gemini-3.5-flash"
-READER_MODEL = "anthropic/claude-sonnet-5.5"
+# Corroboration reads: one per model family, so two reads are independent rather than one
+# temperature-0 answer repeated. The manifest's gate.readers overrides this.
+READERS = ["anthropic/claude-sonnet-5.5", "openai/gpt-5.1"]
 HERE = Path(__file__).resolve().parent
+# Shared by every campaign on this machine, so parallel frontiers never distil a paper twice.
+CACHE = Path(os.environ.get("HELIX_CACHE", HERE.parent.parent / "swarm-cache"))
+DISTIL_PAIRS = 12
+SCRIBE_SALT = b"helix-3/scribe/1"
 # baseline partners: a decoy claim must be judged unstated for the candidate to count
+MAX_APPEND = 32
 DECOYS = ["insulin", "glucagon", "cholesterol", "ATP", "dopamine", "histamine", "leptin", "serotonin", "thrombin", "glucose"]
 
 
@@ -52,6 +60,102 @@ def get(url, accept="application/json", tries=3):
     return None
 
 
+def probe(url):
+    """("ok", body) | ("absent", None) | ("unavailable", None), as the endpoint's retraction gate reads it."""
+    for i in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "helix-3-campaign/1"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return "ok", json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return "absent", None
+            time.sleep(2 * (i + 1))
+        except Exception:
+            time.sleep(2 * (i + 1))
+    return "unavailable", None
+
+
+WITHDRAWN = {"Retracted Publication", "Preprint-withdrawal", "Preprint-removal"}
+DOI = re.compile(r"^10\.[0-9]{4,9}/[-._;()/:A-Za-z0-9]+$")
+
+
+def retraction(pmid):
+    """The three-source retraction gate of helix endpoint/src/lib/pins.ts for a pmid:
+    Europe PMC pubType, then OpenAlex is_retracted, then Crossref updated-by. clear | retracted | unavailable."""
+    state, e = probe(f"{EPMC}/search?query=EXT_ID:{pmid}%20AND%20SRC:MED&format=json&resultType=core")
+    rows = ((e or {}).get("resultList") or {}).get("result") or []
+    if state != "ok" or not rows:
+        return "unavailable"
+    r = rows[0]
+    types = (r.get("pubTypeList") or {}).get("pubType") or []
+    if WITHDRAWN & set([types] if isinstance(types, str) else types):
+        return "retracted"
+    state, oa = probe(f"https://api.openalex.org/works/pmid:{pmid}")
+    if state == "unavailable":
+        return "unavailable"
+    if state == "ok" and oa.get("is_retracted") is True:
+        return "retracted"
+    doi = r.get("doi")
+    if not isinstance(doi, str):
+        return "clear"
+    if not DOI.match(doi):
+        return "unavailable"
+    state, cr = probe("https://api.crossref.org/works/" + urllib.parse.quote(doi, safe=""))
+    if state == "unavailable":
+        return "unavailable"
+    if state == "ok" and any(u.get("type") == "retraction" for u in (cr.get("message") or {}).get("updated-by") or []):
+        return "retracted"
+    return "clear"
+
+
+def scribe(master_b64, campaign_id):
+    """pace-frontier.md §Fleet: the campaign's Ed25519 scribe, HKDF-SHA256(master seed, campaign id),
+    as runner/transcribe.mjs derives it from HELIX_SCRIBE_ID. Returns the base64url public key."""
+    from cryptography.hazmat.primitives import hashes, serialization
+    from cryptography.hazmat.primitives.asymmetric.ed25519 import Ed25519PrivateKey
+    from cryptography.hazmat.primitives.kdf.hkdf import HKDF
+    import base64
+    master = base64.urlsafe_b64decode(master_b64 + "=" * (-len(master_b64) % 4))
+    seed = HKDF(algorithm=hashes.SHA256(), length=32, salt=SCRIBE_SALT, info=campaign_id.encode()).derive(master)
+    pub = Ed25519PrivateKey.from_private_bytes(seed).public_key().public_bytes(
+        serialization.Encoding.Raw, serialization.PublicFormat.Raw)
+    return base64.urlsafe_b64encode(pub).decode().rstrip("=")
+
+
+def pinned(repo, sha):
+    """Whether `repo` was read at `sha`: a local checkout under HELIX_PINS_DIR must be at it,
+    otherwise GitHub must know the commit. Anything unconfirmed is a reason, never a pass."""
+    if not re.fullmatch(r"[0-9a-f]{40}", sha or ""):
+        return f"{sha!r} is not a commit"
+    pins_dir = os.environ.get("HELIX_PINS_DIR")
+    local = Path(pins_dir) / repo.split("/")[-1] if pins_dir else None
+    if local and (local / ".git").exists():
+        head = subprocess.run(["git", "-C", str(local), "rev-parse", "HEAD"], capture_output=True, text=True).stdout.strip()
+        return None if head == sha else f"checkout {local} is at {head[:12]}, not {sha[:12]}"
+    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if not token:
+        r = subprocess.run(["gh", "auth", "token"], capture_output=True, text=True) if shutil.which("gh") else None
+        token = r.stdout.strip() if r and r.returncode == 0 else None
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "helix-3-campaign/1"}
+    if token:
+        headers["Authorization"] = "Bearer " + token
+    try:
+        req = urllib.request.Request(f"https://api.github.com/repos/{repo}/commits/{sha}", headers=headers)
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return None if json.loads(r.read()).get("sha") == sha else "commit mismatch"
+    except urllib.error.HTTPError as e:
+        return f"GitHub answered {e.code} for {sha[:12]}"
+    except Exception as e:
+        return f"unverifiable ({type(e).__name__})"
+
+
+def cid(claim):
+    """helix model.ts cid(): sha256 over the JCS of the claim without its attestations."""
+    core = {k: v for k, v in claim.items() if k != "attest"}
+    return "cid:" + hashlib.sha256(json.dumps(core, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode()).hexdigest()
+
+
 class Run:
     def __init__(self, manifest_path, budget):
         self.manifest_path = Path(manifest_path)
@@ -63,6 +167,38 @@ class Run:
         self.lock = threading.Lock()
         for d in ("lanes/crawl", "lanes/sense", "lanes/refute", "rna", "receipts", "pages"):
             (self.dir / d).mkdir(parents=True, exist_ok=True)
+        self.readers = self.m["gate"].get("readers") or READERS
+        if len({r.split("/")[0] for r in self.readers}) < 2:
+            raise SystemExit("ungated: gate.readers must name at least two model families")
+
+    def preflight(self, post):
+        """pace-frontier.md: every pin is the commit it names (C5, stale_pin), the scribe is this
+        campaign's own key, and the exemplar passes the retraction gate and its page is created
+        or read before any lane starts."""
+        for repo, sha in sorted(self.m.get("pins", {}).items()):
+            why = pinned(repo, sha)
+            if why:
+                self.log("crawl", "refuse", code="stale_pin", repo=repo, pin=sha, why=why)
+                raise SystemExit(f"stale_pin: {repo} {why}")
+        if os.environ.get("HELIX_EDITOR_SEED"):
+            want = scribe(os.environ["HELIX_EDITOR_SEED"], self.m["id"])
+            if self.m.get("scribe") != want:
+                raise SystemExit(f"bad_scribe: campaign.json scribe is not {want}, this campaign's key")
+        ex = self.m["frontier"]["exemplar"]
+        pm = ex.split(":", 1)[1]
+        verdict = retraction(pm)
+        self.log("crawl", "gate", paper=ex, verdict=verdict)
+        if verdict != "clear":
+            raise SystemExit(f"{verdict}: exemplar {ex} did not pass the retraction gate")
+        if self.page(ex):
+            return
+        if not post:
+            self.log("crawl", "skip", paper=ex, why="exemplar page absent; created only with --post")
+            return
+        res = self.post(ex, [{"predicate": "label", "object": "auto", "strand": "template", "pin": "auto",
+                              "read": self.m["gate"]["read"]}], "pmid-" + pm)
+        if not res or res["status"] not in (200, 204):
+            raise SystemExit(f"off_frontier: exemplar page {ex} could not be created")
 
     def log(self, lane, kind, **row):
         row = {"t": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "kind": kind, **row}
@@ -166,39 +302,69 @@ class Run:
         return re.sub(r"\s+", " ", text).strip()
 
     DISTIL = (
-        "You read one open-access paper for a campaign on the frontier: function={function}, "
-        "compartment={compartment}. List direct physical binding interactions that the paper itself states "
-        "(not hypotheses, not cited background), where one partner is a human protein that is {subjectIs}. "
+        "You read one open-access paper. List direct physical binding interactions that the paper itself states "
+        "(not hypotheses, not cited background), where one partner is a human protein, "
+        "and pairs the paper itself tested and found not to bind. "
         "Return JSON {{\"pairs\": [{{\"receptor_gene\": HGNC symbol, \"partner_kind\": \"protein\"|\"chemical\", "
-        "\"partner\": HGNC symbol for proteins or the exact chemical name, \"sentence\": one sentence copied "
-        "verbatim from the text that states the binding}}]}}. At most {n} pairs. Copy sentences character for "
-        "character. If none, return {{\"pairs\": []}}."
+        "\"partner\": HGNC symbol for proteins or the exact chemical name, \"stance\": \"binds\"|\"no-binding\", "
+        "\"sentence\": one sentence copied verbatim from the text that states the finding}}]}}. At most {n} pairs. "
+        "Copy sentences character for character. If none, return {{\"pairs\": []}}."
     )
 
     def frontier_terms(self):
         f = self.m["frontier"]
         return f.get("locationTerm", f["compartment"]), f.get("keyword")
 
-    CUES = re.compile(r"\b(binds? to|binding to|bound to|interacts? with|in complex with|complexed with)\b", re.I)
+    CUES = re.compile(r"\b(binds? to|binding to|bound to|interacts? with|in complex with|complexed with|"
+                      r"did not bind|does not bind|no binding|failed to bind)\b", re.I)
 
     def distil(self, paper, text, n):
-        cache = self.dir / "lanes" / "sense" / "distil" / f"{paper['pmid']}.json"
-        if cache.exists():
-            return json.loads(cache.read_text())
-        if not self.CUES.search(text):
-            cache.parent.mkdir(parents=True, exist_ok=True)
-            cache.write_text("[]")
-            self.log("sense", "skip", pmid=paper["pmid"], why="no binding sentence")
-            return []
-        f = self.m["frontier"]
-        sys_ = self.DISTIL.format(n=n, function=f["function"], compartment=f["compartment"],
-                                  subjectIs=f.get("subjectIs", "a cell-membrane receptor"))
-        out = self.think(DISTIL_MODEL, sys_, text[:60000], max_tokens=12000)
-        cache.parent.mkdir(parents=True, exist_ok=True)
-        cache.write_text(json.dumps((out.get("pairs") or [])[:n], indent=2))
-        pairs = out.get("pairs") or []
-        self.log("sense", "distil", pmid=paper["pmid"], n=len(pairs), model=DISTIL_MODEL)
+        """The pairs a paper states, frontier-blind: the frontier is applied after, by the
+        authority records, so one read serves every campaign. The campaign keeps its own copy."""
+        local = self.dir / "lanes" / "sense" / "distil" / f"{paper['pmid']}.json"
+        if local.exists():
+            return json.loads(local.read_text())[:n]
+        pairs = self.shared_distil(paper, text)
+        local.parent.mkdir(parents=True, exist_ok=True)
+        local.write_text(json.dumps(pairs, indent=2))
         return pairs[:n]
+
+    def shared_distil(self, paper, text):
+        pmid = paper["pmid"]
+        path = CACHE / "distil" / pmid[-2:] / f"{pmid}.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        lock = path.with_suffix(".lock")
+        while True:
+            if path.exists():
+                self.log("sense", "cached", pmid=pmid)
+                return json.loads(path.read_text())
+            try:
+                fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            except FileExistsError:
+                try:
+                    if time.time() - lock.stat().st_mtime > 900:
+                        lock.unlink(missing_ok=True)
+                except FileNotFoundError:
+                    pass
+                time.sleep(2)
+                continue
+            try:
+                if path.exists():
+                    continue
+                if not self.CUES.search(text):
+                    pairs = []
+                    self.log("sense", "skip", pmid=pmid, why="no binding sentence")
+                else:
+                    out = self.think(DISTIL_MODEL, self.DISTIL.format(n=DISTIL_PAIRS), text[:60000], max_tokens=12000)
+                    pairs = (out.get("pairs") or [])[:DISTIL_PAIRS]
+                    self.log("sense", "distil", pmid=pmid, n=len(pairs), model=DISTIL_MODEL)
+                tmp = path.with_suffix(f".{os.getpid()}.tmp")
+                tmp.write_text(json.dumps(pairs, indent=2))
+                os.replace(tmp, path)
+                return pairs
+            finally:
+                os.close(fd)
+                lock.unlink(missing_ok=True)
 
     # ---- resolve (deterministic) --------------------------------------------------
     def uniprot(self, gene):
@@ -225,25 +391,43 @@ class Run:
                 return {"id": "chebi:" + s["chebi_accession"].split(":")[1]}
         return None
 
-    # ---- research: corroborate with replicates ------------------------------------
+    # ---- research: corroborate, one read per model family ---------------------------
     READ = (
         "You are a reader. Given a passage from a paper and a claim, answer whether the passage itself "
         "states the claim as a finding of the paper (direct physical binding between the two named molecules). "
         "Reply with only the JSON object {\"stated\": true} or {\"stated\": false}, no other text."
     )
+    READ_NEG = (
+        "You are a reader. Given a passage from a paper and a claim, answer whether the passage itself "
+        "states the claim as a finding of the paper: the two named molecules were tested and do not directly "
+        "bind (a negative result, not an absence of evidence). "
+        "Reply with only the JSON object {\"stated\": true} or {\"stated\": false}, no other text."
+    )
 
-    def read(self, passage, receptor, partner):
-        out = self.think(
-            READER_MODEL, self.READ, f"Passage:\n{passage}\n\nClaim: {receptor} binds {partner}.", max_tokens=1000
-        )
+    def read(self, model, passage, receptor, partner, stance="binds"):
+        neg = stance == "no-binding"
+        claim = f"{receptor} does not bind {partner}." if neg else f"{receptor} binds {partner}."
+        out = self.think(model, self.READ_NEG if neg else self.READ, f"Passage:\n{passage}\n\nClaim: {claim}", max_tokens=1000)
         return out.get("stated") is True
 
-    def corroborate(self, cand, decoy, passage, replicates):
-        c = [self.read(passage, cand["receptor_gene"], cand["partner"]) for _ in range(replicates)]
-        b = [self.read(passage, cand["receptor_gene"], decoy) for _ in range(replicates)]
-        metric = sum(c) / replicates - sum(b) / replicates
-        ok = all(c) and not any(b) and metric >= self.m["gate"]["deltaMin"]
-        return ok, {"candidate": c, "baseline": b, "decoy": decoy, "metric": metric}
+    def corroborate(self, cand, decoy, passage):
+        """Every reader states the candidate and none states the decoy. Reads stop at the first
+        that already decides the verdict, so a refuted candidate costs one call."""
+        stance = cand.get("stance") or "binds"
+        c, b = {}, {}
+        for model in self.readers:
+            c[model] = self.read(model, passage, cand["receptor_gene"], cand["partner"], stance)
+            if not c[model]:
+                break
+        if len(c) == len(self.readers) and all(c.values()):
+            for model in self.readers:
+                b[model] = self.read(model, passage, cand["receptor_gene"], decoy, stance)
+                if b[model]:
+                    break
+        n = len(self.readers)
+        metric = sum(c.values()) / n - sum(b.values()) / n
+        ok = len(c) == n and all(c.values()) and len(b) == n and not any(b.values()) and metric >= self.m["gate"]["deltaMin"]
+        return ok, {"candidate": c, "baseline": b, "decoy": decoy, "metric": metric, "stance": stance}
 
     # ---- the wiki -----------------------------------------------------------------
     def page(self, pid):
@@ -254,11 +438,15 @@ class Run:
     def has(page, predicate, obj):
         return any(c.get("predicate") == predicate and c.get("object") == obj for c in (page or {}).get("claims", []))
 
+    @staticmethod
+    def claim(page, predicate, obj):
+        return next((c for c in (page or {}).get("claims", []) if c.get("predicate") == predicate and c.get("object") == obj), None)
+
     def post(self, pid, claims, key):
         cpath = self.dir / "rna" / f"{key}.claims.json"
         cpath.write_text(json.dumps(claims, indent=2))
         out = self.dir / "rna" / f"{key}.json"
-        env = {**os.environ, "HELIX_OUT": str(out)}
+        env = {**os.environ, "HELIX_OUT": str(out), "HELIX_KEY": key, "HELIX_SCRIBE_ID": self.m["id"]}
         r = subprocess.run(
             ["node", str(HERE / "transcribe.mjs"), self.m["endpoint"], pid, str(cpath)],
             env=env, capture_output=True, text=True, timeout=300,
@@ -287,14 +475,17 @@ def main():
     run = Run(a.manifest, a.budget)
     m = run.m
     gate_read = m["gate"]["read"]
-    replicates = m["gate"]["replicates"]
+    run.preflight(a.post)
 
     papers = run.crawl(a.papers, a.query)
     print(f"crawl: {len(papers)} open papers", flush=True)
 
     def sense(p):
-        text = run.fulltext(p["pmcid"])
+        missing = CACHE / "nofulltext" / p["pmcid"]
+        text = None if missing.exists() else run.fulltext(p["pmcid"])
         if not text:
+            missing.parent.mkdir(parents=True, exist_ok=True)
+            missing.touch()
             run.log("crawl", "skip", pmid=p["pmid"], why="no fulltext")
             return p, None, []
         try:
@@ -338,21 +529,32 @@ def main():
     partners = sorted({c["partner"] for c in cands} | set(DECOYS))
     rng = random.Random(m["id"])
 
+    # A pair the page has no binds claim for is a new binds claim. A pair it already holds
+    # becomes a supports claim on that binds claim when another paper states it, or a refutes
+    # claim when a paper states the pair does not bind (commit-artefact.md, refutation path).
     released = []
     for c in cands:
         page = run.page(c["subject"])
-        if run.has(page, "binds", {"id": c["object"]}):
-            run.log("refute", "refuse", code="unneeded", subject=c["subject"], object=c["object"])
-            continue
+        stance = c.get("stance") or "binds"
+        target = run.claim(page, "binds", {"id": c["object"]})
+        path = "refutes" if stance == "no-binding" else "supports" if target else "binds"
+        if path != "binds":
+            pinned = target and f"EXT_ID:{c['pmid']}%20" in ((target.get("pin") or {}).get("url") or "")
+            if not target or (path == "supports" and pinned) or run.has(page, path, {"cid": cid(target)}):
+                run.log("refute", "refuse", code="unneeded", subject=c["subject"], object=c["object"], path=path)
+                continue
+            c["target"] = cid(target)
+        c["path"] = path
         others = [x for x in partners if x.lower() != c["partner"].lower() and x.lower() not in c["passage"].lower()]
         if not others:
             continue
         decoy = rng.choice(others)
-        prediction = {"claim": [c["subject"], "binds", c["object"]], "pmid": c["pmid"],
-                      "rule": f"all {replicates} candidate reads stated, no baseline read stated, gap >= {m['gate']['deltaMin']}"}
+        prediction = {"claim": [c["subject"], path, c.get("target") or c["object"]], "pmid": c["pmid"],
+                      "rule": f"every reader ({', '.join(run.readers)}) stated it, none stated the decoy, "
+                              f"gap >= {m['gate']['deltaMin']}"}
         run.log("refute", "predict", **prediction)
         try:
-            ok, v = run.corroborate(c, decoy, c["passage"], replicates)
+            ok, v = run.corroborate(c, decoy, c["passage"])
         except RuntimeError:
             break
         run.log("refute", "verdict", subject=c["subject"], object=c["object"], pmid=c["pmid"],
@@ -375,21 +577,29 @@ def main():
                     {"predicate": "length", "object": "auto", "strand": "template", "pin": "auto", "read": gate_read},
                 ]
             for c in cs:
-                claims.append({"predicate": "binds", "object": {"id": c["object"]}, "strand": "template",
+                obj = {"id": c["object"]} if c["path"] == "binds" else {"cid": c["target"]}
+                claims.append({"predicate": c["path"], "object": obj, "strand": "template",
                                "pin": "paper:" + c["pmid"], "read": gate_read, "attest": gate_read})
             for pm in sorted({c["pmid"] for c in cs}):
                 if not run.has(page, "cites", {"id": "pmid:" + pm}):
                     claims.append({"predicate": "cites", "object": {"id": "pmid:" + pm}, "strand": "template",
                                    "pin": "paper:" + pm, "read": gate_read, "attest": gate_read})
             key = hashlib.sha256(json.dumps([pid, claims], sort_keys=True).encode()).hexdigest()[:16]
-            res = run.post(pid, claims[:32], key)
-            status = res and res["status"]
-            print(f"transcribe {pid}: {status}", flush=True)
-            run.log("refute", "transcribe", page=pid, status=status, body=(res or {}).get("body", "")[:300] if status != 200 else None)
-            if status == 200:
-                sealed += res["rna"]["append"]
-            elif status == 204:
-                run.log("refute", "refuse", code="tautology", page=pid)
+            # contract §1: at most 32 claims per RNA, so a longer artefact is sequential RNAs, in order
+            chunks = [claims[i:i + MAX_APPEND] for i in range(0, len(claims), MAX_APPEND)]
+            for i, chunk in enumerate(chunks):
+                k = key if len(chunks) == 1 else f"{key}-{i}"
+                res = run.post(pid, chunk, k)
+                status = res and res["status"]
+                print(f"transcribe {pid} [{i + 1}/{len(chunks)}]: {status}", flush=True)
+                run.log("refute", "transcribe", page=pid, key=k, status=status,
+                        body=(res or {}).get("body", "")[:300] if status != 200 else None)
+                if status == 200:
+                    sealed += res["rna"]["append"]
+                elif status == 204:
+                    run.log("refute", "refuse", code="tautology", page=pid, key=k)
+                else:
+                    break
         for pm in sorted({c["pmid"] for c in released}):
             if run.page("pmid:" + pm):
                 continue
@@ -404,8 +614,10 @@ def main():
     paced = [c for c in sealed if c["strand"] == "template" and RANK.index(c["read"]) >= gr]
     pace = len(paced) + sum(1 for c in paced if c["predicate"] in ("supports", "refutes"))
     summary = {"papers": len(papers), "needs": len(cands), "corroborated": len(released), "sealed": len(sealed),
+               "supports": sum(1 for c in sealed if c["predicate"] == "supports"),
+               "refutes": sum(1 for c in sealed if c["predicate"] == "refutes"),
                "pace": pace, "spentUSD": round(run.spent, 4), "modelCalls": run.calls,
-               "models": {"distil": DISTIL_MODEL, "read": READER_MODEL}}
+               "models": {"distil": DISTIL_MODEL, "read": run.readers}}
     pace_path = run.dir / "pace.json"
     turns = json.loads(pace_path.read_text())["turns"] if pace_path.exists() else []
     summary = {"turn": len(turns) + 1, **summary}

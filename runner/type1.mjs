@@ -2,20 +2,24 @@
 //
 // Every claim is an authority value read through the helix pin table (label, length,
 // located-at, same-as), so nothing needs a reader or a gate: the verifier re-reads the same
-// pin and either agrees or refuses. Lanes stream page ids from public authorities, post one
-// RNA per page and commit each sealed page as its own commit in this repository.
+// pin and either agrees or refuses. Lanes stream page ids from public authorities and post one
+// RNA per page. Each checkpoint commits the receipts sealed since the last one as a bundle
+// under type1/open/ on refs/type1/receipts, which a plain clone does not fetch, and the lane
+// cursors and Merkle manifest on the branch; every 10,000 open receipts fold into a sealed
+// type1/bundles/ shard (runner/bundle.mjs).
 //
-// Commits go through one `git fast-import` stream (a commit costs microseconds, not a
-// process), so run it in a dedicated clone: the branch moves but the working tree does not.
+// Commits go through one `git fast-import` stream, so run it in a dedicated clone: the
+// refs move but the working tree does not.
 //
 //   HELIX_EDITOR_SEED=... node runner/type1.mjs --lanes uniprot,pdb,pmid,chebi,hgnc \
 //     --concurrency 256 --target 1000000 --hours 12 --pmid-rate 8 [--push origin]
-import { createHash, createPrivateKey, createPublicKey, randomUUID, sign } from "node:crypto";
+import { createHash, createPrivateKey, createPublicKey, hkdfSync, sign } from "node:crypto";
 import { execFile, spawn } from "node:child_process";
-import { mkdirSync, existsSync, readFileSync, appendFileSync, renameSync } from "node:fs";
-import { dirname, join, resolve } from "node:path";
+import { mkdirSync, existsSync, readFileSync, appendFileSync, renameSync, readdirSync, rmSync } from "node:fs";
+import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
+import { SHARD, manifestOf, pack, unpack } from "./bundle.mjs";
 
 const run = promisify(execFile);
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -48,8 +52,10 @@ export function jcs(v) {
   return "{" + keys.map((k) => JSON.stringify(k) + ":" + jcs(v[k])).join(",") + "}";
 }
 const sha = (s) => createHash("sha256").update(s).digest();
-const seed = Buffer.from(process.env.HELIX_EDITOR_SEED ?? "", "base64url");
-if (seed.length !== 32) throw new Error("HELIX_EDITOR_SEED must be a 32-byte base64url seed");
+const master = Buffer.from(process.env.HELIX_EDITOR_SEED ?? "", "base64url");
+if (master.length !== 32) throw new Error("HELIX_EDITOR_SEED must be a 32-byte base64url seed");
+// Type I is its own scribe, derived like a campaign's (runner/transcribe.mjs HELIX_SCRIBE_ID)
+const seed = Buffer.from(hkdfSync("sha256", master, "helix-3/scribe/1", process.env.TYPE1_SCRIBE_ID ?? "type1", 32));
 const sk = createPrivateKey({
   key: Buffer.concat([Buffer.from("302e020100300506032b657004220420", "hex"), seed]),
   format: "der",
@@ -137,17 +143,16 @@ async function* pmidLane() {
     if (d === undefined) { await sleep(60e3); continue; }
     const rows = d?.resultList?.result ?? [];
     if (!rows.length) return;
-    for (const r of rows) if (r.pmid) yield "pmid:" + r.pmid;
-    cursor = d.nextCursorMark;
-    state.pmidCursor = cursor;
+    const next = d.nextCursorMark;
+    const hits = rows.filter((r) => r.pmid);
+    for (let i = 0; i < hits.length; i++) yield { id: "pmid:" + hits[i].pmid, mark: i === hits.length - 1 ? { pmidCursor: next } : null };
+    if (!hits.length) yield { id: null, mark: { pmidCursor: next } };
+    cursor = next;
   }
 }
 async function* pdbLane() {
   const ids = (await getJson("https://data.rcsb.org/rest/v1/holdings/current/entry_ids")) ?? [];
-  for (const id of ids.slice(state.pdbAt ?? 0)) {
-    state.pdbAt = (state.pdbAt ?? 0) + 1;
-    yield "pdb:" + id;
-  }
+  for (let i = state.pdbAt ?? 0; i < ids.length; i++) yield { id: "pdb:" + ids[i], mark: { pdbAt: i + 1 } };
 }
 async function* uniprotLane() {
   const r = await fetch(
@@ -155,31 +160,25 @@ async function* uniprotLane() {
     { headers: UA },
   );
   const ids = (await r.text()).split("\n").filter(Boolean);
-  for (const id of ids.slice(state.uniprotAt ?? 0)) {
-    state.uniprotAt = (state.uniprotAt ?? 0) + 1;
-    yield "uniprot:" + id;
-  }
+  for (let i = state.uniprotAt ?? 0; i < ids.length; i++) yield { id: "uniprot:" + ids[i], mark: { uniprotAt: i + 1 } };
 }
 async function* hgncLane() {
   const d = await getJson("https://rest.genenames.org/search/status:Approved");
   const ids = (d?.response?.docs ?? []).map((x) => x.hgnc_id.replace(/^HGNC:/, ""));
-  for (const id of ids.slice(state.hgncAt ?? 0)) {
-    state.hgncAt = (state.hgncAt ?? 0) + 1;
-    yield "hgnc:" + id;
-  }
+  for (let i = state.hgncAt ?? 0; i < ids.length; i++) yield { id: "hgnc:" + ids[i], mark: { hgncAt: i + 1 } };
 }
 async function* chebiLane() {
-  for (let n = (state.chebiAt ?? 0) + 1; n <= 300000; n++) {
-    state.chebiAt = n;
-    yield "chebi:" + n;
-  }
+  for (let n = (state.chebiAt ?? 0) + 1; n <= 300000; n++) yield { id: "chebi:" + n, mark: { chebiAt: n } };
 }
-// Ids a previous run could not reach; taken over at start so new failures append afresh.
+// Ids a previous run could not reach; taken over at start so new failures append afresh. A taken
+// file is removed only once every id in it has settled, so a killed run leaves it to the next.
 async function* retryLane() {
-  if (!existsSync(RETRY_FILE)) return;
-  const taken = RETRY_FILE + "." + Date.now();
-  renameSync(RETRY_FILE, taken);
-  yield* new Set(readFileSync(taken, "utf8").split("\n").filter(Boolean));
+  const dir = dirname(RETRY_FILE), base = basename(RETRY_FILE);
+  if (existsSync(RETRY_FILE)) renameSync(RETRY_FILE, RETRY_FILE + "." + Date.now());
+  const taken = readdirSync(dir).filter((f) => f.startsWith(base + ".")).map((f) => join(dir, f));
+  const ids = new Set(taken.flatMap((f) => readFileSync(f, "utf8").split("\n").filter(Boolean)));
+  for (const id of ids) yield { id, mark: null };
+  yield { id: null, mark: null, drained: () => taken.forEach((f) => rmSync(f, { force: true })) };
 }
 
 const LANE_FNS = {
@@ -194,6 +193,28 @@ async function pace(id) {
   if (pmidNext > now) await sleep(pmidNext - now);
 }
 
+// ---- acknowledgement: a lane cursor advances only over settled ids ----------------------
+// Each yielded id takes the next sequence number in its lane. An id is settled when it sealed
+// (its commit is in the fast-import stream ahead of any state.json), was refused for good, or is
+// durably in RETRY_FILE. state only takes a lane's mark once every id up to it has settled, so a
+// crash between yield and seal leaves the id ahead of the cursor, never behind it.
+const acks = {};
+function enqueue(lane, item) {
+  const q = (acks[lane] ??= { next: 0, low: 0, done: new Set(), items: new Map() });
+  const seq = q.next++;
+  q.items.set(seq, item);
+  return () => {
+    q.done.add(seq);
+    while (q.done.has(q.low)) {
+      const it = q.items.get(q.low);
+      if (it.mark) Object.assign(state, it.mark);
+      it.drained?.();
+      q.done.delete(q.low);
+      q.items.delete(q.low++);
+    }
+  };
+}
+
 // Round-robin over the lanes, so every authority shares the load.
 async function* ids() {
   const lanes = LANES.map((l) => ({ name: l, gen: LANE_FNS[l]() }));
@@ -204,8 +225,11 @@ async function* ids() {
       const busy = (name === "pmid" ? pmidNext : 0) - Date.now() > 2000 || (hostNext[LANE_HOST[name]] ?? 0) - Date.now() > 10e3;
       if (busy && lanes.length > 1) { if (i === lanes.length - 1) await sleep(50); continue; }
       const { value, done } = await lanes[i].gen.next();
-      if (done) lanes.splice(i--, 1);
-      else yield value;
+      if (done) { lanes.splice(i--, 1); continue; }
+      const ack = enqueue(name, value);
+      // a marker with no page (an empty Europe PMC page, a drained retry file) settles at once
+      if (value.id === null) ack();
+      else yield { id: value.id, ack };
     }
   }
 }
@@ -213,6 +237,19 @@ async function* ids() {
 // ---- one page ---------------------------------------------------------------------------
 const RETRY = new Set(["stale_parent", "replay", "expired", "unavailable"]);
 const stats = { sealed: 0, claims: 0, tautology: 0, refused: {}, errors: 0, started: Date.now() };
+
+// The authority's own version of the record, so a pin says which release it read.
+const RELEASE = {
+  uniprot: (d) => d?.entryAudit?.entryVersion && `UniProtKB entryVersion ${d.entryAudit.entryVersion}`,
+  pdb: (d) => {
+    const a = d?.rcsb_accession_info;
+    return a?.revision_date && `PDB revision ${a.major_revision}.${a.minor_revision} ${a.revision_date.slice(0, 10)}`;
+  },
+  chebi: (d) => d?.modified_on && `ChEBI modified_on ${d.modified_on.slice(0, 10)}`,
+  hgnc: (d) => d?.response?.docs?.[0]?.date_modified && `date_modified ${d.response.docs[0].date_modified.slice(0, 10)}`,
+  pmid: (d) => d?.resultList?.result?.[0]?.dateOfRevision && `Europe PMC dateOfRevision ${d.resultList.result[0].dateOfRevision}`,
+};
+const releaseOf = (ns, doc) => RELEASE[ns]?.(doc) || "current";
 
 async function claimsFor(id) {
   const [ns, ref] = id.split(/:(.*)/s);
@@ -234,7 +271,7 @@ async function claimsFor(id) {
       predicate,
       object,
       strand: "template",
-      pin: { source: ns, release: "current", url, field, digest: "sha256:" + sha(jcs(value)).toString("hex") },
+      pin: { source: ns, release: releaseOf(ns, docs.get(url)), url, field, digest: "sha256:" + sha(jcs(value)).toString("hex") },
       read: READ,
     });
   }
@@ -247,6 +284,8 @@ async function seal(id) {
   let claims = await claimsFor(id);
   if (claims === undefined) return { code: "unreachable" };
   if (!claims || !claims.length) return { code: "no_authority_value" };
+  // one key per (page, claims), the same on every attempt: a retried post settles once
+  const key = sha(jcs([id, claims])).toString("hex").slice(0, 32);
   for (let attempt = 1; attempt <= 5; attempt++) {
     try {
       const first = await fetch(`${BASE}/wiki/${id}`, { method: "POST", headers: UA });
@@ -256,7 +295,7 @@ async function seal(id) {
       }
       const offer = JSON.parse(Buffer.from(first.headers.get("PAYMENT-REQUIRED"), "base64").toString("utf8"));
       const info = offer.extensions["helix-page"].info;
-      const rna = { id: info.id, editor, parent: info.parent, append: claims, key: randomUUID().replace(/-/g, ""), nonce: info.nonce, expires: info.expires };
+      const rna = { id: info.id, editor, parent: info.parent, append: claims, key, nonce: info.nonce, expires: info.expires };
       const payload = {
         x402Version: 2,
         resource: offer.resource,
@@ -285,21 +324,51 @@ async function seal(id) {
   return { code: "gave_up" };
 }
 
-// ---- commits: one per sealed page, through one fast-import stream ----------------------
+// ---- commits: one per checkpoint, through one fast-import stream ----------------------
 const git = (...a) => run("git", a, { cwd: ROOT, maxBuffer: 1 << 26 });
 const who = async (k) => (await git("config", k)).stdout.trim();
 const ident = `${await who("user.name")} <${await who("user.email")}>`;
 let tip = (await git("rev-parse", "HEAD")).stdout.trim();
 const BRANCH = (await git("rev-parse", "--abbrev-ref", "HEAD")).stdout.trim();
-const fi = spawn("git", ["fast-import", "--quiet", "--done"], { cwd: ROOT, stdio: ["pipe", "inherit", "inherit"] });
-const data = (s) => `data ${Buffer.byteLength(s)}\n${s}\n`;
-let first = true;
-function emit(message, path, content) {
-  fi.stdin.write(
-    `commit refs/heads/${BRANCH}\ncommitter ${ident} ${Math.floor(Date.now() / 1000)} +0000\n` +
-      data(message) + (first ? `from ${tip}\n` : "") + `M 100644 inline ${path}\n` + data(content) + "\n",
-  );
-  first = false;
+const fi = spawn("git", ["fast-import", "--quiet", "--done"], { cwd: ROOT, stdio: ["pipe", "pipe", "inherit"] });
+// fast-import echoes a `progress` line once every command before it has run, so a progress
+// after a checkpoint answers when the packfile and refs are on disk.
+const waiting = new Map();
+let fiOut = "", fiDead = null, barriers = 0;
+fi.stdout.on("data", (d) => {
+  fiOut += d;
+  for (let i; (i = fiOut.indexOf("\n")) >= 0; fiOut = fiOut.slice(i + 1)) {
+    const line = fiOut.slice(0, i);
+    waiting.get(line)?.resolve();
+    waiting.delete(line);
+  }
+});
+fi.on("close", (c) => {
+  fiDead = new Error("fast-import exited " + c);
+  for (const w of waiting.values()) w.reject(fiDead);
+  waiting.clear();
+});
+function checkpoint() {
+  if (fiDead) return Promise.reject(fiDead);
+  const token = `progress type1 checkpoint ${++barriers}`;
+  return new Promise((resolve, reject) => {
+    waiting.set(token, { resolve, reject });
+    fi.stdin.write(`checkpoint\n\n${token}\n\n`);
+  });
+}
+const RECEIPTS = process.env.TYPE1_RECEIPTS_REF ?? "refs/type1/receipts";
+const receiptsTip = (await git("rev-parse", "-q", "--verify", RECEIPTS).catch(() => ({ stdout: "" }))).stdout.trim();
+const data = (b) => Buffer.concat([Buffer.from(`data ${b.length}\n`), b, Buffer.from("\n")]);
+const from = { [`refs/heads/${BRANCH}`]: tip, [RECEIPTS]: receiptsTip };
+function emit(ref, message, ops) {
+  const parts = [Buffer.from(`commit ${ref}\ncommitter ${ident} ${Math.floor(Date.now() / 1000)} +0000\n`),
+    data(Buffer.from(message)), Buffer.from(from[ref] ? `from ${from[ref]}\n` : "")];
+  for (const op of ops) {
+    if (op.bytes) parts.push(Buffer.from(`M 100644 inline ${op.path}\n`), data(op.bytes));
+    else parts.push(Buffer.from(`D ${op.path}\n`));
+  }
+  fi.stdin.write(Buffer.concat([...parts, Buffer.from("\n")]));
+  from[ref] = null;
 }
 // web contract §19: a Type 1 step is committed by its own hash, which depends only on what it
 // joined (the parent root, the RNA, the new root), never on the run around it.
@@ -307,17 +376,45 @@ const raw32 = (h) => (/^[0-9a-f]{64}$/.test(h ?? "") ? Buffer.from(h, "hex") : s
 const stepId = (out) =>
   sha(Buffer.concat([Buffer.from("step1"), sha(jcs(out.rna)), raw32(out.rna.parent), raw32(out.root)])).toString("hex");
 
+const MANIFEST = "type1/manifest.json";
+const blob = async (ref, path) =>
+  (await run("git", ["cat-file", "blob", `${ref}:${path}`], { cwd: ROOT, encoding: "buffer", maxBuffer: 1 << 28 })).stdout;
+const manifest = await blob(`refs/heads/${BRANCH}`, MANIFEST).then((b) => JSON.parse(b), () => ({ ref: RECEIPTS, ...manifestOf([]) }));
+const fresh = [];
 function commit(id, out) {
-  const [ns, ref] = id.split(/:(.*)/s);
-  const shard = createHash("sha256").update(id).digest("hex").slice(0, 2);
-  const rel = ["type1", ns, shard, ref.replace(/[^A-Za-z0-9._-]/g, "_") + ".json"].join("/");
-  const preds = [...new Set(out.rna.append.map((c) => c.predicate))].sort().join(", ");
-  const n = out.rna.append.length;
-  emit(
-    `seal ${id}: ${n} claim${n === 1 ? "" : "s"} (${preds}) [type1]\n\nroot ${out.root}\nstep ${stepId(out)}\n`,
-    rel,
-    JSON.stringify({ page: id, root: out.root, step: stepId(out), receipt: out.receipt, rna: out.rna }, null, 2) + "\n",
-  );
+  fresh.push({ page: id, root: out.root, step: stepId(out), receipt: out.receipt, rna: out.rna });
+}
+// The receipts since the last checkpoint become one open bundle; once the open bundles hold a
+// shard between them they are replaced by sealed shards in the same commit, so the tree, the
+// manifest and the cursors always move together.
+async function bundleOps() {
+  const ops = [];
+  if (!fresh.length) return ops;
+  const recs = fresh.splice(0);
+  let open = [...manifest.open];
+  if (open.reduce((n, e) => n + e.count, 0) + recs.length < SHARD) {
+    const { entry, bytes } = pack(recs, "type1/open");
+    manifest.open.push(entry);
+    ops.push({ path: entry.file, bytes });
+  } else {
+    const all = [];
+    for (const e of open) all.push(...unpack(e, await blob(RECEIPTS, e.file)));
+    all.push(...recs);
+    for (const e of open) ops.push({ path: e.file });
+    while (all.length >= SHARD) {
+      const { entry, bytes } = pack(all.splice(0, SHARD));
+      manifest.bundles.push(entry);
+      ops.push({ path: entry.file, bytes });
+    }
+    manifest.open = [];
+    if (all.length) {
+      const { entry, bytes } = pack(all, "type1/open");
+      manifest.open.push(entry);
+      ops.push({ path: entry.file, bytes });
+    }
+  }
+  Object.assign(manifest, manifestOf(manifest.bundles, manifest.open));
+  return ops;
 }
 let pushing = false;
 async function push(final = false) {
@@ -325,13 +422,22 @@ async function push(final = false) {
   pushing = true;
   try {
     mkdirSync(dirname(STATE), { recursive: true });
-    emit(`type1: lane cursors, ${stats.sealed} sealed\n`, "type1/state.json", JSON.stringify(state, null, 2) + "\n");
-    fi.stdin.write(final ? "done\n" : "checkpoint\n\n");
+    const n = fresh.length;
+    const ops = await bundleOps();
+    const msg = `type1: ${n} sealed, ${stats.sealed} this run, ${manifest.count} receipts\n\nroot ${manifest.root}\n`;
+    // receipts first: the branch's manifest never names a bundle the receipts ref lacks
+    if (ops.length) emit(RECEIPTS, msg, ops);
+    emit(`refs/heads/${BRANCH}`, msg, [
+      { path: MANIFEST, bytes: Buffer.from(JSON.stringify(manifest, null, 2) + "\n") },
+      { path: "type1/state.json", bytes: Buffer.from(JSON.stringify(state, null, 2) + "\n") },
+    ]);
+    await checkpoint();
     if (final) {
-      fi.stdin.end();
-      await new Promise((r) => fi.on("close", r));
-    } else await sleep(3000);
-    if (PUSH) await git("push", "-q", PUSH, `${BRANCH}:main`);
+      const closed = new Promise((r) => fi.on("close", r));
+      fi.stdin.end("done\n");
+      await closed;
+    }
+    if (PUSH) await git("push", "-q", PUSH, `${RECEIPTS}:${RECEIPTS}`, `${BRANCH}:main`);
   } catch (e) {
     appendFileSync(join(ROOT, "..", "type1-errors.log"), "push: " + String(e).slice(0, 400) + "\n");
   }
@@ -351,8 +457,9 @@ async function worker() {
     if (stats.sealed >= TARGET) stop ??= "target";
     if (Date.now() > DEADLINE) stop ??= "hours";
     if (stop) return;
-    const { value: id, done } = await source.next();
+    const { value, done } = await source.next();
     if (done) { stop ??= "exhausted"; return; }
+    const { id, ack } = value;
     await pace(id);
     const out = await seal(id).catch(() => ({ code: "network" }));
     if (out.code === "sealed") {
@@ -365,6 +472,7 @@ async function worker() {
       const k = id.split(":")[0] + ":" + out.code;
       stats.refused[k] = (stats.refused[k] ?? 0) + 1;
     }
+    ack();
   }
 }
 // SIGTERM drains the workers and checkpoints, so no sealed page goes uncommitted.
