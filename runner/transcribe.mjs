@@ -71,6 +71,19 @@ const PIN = {
 const pointer = (doc, path) =>
   path.split("/").slice(1).reduce((cur, p) => (cur == null ? undefined : cur[p.replace(/~1/g, "/").replace(/~0/g, "~")]), doc);
 
+// The authority's own version of the record (as in runner/type1.mjs), so a pin says which release it read.
+const RELEASE = {
+  uniprot: (d) => d?.entryAudit?.entryVersion && `UniProtKB entryVersion ${d.entryAudit.entryVersion}`,
+  pdb: (d) => {
+    const a = d?.rcsb_accession_info;
+    return a?.revision_date && `PDB revision ${a.major_revision}.${a.minor_revision} ${a.revision_date.slice(0, 10)}`;
+  },
+  chebi: (d) => d?.modified_on && `ChEBI modified_on ${d.modified_on.slice(0, 10)}`,
+  hgnc: (d) => d?.response?.docs?.[0]?.date_modified && `date_modified ${d.response.docs[0].date_modified.slice(0, 10)}`,
+  pmid: (d) => d?.resultList?.result?.[0]?.dateOfRevision && `Europe PMC dateOfRevision ${d.resultList.result[0].dateOfRevision}`,
+};
+const releaseOf = (ns, doc) => RELEASE[ns]?.(doc) || "current";
+
 async function autoPin(claim) {
   const [ns, ref] = claim.subject.split(/:(.*)/s);
   const row = PIN[ns + ":" + claim.predicate];
@@ -78,12 +91,13 @@ async function autoPin(claim) {
   const url = row[0].replace("{ref}", ref);
   const res = await fetch(url, { headers: { Accept: "application/json" }, redirect: "manual" });
   if (res.status !== 200) throw new Error(`${url}: ${res.status}`);
-  const value = pointer(await res.json(), row[1]);
+  const doc = await res.json();
+  const value = pointer(doc, row[1]);
   if (value === undefined) throw new Error(`${url}: ${row[1]} missing`);
   return {
     pin: {
       source: ns,
-      release: claim.release ?? "current",
+      release: claim.release ?? releaseOf(ns, doc),
       url,
       field: row[1],
       digest: "sha256:" + sha(jcs(value)).toString("hex"),
@@ -100,9 +114,10 @@ async function paperPin(pmid) {
   const field = "/resultList/result/0/pmid";
   const res = await fetch(url, { headers: { Accept: "application/json" }, redirect: "manual" });
   if (res.status !== 200) throw new Error(`${url}: ${res.status}`);
-  const value = pointer(await res.json(), field);
+  const doc = await res.json();
+  const value = pointer(doc, field);
   if (String(value) !== pmid) throw new Error(`${url}: pmid ${value} != ${pmid}`);
-  return { source: "pmid", release: "current", url, field, digest: "sha256:" + sha(jcs(value)).toString("hex") };
+  return { source: "pmid", release: releaseOf("pmid", doc), url, field, digest: "sha256:" + sha(jcs(value)).toString("hex") };
 }
 
 let reader = null;
