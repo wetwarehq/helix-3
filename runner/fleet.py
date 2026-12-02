@@ -5,7 +5,7 @@ Each cycle declares a frontier (a function in a compartment), finds its exemplar
 Europe PMC query, runs runner/campaign.py for that frontier against the live helix: 2 wiki,
 then commits what the turn sealed: one commit per page, with its receipt, signed RNA and the
 page as the endpoint now serves it. Turns run in parallel; commits and pushes are serialized.
-Each turn's commit records the DAH root (`/dah`) the wiki had after it. The swarm stops at
+Each turn's commit records the DAH accumulator root (`/dah` `acc`) the wiki had after it. The swarm stops at
 the first of the three caps.
 
     OPENROUTER_API_KEY=... HELIX_EDITOR_SEED=... HELIX_READER_SEED=... \
@@ -212,7 +212,7 @@ def commit_turn(slug, before, cap):
         pace = json.loads((d / "pace.json").read_text())["turns"][-1] if (d / "pace.json").exists() else {}
         git("commit", "-q", "-m",
             f"{slug}: turn {pace.get('turn', '?')} traces, pace {pace.get('pace', 0)}, ${pace.get('spentUSD', 0):.2f}"
-            + (f", dah {dah.get('root', '')[:12]} ({dah.get('vertices')}v/{dah.get('edges')}e)" if dah else ""))
+            + (f", dah {(dah.get('acc') or dah.get('root') or '')[:12]} ({dah.get('vertices')}v/{dah.get('edges')}e)" if dah else ""))
         made += 1
     return made
 

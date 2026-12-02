@@ -379,22 +379,23 @@ const stepId = (out) =>
 const MANIFEST = "type1/manifest.json";
 const blob = async (ref, path) =>
   (await run("git", ["cat-file", "blob", `${ref}:${path}`], { cwd: ROOT, encoding: "buffer", maxBuffer: 1 << 28 })).stdout;
-const manifest = await blob(`refs/heads/${BRANCH}`, MANIFEST).then((b) => JSON.parse(b), () => ({ ref: RECEIPTS, ...manifestOf([]) }));
+let manifest = await blob(`refs/heads/${BRANCH}`, MANIFEST).then((b) => JSON.parse(b), () => ({ ref: RECEIPTS, ...manifestOf([]) }));
 const fresh = [];
 function commit(id, out) {
   fresh.push({ page: id, root: out.root, step: stepId(out), receipt: out.receipt, rna: out.rna });
 }
 // The receipts since the last checkpoint become one open bundle; once the open bundles hold a
 // shard between them they are replaced by sealed shards in the same commit, so the tree, the
-// manifest and the cursors always move together.
-async function bundleOps() {
+// manifest and the cursors always move together. `recs` is a snapshot and the manifest it
+// returns is a new one: neither `fresh` nor `manifest` changes until the commit is on disk.
+async function bundleOps(recs) {
   const ops = [];
-  if (!fresh.length) return ops;
-  const recs = fresh.splice(0);
+  const bundles = [...manifest.bundles];
   let open = [...manifest.open];
+  if (!recs.length) return { ops, next: manifest };
   if (open.reduce((n, e) => n + e.count, 0) + recs.length < SHARD) {
     const { entry, bytes } = pack(recs, "type1/open");
-    manifest.open.push(entry);
+    open.push(entry);
     ops.push({ path: entry.file, bytes });
   } else {
     const all = [];
@@ -403,18 +404,17 @@ async function bundleOps() {
     for (const e of open) ops.push({ path: e.file });
     while (all.length >= SHARD) {
       const { entry, bytes } = pack(all.splice(0, SHARD));
-      manifest.bundles.push(entry);
+      bundles.push(entry);
       ops.push({ path: entry.file, bytes });
     }
-    manifest.open = [];
+    open = [];
     if (all.length) {
       const { entry, bytes } = pack(all, "type1/open");
-      manifest.open.push(entry);
+      open.push(entry);
       ops.push({ path: entry.file, bytes });
     }
   }
-  Object.assign(manifest, manifestOf(manifest.bundles, manifest.open));
-  return ops;
+  return { ops, next: { ...manifest, ...manifestOf(bundles, open) } };
 }
 let pushing = false;
 async function push(final = false) {
@@ -422,16 +422,23 @@ async function push(final = false) {
   pushing = true;
   try {
     mkdirSync(dirname(STATE), { recursive: true });
+    // Taken together before any await: workers commit() then ack() with no await between, so
+    // every id this state's cursors have passed that sealed has its receipt in these n.
     const n = fresh.length;
-    const ops = await bundleOps();
-    const msg = `type1: ${n} sealed, ${stats.sealed} this run, ${manifest.count} receipts\n\nroot ${manifest.root}\n`;
+    const recs = fresh.slice(0, n);
+    const stateSnap = JSON.stringify(state, null, 2) + "\n";
+    const { ops, next } = await bundleOps(recs);
+    const msg = `type1: ${n} sealed, ${stats.sealed} this run, ${next.count} receipts\n\nroot ${next.root}\n`;
     // receipts first: the branch's manifest never names a bundle the receipts ref lacks
     if (ops.length) emit(RECEIPTS, msg, ops);
     emit(`refs/heads/${BRANCH}`, msg, [
-      { path: MANIFEST, bytes: Buffer.from(JSON.stringify(manifest, null, 2) + "\n") },
-      { path: "type1/state.json", bytes: Buffer.from(JSON.stringify(state, null, 2) + "\n") },
+      { path: MANIFEST, bytes: Buffer.from(JSON.stringify(next, null, 2) + "\n") },
+      { path: "type1/state.json", bytes: Buffer.from(stateSnap) },
     ]);
     await checkpoint();
+    // Only now are they on disk; on any throw above they stay in fresh for the next push.
+    fresh.splice(0, n);
+    manifest = next;
     if (final) {
       const closed = new Promise((r) => fi.on("close", r));
       fi.stdin.end("done\n");
