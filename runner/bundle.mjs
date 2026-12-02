@@ -181,7 +181,7 @@ const show = (gitDir, spec) => execFileSync("git", ["--git-dir", gitDir, "cat-fi
 
 async function verify(gitDir, rev, root, legacy) {
   const m = JSON.parse(root ? readFileSync(join(root, "type1", "manifest.json"), "utf8") : show(gitDir, `${rev}:type1/manifest.json`));
-  const records = verifyManifest(m, (f) => (root ? readFileSync(join(root, f)) : show(gitDir, `${m.ref}:${f}`))).flat();
+  const records = verifyManifest(m, (f) => (root ? readFileSync(join(root, f)) : show(gitDir, `${m.ref ?? "refs/type1/receipts"}:${f}`))).flat();
   console.error(`manifest ok: ${m.bundles.length + m.open.length} bundles, ${m.count} receipts, root ${m.root}`);
   if (legacy) {
     let i = 0;
