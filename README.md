@@ -16,7 +16,8 @@ What changed from helix-1:
 | Anchor | none | each turn's commit records the DAH root, vertex and edge counts after it (`campaigns/<id>/dah.jsonl`) |
 
 `runner/fleet.py` runs campaign turns over the frontiers (a function in a compartment). Each
-turn finds its exemplar by Europe PMC query, runs `runner/campaign.py`
+turn finds its exemplar by Europe PMC query (open access and clear of Europe PMC, OpenAlex and
+Crossref retraction notices), runs `runner/campaign.py`
 (crawl -> distil -> research -> gate -> transcribe -> pace) and commits what it sealed: one
 commit per page, holding the settle receipt, the signed RNA and the page as the endpoint
 served it, then one commit for the turn's lane traces, `pace.json` and DAH root.
@@ -29,10 +30,20 @@ usage) and `--hours`; `--start N` resumes at cycle N.
 
 Gates are the ones in helix `campaigns/commit-artefact.md`: a pair is Needed (not already on
 the page), Predicted (distilled with a verbatim sentence before any read), Corroborated (a
-second model reads the passage `replicates` times, says stated every time and rejects a decoy
-partner every time) and Pinnable (subject is a reviewed human UniProt entry at the frontier's
-compartment, object a 3-star ChEBI name or UniProt entry). Model text never enters a claim:
-every object is an identifier or an authority value.
+reader from each of two model families in `gate.readers` says stated and both reject a decoy
+partner; the reads stop at the first no) and Pinnable (subject is a reviewed human UniProt entry
+at the frontier's compartment, object a 3-star ChEBI name or UniProt entry). Model text never
+enters a claim: every object is an identifier or an authority value. A corroborated pair whose
+`binds` claim the page already holds becomes a paper-pinned `supports` claim on that claim's
+cid, and a pair the paper tested and found not to bind becomes `refutes` against it.
+
+Before any lane, a campaign checks every `pins` sha in `campaign.json` (against a checkout under
+`HELIX_PINS_DIR`, otherwise the GitHub API) and stops with `stale_pin` on any that is not the
+commit it names; it checks its exemplar and creates or reads the exemplar's page. Each campaign
+signs as its own scribe, an Ed25519 key `HKDF-SHA256(HELIX_EDITOR_SEED, salt "helix-3/scribe/1",
+info <campaign id>)` whose public key is `scribe` in `campaign.json` (Type I signs as id `type1`).
+Papers are distilled frontier-blind once per machine into `../swarm-cache/` (`HELIX_CACHE`),
+negative results and missing full texts included, so parallel workers never read one twice.
 
 Layout per campaign: `campaigns/<id>/campaign.json`, `lanes/<lane>/trace.jsonl`,
 `rna/<key>.json`, `receipts/<key>.json`, `pages/<id>.json`, `pace.json`, `dah.jsonl`.
@@ -54,10 +65,23 @@ re-reads the same pin and either agrees or refuses:
 
 Values the network's literal grammar would refuse are dropped before posting, a page already on
 the wiki is a tautology and skipped, and conflicting or failed writes get a fresh offer and a
-retry. Every sealed page is one commit under `type1/<ns>/<shard>/`, written through a single
-`git fast-import` stream, so run it in a dedicated clone. Lane cursors are committed to
-`type1/state.json` at every push, so a rerun resumes. Each commit names its step id,
+retry. Receipts are not files on `main`: each checkpoint (every two minutes and at exit) commits the
+pages sealed since the last one as one bundle under `type1/open/` on `refs/type1/receipts`, a ref
+a plain clone does not fetch, and every 10,000 open receipts fold into a sealed
+`type1/bundles/<sha256>.jsonl.zst` shard, one JCS receipt per line, named by the sha256 of its
+lines. `main` gets `type1/manifest.json` (every bundle's digests, count and Merkle root, and the
+root over all of them) and the lane cursors in `type1/state.json` in the same checkpoint, so a
+rerun resumes exactly where its receipts end. A cursor only passes an id once it is sealed and
+bundled or queued for retry. Each receipt carries its step id,
 `sha256("step1" || sha256(jcs(rna)) || parent || root)`, which depends only on what the step joined.
+Writes go through a single `git fast-import` stream, so run it in a dedicated clone.
+
+    git fetch origin refs/type1/receipts:refs/type1/receipts
+    node runner/bundle.mjs verify     # digests, Merkle roots and every step id
+
+`node runner/bundle.mjs pack --git-dir <repo> --rev <rev> --out <dir>` packs the per-file
+`type1/<ns>/<shard>/<ref>.json` receipts of an older revision the same way, and
+`verify --root <dir> --git-dir <repo> --legacy <rev>` proves every one of them is bundled unchanged.
 
 Each authority is held to about 8 requests a second (15 for RCSB). An authority that stops
 answering cools down for two minutes, and the ids it held go to `../type1-retry.txt`, which the

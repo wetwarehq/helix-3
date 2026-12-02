@@ -2,11 +2,14 @@
 //
 // Every claim is an authority value read through the helix pin table (label, length,
 // located-at, same-as), so nothing needs a reader or a gate: the verifier re-reads the same
-// pin and either agrees or refuses. Lanes stream page ids from public authorities, post one
-// RNA per page and commit each sealed page as its own commit in this repository.
+// pin and either agrees or refuses. Lanes stream page ids from public authorities and post one
+// RNA per page. Each checkpoint commits the receipts sealed since the last one as a bundle
+// under type1/open/ on refs/type1/receipts, which a plain clone does not fetch, and the lane
+// cursors and Merkle manifest on the branch; every 10,000 open receipts fold into a sealed
+// type1/bundles/ shard (runner/bundle.mjs).
 //
-// Commits go through one `git fast-import` stream (a commit costs microseconds, not a
-// process), so run it in a dedicated clone: the branch moves but the working tree does not.
+// Commits go through one `git fast-import` stream, so run it in a dedicated clone: the
+// refs move but the working tree does not.
 //
 //   HELIX_EDITOR_SEED=... node runner/type1.mjs --lanes uniprot,pdb,pmid,chebi,hgnc \
 //     --concurrency 256 --target 1000000 --hours 12 --pmid-rate 8 [--push origin]
@@ -16,6 +19,7 @@ import { mkdirSync, existsSync, readFileSync, appendFileSync, renameSync, readdi
 import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { promisify } from "node:util";
+import { SHARD, manifestOf, pack, unpack } from "./bundle.mjs";
 
 const run = promisify(execFile);
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -320,7 +324,7 @@ async function seal(id) {
   return { code: "gave_up" };
 }
 
-// ---- commits: one per sealed page, through one fast-import stream ----------------------
+// ---- commits: one per checkpoint, through one fast-import stream ----------------------
 const git = (...a) => run("git", a, { cwd: ROOT, maxBuffer: 1 << 26 });
 const who = async (k) => (await git("config", k)).stdout.trim();
 const ident = `${await who("user.name")} <${await who("user.email")}>`;
@@ -352,14 +356,19 @@ function checkpoint() {
     fi.stdin.write(`checkpoint\n\n${token}\n\n`);
   });
 }
-const data = (s) => `data ${Buffer.byteLength(s)}\n${s}\n`;
-let first = true;
-function emit(message, path, content) {
-  fi.stdin.write(
-    `commit refs/heads/${BRANCH}\ncommitter ${ident} ${Math.floor(Date.now() / 1000)} +0000\n` +
-      data(message) + (first ? `from ${tip}\n` : "") + `M 100644 inline ${path}\n` + data(content) + "\n",
-  );
-  first = false;
+const RECEIPTS = process.env.TYPE1_RECEIPTS_REF ?? "refs/type1/receipts";
+const receiptsTip = (await git("rev-parse", "-q", "--verify", RECEIPTS).catch(() => ({ stdout: "" }))).stdout.trim();
+const data = (b) => Buffer.concat([Buffer.from(`data ${b.length}\n`), b, Buffer.from("\n")]);
+const from = { [`refs/heads/${BRANCH}`]: tip, [RECEIPTS]: receiptsTip };
+function emit(ref, message, ops) {
+  const parts = [Buffer.from(`commit ${ref}\ncommitter ${ident} ${Math.floor(Date.now() / 1000)} +0000\n`),
+    data(Buffer.from(message)), Buffer.from(from[ref] ? `from ${from[ref]}\n` : "")];
+  for (const op of ops) {
+    if (op.bytes) parts.push(Buffer.from(`M 100644 inline ${op.path}\n`), data(op.bytes));
+    else parts.push(Buffer.from(`D ${op.path}\n`));
+  }
+  fi.stdin.write(Buffer.concat([...parts, Buffer.from("\n")]));
+  from[ref] = null;
 }
 // web contract §19: a Type 1 step is committed by its own hash, which depends only on what it
 // joined (the parent root, the RNA, the new root), never on the run around it.
@@ -367,17 +376,45 @@ const raw32 = (h) => (/^[0-9a-f]{64}$/.test(h ?? "") ? Buffer.from(h, "hex") : s
 const stepId = (out) =>
   sha(Buffer.concat([Buffer.from("step1"), sha(jcs(out.rna)), raw32(out.rna.parent), raw32(out.root)])).toString("hex");
 
+const MANIFEST = "type1/manifest.json";
+const blob = async (ref, path) =>
+  (await run("git", ["cat-file", "blob", `${ref}:${path}`], { cwd: ROOT, encoding: "buffer", maxBuffer: 1 << 28 })).stdout;
+const manifest = await blob(`refs/heads/${BRANCH}`, MANIFEST).then((b) => JSON.parse(b), () => ({ ref: RECEIPTS, ...manifestOf([]) }));
+const fresh = [];
 function commit(id, out) {
-  const [ns, ref] = id.split(/:(.*)/s);
-  const shard = createHash("sha256").update(id).digest("hex").slice(0, 2);
-  const rel = ["type1", ns, shard, ref.replace(/[^A-Za-z0-9._-]/g, "_") + ".json"].join("/");
-  const preds = [...new Set(out.rna.append.map((c) => c.predicate))].sort().join(", ");
-  const n = out.rna.append.length;
-  emit(
-    `seal ${id}: ${n} claim${n === 1 ? "" : "s"} (${preds}) [type1]\n\nroot ${out.root}\nstep ${stepId(out)}\n`,
-    rel,
-    JSON.stringify({ page: id, root: out.root, step: stepId(out), receipt: out.receipt, rna: out.rna }, null, 2) + "\n",
-  );
+  fresh.push({ page: id, root: out.root, step: stepId(out), receipt: out.receipt, rna: out.rna });
+}
+// The receipts since the last checkpoint become one open bundle; once the open bundles hold a
+// shard between them they are replaced by sealed shards in the same commit, so the tree, the
+// manifest and the cursors always move together.
+async function bundleOps() {
+  const ops = [];
+  if (!fresh.length) return ops;
+  const recs = fresh.splice(0);
+  let open = [...manifest.open];
+  if (open.reduce((n, e) => n + e.count, 0) + recs.length < SHARD) {
+    const { entry, bytes } = pack(recs, "type1/open");
+    manifest.open.push(entry);
+    ops.push({ path: entry.file, bytes });
+  } else {
+    const all = [];
+    for (const e of open) all.push(...unpack(e, await blob(RECEIPTS, e.file)));
+    all.push(...recs);
+    for (const e of open) ops.push({ path: e.file });
+    while (all.length >= SHARD) {
+      const { entry, bytes } = pack(all.splice(0, SHARD));
+      manifest.bundles.push(entry);
+      ops.push({ path: entry.file, bytes });
+    }
+    manifest.open = [];
+    if (all.length) {
+      const { entry, bytes } = pack(all, "type1/open");
+      manifest.open.push(entry);
+      ops.push({ path: entry.file, bytes });
+    }
+  }
+  Object.assign(manifest, manifestOf(manifest.bundles, manifest.open));
+  return ops;
 }
 let pushing = false;
 async function push(final = false) {
@@ -385,14 +422,22 @@ async function push(final = false) {
   pushing = true;
   try {
     mkdirSync(dirname(STATE), { recursive: true });
-    emit(`type1: lane cursors, ${stats.sealed} sealed\n`, "type1/state.json", JSON.stringify(state, null, 2) + "\n");
+    const n = fresh.length;
+    const ops = await bundleOps();
+    const msg = `type1: ${n} sealed, ${stats.sealed} this run, ${manifest.count} receipts\n\nroot ${manifest.root}\n`;
+    // receipts first: the branch's manifest never names a bundle the receipts ref lacks
+    if (ops.length) emit(RECEIPTS, msg, ops);
+    emit(`refs/heads/${BRANCH}`, msg, [
+      { path: MANIFEST, bytes: Buffer.from(JSON.stringify(manifest, null, 2) + "\n") },
+      { path: "type1/state.json", bytes: Buffer.from(JSON.stringify(state, null, 2) + "\n") },
+    ]);
     await checkpoint();
     if (final) {
       const closed = new Promise((r) => fi.on("close", r));
       fi.stdin.end("done\n");
       await closed;
     }
-    if (PUSH) await git("push", "-q", PUSH, `${BRANCH}:main`);
+    if (PUSH) await git("push", "-q", PUSH, `${RECEIPTS}:${RECEIPTS}`, `${BRANCH}:main`);
   } catch (e) {
     appendFileSync(join(ROOT, "..", "type1-errors.log"), "push: " + String(e).slice(0, 400) + "\n");
   }
