@@ -30,7 +30,9 @@ from pathlib import Path
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
 RANK = ["unread", "metadata-only", "abstract-read", "fulltext-claim-checked", "second-read", "human-oracle"]
 DISTIL_MODEL = "google/gemini-3.5-flash"
-READER_MODEL = "anthropic/claude-sonnet-5.5"
+# Corroboration reads: one per model family, so two reads are independent rather than one
+# temperature-0 answer repeated. The manifest's gate.readers overrides this.
+READERS = ["anthropic/claude-sonnet-5.5", "openai/gpt-5.1"]
 HERE = Path(__file__).resolve().parent
 # baseline partners: a decoy claim must be judged unstated for the candidate to count
 MAX_APPEND = 32
@@ -53,6 +55,61 @@ def get(url, accept="application/json", tries=3):
     return None
 
 
+def probe(url):
+    """("ok", body) | ("absent", None) | ("unavailable", None), as the endpoint's retraction gate reads it."""
+    for i in range(3):
+        try:
+            req = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "helix-3-campaign/1"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return "ok", json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410):
+                return "absent", None
+            time.sleep(2 * (i + 1))
+        except Exception:
+            time.sleep(2 * (i + 1))
+    return "unavailable", None
+
+
+WITHDRAWN = {"Retracted Publication", "Preprint-withdrawal", "Preprint-removal"}
+DOI = re.compile(r"^10\.[0-9]{4,9}/[-._;()/:A-Za-z0-9]+$")
+
+
+def retraction(pmid):
+    """The three-source retraction gate of helix endpoint/src/lib/pins.ts for a pmid:
+    Europe PMC pubType, then OpenAlex is_retracted, then Crossref updated-by. clear | retracted | unavailable."""
+    state, e = probe(f"{EPMC}/search?query=EXT_ID:{pmid}%20AND%20SRC:MED&format=json&resultType=core")
+    rows = ((e or {}).get("resultList") or {}).get("result") or []
+    if state != "ok" or not rows:
+        return "unavailable"
+    r = rows[0]
+    types = (r.get("pubTypeList") or {}).get("pubType") or []
+    if WITHDRAWN & set([types] if isinstance(types, str) else types):
+        return "retracted"
+    state, oa = probe(f"https://api.openalex.org/works/pmid:{pmid}")
+    if state == "unavailable":
+        return "unavailable"
+    if state == "ok" and oa.get("is_retracted") is True:
+        return "retracted"
+    doi = r.get("doi")
+    if not isinstance(doi, str):
+        return "clear"
+    if not DOI.match(doi):
+        return "unavailable"
+    state, cr = probe("https://api.crossref.org/works/" + urllib.parse.quote(doi, safe=""))
+    if state == "unavailable":
+        return "unavailable"
+    if state == "ok" and any(u.get("type") == "retraction" for u in (cr.get("message") or {}).get("updated-by") or []):
+        return "retracted"
+    return "clear"
+
+
+def cid(claim):
+    """helix model.ts cid(): sha256 over the JCS of the claim without its attestations."""
+    core = {k: v for k, v in claim.items() if k != "attest"}
+    return "cid:" + hashlib.sha256(json.dumps(core, sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode()).hexdigest()
+
+
 class Run:
     def __init__(self, manifest_path, budget):
         self.manifest_path = Path(manifest_path)
@@ -64,6 +121,28 @@ class Run:
         self.lock = threading.Lock()
         for d in ("lanes/crawl", "lanes/sense", "lanes/refute", "rna", "receipts", "pages"):
             (self.dir / d).mkdir(parents=True, exist_ok=True)
+        self.readers = self.m["gate"].get("readers") or READERS
+        if len({r.split("/")[0] for r in self.readers}) < 2:
+            raise SystemExit("ungated: gate.readers must name at least two model families")
+
+    def preflight(self, post):
+        """pace-frontier.md: the exemplar passes the retraction gate and its page is created or
+        read before any lane starts."""
+        ex = self.m["frontier"]["exemplar"]
+        pm = ex.split(":", 1)[1]
+        verdict = retraction(pm)
+        self.log("crawl", "gate", paper=ex, verdict=verdict)
+        if verdict != "clear":
+            raise SystemExit(f"{verdict}: exemplar {ex} did not pass the retraction gate")
+        if self.page(ex):
+            return
+        if not post:
+            self.log("crawl", "skip", paper=ex, why="exemplar page absent; created only with --post")
+            return
+        res = self.post(ex, [{"predicate": "label", "object": "auto", "strand": "template", "pin": "auto",
+                              "read": self.m["gate"]["read"]}], "pmid-" + pm)
+        if not res or res["status"] not in (200, 204):
+            raise SystemExit(f"off_frontier: exemplar page {ex} could not be created")
 
     def log(self, lane, kind, **row):
         row = {"t": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "kind": kind, **row}
@@ -169,18 +248,20 @@ class Run:
     DISTIL = (
         "You read one open-access paper for a campaign on the frontier: function={function}, "
         "compartment={compartment}. List direct physical binding interactions that the paper itself states "
-        "(not hypotheses, not cited background), where one partner is a human protein that is {subjectIs}. "
+        "(not hypotheses, not cited background), where one partner is a human protein that is {subjectIs}, "
+        "and pairs the paper itself tested and found not to bind. "
         "Return JSON {{\"pairs\": [{{\"receptor_gene\": HGNC symbol, \"partner_kind\": \"protein\"|\"chemical\", "
-        "\"partner\": HGNC symbol for proteins or the exact chemical name, \"sentence\": one sentence copied "
-        "verbatim from the text that states the binding}}]}}. At most {n} pairs. Copy sentences character for "
-        "character. If none, return {{\"pairs\": []}}."
+        "\"partner\": HGNC symbol for proteins or the exact chemical name, \"stance\": \"binds\"|\"no-binding\", "
+        "\"sentence\": one sentence copied verbatim from the text that states the finding}}]}}. At most {n} pairs. "
+        "Copy sentences character for character. If none, return {{\"pairs\": []}}."
     )
 
     def frontier_terms(self):
         f = self.m["frontier"]
         return f.get("locationTerm", f["compartment"]), f.get("keyword")
 
-    CUES = re.compile(r"\b(binds? to|binding to|bound to|interacts? with|in complex with|complexed with)\b", re.I)
+    CUES = re.compile(r"\b(binds? to|binding to|bound to|interacts? with|in complex with|complexed with|"
+                      r"did not bind|does not bind|no binding|failed to bind)\b", re.I)
 
     def distil(self, paper, text, n):
         cache = self.dir / "lanes" / "sense" / "distil" / f"{paper['pmid']}.json"
@@ -226,25 +307,43 @@ class Run:
                 return {"id": "chebi:" + s["chebi_accession"].split(":")[1]}
         return None
 
-    # ---- research: corroborate with replicates ------------------------------------
+    # ---- research: corroborate, one read per model family ---------------------------
     READ = (
         "You are a reader. Given a passage from a paper and a claim, answer whether the passage itself "
         "states the claim as a finding of the paper (direct physical binding between the two named molecules). "
         "Reply with only the JSON object {\"stated\": true} or {\"stated\": false}, no other text."
     )
+    READ_NEG = (
+        "You are a reader. Given a passage from a paper and a claim, answer whether the passage itself "
+        "states the claim as a finding of the paper: the two named molecules were tested and do not directly "
+        "bind (a negative result, not an absence of evidence). "
+        "Reply with only the JSON object {\"stated\": true} or {\"stated\": false}, no other text."
+    )
 
-    def read(self, passage, receptor, partner):
-        out = self.think(
-            READER_MODEL, self.READ, f"Passage:\n{passage}\n\nClaim: {receptor} binds {partner}.", max_tokens=1000
-        )
+    def read(self, model, passage, receptor, partner, stance="binds"):
+        neg = stance == "no-binding"
+        claim = f"{receptor} does not bind {partner}." if neg else f"{receptor} binds {partner}."
+        out = self.think(model, self.READ_NEG if neg else self.READ, f"Passage:\n{passage}\n\nClaim: {claim}", max_tokens=1000)
         return out.get("stated") is True
 
-    def corroborate(self, cand, decoy, passage, replicates):
-        c = [self.read(passage, cand["receptor_gene"], cand["partner"]) for _ in range(replicates)]
-        b = [self.read(passage, cand["receptor_gene"], decoy) for _ in range(replicates)]
-        metric = sum(c) / replicates - sum(b) / replicates
-        ok = all(c) and not any(b) and metric >= self.m["gate"]["deltaMin"]
-        return ok, {"candidate": c, "baseline": b, "decoy": decoy, "metric": metric}
+    def corroborate(self, cand, decoy, passage):
+        """Every reader states the candidate and none states the decoy. Reads stop at the first
+        that already decides the verdict, so a refuted candidate costs one call."""
+        stance = cand.get("stance") or "binds"
+        c, b = {}, {}
+        for model in self.readers:
+            c[model] = self.read(model, passage, cand["receptor_gene"], cand["partner"], stance)
+            if not c[model]:
+                break
+        if len(c) == len(self.readers) and all(c.values()):
+            for model in self.readers:
+                b[model] = self.read(model, passage, cand["receptor_gene"], decoy, stance)
+                if b[model]:
+                    break
+        n = len(self.readers)
+        metric = sum(c.values()) / n - sum(b.values()) / n
+        ok = len(c) == n and all(c.values()) and len(b) == n and not any(b.values()) and metric >= self.m["gate"]["deltaMin"]
+        return ok, {"candidate": c, "baseline": b, "decoy": decoy, "metric": metric, "stance": stance}
 
     # ---- the wiki -----------------------------------------------------------------
     def page(self, pid):
@@ -254,6 +353,10 @@ class Run:
     @staticmethod
     def has(page, predicate, obj):
         return any(c.get("predicate") == predicate and c.get("object") == obj for c in (page or {}).get("claims", []))
+
+    @staticmethod
+    def claim(page, predicate, obj):
+        return next((c for c in (page or {}).get("claims", []) if c.get("predicate") == predicate and c.get("object") == obj), None)
 
     def post(self, pid, claims, key):
         cpath = self.dir / "rna" / f"{key}.claims.json"
@@ -288,7 +391,7 @@ def main():
     run = Run(a.manifest, a.budget)
     m = run.m
     gate_read = m["gate"]["read"]
-    replicates = m["gate"]["replicates"]
+    run.preflight(a.post)
 
     papers = run.crawl(a.papers, a.query)
     print(f"crawl: {len(papers)} open papers", flush=True)
@@ -339,21 +442,32 @@ def main():
     partners = sorted({c["partner"] for c in cands} | set(DECOYS))
     rng = random.Random(m["id"])
 
+    # A pair the page has no binds claim for is a new binds claim. A pair it already holds
+    # becomes a supports claim on that binds claim when another paper states it, or a refutes
+    # claim when a paper states the pair does not bind (commit-artefact.md, refutation path).
     released = []
     for c in cands:
         page = run.page(c["subject"])
-        if run.has(page, "binds", {"id": c["object"]}):
-            run.log("refute", "refuse", code="unneeded", subject=c["subject"], object=c["object"])
-            continue
+        stance = c.get("stance") or "binds"
+        target = run.claim(page, "binds", {"id": c["object"]})
+        path = "refutes" if stance == "no-binding" else "supports" if target else "binds"
+        if path != "binds":
+            pinned = target and f"EXT_ID:{c['pmid']}%20" in ((target.get("pin") or {}).get("url") or "")
+            if not target or (path == "supports" and pinned) or run.has(page, path, {"cid": cid(target)}):
+                run.log("refute", "refuse", code="unneeded", subject=c["subject"], object=c["object"], path=path)
+                continue
+            c["target"] = cid(target)
+        c["path"] = path
         others = [x for x in partners if x.lower() != c["partner"].lower() and x.lower() not in c["passage"].lower()]
         if not others:
             continue
         decoy = rng.choice(others)
-        prediction = {"claim": [c["subject"], "binds", c["object"]], "pmid": c["pmid"],
-                      "rule": f"all {replicates} candidate reads stated, no baseline read stated, gap >= {m['gate']['deltaMin']}"}
+        prediction = {"claim": [c["subject"], path, c.get("target") or c["object"]], "pmid": c["pmid"],
+                      "rule": f"every reader ({', '.join(run.readers)}) stated it, none stated the decoy, "
+                              f"gap >= {m['gate']['deltaMin']}"}
         run.log("refute", "predict", **prediction)
         try:
-            ok, v = run.corroborate(c, decoy, c["passage"], replicates)
+            ok, v = run.corroborate(c, decoy, c["passage"])
         except RuntimeError:
             break
         run.log("refute", "verdict", subject=c["subject"], object=c["object"], pmid=c["pmid"],
@@ -376,7 +490,8 @@ def main():
                     {"predicate": "length", "object": "auto", "strand": "template", "pin": "auto", "read": gate_read},
                 ]
             for c in cs:
-                claims.append({"predicate": "binds", "object": {"id": c["object"]}, "strand": "template",
+                obj = {"id": c["object"]} if c["path"] == "binds" else {"cid": c["target"]}
+                claims.append({"predicate": c["path"], "object": obj, "strand": "template",
                                "pin": "paper:" + c["pmid"], "read": gate_read, "attest": gate_read})
             for pm in sorted({c["pmid"] for c in cs}):
                 if not run.has(page, "cites", {"id": "pmid:" + pm}):
@@ -412,8 +527,10 @@ def main():
     paced = [c for c in sealed if c["strand"] == "template" and RANK.index(c["read"]) >= gr]
     pace = len(paced) + sum(1 for c in paced if c["predicate"] in ("supports", "refutes"))
     summary = {"papers": len(papers), "needs": len(cands), "corroborated": len(released), "sealed": len(sealed),
+               "supports": sum(1 for c in sealed if c["predicate"] == "supports"),
+               "refutes": sum(1 for c in sealed if c["predicate"] == "refutes"),
                "pace": pace, "spentUSD": round(run.spent, 4), "modelCalls": run.calls,
-               "models": {"distil": DISTIL_MODEL, "read": READER_MODEL}}
+               "models": {"distil": DISTIL_MODEL, "read": run.readers}}
     pace_path = run.dir / "pace.json"
     turns = json.loads(pace_path.read_text())["turns"] if pace_path.exists() else []
     summary = {"turn": len(turns) + 1, **summary}

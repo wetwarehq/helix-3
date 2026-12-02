@@ -24,6 +24,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+from campaign import retraction
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 EPMC = "https://www.ebi.ac.uk/europepmc/webservices/rest"
@@ -157,7 +159,8 @@ def exemplar(query, round_=1):
     d = get(f"{EPMC}/search?query={q}&format=json&pageSize=100&resultType=core&sort=CITED%20desc")
     for r in (d or {}).get("resultList", {}).get("result", []):
         types = (r.get("pubTypeList") or {}).get("pubType") or []
-        if r.get("pmcid") and r.get("isOpenAccess") == "Y" and "Retracted Publication" not in types:
+        if r.get("pmcid") and r.get("isOpenAccess") == "Y" and "Retracted Publication" not in types \
+                and retraction(r["pmid"]) == "clear":
             return r["pmid"]
     return None
 
