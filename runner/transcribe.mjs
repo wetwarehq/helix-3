@@ -12,7 +12,8 @@
 //   "attest": "<read>"      a reader attestation signed with HELIX_READER_SEED
 //   HELIX_OUT=<file>        writes { rna, status, root, receipt, body } as JSON
 //   HELIX_KEY=<key>         the caller's idempotency key, kept across every retry of this RNA
-import { createHash, createPrivateKey, createPublicKey, randomUUID, sign } from "node:crypto";
+//   HELIX_SCRIBE_ID=<id>    sign as the campaign's own scribe, derived from HELIX_EDITOR_SEED
+import { createHash, createPrivateKey, createPublicKey, hkdfSync, randomUUID, sign } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 
 const [base, id, claimsPath] = process.argv.slice(2);
@@ -35,8 +36,11 @@ export function jcs(v) {
 }
 
 const sha = (s) => createHash("sha256").update(s).digest();
-const seed = Buffer.from(process.env.HELIX_EDITOR_SEED ?? "", "base64url");
-if (seed.length !== 32) throw new Error("HELIX_EDITOR_SEED must be a 32-byte base64url seed");
+const master = Buffer.from(process.env.HELIX_EDITOR_SEED ?? "", "base64url");
+if (master.length !== 32) throw new Error("HELIX_EDITOR_SEED must be a 32-byte base64url seed");
+// pace-frontier.md §Fleet: one Ed25519 editor key per campaign, HKDF(master seed, campaign id)
+const SCRIBE_ID = process.env.HELIX_SCRIBE_ID;
+const seed = SCRIBE_ID ? Buffer.from(hkdfSync("sha256", master, "helix-3/scribe/1", SCRIBE_ID, 32)) : master;
 const keyOf = (seed) =>
   createPrivateKey({
     key: Buffer.concat([Buffer.from("302e020100300506032b657004220420", "hex"), seed]),

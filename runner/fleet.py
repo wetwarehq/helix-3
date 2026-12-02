@@ -24,7 +24,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-from campaign import retraction
+from campaign import retraction, scribe
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -169,6 +169,7 @@ def manifest(slug, topic, pmid, template):
     function, compartment, term, keyword, subject_is, _ = topic
     m = dict(template)
     m["id"] = slug
+    m["scribe"] = scribe(os.environ["HELIX_EDITOR_SEED"], slug)
     m["frontier"] = {"function": function, "compartment": compartment, "exemplar": "pmid:" + pmid,
                      "locationTerm": term, "subjectIs": subject_is}
     if keyword:
