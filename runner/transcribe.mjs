@@ -11,6 +11,7 @@
 //   "pin": "paper:<pmid>"   a paper-row pin (Europe PMC, /resultList/result/0/pmid)
 //   "attest": "<read>"      a reader attestation signed with HELIX_READER_SEED
 //   HELIX_OUT=<file>        writes { rna, status, root, receipt, body } as JSON
+//   HELIX_KEY=<key>         the caller's idempotency key, kept across every retry of this RNA
 import { createHash, createPrivateKey, createPublicKey, randomUUID, sign } from "node:crypto";
 import { readFileSync, writeFileSync } from "node:fs";
 
@@ -137,7 +138,14 @@ for (const c of JSON.parse(readFileSync(claimsPath, "utf8"))) {
 // dropped before posting (joining it again changes nothing), and a refusal that only says the
 // network moved under us (stale_parent, replay, expired, unavailable, a 5xx or a failed fetch)
 // takes a fresh 402 offer and is posted again with backoff.
+//
+// The idempotency key is the caller's (HELIX_KEY), the same on every attempt, so a post whose
+// answer was lost is sent again byte for byte and the endpoint answers with the stored receipt.
+// Only a refusal (an answer, not a lost one) takes a fresh offer, still under the same key.
 const RETRY = new Set(["stale_parent", "replay", "expired", "unavailable"]);
+const KEY_RE = /^[A-Za-z0-9_-]{16,64}$/;
+const normKey = (k) => (KEY_RE.test(k) ? k : sha(String(k)).toString("hex").slice(0, 32));
+let key = normKey(process.env.HELIX_KEY || randomUUID().replace(/-/g, ""));
 const TRIES = Number(process.env.HELIX_TRIES ?? 5);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const keyOfClaim = (c) => JSON.stringify([c.predicate, c.object]);
@@ -153,45 +161,49 @@ let body = "";
 let pr = null;
 let tautologies = 0;
 let pending = claims;
+// The last post whose answer never arrived: sent again unchanged while its offer is live.
+let unanswered = null;
 for (let attempt = 1; attempt <= TRIES; attempt++) {
   try {
-    const page = await current();
-    if (page) {
-      const have = new Set((page.claims ?? []).map(keyOfClaim));
-      const kept = pending.filter((c) => !have.has(keyOfClaim(c)) && !(["label", "length"].includes(c.predicate) && (page.claims ?? []).some((x) => x.predicate === c.predicate)));
-      tautologies += pending.length - kept.length;
-      pending = kept;
+    let header;
+    if (unanswered && Date.parse(unanswered.rna.expires) > Date.now()) {
+      ({ rna, header } = unanswered);
+    } else {
+      unanswered = null;
+      const page = await current();
+      if (page) {
+        // A tautology is an equal (predicate, object); a new authority value for label or
+        // length is an update, which the page renders as the current one.
+        const have = new Set((page.claims ?? []).map(keyOfClaim));
+        const kept = pending.filter((c) => !have.has(keyOfClaim(c)));
+        tautologies += pending.length - kept.length;
+        pending = kept;
+      }
+      if (!pending.length) {
+        res = { status: 204 };
+        body = JSON.stringify({ code: "tautology", id });
+        break;
+      }
+      const first = await fetch(`${base}/wiki/${id}`, { method: "POST" });
+      if (first.status !== 402) throw new Error(`expected 402, got ${first.status}: ${await first.text()}`);
+      const offer = JSON.parse(Buffer.from(first.headers.get("PAYMENT-REQUIRED"), "base64").toString("utf8"));
+      const info = offer.extensions["helix-page"].info;
+      rna = { id: info.id, editor, parent: info.parent, append: pending, key, nonce: info.nonce, expires: info.expires };
+      const payload = {
+        x402Version: 2,
+        resource: offer.resource,
+        accepted: offer.accepts[0],
+        payload: { rna, sig: signObj(rna) },
+        extensions: {
+          "helix-page": { info: { ...info, key: rna.key } },
+          "payment-identifier": { info: { required: true, id: rna.key } },
+        },
+      };
+      header = Buffer.from(JSON.stringify(payload)).toString("base64");
     }
-    if (!pending.length) {
-      res = { status: 204 };
-      body = JSON.stringify({ code: "tautology", id });
-      break;
-    }
-    const first = await fetch(`${base}/wiki/${id}`, { method: "POST" });
-    if (first.status !== 402) throw new Error(`expected 402, got ${first.status}: ${await first.text()}`);
-    const offer = JSON.parse(Buffer.from(first.headers.get("PAYMENT-REQUIRED"), "base64").toString("utf8"));
-    const info = offer.extensions["helix-page"].info;
-    rna = {
-      id: info.id,
-      editor,
-      parent: info.parent,
-      append: pending,
-      key: randomUUID().replace(/-/g, ""),
-      nonce: info.nonce,
-      expires: info.expires,
-    };
-    const payload = {
-      x402Version: 2,
-      resource: offer.resource,
-      accepted: offer.accepts[0],
-      payload: { rna, sig: signObj(rna) },
-      extensions: {
-        "helix-page": { info: { ...info, key: rna.key } },
-        "payment-identifier": { info: { required: true, id: rna.key } },
-      },
-    };
-    const header = Buffer.from(JSON.stringify(payload)).toString("base64");
+    unanswered = { rna, header };
     res = await fetch(`${base}/wiki/${id}`, { method: "POST", headers: { "PAYMENT-SIGNATURE": header } });
+    unanswered = null;
     const prh = res.headers.get("PAYMENT-RESPONSE");
     pr = prh ? JSON.parse(Buffer.from(prh, "base64").toString("utf8")) : null;
     body = await res.text();
@@ -200,6 +212,12 @@ for (let attempt = 1; attempt <= TRIES; attempt++) {
     let code = null;
     try { code = JSON.parse(body).code; } catch {}
     if (code === "duplicate") continue;
+    // The key already settled a different RNA (an earlier run of this artefact): what it
+    // sealed drops out as tautologies, and anything left goes under a key derived from it.
+    if (code === "replay") {
+      key = normKey(sha(key + "/replay").toString("hex").slice(0, 32));
+      continue;
+    }
     if (!RETRY.has(code) && res.status < 500) break;
   } catch (e) {
     console.log("attempt", attempt, "error", String(e).slice(0, 300));

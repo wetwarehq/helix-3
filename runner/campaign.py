@@ -33,6 +33,7 @@ DISTIL_MODEL = "google/gemini-3.5-flash"
 READER_MODEL = "anthropic/claude-sonnet-5.5"
 HERE = Path(__file__).resolve().parent
 # baseline partners: a decoy claim must be judged unstated for the candidate to count
+MAX_APPEND = 32
 DECOYS = ["insulin", "glucagon", "cholesterol", "ATP", "dopamine", "histamine", "leptin", "serotonin", "thrombin", "glucose"]
 
 
@@ -258,7 +259,7 @@ class Run:
         cpath = self.dir / "rna" / f"{key}.claims.json"
         cpath.write_text(json.dumps(claims, indent=2))
         out = self.dir / "rna" / f"{key}.json"
-        env = {**os.environ, "HELIX_OUT": str(out)}
+        env = {**os.environ, "HELIX_OUT": str(out), "HELIX_KEY": key}
         r = subprocess.run(
             ["node", str(HERE / "transcribe.mjs"), self.m["endpoint"], pid, str(cpath)],
             env=env, capture_output=True, text=True, timeout=300,
@@ -382,14 +383,21 @@ def main():
                     claims.append({"predicate": "cites", "object": {"id": "pmid:" + pm}, "strand": "template",
                                    "pin": "paper:" + pm, "read": gate_read, "attest": gate_read})
             key = hashlib.sha256(json.dumps([pid, claims], sort_keys=True).encode()).hexdigest()[:16]
-            res = run.post(pid, claims[:32], key)
-            status = res and res["status"]
-            print(f"transcribe {pid}: {status}", flush=True)
-            run.log("refute", "transcribe", page=pid, status=status, body=(res or {}).get("body", "")[:300] if status != 200 else None)
-            if status == 200:
-                sealed += res["rna"]["append"]
-            elif status == 204:
-                run.log("refute", "refuse", code="tautology", page=pid)
+            # contract §1: at most 32 claims per RNA, so a longer artefact is sequential RNAs, in order
+            chunks = [claims[i:i + MAX_APPEND] for i in range(0, len(claims), MAX_APPEND)]
+            for i, chunk in enumerate(chunks):
+                k = key if len(chunks) == 1 else f"{key}-{i}"
+                res = run.post(pid, chunk, k)
+                status = res and res["status"]
+                print(f"transcribe {pid} [{i + 1}/{len(chunks)}]: {status}", flush=True)
+                run.log("refute", "transcribe", page=pid, key=k, status=status,
+                        body=(res or {}).get("body", "")[:300] if status != 200 else None)
+                if status == 200:
+                    sealed += res["rna"]["append"]
+                elif status == 204:
+                    run.log("refute", "refuse", code="tautology", page=pid, key=k)
+                else:
+                    break
         for pm in sorted({c["pmid"] for c in released}):
             if run.page("pmid:" + pm):
                 continue
