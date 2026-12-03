@@ -167,7 +167,10 @@ const normKey = (k) => (KEY_RE.test(k) ? k : sha(String(k)).toString("hex").slic
 let key = normKey(process.env.HELIX_KEY || randomUUID().replace(/-/g, ""));
 const TRIES = Number(process.env.HELIX_TRIES ?? 5);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const keyOfClaim = (c) => JSON.stringify([c.predicate, c.object]);
+// supports/refutes from different papers are independent evidence for one claim, so their
+// tautology key carries the paper; any other claim is a tautology on (predicate, object).
+const keyOfClaim = (c) =>
+  jcs(c.predicate === "supports" || c.predicate === "refutes" ? [c.predicate, c.object, c.pin?.url ?? null] : [c.predicate, c.object]);
 
 async function current() {
   const r = await fetch(`${base}/wiki/${id}`, { headers: { Accept: "application/json" } });

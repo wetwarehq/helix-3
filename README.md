@@ -13,7 +13,7 @@ What changed from helix-1:
 | Frontiers | 20 | 40: the first 20 plus GPCRs, cytokines, matrix, phosphatases, GTPases, ubiquitin, autophagy, apoptosis, mitochondrial import, splicing, chromatin, nucleolus, nuclear pore, centrosome, endosome, peroxisome, ER lipids, synapse, lipid droplets, antigen presentation |
 | Turns | one at a time | `--workers` at a time (default 4); commits and pushes serialized |
 | Network tautologies | a refusal ended the post | handled in `runner/transcribe.mjs`: claims the page already holds are dropped before posting (`tautology`, status 204 when nothing is left); `stale_parent`, `replay`, `expired`, `unavailable`, 5xx and failed fetches take a fresh 402 offer and retry with backoff |
-| Anchor | none | each turn's commit records the DAH root, vertex and edge counts after it (`campaigns/<id>/dah.jsonl`) |
+| Anchor | none | each turn's commit records the DAH accumulator root (`acc`, `og-dah-acc/1`), vertex and edge counts after it (`campaigns/<id>/dah.jsonl`) |
 
 `runner/fleet.py` runs campaign turns over the frontiers (a function in a compartment). Each
 turn finds its exemplar by Europe PMC query (open access and clear of Europe PMC, OpenAlex and

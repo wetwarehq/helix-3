@@ -123,11 +123,25 @@ def scribe(master_b64, campaign_id):
     return base64.urlsafe_b64encode(pub).decode().rstrip("=")
 
 
-def pinned(repo, sha):
-    """Whether `repo` was read at `sha`: a local checkout under HELIX_PINS_DIR must be at it,
-    otherwise GitHub must know the commit. Anything unconfirmed is a reason, never a pass."""
+TEMPLATE = HERE / "template.json"
+
+
+def pmid_key(pm):
+    """The idempotency key for a pmid: page post, already inside transcribe.mjs's KEY_RE
+    (16-64 chars) so it is not re-hashed and trace, rna/ and receipts/ all name the same key."""
+    return "pmid-" + str(pm).zfill(11)
+
+
+def pinned(repo, sha, want=None):
+    """Whether `repo` was read at `sha`: it must be the commit runner/template.json pins for
+    `repo` (`want`), then a local checkout under HELIX_PINS_DIR must be at it, otherwise GitHub
+    must know the commit. Anything unconfirmed is a reason, never a pass."""
     if not re.fullmatch(r"[0-9a-f]{40}", sha or ""):
         return f"{sha!r} is not a commit"
+    if want is None:
+        return "not pinned in runner/template.json"
+    if sha != want:
+        return f"pinned at {sha[:12]}, runner/template.json pins {want[:12]}"
     pins_dir = os.environ.get("HELIX_PINS_DIR")
     local = Path(pins_dir) / repo.split("/")[-1] if pins_dir else None
     if local and (local / ".git").exists():
@@ -175,8 +189,9 @@ class Run:
         """pace-frontier.md: every pin is the commit it names (C5, stale_pin), the scribe is this
         campaign's own key, and the exemplar passes the retraction gate and its page is created
         or read before any lane starts."""
+        want = json.loads(TEMPLATE.read_text()).get("pins", {})
         for repo, sha in sorted(self.m.get("pins", {}).items()):
-            why = pinned(repo, sha)
+            why = pinned(repo, sha, want.get(repo))
             if why:
                 self.log("crawl", "refuse", code="stale_pin", repo=repo, pin=sha, why=why)
                 raise SystemExit(f"stale_pin: {repo} {why}")
@@ -196,7 +211,7 @@ class Run:
             self.log("crawl", "skip", paper=ex, why="exemplar page absent; created only with --post")
             return
         res = self.post(ex, [{"predicate": "label", "object": "auto", "strand": "template", "pin": "auto",
-                              "read": self.m["gate"]["read"]}], "pmid-" + pm)
+                              "read": self.m["gate"]["read"]}], pmid_key(pm))
         if not res or res["status"] not in (200, 204):
             raise SystemExit(f"off_frontier: exemplar page {ex} could not be created")
 
@@ -439,6 +454,10 @@ class Run:
         return any(c.get("predicate") == predicate and c.get("object") == obj for c in (page or {}).get("claims", []))
 
     @staticmethod
+    def from_paper(claim, pmid):
+        return f"EXT_ID:{pmid}%20" in ((claim.get("pin") or {}).get("url") or "")
+
+    @staticmethod
     def claim(page, predicate, obj):
         return next((c for c in (page or {}).get("claims", []) if c.get("predicate") == predicate and c.get("object") == obj), None)
 
@@ -461,6 +480,44 @@ class Run:
                 json.dumps({"page": pid, "root": res["root"], "receipt": res["receipt"], "append": res["rna"]["append"]}, indent=2)
             )
         return res
+
+
+def post_page(run, pid, cs, gate_read):
+    """One page's corroborated claims (plus label/length on a new page and its cites) as
+    sequential RNAs of at most MAX_APPEND claims; the claims that sealed."""
+    sealed = []
+    page = run.page(pid)
+    claims = []
+    if not page:
+        claims += [
+            {"predicate": "label", "object": "auto", "strand": "template", "pin": "auto", "read": gate_read},
+            {"predicate": "length", "object": "auto", "strand": "template", "pin": "auto", "read": gate_read},
+        ]
+    for c in cs:
+        obj = {"id": c["object"]} if c["path"] == "binds" else {"cid": c["target"]}
+        claims.append({"predicate": c["path"], "object": obj, "strand": "template",
+                       "pin": "paper:" + c["pmid"], "read": gate_read, "attest": gate_read})
+    for pm in sorted({c["pmid"] for c in cs}):
+        if not run.has(page, "cites", {"id": "pmid:" + pm}):
+            claims.append({"predicate": "cites", "object": {"id": "pmid:" + pm}, "strand": "template",
+                           "pin": "paper:" + pm, "read": gate_read, "attest": gate_read})
+    key = hashlib.sha256(json.dumps([pid, claims], sort_keys=True).encode()).hexdigest()[:16]
+    # contract §1: at most 32 claims per RNA, so a longer artefact is sequential RNAs, in order
+    chunks = [claims[i:i + MAX_APPEND] for i in range(0, len(claims), MAX_APPEND)]
+    for i, chunk in enumerate(chunks):
+        k = key if len(chunks) == 1 else f"{key}-{i}"
+        res = run.post(pid, chunk, k)
+        status = res and res["status"]
+        print(f"transcribe {pid} [{i + 1}/{len(chunks)}]: {status}", flush=True)
+        run.log("refute", "transcribe", page=pid, key=k, status=status,
+                body=(res or {}).get("body", "")[:300] if status != 200 else None)
+        if status == 200:
+            sealed += res["rna"]["append"]
+        elif status == 204:
+            run.log("refute", "refuse", code="tautology", page=pid, key=k)
+        else:
+            return sealed
+    return sealed
 
 
 def main():
@@ -532,18 +589,33 @@ def main():
     # A pair the page has no binds claim for is a new binds claim. A pair it already holds
     # becomes a supports claim on that binds claim when another paper states it, or a refutes
     # claim when a paper states the pair does not bind (commit-artefact.md, refutation path).
+    # Each paper's supports/refutes is its own evidence; only the same paper twice is unneeded.
+    # A pair new to the page that several papers in this batch state is one binds claim, and the
+    # other papers' supports/refutes wait for it to seal (`after`), since its cid names its pin.
     released = []
-    for c in cands:
+    fresh = set()
+    for c in sorted(cands, key=lambda c: c.get("stance") == "no-binding"):
         page = run.page(c["subject"])
         stance = c.get("stance") or "binds"
+        pair = (c["subject"], c["object"])
         target = run.claim(page, "binds", {"id": c["object"]})
-        path = "refutes" if stance == "no-binding" else "supports" if target else "binds"
+        if target or pair in fresh:
+            path = "refutes" if stance == "no-binding" else "supports"
+        else:
+            path = "refutes" if stance == "no-binding" else "binds"
         if path != "binds":
-            pinned = target and f"EXT_ID:{c['pmid']}%20" in ((target.get("pin") or {}).get("url") or "")
-            if not target or (path == "supports" and pinned) or run.has(page, path, {"cid": cid(target)}):
+            same = target and run.from_paper(target, c["pmid"])
+            again = target and any(x.get("predicate") == path and x.get("object") == {"cid": cid(target)}
+                                   and run.from_paper(x, c["pmid"]) for x in (page or {}).get("claims", []))
+            if (not target and pair not in fresh) or (path == "supports" and same) or again:
                 run.log("refute", "refuse", code="unneeded", subject=c["subject"], object=c["object"], path=path)
                 continue
-            c["target"] = cid(target)
+            if target:
+                c["target"] = cid(target)
+            else:
+                c["after"] = True
+        else:
+            fresh.add(pair)
         c["path"] = path
         others = [x for x in partners if x.lower() != c["partner"].lower() and x.lower() not in c["passage"].lower()]
         if not others:
@@ -568,43 +640,31 @@ def main():
         by_page = {}
         for c in released:
             by_page.setdefault(c["subject"], []).append(c)
+        # Papers on a pair this batch first binds wait for that binds claim to seal, then go in a
+        # second RNA as supports/refutes on its cid; one whose binds did not seal is dropped.
+        later = {}
+        for pid in list(by_page):
+            later[pid] = [c for c in by_page[pid] if c.get("after")]
+            by_page[pid] = [c for c in by_page[pid] if not c.get("after")]
         for pid, cs in sorted(by_page.items()):
+            sealed += post_page(run, pid, cs, gate_read)
+            if not later[pid]:
+                continue
             page = run.page(pid)
-            claims = []
-            if not page:
-                claims += [
-                    {"predicate": "label", "object": "auto", "strand": "template", "pin": "auto", "read": gate_read},
-                    {"predicate": "length", "object": "auto", "strand": "template", "pin": "auto", "read": gate_read},
-                ]
-            for c in cs:
-                obj = {"id": c["object"]} if c["path"] == "binds" else {"cid": c["target"]}
-                claims.append({"predicate": c["path"], "object": obj, "strand": "template",
-                               "pin": "paper:" + c["pmid"], "read": gate_read, "attest": gate_read})
-            for pm in sorted({c["pmid"] for c in cs}):
-                if not run.has(page, "cites", {"id": "pmid:" + pm}):
-                    claims.append({"predicate": "cites", "object": {"id": "pmid:" + pm}, "strand": "template",
-                                   "pin": "paper:" + pm, "read": gate_read, "attest": gate_read})
-            key = hashlib.sha256(json.dumps([pid, claims], sort_keys=True).encode()).hexdigest()[:16]
-            # contract §1: at most 32 claims per RNA, so a longer artefact is sequential RNAs, in order
-            chunks = [claims[i:i + MAX_APPEND] for i in range(0, len(claims), MAX_APPEND)]
-            for i, chunk in enumerate(chunks):
-                k = key if len(chunks) == 1 else f"{key}-{i}"
-                res = run.post(pid, chunk, k)
-                status = res and res["status"]
-                print(f"transcribe {pid} [{i + 1}/{len(chunks)}]: {status}", flush=True)
-                run.log("refute", "transcribe", page=pid, key=k, status=status,
-                        body=(res or {}).get("body", "")[:300] if status != 200 else None)
-                if status == 200:
-                    sealed += res["rna"]["append"]
-                elif status == 204:
-                    run.log("refute", "refuse", code="tautology", page=pid, key=k)
+            ready = []
+            for c in later[pid]:
+                target = run.claim(page, "binds", {"id": c["object"]})
+                if target and not (c["path"] == "supports" and run.from_paper(target, c["pmid"])):
+                    ready.append({**c, "target": cid(target)})
                 else:
-                    break
+                    run.log("refute", "refuse", code="unneeded", subject=c["subject"], object=c["object"], path=c["path"])
+            if ready:
+                sealed += post_page(run, pid, ready, gate_read)
         for pm in sorted({c["pmid"] for c in released}):
             if run.page("pmid:" + pm):
                 continue
             claims = [{"predicate": "label", "object": "auto", "strand": "template", "pin": "auto", "read": gate_read}]
-            res = run.post("pmid:" + pm, claims, "pmid-" + pm)
+            res = run.post("pmid:" + pm, claims, pmid_key(pm))
             status = res and res["status"]
             print(f"transcribe pmid:{pm}: {status}", flush=True)
             if status == 200:
